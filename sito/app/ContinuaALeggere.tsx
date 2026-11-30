@@ -13,7 +13,7 @@ const PAGINE: Record<string, { titolo: string; riga: string }> = {
 /** Blocco di fine pagina con tre rinvii ad altre pagine del sito. */
 export default function ContinuaALeggere({ pagine }: { pagine: (keyof typeof PAGINE)[] }) {
   return (
-    <section className="sezione continua" aria-labelledby="continua-titolo">
+    <section className="sezione continua" id="continua" aria-labelledby="continua-titolo">
       <h2 className="titolo-sezione" id="continua-titolo">Continua a leggere</h2>
       <ul>
         {pagine.map((p) => (

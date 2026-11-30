@@ -42,7 +42,7 @@ export default function Metodologia() {
         e buchi, descritti qui sotto. Chi li usa deve sapere cosa possono dire e cosa no.
       </p>
 
-      <IndicePagina voci={[{id:"fonte",titolo:"La fonte"},{id:"accoglienza",titolo:"Cosa è accoglienza e cosa no"},{id:"cosa-conta",titolo:"Cosa conta, e cosa no"},{id:"cosa-manca",titolo:"Cosa manca"},{id:"minori",titolo:"Minori non accompagnati"},{id:"paesi",titolo:"Paesi di provenienza"},{id:"dati",titolo:"I dati"}]} />
+      <IndicePagina voci={[{id:"fonte",titolo:"La fonte"},{id:"accoglienza",titolo:"Cosa è accoglienza e cosa no"},{id:"cosa-conta",titolo:"Cosa conta, e cosa no"},{id:"cosa-manca",titolo:"Cosa manca"},{id:"minori",titolo:"Minori non accompagnati"},{id:"paesi",titolo:"Paesi di provenienza"},{id:"dati",titolo:"I dati"},{id:"continua",titolo:"Continua a leggere"}]} />
 
       <section className="sezione" id="fonte">
         <h2 className="titolo-sezione">La fonte</h2>

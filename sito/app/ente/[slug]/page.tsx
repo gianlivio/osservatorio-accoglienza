@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IndicePagina from "@/app/IndicePagina";
 import ContinuaALeggere from "@/app/ContinuaALeggere";
 import Intestazione from "@/app/Intestazione";
 import { notFound } from "next/navigation";
@@ -52,7 +53,9 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
         contratti dell&apos;archivio: questo elenco comprende solo quelli.
       </p>
 
-      <section className="sezione">
+      <IndicePagina voci={[{id:"totale",titolo:"Totale"},{id:"anno-per-anno",titolo:"Anno per anno"},...(d.province.length > 0 ? [{id:"province",titolo:"Province"}] : []),{id:"contratti",titolo:"I contratti, uno per uno"},{id:"continua",titolo:"Continua a leggere"}]} />
+
+      <section className="sezione" id="totale">
         <h2 className="titolo-sezione">Totale</h2>
         <div className="cifre">
           <div className="cifra"><b>{nItal(d.affidamenti)}</b><span>contratti firmati</span></div>
@@ -61,7 +64,7 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
         </div>
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="anno-per-anno">
         <h2 className="titolo-sezione">Anno per anno</h2>
         <table className="tabella">
           <caption className="sr-only">Contratti e quota di affidamento diretto dell&apos;ente, anno per anno</caption>
@@ -73,7 +76,7 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
       </section>
 
       {d.province.length > 0 && (
-        <section className="sezione">
+        <section className="sezione" id="province">
           <h2 className="titolo-sezione">Province</h2>
           <p>
             {d.province.map((p, i) => (
@@ -87,7 +90,7 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
         </section>
       )}
 
-      <section className="sezione">
+      <section className="sezione" id="contratti">
         <h2 className="titolo-sezione">I contratti, uno per uno</h2>
         <p className="nota-tabella">In ordine dal più recente.</p>
         <ul className="contratti">

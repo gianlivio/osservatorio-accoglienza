@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IndicePagina from "@/app/IndicePagina";
 import Intestazione from "@/app/Intestazione";
 import Ricerca from "./Ricerca";
 import TabellaProvince from "./TabellaProvince";
@@ -66,11 +67,13 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="sezione sezione-ricerca">
+      <IndicePagina voci={[{id:"cerca",titolo:"Cerca una provincia o un ente"},{id:"province",titolo:"Le province"}]} />
+
+      <section className="sezione sezione-ricerca" id="cerca">
         <Ricerca />
       </section>
 
-      <section className="sezione" aria-label="Tabella delle province">
+      <section className="sezione" id="province" aria-label="Tabella delle province">
         <TabellaProvince province={province} />
       </section>
     </main>

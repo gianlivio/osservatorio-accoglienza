@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IndicePagina from "@/app/IndicePagina";
 import ContinuaALeggere from "@/app/ContinuaALeggere";
 import Intestazione from "@/app/Intestazione";
 import JsonLd from "@/app/JsonLd";
@@ -57,7 +58,9 @@ export default function CheCose() {
         </div>
       </div>
 
-      <section className="sezione">
+      <IndicePagina voci={[{id:"due-parole",titolo:"Due parole che ricorrono"},{id:"cosa-non-troverai",titolo:"Cosa non troverai qui"},{id:"continua",titolo:"Continua a leggere"}]} />
+
+      <section className="sezione" id="due-parole">
         <h2 className="titolo-sezione">Due parole che ricorrono</h2>
         <dl className="glossario">
           <dt>Affidamento</dt>
@@ -83,7 +86,7 @@ export default function CheCose() {
         </dl>
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="cosa-non-troverai">
         <h2 className="titolo-sezione">Cosa non troverai qui</h2>
         <p className="avviso">
           Nomi di persone accolte, indirizzi di strutture, denunce, opinioni. Solo contratti

@@ -1,4 +1,5 @@
 import JsonLd from "@/app/JsonLd";
+import IndicePagina from "@/app/IndicePagina";
 import ContinuaALeggere from "@/app/ContinuaALeggere";
 import Intestazione from "@/app/Intestazione";
 import Figura3D from "@/app/Figura3D";
@@ -166,7 +167,9 @@ export default function Minori() {
         </div>
       </div>
 
-      <section className="sezione">
+      <IndicePagina voci={[{id:"presenti",titolo:"Minori presenti in Italia"},{id:"regioni",titolo:"Quante regioni accolgono"},{id:"cittadinanza",titolo:"Cittadinanza dei minori presenti"},{id:"come-sono-entrati",titolo:"Come sono entrati"},{id:"fonte",titolo:"Da dove vengono questi dati"},{id:"continua",titolo:"Continua a leggere"}]} />
+
+      <section className="sezione" id="presenti">
         <h2 className="titolo-sezione">
           Minori presenti in Italia, {msnaData.nazionale[0].periodo.slice(0,4)}–{msnaData.ultimo_totale_periodo.slice(0,4)}
         </h2>
@@ -177,7 +180,7 @@ export default function Minori() {
         <GraficoNazionale serie={msnaData.nazionale} />
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="regioni">
         <h2 className="titolo-sezione">Quante regioni accolgono, al {dataLeggibile}</h2>
         <p className="nota-tabella">
           Ogni linea segue nel tempo i minori presenti in una regione. In ordine di numero,
@@ -207,7 +210,7 @@ export default function Minori() {
         </table>
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="cittadinanza">
         <h2 className="titolo-sezione">Cittadinanza dei minori presenti</h2>
         <p className="nota-tabella">
           Minori non accompagnati presenti al 31 dicembre di ogni anno, per cittadinanza, in ordine di numero. Le cittadinanze elencate
@@ -221,7 +224,7 @@ export default function Minori() {
         <ComeSonoEntrati anni={comeSonoEntrati()} />
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="fonte">
         <h2 className="titolo-sezione">Da dove vengono questi dati</h2>
         <p>
           Fonte: Ministero del Lavoro e delle Politiche Sociali. Fino a dicembre 2022, i report

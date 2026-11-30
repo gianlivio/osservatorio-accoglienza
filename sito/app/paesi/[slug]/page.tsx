@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IndicePagina from "@/app/IndicePagina";
 import ContinuaALeggere from "@/app/ContinuaALeggere";
 import Intestazione from "@/app/Intestazione";
 import { notFound } from "next/navigation";
@@ -73,7 +74,9 @@ export default async function PaginaPaese({ params }: { params: Promise<{ slug: 
       <h1 className="tesi">{p.nome}</h1>
       <p className="frase-provincia">{aperturaPaese(p)}</p>
 
-      <section className="sezione">
+      <IndicePagina voci={[{id:"anno-per-anno",titolo:"Anno per anno"},{id:"minori",titolo:"Minori non accompagnati"},{id:"conflitti",titolo:"Conflitti armati"},{id:"paesi-sicuri",titolo:"Elenco dei paesi di origine sicuri"},{id:"documenti",titolo:"Documenti"},{id:"fonti",titolo:"Fonti"},{id:"continua",titolo:"Continua a leggere"}]} />
+
+      <section className="sezione" id="anno-per-anno">
         <h2 className="titolo-sezione">Anno per anno</h2>
         <table className="tabella tabella-paese">
           <caption className="sr-only">Richiedenti asilo e decisioni di prima istanza per anno: totale, status di rifugiato, protezione sussidiaria, motivi umanitari, rifiutate</caption>
@@ -101,7 +104,7 @@ export default async function PaginaPaese({ params }: { params: Promise<{ slug: 
         </p>
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="minori">
         <h2 className="titolo-sezione">Minori non accompagnati</h2>
         <table className="tabella tabella-paese">
           <caption className="sr-only">Minori non accompagnati richiedenti asilo e minori non accompagnati presenti al 31 dicembre</caption>
@@ -130,7 +133,7 @@ export default async function PaginaPaese({ params }: { params: Promise<{ slug: 
         ))}
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="conflitti">
         <h2 className="titolo-sezione">Conflitti armati</h2>
         {conRighe ? (
           <>
@@ -205,12 +208,12 @@ export default async function PaginaPaese({ params }: { params: Promise<{ slug: 
         </p>
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="documenti">
         <h2 className="titolo-sezione">Documenti</h2>
         <p><a href={p.ecoi} target="_blank" rel="noopener" className="link-interno">Documenti su {p.nome} su ecoi.net</a></p>
       </section>
 
-      <section className="sezione">
+      <section className="sezione" id="fonti">
         <h2 className="titolo-sezione">Fonti</h2>
         <p className="avviso">
           Richiedenti asilo, decisioni di prima istanza e minori non accompagnati richiedenti, dati per l&apos;Italia:{" "}

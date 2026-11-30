@@ -104,7 +104,7 @@ export default function DieciAnni() {
         </div>
       </div>
 
-      <IndicePagina voci={[{id:"leggi-in-breve",titolo:"Le leggi in breve"},{id:"numeri",titolo:"I numeri"},{id:"prima-del-2015",titolo:`Prima del ${primo}`},{id:"anno-per-anno",titolo:"Anno per anno"},{id:"fonti",titolo:"Fonti"}]} />
+      <IndicePagina voci={[{id:"leggi-in-breve",titolo:"Le leggi in breve"},{id:"numeri",titolo:"I numeri"},{id:"prima-del-2015",titolo:`Prima del ${primo}`},{id:"anno-per-anno",titolo:"Anno per anno"},{id:"fonti",titolo:"Fonti"},{id:"continua",titolo:"Continua a leggere"}]} />
 
       <section className="sezione" id="leggi-in-breve">
         <h2 className="titolo-sezione">Le leggi in breve</h2>

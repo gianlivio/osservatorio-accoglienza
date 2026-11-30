@@ -105,6 +105,7 @@ export default async function Provincia({ params }: { params: Promise<{ slug: st
         ...(d.rapporti_ricorrenti.length > 0 ? [{ id: "assegnazioni-ripetute", titolo: "Assegnazioni ripetute" }] : []),
         { id: "posti-e-presenze", titolo: "Posti e presenze nei centri" },
         ...(altre.length > 0 ? [{ id: "altre-province", titolo: "Altre province della regione" }] : []),
+        { id: "continua", titolo: "Continua a leggere" },
       ]} />
 
       <section className="sezione" id="totale">

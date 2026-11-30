@@ -104,7 +104,7 @@ export default function QuantoCosta() {
         </div>
       </div>
 
-      <IndicePagina voci={[{id:"soldi",titolo:"A chi vanno i soldi"},{id:"grafico",titolo:`Dal ${primo} al ${ultimo}`},{id:"provincia",titolo:"Quanto costa nella tua provincia"},{id:"tipo",titolo:"Per tipo di centro"},{id:"persone",titolo:"Quante persone nei centri"},{id:"cosa-non-sappiamo",titolo:"Cosa non sappiamo"},{id:"chi-riceve",titolo:"Chi riceve i contratti"},{id:"fonte",titolo:"Fonte dei dati"}]} />
+      <IndicePagina voci={[{id:"soldi",titolo:"A chi vanno i soldi"},{id:"grafico",titolo:`Dal ${primo} al ${ultimo}`},{id:"provincia",titolo:"Quanto costa nella tua provincia"},{id:"tipo",titolo:"Per tipo di centro"},{id:"persone",titolo:"Quante persone nei centri"},{id:"cosa-non-sappiamo",titolo:"Cosa non sappiamo"},{id:"chi-riceve",titolo:"Chi riceve i contratti"},{id:"fonte",titolo:"Fonte dei dati"},{id:"continua",titolo:"Continua a leggere"}]} />
 
       <section className="sezione" id="soldi">
         <h2 className="titolo-sezione">A chi vanno i soldi</h2>

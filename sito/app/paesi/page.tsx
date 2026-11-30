@@ -1,4 +1,5 @@
 import Link from "next/link";
+import IndicePagina from "@/app/IndicePagina";
 import ContinuaALeggere from "@/app/ContinuaALeggere";
 import Intestazione from "@/app/Intestazione";
 import JsonLd from "@/app/JsonLd";
@@ -33,7 +34,9 @@ export default function Paesi() {
         </div>
       </div>
 
-      <section className="sezione">
+      <IndicePagina voci={[{id:"paesi",titolo:`I ${paesi.length} paesi`},{id:"continua",titolo:"Continua a leggere"}]} />
+
+      <section className="sezione" id="paesi">
         <h2 className="titolo-sezione">I {paesi.length} paesi</h2>
         <TabellaPaesi paesi={paesi} anni={anniPaesi} sicuro={sicuro} />
         <p className="nota-tabella">
