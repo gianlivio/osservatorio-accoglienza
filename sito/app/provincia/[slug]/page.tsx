@@ -30,7 +30,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const p = trovaProvincia(slug);
-  if (!p) return {};
+  if (!p) return { title: "Pagina non trovata · Osservatorio Accoglienza", robots: { index: false, follow: true } };
   const title = `${nomeProvincia(p.provincia)}: contratti per l'accoglienza dei migranti ${anni[0]}–${anni[anni.length - 1]} · Osservatorio Accoglienza`;
   const description = descrizioneProvincia(p);
   return {

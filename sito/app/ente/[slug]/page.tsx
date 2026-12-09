@@ -32,7 +32,7 @@ function descrizione(d: EnteDettaglio) {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const e = trovaEnte(slug);
-  if (!e) return {};
+  if (!e) return { title: "Pagina non trovata · Osservatorio Accoglienza", robots: { index: false, follow: true } };
   const d = await caricaEnte(slug);
   return metadatiPagina(`${nomeEnte(e.nome)}: contratti per l'accoglienza dei migranti · Osservatorio Accoglienza`, descrizione(d));
 }

@@ -21,7 +21,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const p = trovaPaese(slug);
-  if (!p) return {};
+  if (!p) return { title: "Pagina non trovata · Osservatorio Accoglienza", robots: { index: false, follow: true } };
   return { ...metadatiPagina(titoloPaese(p), descrizionePaese(p)), alternates: { canonical: "./" } };
 }
 
