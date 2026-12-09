@@ -14,16 +14,18 @@ function tracciato(punti: Punto[]) {
   return `${d.trimEnd()}z`.replace(/ -/g, "-");
 }
 
-/** La stessa vista del canvas, ferma, generata al build: si vede prima del caricamento e senza JavaScript. */
+/**
+ * La stessa vista del canvas, ferma, generata al build: si vede prima del caricamento e senza JavaScript.
+ * Come il canvas è un'immagine (role="img") e i suoi link sono fuori dall'ordine del tasto Tab: il canvas la
+ * sostituisce poco dopo il caricamento e un link con il focus sparirebbe; le stesse pagine sono raggiungibili
+ * dalle tabelle e dai testi della pagina.
+ */
 export default function Figura3DStatico({ dati }: { dati: DatiFigura }) {
   const m = motore(dati, true);
-  const gia = new Set<number>();
   return (
-    <svg viewBox={`0 0 ${m.larghezza} ${m.altezza}`} role="group" aria-label={dati.descrizione}>
+    <svg viewBox={`0 0 ${m.larghezza} ${m.altezza}`} role="img" aria-label={dati.descrizione}>
       {m.quadro(0, () => 1).map((pezzo, k) => {
         const v = m.voci[pezzo.voce];
-        const ripetuto = gia.has(pezzo.voce);
-        gia.add(pezzo.voce);
         const colore = v.classe === undefined
           ? { style: { "--c": coloreCss(v.tono) } as CSSProperties }
           : { className: `m-c${v.classe}` };
@@ -32,7 +34,7 @@ export default function Figura3DStatico({ dati }: { dati: DatiFigura }) {
           <text key={`t${i}`} className={`f3-t-${t.ruolo}`} x={Math.round(t.x)} y={Math.round(t.y)} textAnchor="middle">{t.testo}</text>
         ));
         return v.href
-          ? <a key={k} href={v.href} {...colore} tabIndex={ripetuto ? -1 : undefined} aria-label={v.testi.join(", ")}>{facce}{testi}</a>
+          ? <a key={k} href={v.href} {...colore} tabIndex={-1} aria-label={v.testi.join(", ")}>{facce}{testi}</a>
           : <g key={k} {...colore}><title>{v.testi.join(", ")}</title>{facce}{testi}</g>;
       })}
     </svg>
