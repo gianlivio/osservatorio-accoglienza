@@ -10,11 +10,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "./" },
   title: "Osservatorio Accoglienza",
   description:
-    "Come lo Stato italiano compra l'accoglienza dei migranti: affidamenti, importi ed enti gestori, provincia per provincia.",
+    "Come lo Stato italiano compra l'accoglienza dei migranti: contratti, importi ed enti gestori, provincia per provincia.",
   openGraph: {
     title: "Osservatorio Accoglienza",
     description:
-      "Come lo Stato italiano compra l'accoglienza dei migranti: affidamenti, importi ed enti gestori, provincia per provincia.",
+      "Come lo Stato italiano compra l'accoglienza dei migranti: contratti, importi ed enti gestori, provincia per provincia.",
     type: "website",
     locale: "it_IT",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Osservatorio Accoglienza" }],

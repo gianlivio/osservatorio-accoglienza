@@ -25,7 +25,7 @@ const datasetJsonLd = {
   "@type": "Dataset",
   name: "Osservatorio Accoglienza",
   description:
-    "Contratti pubblici per l'accoglienza dei migranti, provincia per provincia: numero di affidamenti, importi ed enti gestori.",
+    "Contratti pubblici per l'accoglienza dei migranti, provincia per provincia: numero di contratti, importi ed enti gestori.",
   license: licenza,
   creator: creatore,
   temporalCoverage: `${anni[0]}/${anni[anni.length - 1]}`,

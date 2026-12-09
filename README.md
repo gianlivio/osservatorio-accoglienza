@@ -5,7 +5,7 @@
 Archivio dei contratti pubblici per i servizi di accoglienza a migranti e richiedenti
 asilo in Italia, ricostruito dai dati aperti dell'Autorità Nazionale Anticorruzione.
 
-Provincia per provincia: quanti affidamenti, con quale procedura, di quale importo,
+Provincia per provincia: quanti contratti, con quale procedura, di quale importo,
 verso quali enti gestori, dal 2015 all'ultimo anno pubblicato da ANAC.
 
 ## Perché
@@ -14,21 +14,21 @@ I dati esistono ma sono dispersi su tre dataset diversi, senza una categoria che
 identifichi l'accoglienza. Ricostruire il quadro di una singola provincia richiede
 oggi settimane di lavoro manuale. Questo archivio lo rende una pagina.
 
-## Risultati principali
+## Cosa c'è nel sito
 
-- Su 5.589 affidamenti registrati nel triennio 2023–2025 (dati ANAC a ottobre 2026), la maggioranza è disposta senza gara.
-- La quota di affidamenti diretti passa dal 52% al 71% tra il primo e il secondo
-  semestre 2023, e da allora resta stabile. Lo stacco coincide con il 1° luglio 2023,
-  data di efficacia del d.lgs. 36/2023. Il meccanismo che lo produce non è
-  ricostruibile da questi dati.
-- Numero e valore non coincidono: gli affidamenti senza gara sono la maggioranza per
-  numero ma una minoranza per importo. Sotto la soglia dei 140.000 euro quasi tutto è
-  diretto, sopra quasi nulla.
+- [Province ed enti](https://osservatorioaccoglienza.org): per ogni provincia e per ogni ente gestore i contratti, le procedure, gli importi, anno per anno.
+- [Quanto costa](https://osservatorioaccoglienza.org/quanto-costa): il costo giornaliero per ospite nei centri di accoglienza straordinaria, per provincia e per tipo di centro (dati Centri d'Italia).
+- [Leggi e numeri](https://osservatorioaccoglienza.org/dieci-anni): le leggi sull'accoglienza dal 2015 accanto ai contratti e alle presenze nei centri.
+- [Da dove arrivano](https://osservatorioaccoglienza.org/paesi): richiedenti asilo ed esiti delle domande per paese di cittadinanza (Eurostat), con i conflitti armati (UCDP).
+- [Minori](https://osservatorioaccoglienza.org/minori): minori stranieri non accompagnati presenti in Italia, per regione e cittadinanza (Ministero del Lavoro).
+- [Metodologia](https://osservatorioaccoglienza.org/metodologia): fonti, criteri di selezione, limiti.
 
 ## Fonti
 
 Dataset aperti ANAC — Banca Dati Nazionale dei Contratti Pubblici:
 CIG (per anno), aggiudicazioni, aggiudicatari. Uniti tramite il codice CIG.
+Per i centri Centri d'Italia (ActionAid e Openpolis), per i minori i rapporti del
+Ministero del Lavoro, per i paesi Eurostat e UCDP: l'elenco completo è in `/metodologia`.
 
 ## Come funziona
 
@@ -42,11 +42,11 @@ I dati grezzi non sono versionati: si scaricano da
 ## Limiti noti
 
 Il perimetro è ricostruito per codice CPV e ricerca testuale: produce sia falsi
-positivi sia esclusioni, e viene corretto nel tempo. L'archivio conta gli affidamenti
+positivi sia esclusioni, e viene corretto nel tempo. L'archivio conta i contratti
 pubblicati in un anno, non l'accoglienza attiva: i contratti pluriennali compaiono solo
 nell'anno di stipula. Gli importi non vanno sommati, perché gli accordi quadro
 riportano un tetto di spesa pluriennale. L'aggiudicatario non è comunicato per una
-quota degli affidamenti. Le comunicazioni ad ANAC possono arrivare con mesi o anni di
+quota dei contratti. Le comunicazioni ad ANAC possono arrivare con mesi o anni di
 ritardo, quindi gli anni recenti sono destinati a crescere.
 
 La pagina `/metodologia` del sito riporta questi limiti per esteso.
