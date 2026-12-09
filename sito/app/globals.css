@@ -497,3 +497,18 @@ th.num .ordina{flex-direction:row-reverse}
 .entra.visto,.entra-lato.visto{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.entra,.entra-lato{opacity:1;transform:none;transition:none}}
 @media print{.entra,.entra-lato{opacity:1;transform:none}.indice{display:none}}
+
+/* Home su schermi stretti: titolo, introduzione e ricerca prima della figura in rilievo */
+@media (max-width: 640px){
+  main.home{display:flex;flex-direction:column}
+  main.home > .apertura-figura{display:contents}
+  main.home > .intestazione{order:0}
+  main.home .apertura-figura > .tesi{order:1}
+  main.home .apertura-figura > .apertura-testo{order:2}
+  main.home > .indice{order:3}
+  main.home > .sezione-ricerca{order:4}
+  main.home .apertura-figura > .figura-a-lato{order:5}
+  main.home > #province{order:6}
+  main.home .apertura-testo .sommario{margin-bottom:20px}
+  main.home .apertura-testo{margin-bottom:20px}
+}
