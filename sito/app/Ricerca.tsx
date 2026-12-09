@@ -9,16 +9,16 @@ const MAX = 8;
 const normalizza = (t: string) =>
   t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 
-function cerca(indice: Voce[], testo: string) {
+function cerca(indice: Voce[], testo: string): { voci: Voce[]; totale: number } {
   const parole = normalizza(testo).split(" ").filter(Boolean);
-  if (testo.trim().length < 2 || parole.length === 0) return [];
+  if (testo.trim().length < 2 || parole.length === 0) return { voci: [], totale: 0 };
   const trovate: { v: Voce; punti: number }[] = [];
   for (const v of indice) {
     if (!parole.every((p) => v.chiave.includes(p))) continue;
     const inizio = v.chiave.startsWith(parole[0]) ? 0 : v.chiave.includes(" " + parole[0]) ? 1 : 2;
     trovate.push({ v, punti: inizio });
   }
-  return trovate.sort((a, b) => a.punti - b.punti).slice(0, MAX).map((t) => t.v);
+  return { voci: trovate.sort((a, b) => a.punti - b.punti).slice(0, MAX).map((t) => t.v), totale: trovate.length };
 }
 
 export default function Ricerca({ solo }: { solo?: "province" }) {
@@ -41,7 +41,7 @@ export default function Ricerca({ solo }: { solo?: "province" }) {
       .catch(() => { caricamento.current = false; setErrore(true); });
   }
 
-  const risultati = indice ? cerca(indice, testo) : [];
+  const { voci: risultati, totale } = indice ? cerca(indice, testo) : { voci: [], totale: 0 };
   const visibile = aperto && testo.trim().length >= 2;
   const idOpzione = (i: number) => `${id}-${i}`;
 
@@ -68,7 +68,9 @@ export default function Ricerca({ solo }: { solo?: "province" }) {
   if (visibile) {
     if (errore) stato = "Ricerca non disponibile";
     else if (!indice) stato = "Caricamento";
-    else stato = risultati.length ? `${risultati.length} risultati` : "Nessun risultato";
+    else if (!risultati.length) stato = "Nessun risultato";
+    else if (totale > risultati.length) stato = `Primi ${risultati.length} di ${totale} risultati`;
+    else stato = totale === 1 ? "1 risultato" : `${totale} risultati`;
   }
 
   return (
