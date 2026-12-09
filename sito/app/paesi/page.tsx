@@ -23,7 +23,7 @@ export default function Paesi() {
     paesi.map((p) => [p.slug, Object.fromEntries(anniPaesi.map((a) => [a, testoSicuro(sicuroAl31Dicembre(p.slug, a))]))]));
   const globo = datiGlobo();
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={breadcrumb([{ nome: "Da dove arrivano", percorso: "/paesi" }])} />
       <Intestazione ritorno="vai ai dati">Paesi di cittadinanza · {periodoPaesi}</Intestazione>
       <div className="apertura-globo">

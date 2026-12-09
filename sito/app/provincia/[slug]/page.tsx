@@ -84,7 +84,7 @@ export default async function Provincia({ params }: { params: Promise<{ slug: st
   };
 
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={datasetJsonLd} />
       <JsonLd dati={breadcrumb([{ nome, percorso: `/provincia/${slug}` }])} />
       <Intestazione ritorno="tutte le province">Provincia · {anni[0]}–{anni[anni.length - 1]}</Intestazione>

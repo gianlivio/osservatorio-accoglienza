@@ -44,7 +44,7 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
   const d = await caricaEnte(slug);
 
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={breadcrumb([{ nome: nomeEnte(e.nome), percorso: `/ente/${slug}` }])} />
       <Intestazione ritorno="tutte le province">Ente gestore · {periodo(d)}</Intestazione>
       <h1 className="tesi">{nomeEnte(e.nome)}</h1>

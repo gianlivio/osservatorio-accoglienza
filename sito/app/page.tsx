@@ -39,7 +39,7 @@ export default function Home() {
   const primo = anni[0], ultimo = anni[anni.length - 1];
 
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={datasetJsonLd} />
       <Intestazione>Contratti pubblici · {primo}–{ultimo}</Intestazione>
       <div className="apertura-figura">

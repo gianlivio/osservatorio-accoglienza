@@ -72,7 +72,7 @@ const elencoRegioni = Object.entries(regioni).map(([regione, nomi]) => ({
 export default function QuantoCosta() {
   const cell = (n: number | null) => (n === null ? "n.d." : `${nItal2(n)} €`);
   return (
-    <main className="pagina-costo">
+    <main id="contenuto" tabIndex={-1} className="pagina-costo">
       <JsonLd dati={datasetJsonLd} />
       <JsonLd dati={breadcrumb([{ nome: "Quanto costa l'accoglienza", percorso: "/quanto-costa" }])} />
       <Intestazione ritorno="vai ai dati">Centri d&apos;Italia · {primo}–{ultimo}</Intestazione>

@@ -67,7 +67,7 @@ export default async function PaginaPaese({ params }: { params: Promise<{ slug: 
   };
 
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={datasetJsonLd} />
       <JsonLd dati={breadcrumb([{ nome: "Da dove arrivano", percorso: "/paesi" }, { nome: p.nome, percorso: `/paesi/${slug}` }])} />
       <Intestazione ritorno="tutti i paesi" href="/paesi">Paese · {periodoPaesi}</Intestazione>

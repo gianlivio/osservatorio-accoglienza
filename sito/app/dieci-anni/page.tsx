@@ -83,7 +83,7 @@ function Atto({ a }: { a: Atto }) {
 
 export default function DieciAnni() {
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={breadcrumb([{ nome: "Dieci anni di accoglienza", percorso: "/dieci-anni" }])} />
       <Intestazione ritorno="vai ai dati">{primo}–{ultimo}</Intestazione>
       <div className="apertura-figura">

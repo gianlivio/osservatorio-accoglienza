@@ -132,7 +132,7 @@ export default function Minori() {
   };
 
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={datasetJsonLd} />
       <JsonLd dati={breadcrumb([{ nome: "Minori non accompagnati", percorso: "/minori" }])} />
       <Intestazione ritorno="torna all'archivio contratti">Dati del Ministero del Lavoro</Intestazione>

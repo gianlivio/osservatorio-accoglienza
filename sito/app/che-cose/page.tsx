@@ -14,7 +14,7 @@ export const metadata = metadatiPagina(
 
 export default function CheCose() {
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={breadcrumb([{ nome: "Che cos'è", percorso: "/che-cose" }])} />
       <Intestazione ritorno="vai ai dati">In parole semplici</Intestazione>
       <div className="apertura-figura">

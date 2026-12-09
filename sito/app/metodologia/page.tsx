@@ -33,7 +33,7 @@ export default function Metodologia() {
   const costa = ingressi.anni[anniIngressi[0]].cittadinanze.find((c) => c.nome === "Costa d'Avorio")!;
   const mensile = (periodo: string) => msnaData.nazionale.find((p) => p.periodo === periodo)!.presenti;
   return (
-    <main>
+    <main id="contenuto" tabIndex={-1}>
       <JsonLd dati={breadcrumb([{ nome: "Metodologia e limiti", percorso: "/metodologia" }])} />
       <Intestazione ritorno="torna all'archivio">Come è fatto questo archivio</Intestazione>
       <h1 className="tesi">Metodologia <em>e limiti</em></h1>

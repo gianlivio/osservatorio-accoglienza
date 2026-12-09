@@ -30,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="it">
       <body>
+        <a href="#contenuto" className="salta">Salta al contenuto</a>
         <div className="guscio">
           <header className="testata">
             <Link href="/" className="marchio">Osservatorio Accoglienza</Link>
