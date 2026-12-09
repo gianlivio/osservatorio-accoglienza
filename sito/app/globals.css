@@ -23,6 +23,8 @@ main:focus{outline:none}
 .marchio{font-family:var(--display);font-weight:900;font-size:19px;
   letter-spacing:-.02em;text-transform:uppercase}
 .meta{font-family:var(--dato);font-size:12px;color:var(--tenue);text-transform:uppercase;letter-spacing:.08em}
+/* su schermi stretti ogni voce del menu è alta almeno 24 px, per il tocco */
+@media (max-width: 640px){.testata .meta{line-height:1.2}.testata .meta a{display:inline-block;padding:6px 0}}
 
 .tesi{font-family:var(--display);font-weight:900;font-size:clamp(34px,6.2vw,64px);
   line-height:1.02;letter-spacing:-.035em;max-width:16ch;margin-bottom:22px}
