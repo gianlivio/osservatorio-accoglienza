@@ -12,7 +12,7 @@ import { sicuri, dalData } from "@/lib/paesiSicuri";
 import { dati as datiPaesi, paesi as elencoPaesi, periodoPaesi } from "@/lib/paesi";
 import msnaAttesi from "@/data/msna-attesi.json";
 import { ingressi, cifreApprossimate, totale2024Implicato } from "@/lib/msnaIngressi";
-import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari, importiCorretti } from "@/lib/dati";
+import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari, importiCorretti, stazioneEsclusa } from "@/lib/dati";
 
 export const metadata = metadatiPagina(
   "Metodologia e limiti · Osservatorio Accoglienza",
@@ -161,6 +161,9 @@ export default function Metodologia() {
           provincia (contratti, quota di affidamento diretto, importo mediano) contano ogni contratto
           una volta sola; «enti che hanno ricevuto contratti» conta tutti i soggetti. Se un
           aggiudicatario letto da ANAC non arriva al suo contratto o alla sua pagina, la build si ferma.
+          {" "}Quando ANAC elenca tra gli aggiudicatari l&apos;amministrazione che ha bandito il contratto
+          (stesso codice fiscale), quel soggetto non si conta
+          {stazioneEsclusa !== null && <> ({nItal(stazioneEsclusa)} {stazioneEsclusa === 1 ? "caso" : "casi"})</>}.
         </p>
         <p id="importi">
           Gli importi sono quelli pubblicati da ANAC, con due eccezioni. Se un contratto ha un solo

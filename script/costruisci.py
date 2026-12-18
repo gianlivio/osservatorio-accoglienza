@@ -160,6 +160,7 @@ def _f(v):
 def euro_testo(x):
     return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " €"
 corretti, resi_nd = [], []
+stazione_esclusa = []  # (cig, nome) dell'amministrazione appaltante elencata tra gli aggiudicatari
 for r in righe:
     r.update(agg.get(r["cig"], {"importo_aggiudicazione": "", "ribasso": "",
                                 "criterio": "", "n_offerte": ""}))
@@ -180,6 +181,13 @@ if set(resi_nd) != non_attendibili:
 print(f"Importi corretti dall'importo complessivo della gara: {len(corretti)} {corretti}; resi n.d.: {len(resi_nd)} {resi_nd}")
 for r in righe:
     membri = vin.get(r["cig"], [])
+    # l'amministrazione che bandisce il contratto non ne è aggiudicataria: se ANAC la elenca tra gli
+    # aggiudicatari (stesso codice fiscale), non si conta (dichiarato in /metodologia)
+    _cf_amm = (r["cf_amministrazione_appaltante"] or "").strip()
+    _stazione = [m for m in membri if _cf_amm and m["cf"] == _cf_amm]
+    if _stazione:
+        stazione_esclusa.extend((r["cig"], m["nome"]) for m in _stazione)
+        membri = [m for m in membri if m not in _stazione]
     r["vincitori"] = membri
     r["forma"] = forma(membri)
     # il primo (capogruppo, se c'è) resta in «vincitore» per i campi che ne vogliono uno solo (CSV annuali, feed)
@@ -187,6 +195,8 @@ for r in righe:
     r["cf_vincitore"] = membri[0]["cf"] if membri else ""
     r["tipo_soggetto"] = membri[0]["tipo_soggetto"] if membri else ""
     r["canale"] = "prefettura" if prefettura(r) else "ente locale"
+
+print(f"Amministrazioni appaltanti elencate come aggiudicatarie dei propri contratti, non contate: {len(stazione_esclusa)} {stazione_esclusa[:10]}")
 
 # --- 3. un CSV per anno ------------------------------------------------------
 os.makedirs("sito/data", exist_ok=True)
@@ -396,6 +406,7 @@ dati = {
         "piu_aggiudicatari": sum(1 for r in righe if r["forma"] == "piu_aggiudicatari"),
         "senza_ruolo": sum(1 for r in righe if len(r["vincitori"]) > 1 and any(m["ruolo"] is None for m in r["vincitori"])),
     },
+    "stazione_esclusa": len(stazione_esclusa),
     "importi_corretti": {"dal_complessivo": sorted(corretti), "non_attendibili": sorted(resi_nd)},
     "amministrazioni": len({r["cf_amministrazione_appaltante"] for r in righe if r["cf_amministrazione_appaltante"]}),
 }
@@ -491,8 +502,9 @@ for cf, rr in per_cf.items():
 _mancanti = [(r["cig"], m["nome"]) for r in righe for m in r["vincitori"]
              if m["nome"] and CF_ENTE.fullmatch(m["cf"]) and (m["cf"], r["cig"]) not in membro]
 _attaccati = sum(len(r["vincitori"]) for r in righe)
-if _mancanti or _attaccati != _righe_vin:
-    raise SystemExit(f"Aggiudicatari persi: {_righe_vin} letti, {_attaccati} attaccati ai contratti; "
+if _mancanti or _attaccati + len(stazione_esclusa) != _righe_vin:
+    raise SystemExit(f"Aggiudicatari persi: {_righe_vin} letti, {_attaccati} attaccati ai contratti, "
+                     f"{len(stazione_esclusa)} amministrazioni appaltanti escluse; "
                      f"senza pagina ente: {_mancanti[:5]}")
 indice_enti.sort(key=lambda e: (-e["affidamenti"], e["nome"]))
 json.dump(indice_enti, open(OUTENTI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
