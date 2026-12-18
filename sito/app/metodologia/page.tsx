@@ -12,7 +12,7 @@ import { sicuri, dalData } from "@/lib/paesiSicuri";
 import { dati as datiPaesi, paesi as elencoPaesi, periodoPaesi } from "@/lib/paesi";
 import msnaAttesi from "@/data/msna-attesi.json";
 import { ingressi, cifreApprossimate, totale2024Implicato } from "@/lib/msnaIngressi";
-import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari } from "@/lib/dati";
+import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari, importiCorretti } from "@/lib/dati";
 
 export const metadata = metadatiPagina(
   "Metodologia e limiti · Osservatorio Accoglienza",
@@ -161,6 +161,19 @@ export default function Metodologia() {
           provincia (contratti, quota di affidamento diretto, importo mediano) contano ogni contratto
           una volta sola; «enti che hanno ricevuto contratti» conta tutti i soggetti. Se un
           aggiudicatario letto da ANAC non arriva al suo contratto o alla sua pagina, la build si ferma.
+        </p>
+        <p id="importi">
+          Gli importi sono quelli pubblicati da ANAC, con due eccezioni. Se un contratto ha un solo
+          lotto e l&apos;importo del lotto è esattamente 100 volte l&apos;importo complessivo della gara,
+          pubblicato nella stessa riga, si riporta l&apos;importo complessivo: i centesimi sono stati
+          inseriti senza virgola.
+          {importiCorretti && <>{" "}Succede in {nItal(importiCorretti.dal_complessivo.length)}{" "}
+          {importiCorretti.dal_complessivo.length === 1 ? "contratto" : "contratti"}
+          {importiCorretti.dal_complessivo.length > 0 && <> ({importiCorretti.dal_complessivo.join(", ")})</>}.</>}{" "}
+          Se invece l&apos;importo non ha riscontro nella fonte, il contratto è elencato in
+          {" "}<code>script/importi_non_attendibili.csv</code> e l&apos;importo è «n.d.»
+          {importiCorretti && importiCorretti.non_attendibili.length > 0 && <> ({importiCorretti.non_attendibili.join(", ")})</>}.
+          In entrambi i casi la scheda del contratto riporta la cifra pubblicata da ANAC.
         </p>
         <p>
           Correzione del {dataLunga("2026-12-18")}: fino a questa data, per i contratti con più

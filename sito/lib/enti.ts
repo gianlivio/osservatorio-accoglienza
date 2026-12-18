@@ -4,6 +4,7 @@ export type EnteIndice = { nome: string; slug: string; cf: string; affidamenti: 
 export type ContrattoEnte = {
   cig: string; data: string; oggetto: string; amministrazione: string; procedura: string;
   diretto: boolean; modalita: string; base: number | null; aggiudicato: number | null;
+  nota_importo?: string;
   provincia: string | null;
   /** ruolo dell'ente nel contratto e numero degli altri aggiudicatari (dati rigenerati da dicembre 2026) */
   ruolo?: string | null; altri?: number;

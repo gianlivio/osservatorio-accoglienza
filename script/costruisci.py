@@ -10,6 +10,7 @@ Z_AGG  = "dati-grezzi/aggiudicazioni_csv.zip"
 Z_VIN  = "dati-grezzi/aggiudicatari_csv.zip"
 OUTJS  = "sito/data/province-lite.json"
 ESCLUSI = "script/esclusi.csv"  # CIG selezionati dal filtro ma estranei all'accoglienza, esclusi a mano
+NON_ATTENDIBILI = "script/importi_non_attendibili.csv"  # CIG con importo ANAC non attendibile e senza riscontro nella fonte: «n.d.»
 OUTDIR_PROV = "sito/data/provincia"
 OUTDIR_CSV = "sito/public/dati"
 OUTDIR_ENTI = "sito/data/ente"
@@ -148,9 +149,36 @@ def prefettura(r):
     d = (r.get("denominazione_amministrazione_appaltante") or "").upper()
     return "PREFETT" in d or "TERRITORIALE DEL GOVERNO" in d or "TERRITORIALE GOVERNO" in d
 
+# Importi: due correzioni dichiarate in /metodologia, nessuna cifra scritta a mano.
+# 1) lotto unico il cui importo è esattamente 100 volte l'importo complessivo della gara (centesimi senza virgola):
+#    vale l'importo complessivo, che ANAC pubblica nella stessa riga;
+# 2) CIG di script/importi_non_attendibili.csv: importo «n.d.», con la cifra ANAC nella nota.
+non_attendibili = {r["cig"] for r in csv.DictReader(open(NON_ATTENDIBILI, encoding="utf-8"))}
+def _f(v):
+    try: return float(v)
+    except (TypeError, ValueError): return None
+def euro_testo(x):
+    return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " €"
+corretti, resi_nd = [], []
 for r in righe:
     r.update(agg.get(r["cig"], {"importo_aggiudicazione": "", "ribasso": "",
                                 "criterio": "", "n_offerte": ""}))
+    r["nota_importo"] = ""
+    lotto, gara = _f(r["importo_lotto"]), _f(r["importo_complessivo_gara"])
+    if (r["n_lotti_componenti"] or "").strip() == "1" and lotto and gara and abs(lotto - gara * 100) < 0.01:
+        r["nota_importo"] = f"ANAC pubblica per il lotto {euro_testo(lotto)}, 100 volte l'importo complessivo della gara: si riporta l'importo complessivo"
+        r["importo_lotto"] = r["importo_complessivo_gara"]
+        if _f(r["importo_aggiudicazione"]) == lotto: r["importo_aggiudicazione"] = r["importo_complessivo_gara"]
+        corretti.append(r["cig"])
+    if r["cig"] in non_attendibili:
+        r["nota_importo"] = f"ANAC pubblica {euro_testo(lotto)}: cifra non attendibile, senza riscontro nella fonte"
+        r["importo_lotto"] = ""
+        r["importo_aggiudicazione"] = ""
+        resi_nd.append(r["cig"])
+if set(resi_nd) != non_attendibili:
+    raise SystemExit(f"importi_non_attendibili.csv: CIG non trovati {sorted(non_attendibili - set(resi_nd))}")
+print(f"Importi corretti dall'importo complessivo della gara: {len(corretti)} {corretti}; resi n.d.: {len(resi_nd)} {resi_nd}")
+for r in righe:
     membri = vin.get(r["cig"], [])
     r["vincitori"] = membri
     r["forma"] = forma(membri)
@@ -264,6 +292,7 @@ def contratto(r, oggetto_max=180):
         "durata_gg": (lambda d: d if d and 25 <= d <= 2000 else None)(num(r["DURATA_PREVISTA"])),
         "da_accordo": bool((r.get("cig_accordo_quadro") or "").strip()),
         "confidenza": r["confidenza"],
+        **({"nota_importo": r["nota_importo"]} if r["nota_importo"] else {}),
         **({"forma": r["forma"],
             "vincitori": [{"nome": m["nome"], "cf": m["cf"] or None, "ruolo": m["ruolo"]} for m in r["vincitori"]]}
            if len(r["vincitori"]) > 1 else {}),
@@ -275,12 +304,12 @@ def scrivi_csv(percorso, rr, con_provincia=False):
     elenco = sorted(rr, key=lambda r: (r["data_pubblicazione"] or "", r["cig"]), reverse=True)
     with open(percorso, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow((("provincia",) if con_provincia else ()) + CAMPI_CONTRATTO + ("aggiudicatari",))
+        w.writerow((("provincia",) if con_provincia else ()) + CAMPI_CONTRATTO + ("aggiudicatari", "nota_importo"))
         for r in elenco:
             c = contratto(r, oggetto_max=None)
             riga = [("true" if v else "false") if isinstance(v, bool) else ("" if v is None else v)
                     for v in (c[k] for k in CAMPI_CONTRATTO)]
-            w.writerow(([(r["provincia"] or "").strip()] if con_provincia else []) + riga + [elenco_vincitori(r)])
+            w.writerow(([(r["provincia"] or "").strip()] if con_provincia else []) + riga + [elenco_vincitori(r), r["nota_importo"]])
 
 per_prov = collections.defaultdict(list)
 for r in righe:
@@ -367,6 +396,7 @@ dati = {
         "piu_aggiudicatari": sum(1 for r in righe if r["forma"] == "piu_aggiudicatari"),
         "senza_ruolo": sum(1 for r in righe if len(r["vincitori"]) > 1 and any(m["ruolo"] is None for m in r["vincitori"])),
     },
+    "importi_corretti": {"dal_complessivo": sorted(corretti), "non_attendibili": sorted(resi_nd)},
     "amministrazioni": len({r["cf_amministrazione_appaltante"] for r in righe if r["cf_amministrazione_appaltante"]}),
 }
 

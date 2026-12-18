@@ -129,6 +129,7 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
                 )}
                 <div><dt>Importo a bando</dt><dd>{euro(c.base)}{!!c.altri && <span className="ruolo"> · intero contratto</span>}</dd></div>
                 {c.aggiudicato !== null && <div><dt>Importo assegnato</dt><dd>{euro(c.aggiudicato)}{!!c.altri && <span className="ruolo"> · intero contratto</span>}</dd></div>}
+                {c.nota_importo && <div className="nota-importo"><dt>Nota sull&apos;importo</dt><dd>{c.nota_importo} (<a href="/metodologia#importi">metodologia</a>)</dd></div>}
                 <div><dt>Procedura</dt><dd>{c.procedura.toLowerCase()}</dd></div>
                 <div><dt>Codice gara</dt><dd className="mono">{c.cig}</dd></div>
               </dl>

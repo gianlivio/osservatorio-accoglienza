@@ -59,6 +59,7 @@ export default function ElencoContratti({ contratti }: { contratti: Contratto[] 
               ) : c.ente && <div><dt>Assegnato a</dt><dd>{c.ente}</dd></div>}
               <div><dt>Importo a bando</dt><dd>{euro(c.base)}</dd></div>
               {c.aggiudicato !== null && <div><dt>Importo assegnato</dt><dd>{euro(c.aggiudicato)}</dd></div>}
+              {c.nota_importo && <div className="nota-importo"><dt>Nota sull&apos;importo</dt><dd>{c.nota_importo} (<a href="/metodologia#importi">metodologia</a>)</dd></div>}
               {c.durata_gg && <div><dt>Durata</dt><dd>{c.durata_gg} giorni</dd></div>}
               <div><dt>Procedura</dt><dd>{c.procedura.toLowerCase()}</dd></div>
               <div><dt>Codice gara</dt><dd className="mono">{c.cig}</dd></div>

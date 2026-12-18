@@ -16,6 +16,8 @@ export type Contratto = { cig: string; data: string; oggetto: string;
   amministrazione: string; ente: string | null; procedura: string; diretto: boolean; modalita: string;
   base: number | null; aggiudicato: number | null; durata_gg: number | null;
   da_accordo: boolean; confidenza: string;
+  /** importo ANAC corretto o reso n.d., con la cifra pubblicata (vedi /metodologia#importi) */
+  nota_importo?: string;
   /** solo quando i vincitori sono più di uno; il primo è la capogruppo, se ANAC la indica */
   forma?: "raggruppamento" | "consorzio" | "piu_aggiudicatari"; vincitori?: Vincitore[] };
 
@@ -44,6 +46,7 @@ export const anni = dati.anni as string[];
 export const fonte = dati.fonte;
 export const esclusiAMano = (dati as unknown as { esclusi_a_mano: number }).esclusi_a_mano;
 export type PiuAggiudicatari = { contratti: number; raggruppamento: number; consorzio: number; piu_aggiudicatari: number; senza_ruolo: number };
+export const importiCorretti = (dati as unknown as { importi_corretti?: { dal_complessivo: string[]; non_attendibili: string[] } }).importi_corretti ?? null;
 export const piuAggiudicatari = (dati as unknown as { piu_aggiudicatari?: PiuAggiudicatari }).piu_aggiudicatari ?? null;
 export const aggiornato = (dati as unknown as { aggiornato: string }).aggiornato;
 export const totale = dati.totale as unknown as Blocco;
