@@ -5,12 +5,17 @@ export type ContrattoEnte = {
   cig: string; data: string; oggetto: string; amministrazione: string; procedura: string;
   diretto: boolean; modalita: string; base: number | null; aggiudicato: number | null;
   provincia: string | null;
+  /** ruolo dell'ente nel contratto e numero degli altri aggiudicatari (dati rigenerati da dicembre 2026) */
+  ruolo?: string | null; altri?: number;
+  forma?: "raggruppamento" | "consorzio" | "piu_aggiudicatari";
+  vincitori?: { nome: string; cf: string | null; ruolo: string | null }[];
 };
 export type EnteDettaglio = {
   nome: string; cf: string; affidamenti: number; diretti: number; quota_diretti: number;
   per_anno: Record<string, { affidamenti: number; diretti: number; quota_diretti: number }>;
   province: { provincia: string; affidamenti: number }[];
   contratti: ContrattoEnte[];
+  condivisi?: number;
 };
 
 export const enti = indice as EnteIndice[];

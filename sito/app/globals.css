@@ -512,3 +512,9 @@ th.num .ordina{flex-direction:row-reverse}
   main.home .apertura-testo .sommario{margin-bottom:20px}
   main.home .apertura-testo{margin-bottom:20px}
 }
+
+/* vincitori di un contratto assegnato a più soggetti */
+.vincitori details summary{cursor:pointer}
+.vincitori details ul{margin:6px 0 0;padding-left:18px}
+.vincitori details li{margin:2px 0}
+.dettagli .ruolo{color:var(--tenue);font-family:var(--dato);font-size:12px;text-transform:uppercase;letter-spacing:.06em}

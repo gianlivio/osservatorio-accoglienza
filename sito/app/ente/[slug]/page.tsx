@@ -4,8 +4,8 @@ import ContinuaALeggere from "@/app/ContinuaALeggere";
 import Intestazione from "@/app/Intestazione";
 import { notFound } from "next/navigation";
 import JsonLd from "@/app/JsonLd";
-import { slug as mkSlug, euro, nItal, nomeProvincia, totale, pct } from "@/lib/dati";
-import { enti, trovaEnte, caricaEnte, type EnteDettaglio } from "@/lib/enti";
+import { slug as mkSlug, euro, nItal, nomeProvincia, totale, pct, etichettaRuolo, etichettaForma } from "@/lib/dati";
+import { enti, trovaEnte, caricaEnte, slugEnteDaCf, type EnteDettaglio } from "@/lib/enti";
 import { breadcrumb } from "@/lib/jsonld";
 import { metadatiPagina } from "@/lib/metadati";
 import { nomeEnte } from "@/lib/nomi";
@@ -51,6 +51,9 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
       <p className="sommario">
         L&apos;aggiudicatario è noto per il {pct(totale.copertura_vincitore)} dei
         contratti dell&apos;archivio: questo elenco comprende solo quelli.
+        {!!d.condivisi && <>{" "}{d.condivisi === 1 ? "Uno dei suoi contratti è stato assegnato" : `${nItal(d.condivisi)} dei suoi contratti sono stati assegnati`} insieme
+        ad altri soggetti (in raggruppamento, in consorzio o tra più vincitori di un accordo quadro): per questi l&apos;importo
+        indicato è quello dell&apos;intero contratto, perché ANAC non pubblica la quota di ciascuno.</>}
       </p>
 
       <IndicePagina voci={[{id:"totale",titolo:"Totale"},{id:"anno-per-anno",titolo:"Anno per anno"},...(d.province.length > 0 ? [{id:"province",titolo:"Province"}] : []),{id:"contratti",titolo:"I contratti, uno per uno"},{id:"continua",titolo:"Continua a leggere"}]} />
@@ -105,8 +108,27 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
                   </dd></div>
                 )}
                 <div><dt>Ufficio</dt><dd>{c.amministrazione}</dd></div>
-                <div><dt>Importo a bando</dt><dd>{euro(c.base)}</dd></div>
-                {c.aggiudicato !== null && <div><dt>Importo assegnato</dt><dd>{euro(c.aggiudicato)}</dd></div>}
+                {c.vincitori && c.vincitori.length > 1 && (
+                  <div className="vincitori"><dt>Insieme ad altri</dt><dd>
+                    <details>
+                      <summary>{etichettaRuolo(c.ruolo ?? null) ? `${etichettaRuolo(c.ruolo ?? null)} in un ` : ""}{etichettaForma(c.forma, c.vincitori.length)}</summary>
+                      <ul>
+                        {c.vincitori.map((v, j) => {
+                          const s = v.cf ? slugEnteDaCf.get(v.cf) : undefined;
+                          const r = etichettaRuolo(v.ruolo);
+                          return (
+                            <li key={j}>
+                              {s && s !== slug ? <Link href={`/ente/${s}`} prefetch={false} className="link-interno">{v.nome}</Link> : v.nome}
+                              {r && <span className="ruolo"> · {r}</span>}
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    </details>
+                  </dd></div>
+                )}
+                <div><dt>Importo a bando</dt><dd>{euro(c.base)}{!!c.altri && <span className="ruolo"> · intero contratto</span>}</dd></div>
+                {c.aggiudicato !== null && <div><dt>Importo assegnato</dt><dd>{euro(c.aggiudicato)}{!!c.altri && <span className="ruolo"> · intero contratto</span>}</dd></div>}
                 <div><dt>Procedura</dt><dd>{c.procedura.toLowerCase()}</dd></div>
                 <div><dt>Codice gara</dt><dd className="mono">{c.cig}</dd></div>
               </dl>

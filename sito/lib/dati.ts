@@ -11,10 +11,21 @@ export type BloccoAnnoLite = {
   affidamenti: number; quota_diretti: number; importo_mediano: number | null; enti_gestori: number;
 };
 export type Mese = { affidamenti: number; diretti: number; quota_diretti: number; importo_mediano: number | null };
+export type Vincitore = { nome: string; cf: string | null; ruolo: string | null };
 export type Contratto = { cig: string; data: string; oggetto: string;
   amministrazione: string; ente: string | null; procedura: string; diretto: boolean; modalita: string;
   base: number | null; aggiudicato: number | null; durata_gg: number | null;
-  da_accordo: boolean; confidenza: string };
+  da_accordo: boolean; confidenza: string;
+  /** solo quando i vincitori sono più di uno; il primo è la capogruppo, se ANAC la indica */
+  forma?: "raggruppamento" | "consorzio" | "piu_aggiudicatari"; vincitori?: Vincitore[] };
+
+/** Etichetta del ruolo nel contratto; «singolo» e ruolo mancante non hanno etichetta. */
+export const etichettaRuolo = (r: string | null) =>
+  r === "capogruppo" ? "capogruppo" : r === "mandante" ? "mandante" : r === "consorziata" ? "consorziata"
+  : r === "consorzio" ? "consorzio" : r === "ausiliaria" ? "impresa ausiliaria" : null;
+export const etichettaForma = (f: Contratto["forma"], n: number) =>
+  f === "raggruppamento" ? `raggruppamento di ${n} soggetti` : f === "consorzio" ? `consorzio con ${n} soggetti`
+  : `${n} aggiudicatari`;
 
 export type Provincia = {
   provincia: string; totale: Blocco; per_anno: Record<string, BloccoAnnoLite | null>;
@@ -32,6 +43,8 @@ export type ProvinciaDettaglio = {
 export const anni = dati.anni as string[];
 export const fonte = dati.fonte;
 export const esclusiAMano = (dati as unknown as { esclusi_a_mano: number }).esclusi_a_mano;
+export type PiuAggiudicatari = { contratti: number; raggruppamento: number; consorzio: number; piu_aggiudicatari: number; senza_ruolo: number };
+export const piuAggiudicatari = (dati as unknown as { piu_aggiudicatari?: PiuAggiudicatari }).piu_aggiudicatari ?? null;
 export const aggiornato = (dati as unknown as { aggiornato: string }).aggiornato;
 export const totale = dati.totale as unknown as Blocco;
 export const perAnno = dati.per_anno as unknown as Record<string, Blocco>;

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { euro, nItal, type Contratto } from "@/lib/dati";
+import { euro, nItal, etichettaRuolo, etichettaForma, type Contratto } from "@/lib/dati";
 
 export default function ElencoContratti({ contratti }: { contratti: Contratto[] }) {
   const [anno, setAnno] = useState("tutti");
@@ -41,7 +41,22 @@ export default function ElencoContratti({ contratti }: { contratti: Contratto[] 
             <p className="oggetto">{c.oggetto}</p>
             <dl className="dettagli">
               <div><dt>Ufficio</dt><dd>{c.amministrazione}</dd></div>
-              {c.ente && <div><dt>Assegnato a</dt><dd>{c.ente}</dd></div>}
+              {c.vincitori && c.vincitori.length > 1 ? (
+                <div className="vincitori"><dt>Assegnato a</dt><dd>
+                  <details>
+                    <summary>
+                      {c.vincitori[0].nome}
+                      {etichettaRuolo(c.vincitori[0].ruolo) && ` (${etichettaRuolo(c.vincitori[0].ruolo)})`}
+                      {` e altri ${c.vincitori.length - 1}: ${etichettaForma(c.forma, c.vincitori.length)}`}
+                    </summary>
+                    <ul>
+                      {c.vincitori.map((v, j) => (
+                        <li key={j}>{v.nome}{etichettaRuolo(v.ruolo) && <span className="ruolo"> · {etichettaRuolo(v.ruolo)}</span>}</li>
+                      ))}
+                    </ul>
+                  </details>
+                </dd></div>
+              ) : c.ente && <div><dt>Assegnato a</dt><dd>{c.ente}</dd></div>}
               <div><dt>Importo a bando</dt><dd>{euro(c.base)}</dd></div>
               {c.aggiudicato !== null && <div><dt>Importo assegnato</dt><dd>{euro(c.aggiudicato)}</dd></div>}
               {c.durata_gg && <div><dt>Durata</dt><dd>{c.durata_gg} giorni</dd></div>}
