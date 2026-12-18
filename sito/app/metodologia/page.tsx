@@ -12,7 +12,7 @@ import { sicuri, dalData } from "@/lib/paesiSicuri";
 import { dati as datiPaesi, paesi as elencoPaesi, periodoPaesi } from "@/lib/paesi";
 import msnaAttesi from "@/data/msna-attesi.json";
 import { ingressi, cifreApprossimate, totale2024Implicato } from "@/lib/msnaIngressi";
-import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga } from "@/lib/dati";
+import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari } from "@/lib/dati";
 
 export const metadata = metadatiPagina(
   "Metodologia e limiti · Osservatorio Accoglienza",
@@ -146,6 +146,27 @@ export default function Metodologia() {
           «affidamento diretto» nell&apos;elenco dei contratti delle pagine delle province e degli enti, nel feed RSS e nel file CSV: cottimo fiduciario e affidamento
           riservato hanno ciascuno la propria etichetta, uguale al valore ANAC. Per ogni provincia e per ogni ente i contratti con l&apos;etichetta «affidamento diretto» sono
           quelli del numeratore della quota: se non coincidono, la build si ferma.
+        </p>
+        <p id="piu-aggiudicatari">
+          Un contratto può avere più aggiudicatari: un raggruppamento di imprese, con una capogruppo
+          (per ANAC «mandataria») e le altre «mandanti»; un consorzio con le cooperative che eseguono
+          il servizio; oppure, negli accordi quadro, più enti che vincono ciascuno per conto proprio.
+          {piuAggiudicatari && <>{" "}Nell&apos;archivio sono {nItal(piuAggiudicatari.contratti)} contratti:{" "}
+          {nItal(piuAggiudicatari.raggruppamento)} raggruppamenti, {nItal(piuAggiudicatari.consorzio)} consorzi,{" "}
+          {nItal(piuAggiudicatari.piu_aggiudicatari)} con più aggiudicatari distinti. In{" "}
+          {nItal(piuAggiudicatari.senza_ruolo)} di questi ANAC non indica il ruolo di almeno un soggetto.</>}{" "}
+          Le pagine mostrano tutti i soggetti, con il ruolo che riporta ANAC, e il contratto compare
+          nella pagina di ciascun ente con l&apos;importo intero, perché la quota di ciascuno non è
+          pubblicata: gli importi delle pagine degli enti non vanno sommati tra loro. I conteggi per
+          provincia (contratti, quota di affidamento diretto, importo mediano) contano ogni contratto
+          una volta sola; «enti che hanno ricevuto contratti» conta tutti i soggetti. Se un
+          aggiudicatario letto da ANAC non arriva al suo contratto o alla sua pagina, la build si ferma.
+        </p>
+        <p>
+          Correzione del {dataLunga("2026-12-18")}: fino a questa data, per i contratti con più
+          aggiudicatari il sito mostrava un solo soggetto, il primo nell&apos;ordine del file ANAC, che
+          non era necessariamente la capogruppo; gli altri non comparivano. L&apos;errore ci è stato
+          segnalato da un lettore. I conteggi per provincia non ne erano toccati.
         </p>
       </section>
 
