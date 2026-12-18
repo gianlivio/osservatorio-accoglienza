@@ -87,12 +87,62 @@ agg = scorri(arch_agg, {"importo_aggiudicazione": "importo_aggiudicazione",
                      "n_offerte": "numero_offerte_ammesse"})
 print(f"  {len(agg):,} aggiudicazioni")
 
+# Aggiudicatari: ANAC scrive una riga per ogni soggetto. Un contratto vinto da un raggruppamento, da un consorzio
+# o, in un accordo quadro, da più operatori ha più righe con lo stesso CIG: si tengono tutte. La regola «vale il primo»
+# resta solo fra archivi (per ogni CIG si usano le righe dell'archivio più recente che lo contiene).
+RUOLI = (("MANDATARIA", "capogruppo"), ("MANDANTE", "mandante"), ("CONSORZIATO", "consorziata"),
+         ("AUSILIARIA", "ausiliaria"), ("MONOSOGGETTIVO", "singolo"), ("CONSORZIO", "consorzio"))
+ORDINE_RUOLO = {"capogruppo": 0, "consorzio": 1, "singolo": 2, None: 3, "mandante": 4, "consorziata": 5, "ausiliaria": 6}
+
+def ruolo_breve(v):
+    v = (v or "").upper()
+    return next((breve for chiave, breve in RUOLI if chiave in v), None)
+
+def forma(membri):
+    """raggruppamento (capogruppo e mandanti, o ATI), consorzio, più aggiudicatari distinti (accordi quadro), None se uno solo."""
+    if len(membri) < 2: return None
+    ruoli = {m["ruolo"] for m in membri}
+    tipi = " ".join(m["tipo_soggetto"].upper() for m in membri)
+    if ruoli & {"capogruppo", "mandante"} or "ATI" in tipi.split() or "RAGGRUPPAMENT" in tipi: return "raggruppamento"
+    if ruoli & {"consorziata", "consorzio"} or "CONSORZIO" in tipi: return "consorzio"
+    return "piu_aggiudicatari"
+
+def scorri_aggiudicatari(percorsi):
+    trovati = {}
+    righe_tenute = 0
+    for percorso in percorsi:
+        print(f"  {percorso}")
+        qui = collections.defaultdict(list)
+        with zipfile.ZipFile(percorso) as z:
+            nome = [n for n in z.namelist() if n.endswith(".csv")][0]
+            with z.open(nome) as f:
+                for r in csv.DictReader(io.TextIOWrapper(f, encoding="utf-8", errors="replace"),
+                                        delimiter=";", quotechar='"'):
+                    c = (r.get("cig") or "").strip()
+                    if c in cig and c not in trovati:
+                        if "STAZIONE APPALTANTE" in (r.get("tipo_soggetto") or "").upper():
+                            continue
+                        qui[c].append(r)
+        for c, rr in qui.items():
+            membri, visti = [], set()
+            for r in rr:
+                nome_m = (r.get("denominazione") or "").strip()
+                cf_m = (r.get("codice_fiscale") or "").strip()
+                chiave = cf_m or nome_m.upper()
+                if not chiave or chiave in visti:  # stesso soggetto ripetuto (più id di aggiudicazione): una volta
+                    continue
+                visti.add(chiave)
+                membri.append({"nome": nome_m, "cf": cf_m, "ruolo": ruolo_breve(r.get("ruolo")),
+                               "tipo_soggetto": (r.get("tipo_soggetto") or "").strip()})
+            membri.sort(key=lambda m: ORDINE_RUOLO.get(m["ruolo"], 3))  # stabile: a parità resta l'ordine di ANAC
+            trovati[c] = membri
+            righe_tenute += len(membri)
+    return trovati, righe_tenute
+
 print("lettura aggiudicatari...")
 arch_vin = archivi(Z_VIN)
-vin = scorri(arch_vin, {"vincitore": "denominazione",
-                     "cf_vincitore": "codice_fiscale",
-                     "tipo_soggetto": "tipo_soggetto"})
-print(f"  {len(vin):,} aggiudicatari")
+vin, _righe_vin = scorri_aggiudicatari(arch_vin)
+print(f"  {len(vin):,} contratti con aggiudicatario, {_righe_vin:,} aggiudicatari distinti per contratto")
 
 def prefettura(r):
     d = (r.get("denominazione_amministrazione_appaltante") or "").upper()
@@ -101,14 +151,23 @@ def prefettura(r):
 for r in righe:
     r.update(agg.get(r["cig"], {"importo_aggiudicazione": "", "ribasso": "",
                                 "criterio": "", "n_offerte": ""}))
-    r.update(vin.get(r["cig"], {"vincitore": "", "cf_vincitore": "", "tipo_soggetto": ""}))
+    membri = vin.get(r["cig"], [])
+    r["vincitori"] = membri
+    r["forma"] = forma(membri)
+    # il primo (capogruppo, se c'è) resta in «vincitore» per i campi che ne vogliono uno solo (CSV annuali, feed)
+    r["vincitore"] = membri[0]["nome"] if membri else ""
+    r["cf_vincitore"] = membri[0]["cf"] if membri else ""
+    r["tipo_soggetto"] = membri[0]["tipo_soggetto"] if membri else ""
     r["canale"] = "prefettura" if prefettura(r) else "ente locale"
 
 # --- 3. un CSV per anno ------------------------------------------------------
 os.makedirs("sito/data", exist_ok=True)
+def elenco_vincitori(r):
+    return "; ".join(m["nome"] + (f" ({m['ruolo']})" if m["ruolo"] and m["ruolo"] != "singolo" else "") for m in r["vincitori"])
+
 campi = list(righe[0].keys())
 for a in ANNI:
-    rr = [r for r in righe if r["anno"] == a]
+    rr = [dict(r, vincitori=elenco_vincitori(r)) for r in righe if r["anno"] == a]
     with open(f"output/accoglienza_{a}_completo.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=campi); w.writeheader(); w.writerows(rr)
 
@@ -165,7 +224,7 @@ def blocco(rr):
         "prosecuzioni": sum(1 for r in rr if PROROGA.search(r["oggetto_gara"] + r["oggetto_lotto"])),
         "canale_prefettura": sum(1 for r in rr if r["canale"] == "prefettura"),
         "canale_ente_locale": sum(1 for r in rr if r["canale"] == "ente locale"),
-        "enti_gestori": len({r["cf_vincitore"] for r in rr if r["cf_vincitore"]}),
+        "enti_gestori": len({m["cf"] for r in rr for m in r["vincitori"] if m["cf"]}),
         "copertura_vincitore": round(sum(1 for r in rr if r["cf_vincitore"]) / len(rr) * 100, 1),
         "copertura_esito": round(sum(1 for r in rr if r["importo_aggiudicazione"]) / len(rr) * 100, 1),
     }
@@ -205,6 +264,9 @@ def contratto(r, oggetto_max=180):
         "durata_gg": (lambda d: d if d and 25 <= d <= 2000 else None)(num(r["DURATA_PREVISTA"])),
         "da_accordo": bool((r.get("cig_accordo_quadro") or "").strip()),
         "confidenza": r["confidenza"],
+        **({"forma": r["forma"],
+            "vincitori": [{"nome": m["nome"], "cf": m["cf"] or None, "ruolo": m["ruolo"]} for m in r["vincitori"]]}
+           if len(r["vincitori"]) > 1 else {}),
     }
 
 def scrivi_csv(percorso, rr, con_provincia=False):
@@ -213,12 +275,12 @@ def scrivi_csv(percorso, rr, con_provincia=False):
     elenco = sorted(rr, key=lambda r: (r["data_pubblicazione"] or "", r["cig"]), reverse=True)
     with open(percorso, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow((("provincia",) if con_provincia else ()) + CAMPI_CONTRATTO)
+        w.writerow((("provincia",) if con_provincia else ()) + CAMPI_CONTRATTO + ("aggiudicatari",))
         for r in elenco:
             c = contratto(r, oggetto_max=None)
             riga = [("true" if v else "false") if isinstance(v, bool) else ("" if v is None else v)
                     for v in (c[k] for k in CAMPI_CONTRATTO)]
-            w.writerow(([(r["provincia"] or "").strip()] if con_provincia else []) + riga)
+            w.writerow(([(r["provincia"] or "").strip()] if con_provincia else []) + riga + [elenco_vincitori(r)])
 
 per_prov = collections.defaultdict(list)
 for r in righe:
@@ -235,14 +297,15 @@ for p, rr in sorted(per_prov.items()):
     enti = collections.Counter()
     nomi_cf = collections.defaultdict(collections.Counter)
     for r in rr_e:
-        if not r["vincitore"]: continue
-        if CF_VALIDO.fullmatch(r["cf_vincitore"]):
-            enti[("cf", r["cf_vincitore"])] += 1
-            nomi_cf[r["cf_vincitore"]][r["vincitore"]] += 1
-        else:
-            enti[("nome", r["vincitore"])] += 1
-    cop  = collections.Counter((r["denominazione_amministrazione_appaltante"], r["vincitore"])
-                               for r in rr_e if diretto(r) and r["vincitore"])
+        for m in r["vincitori"]:
+            if not m["nome"]: continue
+            if CF_VALIDO.fullmatch(m["cf"]):
+                enti[("cf", m["cf"])] += 1
+                nomi_cf[m["cf"]][m["nome"]] += 1
+            else:
+                enti[("nome", m["nome"])] += 1
+    cop  = collections.Counter((r["denominazione_amministrazione_appaltante"], m["nome"])
+                               for r in rr_e if diretto(r) for m in r["vincitori"] if m["nome"])
     per_anno_completo = {a: blocco([r for r in rr if r["anno"] == a]) for a in ANNI}
     province.append({
         "provincia": p,
@@ -297,6 +360,13 @@ dati = {
     "anni_esito": sorted(ANNI_ESITO),
     "aggiornato": max(data_archivi(arch_agg), data_archivi(arch_vin)),
     "esclusi_a_mano": len(scartati),
+    "piu_aggiudicatari": {
+        "contratti": sum(1 for r in righe if len(r["vincitori"]) > 1),
+        "raggruppamento": sum(1 for r in righe if r["forma"] == "raggruppamento"),
+        "consorzio": sum(1 for r in righe if r["forma"] == "consorzio"),
+        "piu_aggiudicatari": sum(1 for r in righe if r["forma"] == "piu_aggiudicatari"),
+        "senza_ruolo": sum(1 for r in righe if len(r["vincitori"]) > 1 and any(m["ruolo"] is None for m in r["vincitori"])),
+    },
     "amministrazioni": len({r["cf_amministrazione_appaltante"] for r in righe if r["cf_amministrazione_appaltante"]}),
 }
 
@@ -331,17 +401,34 @@ json.dump(dati, open(OUTJS, "w", encoding="utf-8"), ensure_ascii=False, indent=1
 
 # --- 6. enti gestori: una pagina per codice fiscale di 11 cifre (le persone fisiche e i record senza cf restano fuori)
 CF_ENTE = re.compile(r"\d{11}")
-per_cf = collections.defaultdict(list)
+per_cf = collections.defaultdict(list)    # cf -> righe dei contratti
+membro = {}                                # (cf, cig) -> il soggetto in quel contratto
 for r in righe:
-    if r["vincitore"] and CF_ENTE.fullmatch(r["cf_vincitore"]):
-        per_cf[r["cf_vincitore"]].append(r)
+    for m in r["vincitori"]:
+        if m["nome"] and CF_ENTE.fullmatch(m["cf"]) and (m["cf"], r["cig"]) not in membro:
+            per_cf[m["cf"]].append(r)
+            membro[(m["cf"], r["cig"])] = m
 
-def nome_ente(rr):
-    return collections.Counter(r["vincitore"] for r in rr).most_common(1)[0][0]
+def nome_ente(cf, rr):
+    return collections.Counter(membro[(cf, r["cig"])]["nome"] for r in rr).most_common(1)[0][0]
 
-nomi = {cf: nome_ente(rr) for cf, rr in per_cf.items()}
-usati = collections.Counter(slug(n) or cf for cf, n in nomi.items())  # omonimi: lo slug porta anche il cf
-slug_ente = {cf: (slug(n) or cf) if usati[slug(n) or cf] == 1 else f"{slug(n)}-{cf}" for cf, n in nomi.items()}
+nomi = {cf: nome_ente(cf, rr) for cf, rr in per_cf.items()}
+# Gli enti già pubblicati tengono nome e indirizzo (le pagine sono indicizzate); i nuovi prendono uno slug libero.
+try:
+    gia = {e["cf"]: e for e in json.load(open(OUTENTI, encoding="utf-8"))}
+except FileNotFoundError:
+    gia = {}
+slug_ente = {cf: gia[cf]["slug"] for cf in nomi if cf in gia}
+for cf in nomi:
+    if cf in gia:
+        nomi[cf] = gia[cf]["nome"]
+occupati = set(slug_ente.values())
+nuovi = [cf for cf in nomi if cf not in slug_ente]
+usati = collections.Counter(slug(nomi[cf]) or cf for cf in nuovi)  # omonimi: lo slug porta anche il cf
+for cf in nuovi:
+    s0 = slug(nomi[cf]) or cf
+    slug_ente[cf] = s0 if usati[s0] == 1 and s0 not in occupati else f"{s0}-{cf}"
+    occupati.add(slug_ente[cf])
 
 os.makedirs(OUTDIR_ENTI, exist_ok=True)
 for vecchio in glob.glob(f"{OUTDIR_ENTI}/*.json"):
@@ -364,11 +451,19 @@ for cf, rr in per_cf.items():
         "quota_diretti": round(d_tot / len(rr) * 100, 1),
         "per_anno": per_anno_e,
         "province": [{"provincia": k, "affidamenti": v} for k, v in sorted(prov_e.items(), key=lambda kv: (-kv[1], kv[0]))],
-        "contratti": [dict(contratto(r), provincia=(r["provincia"] or "").strip() or None) for r in elenco],
+        "contratti": [dict(contratto(r), provincia=(r["provincia"] or "").strip() or None,
+                           ruolo=membro[(cf, r["cig"])]["ruolo"], altri=len(r["vincitori"]) - 1) for r in elenco],
+        "condivisi": sum(1 for r in rr if len(r["vincitori"]) > 1),
     }
     with open(f"{OUTDIR_ENTI}/{slug_ente[cf]}.json", "w", encoding="utf-8") as f:
         json.dump(dettaglio_e, f, ensure_ascii=False, indent=1)
     indice_enti.append({"nome": nomi[cf], "slug": slug_ente[cf], "cf": cf, "affidamenti": len(rr)})
+_mancanti = [(r["cig"], m["nome"]) for r in righe for m in r["vincitori"]
+             if m["nome"] and CF_ENTE.fullmatch(m["cf"]) and (m["cf"], r["cig"]) not in membro]
+_attaccati = sum(len(r["vincitori"]) for r in righe)
+if _mancanti or _attaccati != _righe_vin:
+    raise SystemExit(f"Aggiudicatari persi: {_righe_vin} letti, {_attaccati} attaccati ai contratti; "
+                     f"senza pagina ente: {_mancanti[:5]}")
 indice_enti.sort(key=lambda e: (-e["affidamenti"], e["nome"]))
 json.dump(indice_enti, open(OUTENTI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"enti: {len(indice_enti)}  ->  {OUTENTI}, {OUTDIR_ENTI}/")
@@ -376,6 +471,10 @@ print(f"enti: {len(indice_enti)}  ->  {OUTENTI}, {OUTDIR_ENTI}/")
 for a in ANNI:
     b = dati["per_anno"][a]
     if not b: continue
-    print(f"{a}: {b['affidamenti']:5,} affidamenti · {b['quota_diretti']:5.1f}% senza gara "
+    print(f"{a}: {b['affidamenti']:5,} affidamenti · {b['quota_diretti']:5.1f}% affidamento diretto "
           f"· mediana {b['importo_mediano'] or 0:>9,} EUR · esiti noti {b['copertura_esito']:5.1f}%")
 print(f"\nprovince: {len(province)}  ->  {OUTJS}")
+_pa = dati["piu_aggiudicatari"]
+print(f"contratti con più aggiudicatari: {_pa['contratti']:,} (raggruppamenti {_pa['raggruppamento']:,}, "
+      f"consorzi {_pa['consorzio']:,}, più aggiudicatari distinti {_pa['piu_aggiudicatari']:,}; "
+      f"con almeno un ruolo non indicato {_pa['senza_ruolo']:,})")
