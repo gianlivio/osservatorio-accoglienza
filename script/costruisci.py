@@ -160,6 +160,7 @@ def _f(v):
 def euro_testo(x):
     return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " €"
 corretti, resi_nd = [], []
+inesistenti_esclusi = []  # (cig, cf) dei soggetti registrati da ANAC come «IMPRESA INESISTENTE»
 stazione_esclusa = []  # (cig, nome) dell'amministrazione appaltante elencata tra gli aggiudicatari
 for r in righe:
     r.update(agg.get(r["cig"], {"importo_aggiudicazione": "", "ribasso": "",
@@ -188,6 +189,11 @@ for r in righe:
     if _stazione:
         stazione_esclusa.extend((r["cig"], m["nome"]) for m in _stazione)
         membri = [m for m in membri if m not in _stazione]
+    # «IMPRESA INESISTENTE» è il nome con cui ANAC registra un soggetto che non esiste: non si conta
+    _inesistenti = [m for m in membri if " ".join((m["nome"] or "").upper().split()) == "IMPRESA INESISTENTE"]
+    if _inesistenti:
+        inesistenti_esclusi.extend((r["cig"], m["cf"]) for m in _inesistenti)
+        membri = [m for m in membri if m not in _inesistenti]
     r["vincitori"] = membri
     r["forma"] = forma(membri)
     # il primo (capogruppo, se c'è) resta in «vincitore» per i campi che ne vogliono uno solo (CSV annuali, feed)
@@ -197,6 +203,8 @@ for r in righe:
     r["canale"] = "prefettura" if prefettura(r) else "ente locale"
 
 print(f"Amministrazioni appaltanti elencate come aggiudicatarie dei propri contratti, non contate: {len(stazione_esclusa)} {stazione_esclusa[:10]}")
+
+print(f"Soggetti «IMPRESA INESISTENTE» non contati: {len(inesistenti_esclusi)} in {len({c for c, _ in inesistenti_esclusi})} contratti")
 
 # --- 3. un CSV per anno ------------------------------------------------------
 os.makedirs("sito/data", exist_ok=True)
@@ -407,6 +415,7 @@ dati = {
         "senza_ruolo": sum(1 for r in righe if len(r["vincitori"]) > 1 and any(m["ruolo"] is None for m in r["vincitori"])),
     },
     "stazione_esclusa": len(stazione_esclusa),
+    "inesistenti_esclusi": len(inesistenti_esclusi),
     "importi_corretti": {"dal_complessivo": sorted(corretti), "non_attendibili": sorted(resi_nd)},
     "amministrazioni": len({r["cf_amministrazione_appaltante"] for r in righe if r["cf_amministrazione_appaltante"]}),
 }
@@ -502,9 +511,9 @@ for cf, rr in per_cf.items():
 _mancanti = [(r["cig"], m["nome"]) for r in righe for m in r["vincitori"]
              if m["nome"] and CF_ENTE.fullmatch(m["cf"]) and (m["cf"], r["cig"]) not in membro]
 _attaccati = sum(len(r["vincitori"]) for r in righe)
-if _mancanti or _attaccati + len(stazione_esclusa) != _righe_vin:
+if _mancanti or _attaccati + len(stazione_esclusa) + len(inesistenti_esclusi) != _righe_vin:
     raise SystemExit(f"Aggiudicatari persi: {_righe_vin} letti, {_attaccati} attaccati ai contratti, "
-                     f"{len(stazione_esclusa)} amministrazioni appaltanti escluse; "
+                     f"{len(stazione_esclusa)} amministrazioni appaltanti e {len(inesistenti_esclusi)} «impresa inesistente» esclusi; "
                      f"senza pagina ente: {_mancanti[:5]}")
 indice_enti.sort(key=lambda e: (-e["affidamenti"], e["nome"]))
 json.dump(indice_enti, open(OUTENTI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

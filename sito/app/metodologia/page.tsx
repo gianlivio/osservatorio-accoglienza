@@ -12,7 +12,7 @@ import { sicuri, dalData } from "@/lib/paesiSicuri";
 import { dati as datiPaesi, paesi as elencoPaesi, periodoPaesi } from "@/lib/paesi";
 import msnaAttesi from "@/data/msna-attesi.json";
 import { ingressi, cifreApprossimate, totale2024Implicato } from "@/lib/msnaIngressi";
-import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari, importiCorretti, stazioneEsclusa } from "@/lib/dati";
+import { msnaData, totale, anni, serieAnni, euro, euroCent, province, nItal, esclusiAMano, pct, dataLunga, piuAggiudicatari, importiCorretti, stazioneEsclusa, inesistentiEsclusi } from "@/lib/dati";
 
 export const metadata = metadatiPagina(
   "Metodologia e limiti · Osservatorio Accoglienza",
@@ -164,6 +164,9 @@ export default function Metodologia() {
           {" "}Quando ANAC elenca tra gli aggiudicatari l&apos;amministrazione che ha bandito il contratto
           (stesso codice fiscale), quel soggetto non si conta
           {stazioneEsclusa !== null && <> ({nItal(stazioneEsclusa)} {stazioneEsclusa === 1 ? "caso" : "casi"})</>}.
+          {" "}Non si contano neppure i soggetti che ANAC registra con il nome «IMPRESA INESISTENTE»
+          {inesistentiEsclusi !== null && <> ({nItal(inesistentiEsclusi)} {inesistentiEsclusi === 1 ? "caso" : "casi"})</>}:
+          il contratto resta, con gli altri aggiudicatari.
         </p>
         <p id="importi">
           Gli importi sono quelli pubblicati da ANAC, con due eccezioni. Se un contratto ha un solo

@@ -47,6 +47,7 @@ export const fonte = dati.fonte;
 export const esclusiAMano = (dati as unknown as { esclusi_a_mano: number }).esclusi_a_mano;
 export type PiuAggiudicatari = { contratti: number; raggruppamento: number; consorzio: number; piu_aggiudicatari: number; senza_ruolo: number };
 export const stazioneEsclusa = (dati as unknown as { stazione_esclusa?: number }).stazione_esclusa ?? null;
+export const inesistentiEsclusi = (dati as unknown as { inesistenti_esclusi?: number }).inesistenti_esclusi ?? null;
 export const importiCorretti = (dati as unknown as { importi_corretti?: { dal_complessivo: string[]; non_attendibili: string[] } }).importi_corretti ?? null;
 export const piuAggiudicatari = (dati as unknown as { piu_aggiudicatari?: PiuAggiudicatari }).piu_aggiudicatari ?? null;
 export const aggiornato = (dati as unknown as { aggiornato: string }).aggiornato;
