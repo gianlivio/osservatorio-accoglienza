@@ -143,7 +143,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 26,
-   "enti_gestori": 16,
+   "enti_gestori": 15,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 10,
    "canale_ente_locale": 17,
-   "enti_gestori": 8,
+   "enti_gestori": 7,
    "copertura_vincitore": 25.9,
    "copertura_esito": 25.9
   },
@@ -190,25 +190,25 @@
    "copertura_esito": 33.9
   },
   "2024": {
-   "affidamenti": 50,
+   "affidamenti": 49,
    "certi": 45,
-   "diretti": 44,
-   "quota_diretti": 88.0,
-   "mod_diretto": 44,
+   "diretti": 43,
+   "quota_diretti": 87.8,
+   "mod_diretto": 43,
    "mod_negoziata": 2,
    "mod_gara": 4,
    "mod_altro": 0,
-   "quota_diretti_per_importo": 2.5,
-   "affidamenti_40k": 24,
+   "quota_diretti_per_importo": 2.4,
+   "affidamenti_40k": 23,
    "sotto_soglia": 39,
    "quota_diretti_sotto_soglia": 97.4,
-   "importo_mediano": 38577,
+   "importo_mediano": 37945,
    "prosecuzioni": 11,
    "canale_prefettura": 13,
-   "canale_ente_locale": 37,
-   "enti_gestori": 31,
-   "copertura_vincitore": 90.0,
-   "copertura_esito": 94.0
+   "canale_ente_locale": 36,
+   "enti_gestori": 24,
+   "copertura_vincitore": 89.8,
+   "copertura_esito": 95.9
   },
   "2025": {
    "affidamenti": 39,
@@ -570,10 +570,10 @@
    "importo_mediano": 54959
   },
   "2024-02": {
-   "affidamenti": 3,
-   "diretti": 3,
+   "affidamenti": 2,
+   "diretti": 2,
    "quota_diretti": 100.0,
-   "importo_mediano": 25000
+   "importo_mediano": 23314
   },
   "2024-03": {
    "affidamenti": 7,
@@ -2122,59 +2122,6 @@
    "confidenza": "certa"
   },
   {
-   "cig": "B037997E80",
-   "data": "2024-02-02",
-   "oggetto": "AFFIDAMENTO DI FORNITURA DI N. 450.000 BRACCIALETTI MONOUSO PER LA GESTIONE DEI MIGRANTI ALLO SBARCO",
-   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "SPRINT S.R.L.",
-   "procedura": "AFFIDAMENTO DIRETTO",
-   "diretto": true,
-   "modalita": "diretto",
-   "base": 186362.1,
-   "aggiudicato": null,
-   "durata_gg": null,
-   "da_accordo": false,
-   "confidenza": "probabile",
-   "forma": "piu_aggiudicatari",
-   "vincitori": [
-    {
-     "nome": "SPRINT S.R.L.",
-     "cf": "06620551009",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "TIPOGRAFIA LOMBARDO GIOVANNI DEI F.LLI ANTONINO E TERESA LOMBARDO S.N.C.",
-     "cf": "02518290834",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "TIPOGRAFIA GALLI DI PIACENTINI RO",
-     "cf": "01972780363",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "ARTI GRAFICHE VILLA - S.R.L.",
-     "cf": "11133530151",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "PRINGO S.R.L.",
-     "cf": "11918381002",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "TIPOGRAFIA MARINA S.R.L.",
-     "cf": "11748961007",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "IRIDA S.R.L.",
-     "cf": "10876301002",
-     "ruolo": "singolo"
-    }
-   ]
-  },
-  {
    "cig": "B00EC35E3B",
    "data": "2024-01-22",
    "oggetto": "SERVIZIO PROGETTO SAI COLLEFERRO",
@@ -3627,20 +3574,7 @@
    "aggiudicato": 168885.0,
    "durata_gg": 139.0,
    "da_accordo": false,
-   "confidenza": "certa",
-   "forma": "raggruppamento",
-   "vincitori": [
-    {
-     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "97117730586",
-     "ruolo": "capogruppo"
-    },
-    {
-     "nome": "IMPRESA INESISTENTE",
-     "cf": "01242191003",
-     "ruolo": "mandante"
-    }
-   ]
+   "confidenza": "certa"
   },
   {
    "cig": "9142749327",
@@ -3685,20 +3619,7 @@
    "aggiudicato": 185400.0,
    "durata_gg": 426.0,
    "da_accordo": true,
-   "confidenza": "certa",
-   "forma": "raggruppamento",
-   "vincitori": [
-    {
-     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "97117730586",
-     "ruolo": "capogruppo"
-    },
-    {
-     "nome": "IMPRESA INESISTENTE",
-     "cf": "01242191003",
-     "ruolo": "mandante"
-    }
-   ]
+   "confidenza": "certa"
   },
   {
    "cig": "89569862AD",
@@ -3771,20 +3692,7 @@
    "aggiudicato": 306720.0,
    "durata_gg": 426.0,
    "da_accordo": true,
-   "confidenza": "certa",
-   "forma": "raggruppamento",
-   "vincitori": [
-    {
-     "nome": "ARCI SOLIDARIET?? ONLUS",
-     "cf": "05155721003",
-     "ruolo": "capogruppo"
-    },
-    {
-     "nome": "IMPRESA INESISTENTE",
-     "cf": "01242191003",
-     "ruolo": "mandante"
-    }
-   ]
+   "confidenza": "certa"
   },
   {
    "cig": "8956930476",
