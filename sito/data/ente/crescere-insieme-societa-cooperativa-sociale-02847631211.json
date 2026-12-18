@@ -1,10 +1,15 @@
 {
  "nome": "CRESCERE INSIEME SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02847631211",
- "affidamenti": 4,
+ "affidamenti": 5,
  "diretti": 4,
- "quota_diretti": 100.0,
+ "quota_diretti": 80.0,
  "per_anno": {
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 1,
@@ -37,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B66330BEB5",
@@ -53,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B579B4B814",
@@ -69,7 +78,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B403CC265E",
@@ -85,7 +96,61 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "926185113C",
+   "data": "2022-06-10",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO BIENNALE PER L'AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI COLLETTIVI DI ACCOGLIENZA MIGRANTI CON CAPACITÀ RICETTIVA DA 5",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CROCE ROSSA ITALIANA COMITATO PROVINCIALE DI NAPOLI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 40133090.0,
+   "aggiudicato": 15385833.12,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO PROVINCIALE DI NAPOLI",
+     "cf": "07645421210",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO REGIONALE DI ACCOGLIENZA E FORMAZIONE S.R.L.",
+     "cf": "08582151216",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02847631211",
+     "ruolo": null
+    },
+    {
+     "nome": "SENZA FRONTIERE S.R.L.",
+     "cf": "08399761215",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTAL S.R.L.",
+     "cf": "07414091210",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 1
 }

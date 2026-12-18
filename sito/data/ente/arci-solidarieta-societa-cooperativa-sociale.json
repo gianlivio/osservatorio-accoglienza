@@ -1,12 +1,12 @@
 {
  "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
  "cf": "97117730586",
- "affidamenti": 4,
- "diretti": 1,
- "quota_diretti": 25.0,
+ "affidamenti": 9,
+ "diretti": 3,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -15,8 +15,18 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2023": {
+  "2021": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 2,
+   "diretti": 2,
+   "quota_diretti": 100.0
+  },
+  "2023": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -29,7 +39,7 @@
  "province": [
   {
    "provincia": "ROMA",
-   "affidamenti": 4
+   "affidamenti": 8
   }
  ],
  "contratti": [
@@ -38,7 +48,7 @@
    "data": "2024-03-07",
    "oggetto": "LOTTO 3 ARCI IL CAMMINO N. 24 POSTI PER NEOMAGGIORENNI TITOLARI DI ACCOGLIENZA SAI (EX-SIPROIMI) IN STRUTTURE DI ACCOGLIENZA CON CAPIENZA FINO A 12 POSTI, RISPONDENTI AI REQUISITI ",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -47,14 +57,60 @@
    "durata_gg": 275.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "9841683DB9",
+   "data": "2023-05-23",
+   "oggetto": "PROGETTO DI ACCOGLIENZA E INTEGRAZIONE IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SAI' IN ACCOGLIENZA DIFFUSA, CON CAPIENZA MASSIMA DI 10 POSTI",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4209975.0,
+   "aggiudicato": 4209975.0,
+   "durata_gg": 945.0,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRASSI E RICERCA - ENTE DEL TERZO SETTORE IN BREVE COOPERATIVA SOCIALE PRASSI E RICERCA - ETS",
+     "cf": "03786700587",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9726750007",
    "data": "2023-03-31",
    "oggetto": "N. 24 POSTI PER NEOMAGGIORENNI TITOLARI DI ACCOGLIENZA SAI (EX-SIPROIMI) IN STRUTTURE DI ACCOGLIENZA CON CAPIENZA FINO A 12 POSTI, RISPONDENTI AI REQUISITI PREVISTI ALL'ART. 19 DEC",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -63,7 +119,120 @@
    "durata_gg": 915.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "9348099754",
+   "data": "2022-07-26",
+   "oggetto": "PROSECUZIONE TECNICA DELL'AFFIDAMENTO AI SENSI ART. 36, C. 2, LETT. A) DEL D.LGS. 50/2016 50/2016, COSÌ COME MODIFICATO DALL'ART. 51, C. 1, LETT. A), PUNTO 2.1. DEL D.L. N. 77/2021",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 185895.0,
+   "aggiudicato": 185895.0,
+   "durata_gg": 153.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "9138484390",
+   "data": "2022-03-09",
+   "oggetto": "AFFIDAMENTO AI SENSI ART. 36, C. 2, LETT. A) DEL D.LGS 50/2016 E ORDINANZA PROTEZIONE CIVILE N. 872 DEL 04/03/2022 ALL'ORGANISMO RTI ARCI SOLIDARIETÀ ONLUS - COOPERATIVA SOCIALE PR",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 168885.0,
+   "aggiudicato": 168885.0,
+   "durata_gg": 139.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8971601F57",
+   "data": "2021-11-08",
+   "oggetto": "PROGETTO DI ACCOGLIENZA INTEGRATA IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SIPROIMI' IN ACCOGLIENZA DIFFUSA, IN STRUTTURE CON CAPIENZA MASSIM",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 191700.0,
+   "aggiudicato": 185400.0,
+   "durata_gg": 426.0,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7353980845",
@@ -79,14 +248,65 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI ASSISTENZA AGLI IMMIGRATI",
+     "cf": "96112950587",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7261689754",
+   "data": "2017-11-02",
+   "oggetto": "PROGETTO CENTRI DI ACCOGLIENZA INTEGRATA PER ADULTI E FAMIGLIE - SPRAR - ARCI CENTRO AIDA",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "ASSOCIAZIONE ARCI ROMA APS",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2188116.0,
+   "aggiudicato": 2188116.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7261578BB9",
    "data": "2017-11-02",
    "oggetto": "PROGETTO CENTRI DI ACCOGLIENZA INTEGRATA PER ADULTI E FAMIGLIE SPRAR - CRS COOPERATIVA ROAM SOLIDARIETÀ CENTRO BAKHITA",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE ARCI ROMA APS",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -95,7 +315,23 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 9
 }

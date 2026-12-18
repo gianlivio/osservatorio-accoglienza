@@ -1,14 +1,34 @@
 {
  "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
  "cf": "01663880621",
- "affidamenti": 2,
- "diretti": 2,
- "quota_diretti": 100.0,
+ "affidamenti": 10,
+ "diretti": 6,
+ "quota_diretti": 60.0,
  "per_anno": {
-  "2023": {
+  "2017": {
    "affidamenti": 1,
-   "diretti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 4,
+   "diretti": 4,
    "quota_diretti": 100.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
+  },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2025": {
    "affidamenti": 1,
@@ -19,7 +39,7 @@
  "province": [
   {
    "provincia": "CASERTA",
-   "affidamenti": 2
+   "affidamenti": 9
   }
  ],
  "contratti": [
@@ -37,7 +57,106 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B16BAAA84B",
+   "data": "2024-04-26",
+   "oggetto": "UNIT� ABITATIVE CON CAPIENZA FINO A 50 POSTI",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "APEIRON - COOPERATIVA SOCIALE",
+   "procedura": "ALTRA PROCEDURA A PIU' FASI",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 15499861.88,
+   "aggiudicato": 2057083.43,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVA ERA  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "04746170614",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 5
+  },
+  {
+   "cig": "A01CF3A515",
+   "data": "2023-10-19",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER LA STIPULA DI UN ACCORDO QUADRO PER L'ACCOGLIENZA ED ASSISTENZA DI MIGRANTI IN UNITÀ ABITATIVE PER COMPLESSIVI 400 POSTI",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO DI BN",
+   "ente": "ATENA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14436466.0,
+   "aggiudicato": 7983952.16,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ATENA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "07984791215",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA A RESPONSABILITA' LIMITATA IRIS",
+     "cf": "01524900626",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN ROCCO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04208210619",
+     "ruolo": null
+    },
+    {
+     "nome": "ESCULAPIO COOPERATIVA SOCIALE",
+     "cf": "07062211219",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "9856518FF3",
@@ -53,7 +172,301 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8929004F2F",
+   "data": "2021-10-22",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA MIGRANTI IN CENTRI COSTITUITI DA SINGOLE UNITÀ ABITATIVE",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 17823935.0,
+   "aggiudicato": 20.27,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7599893E17",
+   "data": "2018-08-10",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. COSMEA",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 140529.6,
+   "aggiudicato": 140529.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COSMEA SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "04099930614",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "93045010613",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7599880360",
+   "data": "2018-08-10",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - AL RAIAN",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 421588.8,
+   "aggiudicato": 421588.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "COSMEA SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "04099930614",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "93045010613",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7599874E69",
+   "data": "2018-08-10",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI - ANNO 2018 - ATI MY WAY / NIBIRU",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 171758.4,
+   "aggiudicato": 171758.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "COSMEA SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "04099930614",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "93045010613",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7599863558",
+   "data": "2018-08-10",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. DELL'ANGELO",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 117108.0,
+   "aggiudicato": 117108.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "COSMEA SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "04099930614",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "93045010613",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7327578CA5",
+   "data": "2017-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA N. 530 CITTADINI STRANIERI RICHIEDENTI ASILO LOTTO N. 2",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4266288.0,
+   "aggiudicato": 32.53,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "COSMEA SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "04099930614",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "93045010613",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 8
 }

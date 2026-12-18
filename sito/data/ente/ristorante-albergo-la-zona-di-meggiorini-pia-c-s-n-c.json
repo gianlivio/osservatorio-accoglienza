@@ -1,10 +1,15 @@
 {
  "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
  "cf": "01807330236",
- "affidamenti": 2,
- "diretti": 2,
+ "affidamenti": 3,
+ "diretti": 3,
  "quota_diretti": 100.0,
  "per_anno": {
+  "2015": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2016": {
    "affidamenti": 1,
    "diretti": 1,
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "VERONA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -37,7 +42,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
+     "cf": "01807330236",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "72361579A7",
@@ -53,7 +73,54 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
+     "cf": "01807330236",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "6192240E16",
+   "data": "2015-03-25",
+   "oggetto": "CONVENZIONE MESSA A DISPOSIZIONE POSTI PRIMA ACCOGLIENZA CITTADINI STRANIERI C/O COOP. SOC. SPAZIO APERTO",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 42300.0,
+   "aggiudicato": 42300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    },
+    {
+     "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
+     "cf": "01807330236",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 3
 }

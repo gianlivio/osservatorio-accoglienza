@@ -17,7 +17,7 @@
    "prosecuzioni": 12,
    "canale_prefettura": 1,
    "canale_ente_locale": 53,
-   "enti_gestori": 19,
+   "enti_gestori": 22,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 8,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 3,
-   "enti_gestori": 5,
+   "enti_gestori": 10,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 2,
    "canale_ente_locale": 16,
-   "enti_gestori": 10,
+   "enti_gestori": 11,
    "copertura_vincitore": 72.2,
    "copertura_esito": 83.3
   },
@@ -572,9 +572,24 @@
  },
  "top_enti": [
   {
+   "nome": "FELICE ING. GIORDANI",
+   "cf": "03317830176",
+   "affidamenti": 5
+  },
+  {
    "nome": "ING. BOTTAI E ASSOCIATI",
    "cf": "01411150509",
-   "affidamenti": 3
+   "affidamenti": 5
+  },
+  {
+   "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+   "cf": "03342160987",
+   "affidamenti": 5
+  },
+  {
+   "nome": "ING.VINCENZO FRANCESCO MINUTOLO",
+   "cf": "03415540172",
+   "affidamenti": 5
   },
   {
    "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
@@ -605,28 +620,28 @@
    "nome": "I.P.M. INTEGRATED PROJECTS MANAGEMENT S.R.L. ABBREVIABILE IN IPM S.R.L.",
    "cf": "14289711005",
    "affidamenti": 2
-  },
-  {
-   "nome": "VITRE STUDIO SRL",
-   "cf": "03466370248",
-   "affidamenti": 1
-  },
-  {
-   "nome": "CISCRA S.P.A.",
-   "cf": "00448610584",
-   "affidamenti": 1
-  },
-  {
-   "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
-   "cf": "03342160987",
-   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [
   {
    "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
+   "ente": "FELICE ING. GIORDANI",
+   "affidamenti_diretti": 5
+  },
+  {
+   "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
    "ente": "ING. BOTTAI E ASSOCIATI",
-   "affidamenti_diretti": 3
+   "affidamenti_diretti": 5
+  },
+  {
+   "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
+   "ente": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+   "affidamenti_diretti": 5
+  },
+  {
+   "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
+   "ente": "ING.VINCENZO FRANCESCO MINUTOLO",
+   "affidamenti_diretti": 5
   }
  ],
  "contratti": [
@@ -1055,7 +1070,7 @@
    "data": "2024-08-28",
    "oggetto": "ADESIONE AD ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI SAI DI COLLAUDO STATICO DELLE OPERE IN CEMENTO ARMATO O A STRUTTURA METALLICA INERENTI ALL'INTERVENTO DI REALIZZAZIONE DEL ",
    "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
-   "ente": "ING. BOTTAI E ASSOCIATI",
+   "ente": "FELICE ING. GIORDANI",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1063,7 +1078,30 @@
    "aggiudicato": 17071.48,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FELICE ING. GIORDANI",
+     "cf": "03317830176",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ING. BOTTAI E ASSOCIATI",
+     "cf": "01411150509",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+     "cf": "03342160987",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ING.VINCENZO FRANCESCO MINUTOLO",
+     "cf": "03415540172",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2D8EA6411",
@@ -1085,7 +1123,7 @@
    "data": "2024-08-28",
    "oggetto": "ADESIONE AD ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI SAI DI COLLAUDO STATICO DELLE OPERE IN CEMENTO ARMATO O A STRUTTURA METALLICA INERENTI ALL'INTERVENTO DI REALIZZAZIONE DEL ",
    "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
-   "ente": "ING. BOTTAI E ASSOCIATI",
+   "ente": "FELICE ING. GIORDANI",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1093,14 +1131,37 @@
    "aggiudicato": 13992.92,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FELICE ING. GIORDANI",
+     "cf": "03317830176",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ING. BOTTAI E ASSOCIATI",
+     "cf": "01411150509",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+     "cf": "03342160987",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ING.VINCENZO FRANCESCO MINUTOLO",
+     "cf": "03415540172",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2DDB961B9",
    "data": "2024-08-28",
    "oggetto": "ADESIONE AD ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI SAI DI COLLAUDO STATICO DELLE OPERE IN CEMENTO ARMATO O A STRUTTURA METALLICA INERENTI ALL'INTERVENTO DI REALIZZAZIONE DEL ",
    "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
-   "ente": "ING. BOTTAI E ASSOCIATI",
+   "ente": "FELICE ING. GIORDANI",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1108,14 +1169,37 @@
    "aggiudicato": 6758.9,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FELICE ING. GIORDANI",
+     "cf": "03317830176",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ING. BOTTAI E ASSOCIATI",
+     "cf": "01411150509",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+     "cf": "03342160987",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ING.VINCENZO FRANCESCO MINUTOLO",
+     "cf": "03415540172",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2DDBC36DA",
    "data": "2024-08-28",
    "oggetto": "ADESIONE AD ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI SAI DI COLLAUDO STATICO DELLE OPERE IN CEMENTO ARMATO O A STRUTTURA METALLICA INERENTI ALL'INTERVENTO DI REALIZZAZIONE DEL ",
    "amministrazione": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
-   "ente": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+   "ente": "FELICE ING. GIORDANI",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1123,7 +1207,30 @@
    "aggiudicato": 29668.19,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FELICE ING. GIORDANI",
+     "cf": "03317830176",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+     "cf": "03342160987",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ING. BOTTAI E ASSOCIATI",
+     "cf": "01411150509",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ING.VINCENZO FRANCESCO MINUTOLO",
+     "cf": "03415540172",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2DDAF3B33",
@@ -1138,7 +1245,30 @@
    "aggiudicato": 4643.67,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FELICE ING. GIORDANI",
+     "cf": "03317830176",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ING. BOTTAI E ASSOCIATI",
+     "cf": "01411150509",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRENDENERGY SOCIETA' TRA PROFESSIONISTI S.R.L.",
+     "cf": "03342160987",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ING.VINCENZO FRANCESCO MINUTOLO",
+     "cf": "03415540172",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2D75CA055",
@@ -1430,7 +1560,7 @@
    "data": "2021-06-30",
    "oggetto": "AFFIDAMENTO SERVIZIO ACCOGLIENZA MIGRANTI TERRITORIO VENEZIA - UNITÀ ABITATIVE FINO A 50 POSTI",
    "amministrazione": "PREFETTURA DI VENEZIA",
-   "ente": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1438,7 +1568,50 @@
    "aggiudicato": 6794373.61,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "EKENE COOPERATIVA SOCIALE ONLUS",
+     "cf": "05034930288",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8802847326",
@@ -1453,7 +1626,20 @@
    "aggiudicato": 1659592.46,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CARACOL COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03149330270",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "8633541F67",
@@ -1573,7 +1759,45 @@
    "aggiudicato": 5250293.59,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVO MONDO COOPERATIVA SOCIALE",
+     "cf": "04440570275",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "738040460C",
@@ -2195,7 +2419,7 @@
    "data": "2015-12-24",
    "oggetto": "SERVIZO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE ANNO 2016",
    "amministrazione": "PREFETTURA DI VENEZIA",
-   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "ente": "GESTOUR S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2203,7 +2427,80 @@
    "aggiudicato": 4077850.3,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GESTOUR S.R.L.",
+     "cf": "03451780278",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI PATRIARCATO DI VENEZIA",
+     "cf": "80013430279",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI ASSOCIATI C.S.S.A. SOC. COOP. A R. L.",
+     "cf": "01898930274",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GROGGIA",
+     "cf": "02917270270",
+     "ruolo": null
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "S.AR.HA. - SOCIETA' COOPERATIVA SOCIALE DI SERVIZI NELL'AREA DELL 'HANDICAP - ONLUS IN SIGLA S.AR.HA. SOC. COOP.",
+     "cf": "02393990276",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "65025981A0",
@@ -2473,7 +2770,20 @@
    "aggiudicato": 479685.24,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6314498896",
@@ -2713,7 +3023,20 @@
    "aggiudicato": 523345.56,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6163087448",
@@ -2743,7 +3066,25 @@
    "aggiudicato": 657506.44,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6154507BD5",

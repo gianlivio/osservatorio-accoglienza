@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 2,
-   "enti_gestori": 5,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 71,
    "canale_ente_locale": 3,
-   "enti_gestori": 43,
+   "enti_gestori": 47,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 1,
-   "enti_gestori": 5,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -102,7 +102,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 2,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -124,7 +124,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 5,
    "canale_ente_locale": 7,
-   "enti_gestori": 10,
+   "enti_gestori": 11,
    "copertura_vincitore": 83.3,
    "copertura_esito": 83.3
   },
@@ -166,7 +166,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 6,
-   "enti_gestori": 4,
+   "enti_gestori": 6,
    "copertura_vincitore": 87.5,
    "copertura_esito": 87.5
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 11,
    "canale_ente_locale": 5,
-   "enti_gestori": 7,
+   "enti_gestori": 13,
    "copertura_vincitore": 62.5,
    "copertura_esito": 68.8
   }
@@ -450,6 +450,11 @@
   {
    "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
    "cf": "03629530233",
+   "affidamenti": 5
+  },
+  {
+   "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "02692760024",
    "affidamenti": 4
   },
   {
@@ -458,19 +463,29 @@
    "affidamenti": 3
   },
   {
+   "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "91006960842",
+   "affidamenti": 3
+  },
+  {
    "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
    "cf": "04383750231",
    "affidamenti": 2
   },
   {
-   "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "91006960842",
+   "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "cf": "02466410236",
    "affidamenti": 2
   },
   {
-   "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "02692760024",
-   "affidamenti": 1
+   "nome": "A.CROSS IMPRESA SOCIALE",
+   "cf": "93256820239",
+   "affidamenti": 2
+  },
+  {
+   "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "03476710235",
+   "affidamenti": 2
   },
   {
    "nome": "L'INTRECCIO SOCIETA' COOPERATIVA SOCIALE",
@@ -478,23 +493,8 @@
    "affidamenti": 1
   },
   {
-   "nome": "A.CROSS ONLUS",
-   "cf": "04344290236",
-   "affidamenti": 1
-  },
-  {
-   "nome": "A.CROSS IMPRESA SOCIALE",
-   "cf": "93256820239",
-   "affidamenti": 1
-  },
-  {
-   "nome": "MANPOWER S.R.L.",
-   "cf": "11947650153",
-   "affidamenti": 1
-  },
-  {
-   "nome": "MOBILI DAL DEGAN S.N.C. DI DAL DEGAN SIMONE E DAMIANO",
-   "cf": "03601520236",
+   "nome": "HERMETE - COOPERATIVA SOCIALE",
+   "cf": "03192670234",
    "affidamenti": 1
   }
  ],
@@ -699,7 +699,45 @@
    "aggiudicato": 3982614.225,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "JOY SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04286750239",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.CROSS IMPRESA SOCIALE",
+     "cf": "93256820239",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FAMIGLIA FELICE ONLUS",
+     "cf": "03960090235",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B53A333644",
@@ -714,7 +752,40 @@
    "aggiudicato": 3586108.32,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B52C651F05",
@@ -729,7 +800,20 @@
    "aggiudicato": null,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B523559D3B",
@@ -774,7 +858,20 @@
    "aggiudicato": 345348.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "HERMETE - COOPERATIVA SOCIALE",
+     "cf": "03192670234",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2DDDE7B12",
@@ -811,7 +908,7 @@
    "data": "2024-07-25",
    "oggetto": "SERVIZIO ACCOGLIENZA 315 RICHIEDENTI ASILO IN CENTRI COLLETTIVI FINO A 50 POSTI",
    "amministrazione": "PREFETTURA DI VERONA",
-   "ente": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -819,7 +916,20 @@
    "aggiudicato": 358250.73,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B26A96BD34",
@@ -1044,7 +1154,20 @@
    "aggiudicato": 2399088.19,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "93754176DB",
@@ -1186,7 +1309,7 @@
    "data": "2020-11-13",
    "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA SIPROIMI CATEGORIA MSNA",
    "amministrazione": "COMUNE DI VERONA",
-   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI",
+   "ente": "ISTITUTO DON CALABRIA",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1194,14 +1317,32 @@
    "aggiudicato": 1400033.45,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI",
+     "cf": "04132611007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8485327959",
    "data": "2020-11-12",
    "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA SIPROIMI CATEGORIA ADULTI",
    "amministrazione": "COMUNE DI VERONA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1209,7 +1350,20 @@
    "aggiudicato": 1009332.48,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI",
+     "cf": "04132611007",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "827538688E",
@@ -1231,7 +1385,7 @@
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI INTERPRETARIATO PER LE NECESSITA' DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI VERONA",
    "amministrazione": "PREFETTURA DI VERONA",
-   "ente": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1239,7 +1393,20 @@
    "aggiudicato": 17.88,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "739680870E",
@@ -1291,7 +1458,7 @@
    "data": "2018-02-19",
    "oggetto": "GESTIONE SERVIZIO ACCOGLIENZA INTEGRATA PER I RICHIEDENTI E BENEFICIARI PER MOTIVI UMANITARI DA INSERIRIE NELL'AMBITO DEL SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI",
    "amministrazione": "CUC PESCHIERA DEL GARDA FUMANE",
-   "ente": "COOPERATIVA SOCIALE FILO CONTINUO ONLUS",
+   "ente": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1299,7 +1466,20 @@
    "aggiudicato": 458257.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FILO CONTINUO ONLUS",
+     "cf": "02177910235",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "72108949F7",
@@ -1404,7 +1584,20 @@
    "aggiudicato": 378000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
+     "cf": "01807330236",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7003771EA7",
@@ -1449,7 +1642,20 @@
    "aggiudicato": 63000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VILLA AMOREVOLE",
+     "cf": "HRTVEA53S69Z105P",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6995579669",
@@ -1494,7 +1700,20 @@
    "aggiudicato": 252000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO RISTORANTE MARINO SNC DI PEROLI AGOSTINO & C.",
+     "cf": "02402990234",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6995547BFF",
@@ -1509,7 +1728,20 @@
    "aggiudicato": 252000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COLENDUS SRL SEMPLIFICATA",
+     "cf": "04423410234",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7003805AB7",
@@ -1644,7 +1876,20 @@
    "aggiudicato": 157500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6995419261",
@@ -1704,7 +1949,20 @@
    "aggiudicato": 75600.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CA' DEL RI S.R.L.",
+     "cf": "04424880237",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6995436069",
@@ -1719,7 +1977,20 @@
    "aggiudicato": 75600.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AQUILONI ONLUS",
+     "cf": "93018990239",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SULLE ORME",
+     "cf": "03527800233",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7003830F57",
@@ -1764,7 +2035,20 @@
    "aggiudicato": 63000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VECIA OSTARIA S.N.C. DI FERRON GABRIELLA E C.",
+     "cf": "03675720233",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "699571891D",
@@ -1779,7 +2063,20 @@
    "aggiudicato": 220500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RELAIS DE CHARME VILLA PASTELLO",
+     "cf": "01300190236",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7003780617",
@@ -1809,7 +2106,20 @@
    "aggiudicato": 315000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FULL TIME S.R.L.",
+     "cf": "13322390157",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7003865C3A",
@@ -1839,7 +2149,20 @@
    "aggiudicato": 623700.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ZAMBER S.R.L.S.",
+     "cf": "04335940237",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6995723D3C",
@@ -1869,7 +2192,20 @@
    "aggiudicato": 882000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "HOTEL LIDO S.R.L.",
+     "cf": "02053890238",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6995663BB9",
@@ -1884,7 +2220,20 @@
    "aggiudicato": 94500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "A.CROSS ONLUS",
+     "cf": "93256820239",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CARICA DI VERONESI CARLA E C. S.A.S.",
+     "cf": "01836960235",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69956164F2",
@@ -1899,7 +2248,20 @@
    "aggiudicato": 315000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "A.CROSS ONLUS",
+     "cf": "93256820239",
+     "ruolo": null
+    },
+    {
+     "nome": "GEST HOTEL S.R.L.",
+     "cf": "03637770235",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6995686EB3",
@@ -1914,7 +2276,20 @@
    "aggiudicato": 500976.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DOMUS CARITATIS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "05010241007",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7003845BB9",
@@ -1951,7 +2326,7 @@
    "data": "2017-02-14",
    "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DEGLI ENTI ATTUATORI CUI AFFIDARE LA GESTIONE DEI SERVIZI DI ACCOGLIENZA INTEGRATA DELLO SPRAR (SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E ",
    "amministrazione": "COMUNE DI VERONA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1959,7 +2334,20 @@
    "aggiudicato": 1181510.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "692365198B",
@@ -1974,7 +2362,20 @@
    "aggiudicato": 1436602.06,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69631247B2",
@@ -2034,7 +2435,20 @@
    "aggiudicato": 144200.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COLENDUS SRL SEMPLIFICATA",
+     "cf": "04423410234",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6955929632",
@@ -2094,7 +2508,20 @@
    "aggiudicato": 295750.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FULL TIME S.R.L.",
+     "cf": "13322390157",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6955741B0C",
@@ -2109,7 +2536,20 @@
    "aggiudicato": 1685600.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "HOTEL LIDO S.R.L.",
+     "cf": "02053890238",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69558461B5",
@@ -2184,7 +2624,20 @@
    "aggiudicato": 117950.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VECIA OSTARIA S.N.C. DI FERRON GABRIELLA E C.",
+     "cf": "03675720233",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69559431C1",
@@ -2214,7 +2667,20 @@
    "aggiudicato": 471800.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO RISTORANTE MARINO SNC DI PEROLI AGOSTINO & C.",
+     "cf": "02402990234",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69555838AA",
@@ -2229,7 +2695,20 @@
    "aggiudicato": 252875.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6955602858",
@@ -2244,7 +2723,20 @@
    "aggiudicato": 830375.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "A.CROSS ONLUS",
+     "cf": "93256820239",
+     "ruolo": null
+    },
+    {
+     "nome": "GEST HOTEL S.R.L.",
+     "cf": "03637770235",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6955620733",
@@ -2266,7 +2758,7 @@
    "data": "2017-01-24",
    "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - SENIS HOSPES - DOMUS CARITATIS - HOTEL PARADISE",
    "amministrazione": "PREFETTURA DI VERONA",
-   "ente": "DOMUS CARITATIS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2274,7 +2766,20 @@
    "aggiudicato": 122460.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DOMUS CARITATIS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "05010241007",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6955414D32",
@@ -2289,7 +2794,20 @@
    "aggiudicato": 252875.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AQUILONI ONLUS",
+     "cf": "93018990239",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SULLE ORME",
+     "cf": "03527800233",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6955614241",
@@ -2319,7 +2837,20 @@
    "aggiudicato": 129850.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CA' DEL RI S.R.L.",
+     "cf": "04424880237",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "695593397E",
@@ -2349,7 +2880,20 @@
    "aggiudicato": 1167705.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    },
+    {
+     "nome": "ZAMBER S.R.L.S.",
+     "cf": "04335940237",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6955857AC6",
@@ -2424,7 +2968,20 @@
    "aggiudicato": 638754.16,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
+     "cf": "01807330236",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6750823B5D",
@@ -2446,7 +3003,7 @@
    "data": "2016-07-08",
    "oggetto": "PROGETTO FAMI MSNA 'VERONA SOLIDALE UNDER: SERVIZI DI ACCOGLIENZA INTEGRATA IN SEMI-AUTONOMIA'",
    "amministrazione": "COMUNE DI VERONA",
-   "ente": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -2454,7 +3011,25 @@
    "aggiudicato": 493128.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69558347CC",
@@ -2469,7 +3044,20 @@
    "aggiudicato": 703255.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RELAIS DE CHARME VILLA PASTELLO",
+     "cf": "01300190236",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6769750E6A",
@@ -2544,7 +3132,20 @@
    "aggiudicato": 42300.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": null
+    },
+    {
+     "nome": "RISTORANTE ALBERGO LA ZONA DI MEGGIORINI PIA & C. -  S.N.C.",
+     "cf": "01807330236",
+     "ruolo": null
+    }
+   ]
   }
  ]
 }

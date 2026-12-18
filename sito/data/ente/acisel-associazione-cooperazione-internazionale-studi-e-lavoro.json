@@ -1,9 +1,9 @@
 {
  "nome": "ACISEL ASSOCIAZIONE COOPERAZIONE INTERNAZIONALE STUDI E LAVORO",
  "cf": "05322921007",
- "affidamenti": 4,
+ "affidamenti": 6,
  "diretti": 2,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2015": {
    "affidamenti": 2,
@@ -15,8 +15,13 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2021": {
+  "2017": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -24,7 +29,7 @@
  "province": [
   {
    "provincia": "ROMA",
-   "affidamenti": 4
+   "affidamenti": 6
   }
  ],
  "contratti": [
@@ -42,7 +47,81 @@
    "durata_gg": 1096.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "868905315F",
+   "data": "2021-04-29",
+   "oggetto": "N. 3 CENTRI DI ACCOGLIENZA PER UOMINI SINGOLI' CON UNA CAPACITÀ RICETTIVA FINO A N. 40 POSTI CIASCUNO; IMPORTO A BASE DI GARA QUOTA PRO DIE PRO CAPITE ? 30,00 PER UN IMPORTO TOTALE",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3945600.0,
+   "aggiudicato": 3908506.8,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "ACISEL ASSOCIAZIONE COOPERAZIONE INTERNAZIONALE STUDI E LAVORO",
+     "cf": "05322921007",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "7249240617",
+   "data": "2017-11-07",
+   "oggetto": "LOTTO II - CENTRO DI ACCOGLIENZA H24 PER UOMINI SINGOLI CON RECETTIVITÀ FINO A 70 OSPITI",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4478913.6,
+   "aggiudicato": 4478913.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ACISEL ASSOCIAZIONE COOPERAZIONE INTERNAZIONALE STUDI E LAVORO",
+     "cf": "05322921007",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MAGLIANA 80",
+     "cf": "02147891002",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "6932046951",
@@ -58,7 +137,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "632968092B",
@@ -74,7 +155,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7473129D21",
@@ -90,7 +173,10 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

@@ -1,12 +1,12 @@
 {
  "nome": "CASCINA CLARABELLA - CONSORZIO STABILE DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE - ETS",
  "cf": "03122290988",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -19,7 +19,7 @@
  "province": [
   {
    "provincia": "BRESCIA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -37,7 +37,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BRESCIA"
+   "provincia": "BRESCIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7266328B8C",
+   "data": "2017-11-07",
+   "oggetto": "COPROGETTAZIONE E ORGANIZZAZIONE SERVIZIO ACCOGLIENZA INTEGRATA -SPRAR 2018/19/20",
+   "amministrazione": "COMUNE DI PASSIRANO",
+   "ente": "ASSOCIAZIONE AMBASCIATA DEMOCRATICA LOCALE A ZAVIDOVICI E.T.S. IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2899315.45,
+   "aggiudicato": 1123400.65,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE AMBASCIATA DEMOCRATICA LOCALE A ZAVIDOVICI E.T.S. IMPRESA SOCIALE",
+     "cf": "98071100170",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASCINA CLARABELLA - CONSORZIO STABILE DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE - ETS",
+     "cf": "03122290988",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BRESCIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7235936349",
@@ -53,7 +86,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BRESCIA"
+   "provincia": "BRESCIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

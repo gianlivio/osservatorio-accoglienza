@@ -1,9 +1,9 @@
 {
  "nome": "PASSWORK - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "01331190890",
- "affidamenti": 8,
+ "affidamenti": 9,
  "diretti": 8,
- "quota_diretti": 100.0,
+ "quota_diretti": 88.9,
  "per_anno": {
   "2016": {
    "affidamenti": 2,
@@ -11,9 +11,9 @@
    "quota_diretti": 100.0
   },
   "2017": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 2,
-   "quota_diretti": 100.0
+   "quota_diretti": 66.7
   },
   "2024": {
    "affidamenti": 3,
@@ -29,7 +29,7 @@
  "province": [
   {
    "provincia": "SIRACUSA",
-   "affidamenti": 8
+   "affidamenti": 9
   }
  ],
  "contratti": [
@@ -47,7 +47,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1AA0BFCFC",
@@ -63,7 +65,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B19C012477",
@@ -79,7 +83,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B09C542C11",
@@ -95,7 +101,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "7167429D82",
@@ -111,7 +119,65 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7050513B60",
+   "data": "2017-05-05",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO DI SIRACUSA",
+   "ente": "PASSWORK - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 6730600.0,
+   "aggiudicato": 5551139.3,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PASSWORK - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01331190890",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "KYMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227200894",
+     "ruolo": null
+    },
+    {
+     "nome": "HAPPY LIFE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00922720891",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE STELLA MARIS ONLUS",
+     "cf": "01848280895",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SANTO STEFANO ONLUS",
+     "cf": "01235300892",
+     "ruolo": null
+    },
+    {
+     "nome": "IL S.OL.E. SOSTEGNO OLTRE L'EMARGINAZIONE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01373710894",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IRIS",
+     "cf": "00671650893",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SIRACUSA",
+   "ruolo": "capogruppo",
+   "altri": 6
   },
   {
    "cig": "705591988D",
@@ -127,7 +193,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6895725449",
@@ -143,7 +211,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6890318649",
@@ -159,7 +229,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

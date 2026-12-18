@@ -1,9 +1,9 @@
 {
  "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01706750849",
- "affidamenti": 19,
+ "affidamenti": 22,
  "diretti": 12,
- "quota_diretti": 63.2,
+ "quota_diretti": 54.5,
  "per_anno": {
   "2015": {
    "affidamenti": 2,
@@ -34,19 +34,127 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "AGRIGENTO",
-   "affidamenti": 11
+   "affidamenti": 12
   },
   {
    "provincia": "TRAPANI",
-   "affidamenti": 8
+   "affidamenti": 9
   }
  ],
  "contratti": [
+  {
+   "cig": "A002BECFA6",
+   "data": "2023-09-05",
+   "oggetto": "LOTTO 3 - CENTRI COLLETTIVI CON CAPIENZA DA N. 51 A 100 POSTI",
+   "amministrazione": "PREFETTURA DI AGRIGENTO",
+   "ente": "OLTRE IL MARE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 6688110.0,
+   "aggiudicato": 2703965.88,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OLTRE IL MARE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02823730847",
+     "ruolo": null
+    },
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE IL SORRISO",
+     "cf": "01145440291",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "A002BB9593",
+   "data": "2023-09-05",
+   "oggetto": "LOTTO 1 - CENTRI COSTITUITI DA SINGOLE UNITÀ ABITATIVE FINO A N. 50 POSTI",
+   "amministrazione": "PREFETTURA DI AGRIGENTO",
+   "ente": "LA MANO DI FRANCESCO ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3813420.0,
+   "aggiudicato": 1562310.72,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": null
+    },
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "981650977D",
+   "data": "2023-05-12",
+   "oggetto": "AFFIDAMENTO PROSECUZIONE, PER IL PERIODO DAL 1^ LUGLIO 2023 AL 31 DICEMBRE 2025, DEL PROGETTO DI ACCOGLIENZA INTEGRATA E TUTELA NELL'AMBITO DEL SISTEMA SAI - MSNA, FINANZIATA CON D",
+   "amministrazione": "COMUNE DI MARSALA",
+   "ente": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7590510.47,
+   "aggiudicato": 7590510.47,
+   "durata_gg": 914.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02390670814",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LIBERI D'INTRECCIARE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02708080813",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRAPANI",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
   {
    "cig": "94702487DF",
    "data": "2022-11-16",
@@ -61,7 +169,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8501680048",
@@ -77,7 +187,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02390670814",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRAPANI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "8486696317",
@@ -93,7 +218,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "73572556E3",
@@ -109,7 +236,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7357241B54",
@@ -125,7 +254,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "72682540F2",
@@ -141,7 +272,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7236309717",
@@ -157,7 +290,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7236274A34",
@@ -173,7 +308,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "721642919A",
@@ -189,7 +326,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7131889CF9",
@@ -205,7 +344,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6909278493",
@@ -221,7 +362,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6682466165",
@@ -237,7 +380,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6682416820",
@@ -253,7 +398,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6677482078",
@@ -269,7 +416,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "65946583F0",
@@ -285,7 +434,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6594632E78",
@@ -301,7 +452,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6594611D24",
@@ -317,7 +470,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "66089641A0",
@@ -333,7 +488,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "660902866F",
@@ -349,7 +506,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 4
 }

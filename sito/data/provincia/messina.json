@@ -18,7 +18,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -104,7 +104,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 1,
    "canale_ente_locale": 7,
-   "enti_gestori": 3,
+   "enti_gestori": 6,
    "copertura_vincitore": 37.5,
    "copertura_esito": 37.5
   },
@@ -167,7 +167,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 2,
    "canale_ente_locale": 9,
-   "enti_gestori": 8,
+   "enti_gestori": 11,
    "copertura_vincitore": 72.7,
    "copertura_esito": 72.7
   }
@@ -449,8 +449,8 @@
    "affidamenti": 1
   },
   {
-   "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "04229280872",
+   "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+   "cf": "04609070877",
    "affidamenti": 1
   }
  ],
@@ -476,7 +476,7 @@
    "data": "2025-11-28",
    "oggetto": "P.A. PER IL COMUNE DI BAGALADI _ APPALTO PER L'AFFIDAMENTO IN PROSECUZIONE DEL «SERVIZIO DI ACCOGLIENZA ED INTEGRAZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONALE E PER MINORI NON A",
    "amministrazione": "COMUNE DI BAGALADI",
-   "ente": "CONSORZIO IDEA AGENZIA PER IL LAVORO - SOCIETA' COOPERATIVA SOCIALE SIGLABILE IDEA AGENZIA PER IL LAVORO S.C.S. OVVERO ANCHE IDEALAVORO S.C.S.",
+   "ente": "CISME SOCIETA' COOPERATIVA - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -484,7 +484,25 @@
    "aggiudicato": 358687.78,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CISME SOCIETA' COOPERATIVA - IMPRESA SOCIALE",
+     "cf": "00578690802",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CONSORZIO IDEA AGENZIA PER IL LAVORO - SOCIETA' COOPERATIVA SOCIALE SIGLABILE IDEA AGENZIA PER IL LAVORO S.C.S. OVVERO ANCHE IDEALAVORO S.C.S.",
+     "cf": "07943440011",
+     "ruolo": "ausiliaria"
+    },
+    {
+     "nome": "ASS. COOPISA",
+     "cf": "92083720802",
+     "ruolo": "ausiliaria"
+    }
+   ]
   },
   {
    "cig": "B8DE29489B",
@@ -536,7 +554,7 @@
    "data": "2025-08-05",
    "oggetto": "INDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEL PROGETTO SAI ( GIÀ SPRAR- SIPROIMI), CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI (MSNA) PER N. 15 POSTI, AUTORIZZATO DAL MINISTERO DELL'IN",
    "amministrazione": "COMUNE DI FONDACHELLI-FANTINA",
-   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -544,7 +562,20 @@
    "aggiudicato": 1255600.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B7ABF65973",
@@ -874,7 +905,20 @@
    "aggiudicato": 1020366.77,
    "durata_gg": 912.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "AZIONE SOCIALE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01297770834",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+     "cf": "03274830839",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9924744DD4",
@@ -1129,14 +1173,32 @@
    "aggiudicato": 3476632.3,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+     "cf": "03274830839",
+     "ruolo": null
+    },
+    {
+     "nome": "LIGHTHOUSE S.R.L.",
+     "cf": "03425440835",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01051501003",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9427480A99",
    "data": "2022-12-02",
    "oggetto": "SPRAR/SIPROMI CAT. MSNA",
    "amministrazione": "COMUNE DI FONDACHELLI-FANTINA",
-   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1144,7 +1206,20 @@
    "aggiudicato": 1394920.83,
    "durata_gg": 893.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9513572FF5",
@@ -1399,7 +1474,20 @@
    "aggiudicato": 969006.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

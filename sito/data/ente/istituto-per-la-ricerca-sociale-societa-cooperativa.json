@@ -1,10 +1,15 @@
 {
  "nome": "ISTITUTO PER LA RICERCA SOCIALE SOCIETA' COOPERATIVA",
  "cf": "01767140153",
- "affidamenti": 1,
- "diretti": 1,
+ "affidamenti": 2,
+ "diretti": 2,
  "quota_diretti": 100.0,
  "per_anno": {
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 1,
@@ -12,6 +17,10 @@
   }
  },
  "province": [
+  {
+   "provincia": "MILANO",
+   "affidamenti": 1
+  },
   {
    "provincia": "SIRACUSA",
    "affidamenti": 1
@@ -32,7 +41,59 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO PER LA RICERCA SOCIALE SOCIETA' COOPERATIVA",
+     "cf": "01767140153",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EULAB CONSULTING S.R.L.",
+     "cf": "10989761001",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 1
+  },
+  {
+   "cig": "9463707213",
+   "data": "2022-10-10",
+   "oggetto": "SERVIZI FINALIZZATI AL MONITORAGGIO, ALLA VALUTAZIONE DEI PROGETTI E DELLE UNITÀ DI ACCOGLIENZA DEL SAI (SISTEMA ACCOGLIENZA E INTEGRAZIONE) DEL COMUNE DI MILANO",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CODICI COOPERATIVA SOCIALE, IN FORMA ABBREVIATA CODICI COOP. SOC.",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 74432.17,
+   "aggiudicato": 74432.17,
+   "durata_gg": 249.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CODICI COOPERATIVA SOCIALE, IN FORMA ABBREVIATA CODICI COOP. SOC.",
+     "cf": "06275990965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO ITALIANO DI VALUTAZIONE S.R.L.",
+     "cf": "13340630154",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ISTITUTO PER LA RICERCA SOCIALE SOCIETA' COOPERATIVA",
+     "cf": "01767140153",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 2
 }

@@ -1,19 +1,19 @@
 {
  "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
  "cf": "01252700198",
- "affidamenti": 20,
- "diretti": 14,
- "quota_diretti": 70.0,
+ "affidamenti": 55,
+ "diretti": 46,
+ "quota_diretti": 83.6,
  "per_anno": {
   "2017": {
-   "affidamenti": 5,
-   "diretti": 4,
-   "quota_diretti": 80.0
+   "affidamenti": 22,
+   "diretti": 20,
+   "quota_diretti": 90.9
   },
   "2018": {
-   "affidamenti": 5,
-   "diretti": 4,
-   "quota_diretti": 80.0
+   "affidamenti": 21,
+   "diretti": 20,
+   "quota_diretti": 95.2
   },
   "2019": {
    "affidamenti": 2,
@@ -35,6 +35,11 @@
    "diretti": 1,
    "quota_diretti": 100.0
   },
+  "2023": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 2,
    "diretti": 1,
@@ -44,7 +49,7 @@
  "province": [
   {
    "provincia": "CREMONA",
-   "affidamenti": 20
+   "affidamenti": 55
   }
  ],
  "contratti": [
@@ -62,7 +67,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1115E22DF",
@@ -78,7 +85,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9533551729",
+   "data": "2023-01-18",
+   "oggetto": "SERVIZIO DI PRESA IN CARICO DI BENEFICIARI DEL PROGETTO RETE SAI ADULTI CATEGORIA ORDINARIA - PERIODO: 01/04/2023 - 31/12/2025.",
+   "amministrazione": "COMUNE DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3085714.29,
+   "aggiudicato": 3085713.98,
+   "durata_gg": 1005.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "9533617D9E",
+   "data": "2023-01-13",
+   "oggetto": "SERVIZIO DI PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI E NEO MAGGIORENNI DEL PROGETTO RETE SAI - PERIODO: 01/04/2023 - 31/12/2025.",
+   "amministrazione": "COMUNE DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7714285.71,
+   "aggiudicato": 7714284.94,
+   "durata_gg": 1005.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "9582634FB9",
@@ -94,7 +185,9 @@
    "durata_gg": 122.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9049668647",
@@ -110,7 +203,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9049636BDD",
@@ -126,7 +221,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9024067FA7",
@@ -142,7 +239,32 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "8965934ACA",
@@ -158,7 +280,32 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "8300785879",
@@ -174,7 +321,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "790356000B",
@@ -190,7 +339,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7757392264",
@@ -206,7 +357,493 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7435359C57",
+   "data": "2018-05-21",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - GELSO SOC. COOPERATIVA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 547232.0,
+   "aggiudicato": 547232.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436531384",
+   "data": "2018-04-27",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - EMERGENCY TRANSPORT",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "MINERVA S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 514080.0,
+   "aggiudicato": 514080.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436521B41",
+   "data": "2018-04-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - S. OMOBONO FONDAZ. CASA FAMIGLIA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 74755.8,
+   "aggiudicato": 74755.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "74362679A6",
+   "data": "2018-04-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI ANNO 2018 - KOALA SOC. COOP. SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 171360.0,
+   "aggiudicato": 171360.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "743606856F",
@@ -222,7 +859,838 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436408E00",
+   "data": "2018-04-16",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - MINERVA SRL",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2811283.2,
+   "aggiudicato": 2811283.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436017B57",
+   "data": "2018-04-16",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - A BRACCIA LARGHE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 257040.0,
+   "aggiudicato": 257040.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436550332",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - EKOPRA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 158355.0,
+   "aggiudicato": 158355.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "74363405E5",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - SENTIERO COOP. SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "MINERVA S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1281528.0,
+   "aggiudicato": 1281528.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435768DDB",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - DHARMA SOC. COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 374850.0,
+   "aggiudicato": 374850.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435397BB3",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - HOPE SOC. COOPERATIVA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 983606.4,
+   "aggiudicato": 983606.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "743519228A",
@@ -238,7 +1706,112 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "743479179E",
@@ -254,7 +1827,838 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7434684F4F",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - CONVENZIONE A DOMICILIO",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 192504.6,
+   "aggiudicato": 192504.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435971563",
+   "data": "2018-04-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - ASS. A. MARVELLI",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 289170.0,
+   "aggiudicato": 289170.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435864D14",
+   "data": "2018-04-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - CAPITANI DI RIVOLTELLA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 299880.0,
+   "aggiudicato": 299880.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743643002C",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - BENTABIB NAJAT",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 182070.0,
+   "aggiudicato": 182070.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743637639B",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - LA CASA DI ALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 212976.0,
+   "aggiudicato": 212976.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743630482F",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - SERVIZI PER L'ACCOGLIENZA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1606500.0,
+   "aggiudicato": 1606500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "7435710DFE",
@@ -270,7 +2674,112 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "7352252648",
@@ -286,7 +2795,112 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "7319902E35",
@@ -302,7 +2916,372 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7128782900",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE N. 15 POSTI ACCOGLIENZA MIGRANTI ASSOCIAZIONE FREEDOM DECORRENZA 29-6-2017",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "MINERVA S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 97231.5,
+   "aggiudicato": 97231.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7045371811",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 14 POSTI - DITTA GINELLI (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 134750.0,
+   "aggiudicato": 134750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "704534529E",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 40 POSTI - ASSOCIAZIONE MARVELLI (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "COOPERATIVA SOCIALE HOPE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 385000.0,
+   "aggiudicato": 385000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "70453327E2",
@@ -318,7 +3297,354 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7045316AAD",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 26 POSTI - COOP. RINNOVAMENTO (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 250250.0,
+   "aggiudicato": 250250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "704529160D",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 110 POSTI - ASSOCIAZIONE FIORE (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE FIORE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1058750.0,
+   "aggiudicato": 1058750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "7045279C24",
@@ -334,7 +3660,112 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "704525692A",
@@ -350,7 +3781,838 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7045072155",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 100 POSTI - COOP. SOCIALE HOPE (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 893750.0,
+   "aggiudicato": 893750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "70450585C6",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 7 POSTI - FONDAZIONE S. OMOBONO (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 67182.5,
+   "aggiudicato": 67182.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7045047CB0",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 23 POSTI - LA CASA DI ALE (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 220110.0,
+   "aggiudicato": 220110.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7044987B2D",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 16 POSTI - COOP. KOALA (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE FIORE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 154000.0,
+   "aggiudicato": 154000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7044975149",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 53 POSTI - COOP. NAZARETH (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 510125.0,
+   "aggiudicato": 510125.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7044959414",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 15 POSTI - IMPRESA SOCIALE CONSORZIO (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 142312.5,
+   "aggiudicato": 142312.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   },
   {
    "cig": "7044928A7D",
@@ -366,7 +4628,839 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "704492365E",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 150 POSTI SERVIZI PER L'ACCOGLIENZA (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "MINERVA S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1443750.0,
+   "aggiudicato": 1443750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7044915FC1",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 51 POSTI - FORTY-FIVE ENSEMBLE (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 490875.0,
+   "aggiudicato": 490875.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7044909ACF",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 250 POSTI - S.R.L. MINERVA (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2406250.0,
+   "aggiudicato": 2406250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7044212BA0",
+   "data": "2017-02-28",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 150 COOPERATIVA SENTIERO (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE FIORE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1291950.0,
+   "aggiudicato": 1291950.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "6951470683",
+   "data": "2017-01-27",
+   "oggetto": "GARA ACCOGLIENZA MIGRANTI 2017",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14437500.0,
+   "aggiudicato": 10000000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7045096522",
+   "data": "2017-01-25",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA MIGRANTI NR. 6 POSTI - COOP. IL SEME (1.4.2017/31.12.2017)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "COOPERATIVA SOCIALE HOPE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 57750.0,
+   "aggiudicato": 57750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
   }
- ]
+ ],
+ "condivisi": 46
 }

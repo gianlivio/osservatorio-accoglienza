@@ -1,9 +1,9 @@
 {
  "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
  "cf": "94195150639",
- "affidamenti": 4,
- "diretti": 1,
- "quota_diretti": 25.0,
+ "affidamenti": 6,
+ "diretti": 2,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
@@ -16,18 +16,18 @@
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 1,
-   "diretti": 1,
-   "quota_diretti": 100.0
+   "affidamenti": 3,
+   "diretti": 2,
+   "quota_diretti": 66.7
   }
  },
  "province": [
   {
-   "provincia": "AVELLINO",
-   "affidamenti": 2
+   "provincia": "NAPOLI",
+   "affidamenti": 4
   },
   {
-   "provincia": "NAPOLI",
+   "provincia": "AVELLINO",
    "affidamenti": 2
   }
  ],
@@ -46,7 +46,104 @@
    "durata_gg": 198.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "A06D66D012",
+   "data": "2022-05-12",
+   "oggetto": "PROGETTO SAI ORDINARI - PROG. 2185 FINANZIATO CON DM 35312 DEL 26/09/2022 DI CUI ALL'AVVISO DEL MINISTERO DELL'INTERNO DIPARTIMENTO PER LE LIBERTÀ CIVILI E L'IMMIGRAZIONE, DIREZION",
+   "amministrazione": "COMUNE DI POGGIOMARINO",
+   "ente": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 901185.0,
+   "aggiudicato": 901185.0,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "9110070B94",
+   "data": "2022-05-12",
+   "oggetto": "ACCOGLIENZA RIFUGIATI E RICHIEDENTI ASILO",
+   "amministrazione": "COMUNE DI NAPOLI",
+   "ente": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8603805.91,
+   "aggiudicato": 8603805.91,
+   "durata_gg": 911.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "8925254898",
@@ -62,7 +159,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "89007592B0",
@@ -78,7 +177,22 @@
    "durata_gg": 360.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "69045685C2",
@@ -94,7 +208,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 4
 }

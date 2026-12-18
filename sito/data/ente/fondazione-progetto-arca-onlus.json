@@ -1,29 +1,29 @@
 {
  "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
  "cf": "11183570156",
- "affidamenti": 46,
- "diretti": 11,
- "quota_diretti": 23.9,
+ "affidamenti": 89,
+ "diretti": 37,
+ "quota_diretti": 41.6,
  "per_anno": {
   "2015": {
-   "affidamenti": 8,
+   "affidamenti": 11,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2016": {
-   "affidamenti": 20,
+   "affidamenti": 21,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 6,
-   "diretti": 1,
-   "quota_diretti": 16.7
+   "affidamenti": 13,
+   "diretti": 5,
+   "quota_diretti": 38.5
   },
   "2018": {
-   "affidamenti": 6,
-   "diretti": 6,
-   "quota_diretti": 100.0
+   "affidamenti": 30,
+   "diretti": 28,
+   "quota_diretti": 93.3
   },
   "2019": {
    "affidamenti": 1,
@@ -31,36 +31,215 @@
    "quota_diretti": 100.0
   },
   "2020": {
-   "affidamenti": 1,
+   "affidamenti": 3,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 33.3
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 1,
-   "quota_diretti": 50.0
+   "quota_diretti": 33.3
   },
   "2023": {
-   "affidamenti": 2,
+   "affidamenti": 6,
    "diretti": 1,
-   "quota_diretti": 50.0
+   "quota_diretti": 16.7
   }
  },
  "province": [
   {
    "provincia": "MILANO",
-   "affidamenti": 34
-  },
-  {
-   "provincia": "VARESE",
-   "affidamenti": 4
+   "affidamenti": 51
   },
   {
    "provincia": "LECCO",
-   "affidamenti": 3
+   "affidamenti": 16
+  },
+  {
+   "provincia": "VARESE",
+   "affidamenti": 9
   }
  ],
  "contratti": [
+  {
+   "cig": "A030F9EA1F",
+   "data": "2023-11-28",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI CAS COLLETTIVI DA 101 A 300 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "ASSOCIAZIONE CULTURALE COMETA ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 108100980.0,
+   "aggiudicato": 82886536.82,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+     "cf": "13669721006",
+     "ruolo": null
+    },
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "A030F64A42",
+   "data": "2023-11-28",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI CAS COLLETTIVI DA 51 A 100 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 41036058.0,
+   "aggiudicato": 33269220.07,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "A030F2DCDE",
+   "data": "2023-11-28",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI CAS COLLETTIVI SINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "ANGELSERVICE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 34600770.0,
+   "aggiudicato": 20946020.31,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ANGELSERVICE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA - ONLUS",
+     "cf": "04498310962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE BROLETTO",
+     "cf": "02805690183",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "A030F0B0D3",
+   "data": "2023-11-28",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI PRESSO CAS UNITÀ ABITATIVE SINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "COMMISSIONE SINODALE PER LA DIACONIA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 35501490.0,
+   "aggiudicato": 22258833.48,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ELLEPIKAPPA - ONLUS",
+     "cf": "02961270168",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CIELO E TERRA ONLUS",
+     "cf": "92020910151",
+     "ruolo": null
+    },
+    {
+     "nome": "TELEFONO DONNA ONLUS",
+     "cf": "97094510159",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
   {
    "cig": "9805588333",
    "data": "2023-05-03",
@@ -75,7 +254,9 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9774889D92",
@@ -91,7 +272,22 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9484350D34",
@@ -107,7 +303,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9114942018",
@@ -123,7 +321,101 @@
    "durata_gg": 181.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9059223351",
+   "data": "2022-01-11",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA PROFUGHI AFGHANI _UNITÀ ABITATIVE SINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 605770.8,
+   "aggiudicato": 328808.54,
+   "durata_gg": 181.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGES Soc.Cooperativa Sociale",
+     "cf": "01534890346",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "874844445F",
+   "data": "2021-05-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PRESSO CENTRI COLLETTIVI DA 101 A 300 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "ORS ITALIA S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 48134871.0,
+   "aggiudicato": 45518443.5,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+     "cf": "13669721006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03765640366",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "8386895CB0",
@@ -139,7 +431,101 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8359611939",
+   "data": "2020-06-29",
+   "oggetto": "RIPETIZIONE SERVIZIO DI ACCOGLIENZA A RICHIEDENTI/TITOLARI DI PROTEZIONE INTERNAZIONALE O TITOLARI DI PROTEZIONE UMANITARIA NELL'AMBITO DEL PROGETTO SPRAR- IN STRUTTURE NELLA DISPO",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 1393733.76,
+   "aggiudicato": 1393733.76,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' DI A. ABRIANI",
+     "cf": "97316770151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE COMUNITA' PROGETTO A RESPONSABILITA' LIMITATA",
+     "cf": "12618790153",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA GRANGIA DI MON LUE'",
+     "cf": "97076250154",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "82042308C4",
+   "data": "2020-03-20",
+   "oggetto": "RIPETIZIONE DEL SERVIZIO DI ACCOGLIENZA A RICHIEDENTI/TITOLARI DI PROTEZIONE INTERNAZIONALE O TITOLARI DI PROTEZIONE UMANITARIA NELL'AMBITO DEL PROGETTO SPRAR - IN STRUTTURE NELLA ",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 1378584.48,
+   "aggiudicato": 1378584.48,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' DI A. ABRIANI",
+     "cf": "97316770151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE COMUNITA' PROGETTO A RESPONSABILITA' LIMITATA",
+     "cf": "12618790153",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA GRANGIA DI MON LUE'",
+     "cf": "97076250154",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "803767533D",
@@ -155,14 +541,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78340953B5",
    "data": "2018-12-28",
    "oggetto": "RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA REMAR ITALIA ONLUS ATTRAVERSO ACCORDO QUADRO",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -171,14 +559,166 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7834086C45",
+   "data": "2018-12-28",
+   "oggetto": "RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA ATI PASSEPARTOUT-DIAPASON ATTRAVERSO ACCORDO QUAD",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1248300.0,
+   "aggiudicato": 1248300.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "78340785AD",
+   "data": "2018-12-28",
+   "oggetto": "RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA FONDAZIONE ALBERO DELLA VITA ATTRAVERSO ACCORDO Q",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 766500.0,
+   "aggiudicato": 766500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "78340720BB",
    "data": "2018-12-28",
    "oggetto": "RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA FARSI PROSSIMO SCS ATTRAVERSO ACCORDO QUADRO",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -187,7 +727,759 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7834064A1E",
+   "data": "2018-12-28",
+   "oggetto": "RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA CITY ANGELS ONLUS ATTRAVERSO ACCORDO QUADRO",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 806193.75,
+   "aggiudicato": 806193.75,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "78340427F7",
+   "data": "2018-12-28",
+   "oggetto": "RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA FONDAZIONE PROGETTO ARCA ATTRAVERSO ACCORDO QUADR",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 445208.75,
+   "aggiudicato": 445208.75,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7833353F60",
+   "data": "2018-12-28",
+   "oggetto": "RIPETIZIONE DI RIPETIZIONE DI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI PRESENTI SUL TERRITORIO MILANESE IN STRUTTURE MESSE A DISPOSIZIONE DA FONDAZIONE PROGETTO ARCA ATTRAVERS",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2986156.25,
+   "aggiudicato": 2986156.25,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7833211A33",
+   "data": "2018-12-21",
+   "oggetto": "RIPETIZIONE DEI SERVIZI DI ACCOGLIENZA DESTINATI A CITTADINI STRANIERI PRESENTI NEL TERRITORIO CITTADINO PRESSO STRUTTURE MESSE A DISPOSIZIONE DAGLI ENTI E NELLA DISPONIBILITÀ DELL",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8213777.5,
+   "aggiudicato": 8213777.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7635763EF3",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - 01.09.2018 - 31.08.2019 - ENTE GESTORE TRE FONTANE LOTTO 2",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 485000.0,
+   "aggiudicato": 485000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622982BBD",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - 01.09.2018 - 31.08.2019 - ENTE GESTORE TRE FONTANE - LOTTO 3 BIS",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1001049.0,
+   "aggiudicato": 1001049.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "762295771D",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - PERIODO 01.09.2018 - 31.08.2019 - ENTE GESTORE FONDAZIONE PROGETTO ARCA - LOTTO 3",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1987206.0,
+   "aggiudicato": 1987206.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622899740",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - 01.09.2018 - 31.08.2019 - ENTE GESTORE PROGETTO ITACA - LOTTO 3",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1149422.0,
+   "aggiudicato": 1149422.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622887D57",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI 01.09.2018 - 31.08.2019 - ENTE GESTORE TRE FONTANE SOC. COOP- LOTTO 3",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1469538.0,
+   "aggiudicato": 1469538.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622875373",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE GESTORE CONSORZIO CONSOLIDA - LOTTO 2",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 306512.0,
+   "aggiudicato": 306512.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622865B30",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE GESTORE PROGETTO ITACA - LOTTO 2",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 459769.0,
+   "aggiudicato": 459769.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622848D28",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE GESTORE IL GABBIANO ONLUS - LOTTO 2",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 366869.0,
+   "aggiudicato": 366869.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7618060DF9",
@@ -203,7 +1495,357 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "761803053A",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE IL GABBIANO ONLUS",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1360472.0,
+   "aggiudicato": 1360472.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7618017A7E",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 -31.08.2019 - ENTE SACRA FAMIGLIA",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 91717.0,
+   "aggiudicato": 91717.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7618004FC2",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE MINERVA SRL",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 259121.0,
+   "aggiudicato": 259121.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "76179871BF",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 01.092018 - 31.08.2019 - ENTE PROGETTO ITACA - LOTTO 1",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1854400.0,
+   "aggiudicato": 1854400.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7617922C18",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE ADOMICILIO",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 148263.0,
+   "aggiudicato": 148263.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "8097231E64",
@@ -219,7 +1861,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "79805649BE",
@@ -235,7 +1879,120 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "78899733B1",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 257485.2,
+   "aggiudicato": 257485.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
   },
   {
    "cig": "78284029B0",
@@ -251,14 +2008,623 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7828367CCD",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1253904.0,
+   "aggiudicato": 1253904.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "7826752811",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 728047.5,
+   "aggiudicato": 728047.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "782661897C",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1886624.2,
+   "aggiudicato": 1886624.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "74985005F3",
+   "data": "2018-05-29",
+   "oggetto": "ACCORDO QUADRO CON PIÙ OPERATORI ECONOMICI PER L'AFFIDAMENTO DEL SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA P",
+   "amministrazione": "STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI LECCO",
+   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 25995847.5,
+   "aggiudicato": 13035782.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "73231896BC",
+   "data": "2017-12-18",
+   "oggetto": "PROCEDURA APERTA VOLTA ALL'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE, NELL'AMBITO DI VARESE E PROVINCIA, DELLA",
+   "amministrazione": "PREFETTURA",
+   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 28875000.0,
+   "aggiudicato": 28875000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "721961786A",
+   "data": "2017-10-04",
+   "oggetto": "APPALTO N. 59/2017 - AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA A RICHIEDENTI/TITOLARI DI PROTEZIONE INTERNAZIONALE O TITOLARI DI PROTEZIONE UMANITARIA NELL'AMBITO DEL PROGETTO SPRAR -",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8311247.1,
+   "aggiudicato": 5529749.74,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' DI A. ABRIANI",
+     "cf": "97316770151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE COMUNITA' PROGETTO A RESPONSABILITA' LIMITATA",
+     "cf": "12618790153",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA GRANGIA DI MON LUE'",
+     "cf": "97076250154",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "7189236938",
+   "data": "2017-07-14",
+   "oggetto": "ACCORDO QUADRO N. 06/2017 ACCORDO QUADRO CONCLUSO CON PIÙ OPERATORI ECONOMICI, AI SENSI DELL'ART. 54 COMMA 4 LETTERA A) DEL D.LGS. 50/2016, PER I SERVIZI DI ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 916525.0,
+   "aggiudicato": 916525.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "718921256B",
    "data": "2017-07-14",
    "oggetto": "ACCORDO QUADRO N. 06/2017 ACCORDO QUADRO CONCLUSO CON PIÙ OPERATORI ECONOMICI, AI SENSI DELL'ART. 54 COMMA 4 LETTERA A) DEL D.LGS. 50/2016, PER I SERVIZI DI ACCOGLIENZA DI CITTADIN",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -267,7 +2633,215 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7188960576",
+   "data": "2017-07-14",
+   "oggetto": "ACCORDO QUADRO N. 06/2017 ACCORDO QUADRO CONCLUSO CON PIÙ OPERATORI ECONOMICI, AI SENSI DELL'ART. 54 COMMA 4 LETTERA A) DEL D.LGS. 50/2016, PER I SERVIZI DI ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1374787.5,
+   "aggiudicato": 1374787.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7188945914",
+   "data": "2017-07-14",
+   "oggetto": "ACCORDO QUADRO N. 06/2017 ACCORDO QUADRO CONCLUSO CON PIÙ OPERATORI ECONOMICI, AI SENSI DELL'ART. 54 COMMA 4 LETTERA A) DEL D.LGS. 50/2016, PER I SERVIZI DI ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1374787.5,
+   "aggiudicato": 1374787.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "71888201EF",
+   "data": "2017-07-14",
+   "oggetto": "ACCORDO QUADRO N. 06/2017 ACCORDO QUADRO CONCLUSO CON PIÙ OPERATORI ECONOMICI, AI SENSI DELL'ART. 54 COMMA 4 LETTERA A) DEL D.LGS. 50/2016, PER I SERVIZI DI ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 5040887.5,
+   "aggiudicato": 5040887.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "726063625F",
@@ -283,7 +2857,40 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LECCO"
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "702663851C",
+   "data": "2017-05-24",
+   "oggetto": "AFFIDAMENTO ALL'ATI FONDAZIONE PROGETTO ARCA ONLUS (CAPOGRUPPO) E FONDAZIONE L'ALBERO DELLA VITA (MANDANTE) DELL'ESECUZIONE DI ULTERIORI PRESTAZIONI PER IL SERVIZIO DI ACCOGLIENZA ",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 293220.0,
+   "aggiudicato": 293220.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7048161673",
@@ -299,7 +2906,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7162847854",
@@ -315,14 +2924,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "69914127B1",
    "data": "2017-02-24",
    "oggetto": "ACCORDO QUADRO N. 06/2017 ACCORDO QUADRO CONCLUSO CON PIÙ OPERATORI ECONOMICI, AI SENSI DELL'ART. 54 COMMA 4 LETTERA A) DEL D.LGS. 50/2016, PER I SERVIZI DI ACCOGLIENZA DI CITTADIN",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "ente": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -331,7 +2942,47 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO PASSEPARTOUT COOPERATIVA SOCIALE",
+     "cf": "97765170150",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "CITY ANGELS LOMBARDIA ODV",
+     "cf": "91528020158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": null
+    },
+    {
+     "nome": "REMAR ITALIA",
+     "cf": "01663200184",
+     "ruolo": null
+    },
+    {
+     "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
+     "cf": "07882420156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "6991399CF5",
@@ -347,7 +2998,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "687000182A",
@@ -363,7 +3016,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6869990F14",
@@ -379,7 +3034,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6778323118",
@@ -395,7 +3052,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6778316B4E",
@@ -411,7 +3070,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6778272700",
@@ -427,7 +3088,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "67782515AC",
@@ -443,7 +3106,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "685923649C",
@@ -459,7 +3124,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LECCO"
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6758155DEB",
@@ -475,7 +3142,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6752860C59",
@@ -491,7 +3160,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "67528471A2",
@@ -507,7 +3178,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6752793511",
@@ -523,7 +3196,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6752786F47",
@@ -539,7 +3214,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6731614F97",
@@ -555,7 +3232,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6731610C4B",
@@ -571,7 +3250,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6731417D06",
@@ -587,7 +3268,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "673136956C",
@@ -603,7 +3286,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6699053969",
@@ -619,7 +3304,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6440016552",
+   "data": "2016-04-20",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 553500.0,
+   "aggiudicato": 474994.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE L'ALBERO DELLA VITA ENTE DEL TERZO SETTORE",
+     "cf": "04504550965",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "66696132C3",
@@ -635,7 +3353,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6632068BA3",
@@ -651,7 +3371,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "66319824AD",
@@ -667,14 +3389,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6541254D8D",
    "data": "2015-12-30",
    "oggetto": "L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA PER COMPLESSIVI N. 62 POSTI LETTO A FAVORE DI RICHIEDENTI/TITOLARI DI PROTEZIONE INTERNAZIONALE/SUSSIDIARIA O DESTINATARI DI ALTRE FORME D",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "ente": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -683,7 +3407,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "65357206C2",
@@ -699,7 +3438,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "65354339EA",
@@ -715,7 +3456,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "64953536DB",
+   "data": "2015-11-27",
+   "oggetto": "ACCOGLIENZA 62 PERSONE SPRAR DAL 3 AL 31 DICEMBRE 2015",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 62877.0,
+   "aggiudicato": 62877.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "64943413BB",
@@ -731,7 +3505,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6445395C34",
@@ -747,7 +3523,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "643034046F",
@@ -763,7 +3541,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6341082A65",
@@ -779,7 +3559,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "63325780AF",
+   "data": "2015-07-15",
+   "oggetto": "AFFIDAMENTO A FARSI PROSSIMO ONLUS SOC.COOP.SOC., QUALE CAPOGRUPPO DELL'RTI DENOMINATA 'SPRAR RADDOPPIO MILANO - ELENCO 1' COMPOSTA DAI SEGUENTI ENTI: FONDAZIONE PROGETTO ARCA ONLU",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 401105.9,
+   "aggiudicato": 401105.9,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "61421652E7",
@@ -795,7 +3608,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6113061186",
+   "data": "2015-02-02",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2015",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5145000.0,
+   "aggiudicato": 5145000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE AMICI DEI BAMBINI",
+     "cf": "92504680155",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ELLEPIKAPPA - ONLUS",
+     "cf": "02961270168",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SOMASCHI ONLUS",
+     "cf": "97597340153",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI MILANO - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "08466210963",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "LA TUA ISOLA SOCIETA' COOPERATIVA SOCIALE S.R.L. IN LIQUIDAZIONE",
+     "cf": "07469290964",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 11
   }
- ]
+ ],
+ "condivisi": 50
 }

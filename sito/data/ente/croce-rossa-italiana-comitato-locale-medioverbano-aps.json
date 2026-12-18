@@ -1,13 +1,18 @@
 {
  "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
  "cf": "03384880120",
- "affidamenti": 4,
- "diretti": 4,
- "quota_diretti": 100.0,
+ "affidamenti": 9,
+ "diretti": 8,
+ "quota_diretti": 88.9,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2018": {
-   "affidamenti": 2,
-   "diretti": 2,
+   "affidamenti": 6,
+   "diretti": 6,
    "quota_diretti": 100.0
   },
   "2023": {
@@ -24,7 +29,7 @@
  "province": [
   {
    "provincia": "VARESE",
-   "affidamenti": 4
+   "affidamenti": 9
   }
  ],
  "contratti": [
@@ -42,7 +47,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A04797EB11",
@@ -58,7 +65,9 @@
    "durata_gg": 243.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7980545A10",
@@ -74,7 +83,120 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "78899733B1",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 257485.2,
+   "aggiudicato": 257485.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
   },
   {
    "cig": "7831899F7F",
@@ -90,7 +212,454 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7828367CCD",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1253904.0,
+   "aggiudicato": 1253904.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "7826752811",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 728047.5,
+   "aggiudicato": 728047.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "782661897C",
+   "data": "2018-06-04",
+   "oggetto": "PROROGA CONVENZIONE MIGRANTI. PERIODO 1/1/2019 - 31/5/2019.",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1886624.2,
+   "aggiudicato": 1886624.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
+  },
+  {
+   "cig": "73231896BC",
+   "data": "2017-12-18",
+   "oggetto": "PROCEDURA APERTA VOLTA ALL'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE, NELL'AMBITO DI VARESE E PROVINCIA, DELLA",
+   "amministrazione": "PREFETTURA",
+   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 28875000.0,
+   "aggiudicato": 28875000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 17
   }
- ]
+ ],
+ "condivisi": 5
 }

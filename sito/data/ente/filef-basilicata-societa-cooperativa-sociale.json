@@ -1,9 +1,9 @@
 {
  "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "96070180763",
- "affidamenti": 9,
+ "affidamenti": 12,
  "diretti": 6,
- "quota_diretti": 66.7,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2019": {
    "affidamenti": 2,
@@ -11,9 +11,9 @@
    "quota_diretti": 100.0
   },
   "2021": {
-   "affidamenti": 3,
+   "affidamenti": 4,
    "diretti": 2,
-   "quota_diretti": 66.7
+   "quota_diretti": 50.0
   },
   "2022": {
    "affidamenti": 1,
@@ -25,20 +25,25 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 1,
-   "quota_diretti": 50.0
+   "quota_diretti": 33.3
   }
  },
  "province": [
   {
    "provincia": "POTENZA",
-   "affidamenti": 7
+   "affidamenti": 8
   },
   {
    "provincia": "MATERA",
-   "affidamenti": 1
+   "affidamenti": 2
   },
   {
    "provincia": "ROMA",
@@ -60,7 +65,55 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B6978B62AF",
+   "data": "2025-04-24",
+   "oggetto": "ACCORDO QUADRO PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL'ART. 11 DEL D.LGS. 142/20",
+   "amministrazione": "PREFETTURA DI MATERA",
+   "ente": "L'ISOLA DELLE ROSE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 57108750.0,
+   "aggiudicato": 22615065.0,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L'ISOLA DELLE ROSE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01902850765",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01067650778",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VIRGIN 2 SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01419570773",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GIOCANDO INSIEME  - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01894400769",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MATERA",
+   "ruolo": "singolo",
+   "altri": 4
   },
   {
    "cig": "B605F7054E",
@@ -76,7 +129,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B30428BC3B",
+   "data": "2024-09-13",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA AI SENSI DEGLI ARTICOLI 70 E 71 DEL DECRETO LEGISLATIVO 31 MARZO 2023 N. 36 PER L'AFFIDAMENTO DEI SERVIZI DI PRIMA ACCOGLIENZA E SERVIZI CONNESSI AI",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "LE ROSE DI ATACAMA ASSOCIAZIONE  - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1254059.7,
+   "aggiudicato": 476105.64,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LE ROSE DI ATACAMA ASSOCIAZIONE  - IMPRESA SOCIALE",
+     "cf": "96068490760",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "singolo",
+   "altri": 1
   },
   {
    "cig": "9817308AD7",
@@ -92,7 +178,22 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MATERA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": null
+    },
+    {
+     "nome": "R.S.6. COOPERATIVA SOCIALE",
+     "cf": "01300490776",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MATERA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "92109658C5",
@@ -108,7 +209,60 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "87624266AE",
+   "data": "2021-07-12",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI ACCORDO QUADRO BIENNALE SERVIZI ACCOGLIENZA MIGRANTI UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18544560.8,
+   "aggiudicato": 13313534.8,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRESENZA E REALTA' NEL TERRITORIO ONLUS",
+     "cf": "00850530767",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMAN FLOWERS - IMPRESA SOCIALE",
+     "cf": "96081780767",
+     "ruolo": null
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "A06CE584AC",
@@ -124,7 +278,9 @@
    "durata_gg": 90.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A06CE238EE",
@@ -140,7 +296,9 @@
    "durata_gg": 730.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "92254981CA",
@@ -156,7 +314,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8129338DED",
@@ -172,7 +332,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8069737DA0",
@@ -188,7 +350,10 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 4
 }

@@ -1,10 +1,15 @@
 {
  "nome": "HUMANITAS",
  "cf": "91162080401",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 0,
@@ -15,6 +20,10 @@
   {
    "provincia": "CASERTA",
    "affidamenti": 1
+  },
+  {
+   "provincia": "RIMINI",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -23,7 +32,7 @@
    "data": "2024-11-22",
    "oggetto": "NEGOZIATA CENTRI DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "HUMANITAS",
+   "ente": "APEIRON - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -32,7 +41,124 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "HUMANITAS",
+     "cf": "91162080401",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "HOPE S.R.L.",
+     "cf": "04169050616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 6
+  },
+  {
+   "cig": "7358273EF5",
+   "data": "2018-01-19",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE IN PROVINCIA DI RIMINI ANNI 2018.2020 AMBITO 1",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "ASSOCIAZIONE DI VOLONTARIATO CROCE D'ORO CESENA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 48380385.0,
+   "aggiudicato": 13910566.1,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO CROCE D'ORO CESENA",
+     "cf": "90070680401",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMANITAS",
+     "cf": "91162080401",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE EDITH STEIN SOC. COOP. A R.L.",
+     "cf": "02165830403",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": null
+    },
+    {
+     "nome": "CAD SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN SIGLA CAD SOC. COOP. SOCIALE O.N.L.U.S.",
+     "cf": "00699780409",
+     "ruolo": null
+    },
+    {
+     "nome": "ARDEA",
+     "cf": "91130800401",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 10
   }
- ]
+ ],
+ "condivisi": 2
 }

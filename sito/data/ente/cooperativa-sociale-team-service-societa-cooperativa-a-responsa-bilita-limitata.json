@@ -37,7 +37,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FORLÌ-CESENA"
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "89839405D1",
@@ -53,7 +55,23 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE TEAM SERVICE SOCIETA' COOPERATIVA A RESPONSA BILITA' LIMITATA",
+     "cf": "03161200401",
+     "ruolo": null
+    },
+    {
+     "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "04111370401",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

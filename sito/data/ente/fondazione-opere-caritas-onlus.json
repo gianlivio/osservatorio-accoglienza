@@ -1,19 +1,19 @@
 {
  "nome": "FONDAZIONE OPERE CARITAS ONLUS",
  "cf": "91026220078",
- "affidamenti": 6,
- "diretti": 3,
- "quota_diretti": 50.0,
+ "affidamenti": 11,
+ "diretti": 6,
+ "quota_diretti": 54.5,
  "per_anno": {
   "2015": {
-   "affidamenti": 3,
+   "affidamenti": 5,
    "diretti": 1,
-   "quota_diretti": 33.3
+   "quota_diretti": 20.0
   },
   "2016": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 4,
+   "diretti": 3,
+   "quota_diretti": 75.0
   },
   "2018": {
    "affidamenti": 2,
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "AOSTA",
-   "affidamenti": 1
+   "affidamenti": 4
   }
  ],
  "contratti": [
@@ -42,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "73381110C4",
@@ -58,14 +60,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "683648805F",
    "data": "2016-10-22",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "FONDAZIONE OPERE CARITAS ONLUS",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -74,7 +78,327 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LE SOLEIL SOCIETA' COOPERATIVA SOCIALE SIGLABILE LE SOLEIL SOC. COOP. SOCIALE",
+     "cf": "01069810073",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 8
+  },
+  {
+   "cig": "6556509A61",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - LEONE ROSSO",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 600600.0,
+   "aggiudicato": 600600.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6556430930",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - LA SORGENTE",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 552552.0,
+   "aggiudicato": 552552.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6556402217",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - CARITAS",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 229320.0,
+   "aggiudicato": 229320.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6732418715",
+   "data": "2015-10-06",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - SECONDO SEMESTRE 2016",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2756320.0,
+   "aggiudicato": 2756320.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "6416199EE6",
+   "data": "2015-10-06",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PRIMO SEMESTRE 2016",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5482680.0,
+   "aggiudicato": 1654161.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "6334668D64",
@@ -90,14 +414,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6277733527",
    "data": "2015-06-04",
    "oggetto": "RICERCA DI OPERATORI ECONOMICI PER LA PARTECIPAZIONE AD UNA PROCEDURA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIO",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "FONDAZIONE OPERE CARITAS ONLUS",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -106,7 +432,47 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "61270498C7",
@@ -122,7 +488,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AOSTA"
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 7
 }

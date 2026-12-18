@@ -1,12 +1,22 @@
 {
  "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
  "cf": "08890720967",
- "affidamenti": 5,
+ "affidamenti": 10,
  "diretti": 1,
- "quota_diretti": 20.0,
+ "quota_diretti": 10.0,
  "per_anno": {
-  "2023": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
    "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,6 +34,10 @@
  "province": [
   {
    "provincia": "CREMONA",
+   "affidamenti": 5
+  },
+  {
+   "provincia": "MILANO",
    "affidamenti": 2
   },
   {
@@ -50,7 +64,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 0
   },
   {
    "cig": "B777C57D8F",
@@ -66,7 +82,57 @@
    "durata_gg": 48.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE NATURA& - ETS",
+     "cf": "91048180151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "03991940960",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10073520156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "META - METODOLOGIE EDUCATIVE TERRITORIO E AMBIENTE - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "10301980156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BUENAVISTA COOPERATIVA SOCIALE",
+     "cf": "03343780965",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SPAZIO GIOVANI - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02366640965",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELOHI APS",
+     "cf": "94064620159",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POP SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09661130964",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 8
   },
   {
    "cig": "B3EC5D93A5",
@@ -82,14 +148,52 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "A020151AF3",
+   "data": "2023-10-24",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DELLA GESTIONE E ORGANIZZAZIONE DI N. 46 POSTI DI ACCOGLIENZA RIVOLTI A PERSONE DESTINATARIE DEGLI INTERVENTI DEL SISTEMA SAI AI S",
+   "amministrazione": "COMUNI INSIEME PER LO SVILUPPO SOCIALE AZ.SPEC.CONSORTILE",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2416943.9,
+   "aggiudicato": 1680148.98,
+   "durata_gg": 1096.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "9697478401",
    "data": "2023-03-07",
    "oggetto": "CO-PROGETTAZIONE DEL SERVIZIO DI ACCOGLIENZA E INTEGRAZIONE DI CITTADINI STRANIERI (S.A.I.) - PERIODO 01.02.2023/31.12.2025 - PROGETTO 'LECCO UNA CITTA' ACCOGLIENTE'",
    "amministrazione": "COMUNITA' MONTANA VALSASSINA VALVARRONE VAL D'ESINO RIVIERA",
-   "ente": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "ente": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -98,14 +202,29 @@
    "durata_gg": 1064.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9533551729",
    "data": "2023-01-18",
    "oggetto": "SERVIZIO DI PRESA IN CARICO DI BENEFICIARI DEL PROGETTO RETE SAI ADULTI CATEGORIA ORDINARIA - PERIODO: 01/04/2023 - 31/12/2025.",
    "amministrazione": "COMUNE DI CREMONA",
-   "ente": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -114,7 +233,192 @@
    "durata_gg": 1005.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "9533617D9E",
+   "data": "2023-01-13",
+   "oggetto": "SERVIZIO DI PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI E NEO MAGGIORENNI DEL PROGETTO RETE SAI - PERIODO: 01/04/2023 - 31/12/2025.",
+   "amministrazione": "COMUNE DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7714285.71,
+   "aggiudicato": 7714284.94,
+   "durata_gg": 1005.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "9024067FA7",
+   "data": "2021-12-23",
+   "oggetto": "SERVIZIO DI PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI E NEO MAGGIORENNI DEL PROGETTO SAI COMUNE DI CREMONA - ANNO 2022.",
+   "amministrazione": "COMUNE DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5846785.7,
+   "aggiudicato": 2598571.42,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "8965934ACA",
+   "data": "2021-11-19",
+   "oggetto": "SERVIZIO DI PRESA IN CARICO DI BENEFICIARI DEL PROGETTO RETE SAI ADULTI CATEGORIA ORDINARIA - ANNO 2022.",
+   "amministrazione": "COMUNE DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2078571.44,
+   "aggiudicato": 495238.1,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "71186385E9",
+   "data": "2017-06-27",
+   "oggetto": "ACCORDO QUADRO PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENT",
+   "amministrazione": "COMUNI INSIEME PER LO SVILUPPO SOCIALE AZ.SPEC.CONSORTILE",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2759400.0,
+   "aggiudicato": 2704487.94,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 8
 }

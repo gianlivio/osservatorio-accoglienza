@@ -38,7 +38,7 @@
    "prosecuzioni": 44,
    "canale_prefettura": 1,
    "canale_ente_locale": 72,
-   "enti_gestori": 20,
+   "enti_gestori": 22,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 47,
-   "enti_gestori": 19,
+   "enti_gestori": 22,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 3,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -122,7 +122,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 0,
    "canale_ente_locale": 25,
-   "enti_gestori": 11,
+   "enti_gestori": 12,
    "copertura_vincitore": 96.0,
    "copertura_esito": 96.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 26,
-   "enti_gestori": 12,
+   "enti_gestori": 16,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 10,
    "canale_ente_locale": 17,
-   "enti_gestori": 5,
+   "enti_gestori": 8,
    "copertura_vincitore": 25.9,
    "copertura_esito": 25.9
   },
@@ -185,7 +185,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 7,
    "canale_ente_locale": 55,
-   "enti_gestori": 14,
+   "enti_gestori": 17,
    "copertura_vincitore": 33.9,
    "copertura_esito": 33.9
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 11,
    "canale_prefettura": 13,
    "canale_ente_locale": 37,
-   "enti_gestori": 25,
+   "enti_gestori": 31,
    "copertura_vincitore": 90.0,
    "copertura_esito": 94.0
   },
@@ -724,6 +724,16 @@
    "affidamenti": 2
   },
   {
+   "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+   "cf": "07139380583",
+   "affidamenti": 2
+  },
+  {
+   "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+   "cf": "05127301009",
+   "affidamenti": 2
+  },
+  {
    "nome": "SEAL SOCIETA' COOPERATIVA SOCIALE ONLUS - ETS",
    "cf": "16068541008",
    "affidamenti": 2
@@ -734,24 +744,14 @@
    "affidamenti": 2
   },
   {
+   "nome": "COOPERATIVA FAMIGLIE ANZIANI INFANZIA (F.A.I.) SOCIETA' COOPERATIVA SOCIALE E.T.S.",
+   "cf": "03020700583",
+   "affidamenti": 2
+  },
+  {
    "nome": "LA REVISIONE S.R.L.",
    "cf": "05651160870",
    "affidamenti": 2
-  },
-  {
-   "nome": "ERREBIAN",
-   "cf": "02044501001",
-   "affidamenti": 2
-  },
-  {
-   "nome": "FOND. S.MICHELE ARCANGELO PATRONO ONLUS",
-   "cf": "01984770667",
-   "affidamenti": 1
-  },
-  {
-   "nome": "SPRINT S.R.L.",
-   "cf": "06620551009",
-   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [
@@ -1390,7 +1390,20 @@
    "aggiudicato": 4914782.0,
    "durata_gg": 1461.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SPES CONTRA SPEM - SOCIETA COOPERATIVA SOCIALE A RESPONSABILITA L I MITATA",
+     "cf": "04201901008",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA FAMIGLIE ANZIANI INFANZIA (F.A.I.) SOCIETA' COOPERATIVA SOCIALE E.T.S.",
+     "cf": "03020700583",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B4DE02A975",
@@ -1487,7 +1500,7 @@
    "data": "2024-11-14",
    "oggetto": "L’ATTIVITà OGGETTO DEL SERVIZIO SI RIFERISCE ALL’ACCOGLIENZA E ALLA PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI IN STRUTTURE RESIDENZIALI AUTORIZZATE - 4 GRUPPI APPARTAMEN",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+   "ente": "PARSEC COOPERATIVA SOCIALE A R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1495,7 +1508,20 @@
    "aggiudicato": 872758.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B439C5C103",
@@ -2012,7 +2038,7 @@
    "data": "2024-03-07",
    "oggetto": "LOTTO 3 ARCI IL CAMMINO N. 24 POSTI PER NEOMAGGIORENNI TITOLARI DI ACCOGLIENZA SAI (EX-SIPROIMI) IN STRUTTURE DI ACCOGLIENZA CON CAPIENZA FINO A 12 POSTI, RISPONDENTI AI REQUISITI ",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2020,7 +2046,20 @@
    "aggiudicato": 675381.12,
    "durata_gg": 275.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A0532F14AF",
@@ -2095,7 +2134,45 @@
    "aggiudicato": null,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SPRINT S.R.L.",
+     "cf": "06620551009",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TIPOGRAFIA LOMBARDO GIOVANNI DEI F.LLI ANTONINO E TERESA LOMBARDO S.N.C.",
+     "cf": "02518290834",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TIPOGRAFIA GALLI DI PIACENTINI RO",
+     "cf": "01972780363",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ARTI GRAFICHE VILLA - S.R.L.",
+     "cf": "11133530151",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PRINGO S.R.L.",
+     "cf": "11918381002",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TIPOGRAFIA MARINA S.R.L.",
+     "cf": "11748961007",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IRIDA S.R.L.",
+     "cf": "10876301002",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B00EC35E3B",
@@ -2672,7 +2749,7 @@
    "data": "2023-05-23",
    "oggetto": "PROGETTO DI ACCOGLIENZA E INTEGRAZIONE IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SAI' IN ACCOGLIENZA DIFFUSA, CON CAPIENZA MASSIMA DI 10 POSTI",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "COOPERATIVA FAMIGLIE ANZIANI INFANZIA (F.A.I.) SOCIETA' COOPERATI VA SOCIALE A MUTUALITA' PREVALENTE",
+   "ente": "IDEA PRISMA 82 COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -2680,7 +2757,20 @@
    "aggiudicato": 1233225.0,
    "durata_gg": 945.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IDEA PRISMA 82 COOPERATIVA SOCIALE",
+     "cf": "05522590586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA FAMIGLIE ANZIANI INFANZIA (F.A.I.) SOCIETA' COOPERATI VA SOCIALE A MUTUALITA' PREVALENTE",
+     "cf": "03020700583",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9841509E22",
@@ -2710,7 +2800,20 @@
    "aggiudicato": 255150.0,
    "durata_gg": 945.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BE FREE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09390571009",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9841699AEE",
@@ -2762,7 +2865,7 @@
    "data": "2023-05-23",
    "oggetto": "PROGETTO DI ACCOGLIENZA E INTEGRAZIONE IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SAI' IN ACCOGLIENZA DIFFUSA, CON CAPIENZA MASSIMA DI 10 POSTI",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "COOPERATIVA SOCIALE PRASSI E RICERCA - ENTE DEL TERZO SETTORE IN BREVE COOPERATIVA SOCIALE PRASSI E RICERCA - ETS",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -2770,7 +2873,20 @@
    "aggiudicato": 4209975.0,
    "durata_gg": 945.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRASSI E RICERCA - ENTE DEL TERZO SETTORE IN BREVE COOPERATIVA SOCIALE PRASSI E RICERCA - ETS",
+     "cf": "03786700587",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9841513173",
@@ -2800,14 +2916,27 @@
    "aggiudicato": 3189375.0,
    "durata_gg": 945.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BE FREE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09390571009",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9841670302",
    "data": "2023-05-23",
    "oggetto": "PROGETTO DI ACCOGLIENZA E INTEGRAZIONE IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SAI' IN ACCOGLIENZA DIFFUSA, CON CAPIENZA MASSIMA DI 10 POSTI",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -2815,7 +2944,20 @@
    "aggiudicato": 425250.0,
    "durata_gg": 945.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
+     "cf": "97789670581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "13260001006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "98417179C9",
@@ -2852,7 +2994,7 @@
    "data": "2023-05-23",
    "oggetto": "PROGETTO DI ACCOGLIENZA INTEGRATA IN FAVORE DI DONNE SINGOLE O CON FIGLI MINORI, VITTIME DI VIOLENZA DI GENERE E/O TRATTA E GRAVE SFRUTTAMENTO, TITOLARI DI ACCOGLIENZA 'SAI' IN ACC",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "BE FREE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE ARCI ROMA APS",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -2860,7 +3002,20 @@
    "aggiudicato": 425250.0,
    "durata_gg": 945.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BE FREE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09390571009",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "98121244E0",
@@ -2912,7 +3067,7 @@
    "data": "2023-03-31",
    "oggetto": "N. 24 POSTI PER NEOMAGGIORENNI TITOLARI DI ACCOGLIENZA SAI (EX-SIPROIMI) IN STRUTTURE DI ACCOGLIENZA CON CAPIENZA FINO A 12 POSTI, RISPONDENTI AI REQUISITI PREVISTI ALL'ART. 19 DEC",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2920,7 +3075,25 @@
    "aggiudicato": 1125635.2,
    "durata_gg": 915.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9726728DDB",
@@ -2935,7 +3108,20 @@
    "aggiudicato": 1516874.24,
    "durata_gg": 915.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "97267922AF",
@@ -3047,7 +3233,7 @@
    "data": "2022-12-27",
    "oggetto": "PROCEDURA DI GARA APERTA TELEMATICA FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO, AI SENSI DELL'ART. 54, COMMA 4, LETTERA A, DEL D.LGS. 50/2016, PER L'AFFIDAMENTO DEL SERVIZIO",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "PROGRAMMA INTEGRA SOCIETA' COOPERATIVA SOCIALE ARL",
+   "ente": "EUROPE CONSULTING SOCIETA' COOPERATIVA SOCIALE - (ONLUS)",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3055,7 +3241,20 @@
    "aggiudicato": 2193000.0,
    "durata_gg": 1277.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EUROPE CONSULTING SOCIETA' COOPERATIVA SOCIALE - (ONLUS)",
+     "cf": "05245181002",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROGRAMMA INTEGRA SOCIETA' COOPERATIVA SOCIALE ARL",
+     "cf": "08605861007",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "95487326EB",
@@ -3392,7 +3591,7 @@
    "data": "2022-03-09",
    "oggetto": "AFFIDAMENTO AI SENSI ART. 36, C. 2, LETT. A) DEL D.LGS 50/2016 E ORDINANZA PROTEZIONE CIVILE N. 872 DEL 04/03/2022 ALL'ORGANISMO RTI BERENICE APS - IN MIGRAZIONE SOC. COOP. SOC DEL",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3400,14 +3599,27 @@
    "aggiudicato": 128700.0,
    "durata_gg": 286.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
+     "cf": "97789670581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "13260001006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9138484390",
    "data": "2022-03-09",
    "oggetto": "AFFIDAMENTO AI SENSI ART. 36, C. 2, LETT. A) DEL D.LGS 50/2016 E ORDINANZA PROTEZIONE CIVILE N. 872 DEL 04/03/2022 ALL'ORGANISMO RTI ARCI SOLIDARIETÀ ONLUS - COOPERATIVA SOCIALE PR",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IMPRESA INESISTENTE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3415,7 +3627,20 @@
    "aggiudicato": 168885.0,
    "durata_gg": 139.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9142749327",
@@ -3452,7 +3677,7 @@
    "data": "2021-11-08",
    "oggetto": "PROGETTO DI ACCOGLIENZA INTEGRATA IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SIPROIMI' IN ACCOGLIENZA DIFFUSA, IN STRUTTURE CON CAPIENZA MASSIM",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IMPRESA INESISTENTE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -3460,7 +3685,20 @@
    "aggiudicato": 185400.0,
    "durata_gg": 426.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "89569862AD",
@@ -3505,7 +3743,20 @@
    "aggiudicato": 1150200.0,
    "durata_gg": 426.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI ROMA",
+     "cf": "03887761009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BE FREE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09390571009",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8956988453",
@@ -3520,7 +3771,20 @@
    "aggiudicato": 306720.0,
    "durata_gg": 426.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIET?? ONLUS",
+     "cf": "05155721003",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8956930476",
@@ -3542,7 +3806,7 @@
    "data": "2021-10-27",
    "oggetto": "ACCORDO QUADRO PER LA REALIZZAZIONE DI PROGETTI DI ACCOGLIENZA IN FAVORE DI ADULTI SINGOLI E FAMIGLIE TITOLARI DI ACCOGLIENZA SAI - SISTEMA DI ACCOGLIENZA INTEGRATA (EX- SIPROIMI) ",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "COOPERATIVA FAMIGLIE ANZIANI INFANZIA (F.A.I.) SOCIETA' COOPERATI VA SOCIALE A MUTUALITA' PREVALENTE",
+   "ente": "IDEA PRISMA 82 COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -3550,7 +3814,20 @@
    "aggiudicato": 555930.0,
    "durata_gg": 426.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IDEA PRISMA 82 COOPERATIVA SOCIALE",
+     "cf": "05522590586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA FAMIGLIE ANZIANI INFANZIA (F.A.I.) SOCIETA' COOPERATI VA SOCIALE A MUTUALITA' PREVALENTE",
+     "cf": "03020700583",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "89526139F4",
@@ -3805,14 +4082,27 @@
    "aggiudicato": 3908506.8,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "ACISEL ASSOCIAZIONE COOPERAZIONE INTERNAZIONALE STUDI E LAVORO",
+     "cf": "05322921007",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "86891132E2",
    "data": "2021-04-29",
    "oggetto": "N. 1 COMUNITÀ ALLOGGIO PER DONNE' CON UNA CAPACITÀ RICETTIVA FINO A N. 20 POSTI CIASCUNO; IMPORTO A BASE DI GARA QUOTA PRO DIE PRO CAPITE ? 46,30 PER UN IMPORTO TOTALE PARI ? 1.014",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "COTRAD - SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3820,7 +4110,20 @@
    "aggiudicato": 1014896.0,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COTRAD - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03208980585",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "862695112E",
@@ -3842,7 +4145,7 @@
    "data": "2020-12-29",
    "oggetto": "RIPETIZIONE SERVIZI PROSECUZIONE PROGETTO SPRAR/SIPROIMI ORD 993",
    "amministrazione": "COMUNE DI CAPENA",
-   "ente": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -3850,7 +4153,20 @@
    "aggiudicato": 629468.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "85833650E0",
@@ -3910,7 +4226,20 @@
    "aggiudicato": 128700.0,
    "durata_gg": 286.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
+     "cf": "97789670581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "13260001006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9135852790",
@@ -4172,7 +4501,7 @@
    "data": "2020-10-08",
    "oggetto": "ACCORDO QUADRO PER LA REALIZZAZIONE DI PROGETTI DI ACCOGLIENZA IN FAVORE DI ADULTI, SINGOLI E FAMIGLIE TITOLARI DI ACCOGLIENZA SAI - SISTEMA DI ACCOGLIENZA INTEGRATA (EX SIPROIMI) ",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -4180,7 +4509,20 @@
    "aggiudicato": 342720.0,
    "durata_gg": 306.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE BERENICE",
+     "cf": "97789670581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IN MIGRAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "13260001006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9019897E76",
@@ -4315,7 +4657,25 @@
    "aggiudicato": 791017.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI ASSISTENZA AGLI IMMIGRATI",
+     "cf": "96112950587",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7249240617",
@@ -4330,7 +4690,30 @@
    "aggiudicato": 4478913.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ACISEL ASSOCIAZIONE COOPERAZIONE INTERNAZIONALE STUDI E LAVORO",
+     "cf": "05322921007",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MAGLIANA 80",
+     "cf": "02147891002",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7261739099",
@@ -4375,7 +4758,20 @@
    "aggiudicato": 2188116.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7261602F86",
@@ -4517,7 +4913,7 @@
    "data": "2017-11-02",
    "oggetto": "PROGETTO CENTRI DI ACCOGLIENZA INTEGRATA PER ADULTI E FAMIGLIE SPRAR - CRS COOPERATIVA ROAM SOLIDARIETÀ CENTRO BAKHITA",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE ARCI ROMA APS",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -4525,7 +4921,20 @@
    "aggiudicato": 1519525.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7261620E61",
@@ -5020,7 +5429,60 @@
    "aggiudicato": 60294752.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI ASSISTENZA AGLI IMMIGRATI",
+     "cf": "96112950587",
+     "ruolo": null
+    },
+    {
+     "nome": "ERICHES 29 CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "07704421002",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ROMA SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "05146971006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI ROMA APS",
+     "cf": "97065340586",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ITALIANO SOLIDARIETA' DON MARIO PICCHI",
+     "cf": "97011250582",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FRATERNA TAU ONLUS",
+     "cf": "93027520662",
+     "ruolo": null
+    },
+    {
+     "nome": "IDEA PRISMA 82 COOPERATIVA SOCIALE",
+     "cf": "05522590586",
+     "ruolo": null
+    },
+    {
+     "nome": "ETA BETA - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "11618181009",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6932049BCA",
@@ -5725,7 +6187,25 @@
    "aggiudicato": 3011386.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DELL'AREA METROPOLITANA DI ROMA C APITALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "12658311001",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAVERDE SOCIETA' COOPERATIVA SOCIALE A R.L. ONLUS",
+     "cf": "97213380583",
+     "ruolo": null
+    },
+    {
+     "nome": "SINERGY SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "12276061004",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6799300FD8",

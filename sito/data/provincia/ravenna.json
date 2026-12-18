@@ -59,7 +59,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 45,
-   "enti_gestori": 13,
+   "enti_gestori": 14,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 28,
-   "enti_gestori": 17,
+   "enti_gestori": 19,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 6,
-   "enti_gestori": 7,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 1,
    "canale_ente_locale": 5,
-   "enti_gestori": 5,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 1,
+   "enti_gestori": 4,
    "copertura_vincitore": 33.3,
    "copertura_esito": 33.3
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 1,
    "canale_ente_locale": 13,
-   "enti_gestori": 9,
+   "enti_gestori": 12,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -527,8 +527,8 @@
    "affidamenti": 1
   },
   {
-   "nome": "MACRON STORE RAVENNA SRL",
-   "cf": "02495660397",
+   "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+   "cf": "04111370401",
    "affidamenti": 1
   }
  ],
@@ -682,7 +682,20 @@
    "aggiudicato": 9056.9,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO CRESCITA - SOCIETA' COOPERATIVA",
+     "cf": "01081390393",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B3128125B3",
@@ -712,7 +725,25 @@
    "aggiudicato": 9932567.06,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "04111370401",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B287631B3A",
@@ -884,7 +915,7 @@
    "data": "2022-12-23",
    "oggetto": "N.69 MINORI STRANIERI NON ACCOMPAGNATI DI CUI 5 NEOMAGGIORENNI",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -892,7 +923,30 @@
    "aggiudicato": 5099378.04,
    "durata_gg": 1006.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOBALENO ODV",
+     "cf": "92025640399",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "94428305D3",
@@ -929,7 +983,7 @@
    "data": "2021-12-17",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -937,7 +991,25 @@
    "aggiudicato": 1200729.91,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "90131384C5",
@@ -982,7 +1054,25 @@
    "aggiudicato": 4844571.4,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "859256481F",
@@ -1034,7 +1124,7 @@
    "data": "2020-10-27",
    "oggetto": "ACCOGLIENZA INTEGRATA DI N. 40 M.S.N.A. PER LA DURATA DI ANNI UNO - FINO AL 31/12/2021 CON OPZIONE DI RINNOVO DI UN ULTERIORE ANNO",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1042,7 +1132,25 @@
    "aggiudicato": 1021897.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "847783311D",
@@ -1177,7 +1285,25 @@
    "aggiudicato": 6439365.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7784217B12",
@@ -1192,7 +1318,35 @@
    "aggiudicato": 4412572.96,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "76348605C8",
@@ -1222,7 +1376,20 @@
    "aggiudicato": 674688.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ODV",
+     "cf": "90007180392",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "761066576F",
@@ -1259,7 +1426,7 @@
    "data": "2018-06-11",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI NEL COMUNE DI RUSSI PRESSO STRUTTURE INDIVIDUAT",
    "amministrazione": "CUC - COMUNI DI CERVIA, CESENATICO E RUSSI",
-   "ente": "FARSI PROSSIMO ODV",
+   "ente": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1267,7 +1434,20 @@
    "aggiudicato": 135287.26,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ODV",
+     "cf": "90007180392",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7506147C72",
@@ -1499,7 +1679,7 @@
    "data": "2018-03-01",
    "oggetto": "CONTRATTO SPECIFICO NELL'AMBITO DELL'ACCORDO QUADRO SERVIZI DI ACCOGLIENZA CITTADINI STRANIERI -RTI 01/03/2018-30/09/2018",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+   "ente": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1507,7 +1687,30 @@
    "aggiudicato": 246922.83,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7395926F32",
@@ -1559,7 +1762,7 @@
    "data": "2018-01-01",
    "oggetto": "CONTRATTO SPECIFICO NELL'AMBITO DELL'ACCORDO QUADRO SERVIZI DI ACCOGLIENZA CITTADINI STRANIERI -RTI 01/01/2018-28/02/2018",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+   "ente": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1567,7 +1770,30 @@
    "aggiudicato": 55197.45,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7337780F99",
@@ -1777,7 +2003,30 @@
    "aggiudicato": 136715.04,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6972149F5A",
@@ -1874,7 +2123,7 @@
    "data": "2017-02-18",
    "oggetto": "LOTTO FUNZIONALE 2.4 S.P. IN VINCOLI PER L'AFFIDAMENTO DI UN ACCORDO QUADRO CON UN SOLO OPERATORE ECONOMICO AI SENSI DELL'ART. 54, COMMA 3, DEL D. LGS 50/2016 PER SERVIZI DI ACCOGL",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+   "ente": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1882,7 +2131,30 @@
    "aggiudicato": 136715.04,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6972474B8E",
@@ -1934,7 +2206,7 @@
    "data": "2017-02-18",
    "oggetto": "LOTTO FUNZIONALE 1.11 LOTTO AMB. GEOGRAF. 1 PER L'AFFIDAMENTO DI UN ACCORDO QUADRO CON UN SOLO OPERATORE ECONOMICO AI SENSI DELL'ART. 54, COMMA 3, DEL D. LGS 50/2016 PER SERVIZI DI",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+   "ente": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1942,7 +2214,30 @@
    "aggiudicato": 136715.04,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6972516E36",
@@ -2002,7 +2297,30 @@
    "aggiudicato": 136715.04,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6972869188",
@@ -2017,7 +2335,30 @@
    "aggiudicato": 555237.98,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69725645D5",
@@ -2107,7 +2448,30 @@
    "aggiudicato": 136715.04,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": null
+    },
+    {
+     "nome": "PERSONE IN MOVIMENTO SOCIETA' COOPERATIVA SOCIALE IN SIGLA PERSONE IN MOVIMENTO SOC. COOP. SOC.",
+     "cf": "02323710398",
+     "ruolo": null
+    },
+    {
+     "nome": "ANGELO PESCARINI SCUOLA ARTI E MESTIERI SCARL",
+     "cf": "01306830397",
+     "ruolo": null
+    },
+    {
+     "nome": "ENGIM EMILIA ROMAGNA",
+     "cf": "02276510399",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6972767D58",

@@ -1,9 +1,9 @@
 {
  "nome": "ALTAIR SOCIETA' AGRICOLA SOCIETA' SEMPLICE DI LOFFREDO PAOLO",
  "cf": "01592510539",
- "affidamenti": 3,
- "diretti": 1,
- "quota_diretti": 33.3,
+ "affidamenti": 5,
+ "diretti": 3,
+ "quota_diretti": 60.0,
  "per_anno": {
   "2018": {
    "affidamenti": 1,
@@ -11,15 +11,15 @@
    "quota_diretti": 0.0
   },
   "2019": {
-   "affidamenti": 2,
-   "diretti": 1,
-   "quota_diretti": 50.0
+   "affidamenti": 4,
+   "diretti": 3,
+   "quota_diretti": 75.0
   }
  },
  "province": [
   {
    "provincia": "GROSSETO",
-   "affidamenti": 3
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -37,7 +37,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "GROSSETO"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALTAIR SOCIETA' AGRICOLA SOCIETA' SEMPLICE DI LOFFREDO PAOLO",
+     "cf": "01592510539",
+     "ruolo": null
+    },
+    {
+     "nome": "USCITA DI SICUREZZA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "00309470532",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' E' CRESCITA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01171320532",
+     "ruolo": null
+    }
+   ],
+   "provincia": "GROSSETO",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7992418FF7",
+   "data": "2019-07-17",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI DI ACCOGLIENZA COSTITUITI DA CENTRI COLLETTIVI FINO A UN MASSIMO DI 50 POSTI",
+   "amministrazione": "PREFETTURA",
+   "ente": "USCITA DI SICUREZZA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 151660.8,
+   "aggiudicato": 151660.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "USCITA DI SICUREZZA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "00309470532",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTAIR SOCIETA' AGRICOLA SOCIETA' SEMPLICE DI LOFFREDO PAOLO",
+     "cf": "01592510539",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' E' CRESCITA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01171320532",
+     "ruolo": null
+    }
+   ],
+   "provincia": "GROSSETO",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7992395CFD",
+   "data": "2019-07-17",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI DI ACCOGLIENZA COSTITUITI DA CENTRI COLLETTIVI FINO A UN MASSIMO DI 50 POSTI",
+   "amministrazione": "PREFETTURA",
+   "ente": "USCITA DI SICUREZZA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 107344.8,
+   "aggiudicato": 107344.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "USCITA DI SICUREZZA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "00309470532",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTAIR SOCIETA' AGRICOLA SOCIETA' SEMPLICE DI LOFFREDO PAOLO",
+     "cf": "01592510539",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' E' CRESCITA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01171320532",
+     "ruolo": null
+    }
+   ],
+   "provincia": "GROSSETO",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "7781943683",
@@ -53,7 +145,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "GROSSETO"
+   "provincia": "GROSSETO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7402501113",
@@ -69,7 +163,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "GROSSETO"
+   "provincia": "GROSSETO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

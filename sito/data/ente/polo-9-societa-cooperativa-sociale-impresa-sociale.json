@@ -1,14 +1,24 @@
 {
  "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
  "cf": "00474850419",
- "affidamenti": 17,
- "diretti": 10,
- "quota_diretti": 58.8,
+ "affidamenti": 41,
+ "diretti": 24,
+ "quota_diretti": 58.5,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2018": {
-   "affidamenti": 3,
-   "diretti": 2,
-   "quota_diretti": 66.7
+   "affidamenti": 13,
+   "diretti": 12,
+   "quota_diretti": 92.3
   },
   "2019": {
    "affidamenti": 2,
@@ -20,29 +30,43 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2022": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
-   "affidamenti": 3,
+   "affidamenti": 5,
    "diretti": 3,
-   "quota_diretti": 100.0
+   "quota_diretti": 60.0
   },
   "2025": {
-   "affidamenti": 7,
-   "diretti": 5,
-   "quota_diretti": 71.4
+   "affidamenti": 12,
+   "diretti": 9,
+   "quota_diretti": 75.0
   }
  },
  "province": [
   {
    "provincia": "FERMO",
-   "affidamenti": 6
+   "affidamenti": 16
   },
   {
    "provincia": "ANCONA",
-   "affidamenti": 5
+   "affidamenti": 14
   },
   {
    "provincia": "MACERATA",
    "affidamenti": 3
+  },
+  {
+   "provincia": "PESARO E URBINO",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -60,7 +84,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BET SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "90048320445",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "B9CCF30675",
+   "data": "2025-12-24",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER MIGRANTI - LOTTO 1 - CATEGORIA MINORI COD. 551",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 860651.88,
+   "aggiudicato": 860651.88,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B9CCC27542",
+   "data": "2025-12-24",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER MIGRANTI - LOTTO 2 - CATEGORIA MINORI COD. 552",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 5102134.29,
+   "aggiudicato": 5102134.29,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "B95273AD40",
@@ -76,14 +192,67 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B7AC282B27",
+   "data": "2025-07-18",
+   "oggetto": "U.O. IMMIGRAZIONE - GARA EUROPEA A PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO IN APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA DEI MINORI STRANIERI NO",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8930918.55,
+   "aggiudicato": 5253481.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE OIKOS ENTE DEL TERZO SETTORE",
+     "cf": "91004970421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "B776963991",
    "data": "2025-06-30",
    "oggetto": "AFFIDAMENTO SERVIZIO MIGRANTI LOTO N. 1 - III CONTRATTO ATTUATIVO",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -92,7 +261,68 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B7768E0D75",
+   "data": "2025-06-30",
+   "oggetto": "SECONDO CONTRATTO APPLICATIVO LOTTO 2 PROGETTO SAIA MIGRANTI",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 697838.4,
+   "aggiudicato": 697838.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "B762AEDC2E",
@@ -108,7 +338,32 @@
    "durata_gg": 36.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ETS FERMANO SOLIDALE ODV",
+     "cf": "02495220440",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "BET SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "90048320445",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "B6E2508EC4",
@@ -124,7 +379,55 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B6AC0D8B51",
+   "data": "2025-04-30",
+   "oggetto": "AFFIDAMENTO PRIMO CONTRATTO ATTUATIVO - ADESIONE ACCORDO QUADRO LOTTO 2 ACCOGLIENZA INTEGRATA PER MIGRANTI CATEGORIA MINORI (COD. 552)CUP E31424000110001CUI S00351040423202400025",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 167348.4,
+   "aggiudicato": 167348.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "B5754E0BB9",
@@ -140,7 +443,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B56E94E6A7",
@@ -156,7 +461,86 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B4EAEDCB78",
+   "data": "2024-12-20",
+   "oggetto": "LOTTO 2: ACCOGLIENZA INTEGRATA PER MIGRANTI - CATEGORIA MINORI (COD. 552)CUP E31424000110001CUI S00351040423202400025",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8478579.02,
+   "aggiudicato": 6591957.52,
+   "durata_gg": 48.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "B4EAEDBAA5",
+   "data": "2024-12-20",
+   "oggetto": "LOTTO 1: ACCOGLIENZA INTEGRATA PER MIGRANTI CATEGORIA ORDINARI (COD. 551) CUP E31424000100001 CUI S00351040423202400026",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3864270.43,
+   "aggiudicato": 3220225.36,
+   "durata_gg": 48.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B48758E54D",
@@ -172,7 +556,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B40127807A",
@@ -188,7 +574,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B130CB97BF",
@@ -204,14 +592,195 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "96397079DC",
+   "data": "2023-03-30",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO CATEGORIA MINORI COD.552",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2767688.0,
+   "aggiudicato": 2767688.0,
+   "durata_gg": 731.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
+  },
+  {
+   "cig": "96370476C3",
+   "data": "2023-03-30",
+   "oggetto": "AFFIDAMENTO SERVIZI ACCOGLIENZA INTEGRATA DEI MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO CAT. ORDINARI COD. 551",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1628277.5,
+   "aggiudicato": 1628277.5,
+   "durata_gg": 731.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "9461916C15",
+   "data": "2022-11-02",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO IN APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA NELL'AMBITO DEL PROGETTO SAI 'SISTEMA DI ACCOGLIENZA E INTEGRAZIONE' DENOMINATO 'ANCONA PROV",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 46536875.28,
+   "aggiudicato": 31024583.52,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "918033299E",
+   "data": "2022-04-13",
+   "oggetto": "PROCEDURA APERTA PER L'APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, PROTEZIONE E TUTELA DEI MINORI STRANIERI NON ACCOMPAGNATI PROGETTO SAI 'JESI PER I MINORI' PERIODO 01.07.2",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5489085.89,
+   "aggiudicato": 3874648.86,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA NUOVA RICERCA RES",
+     "cf": "01316910445",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OIKO ODV",
+     "cf": "01318330428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "8495256B04",
    "data": "2020-12-18",
    "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO - CATEGORIA MINORI (COD. 552) - BIENNIO 2021/2022 E OPZIONE DI RINNOVO P",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -220,14 +789,49 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "8495219C7B",
    "data": "2020-12-18",
    "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO - CATEGORIA ORDINARI (COD. 551) - BIENNIO 2021/2022 E OPZIONE DI RINNOVO",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -236,14 +840,34 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "8046098A1C",
    "data": "2019-10-07",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI MINORI STRANIERI NON ACCOMPAGNATI E/O RICHIEDENTI PROTEZIONE INTERNAZIONALE (MSNA) NELL'AMBITO DEL PROGETTO",
    "amministrazione": "UNIONE DEI COMUNI LE TERRE DELLA MARCA SENONE",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -252,14 +876,44 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "78195966C0",
    "data": "2019-03-15",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -268,7 +922,98 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
+  },
+  {
+   "cig": "76386372AA",
+   "data": "2018-10-01",
+   "oggetto": "CONVENZIONE ACCOGLIENZA MIGRANTI ANNO 2018 - LABIRINTO SOC. COOP.",
+   "amministrazione": "DIP.TO POLITICHE PERS. AMM.NE CIV. E RIS. STRUM.LI E FIN.",
+   "ente": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1522508.0,
+   "aggiudicato": 1522508.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE I TALENTI",
+     "cf": "02172470417",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 6
   },
   {
    "cig": "7638635104",
@@ -284,7 +1029,47 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE I TALENTI",
+     "cf": "02172470417",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 6
   },
   {
    "cig": "7638631DB3",
@@ -300,7 +1085,731 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE I TALENTI",
+     "cf": "02172470417",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 6
+  },
+  {
+   "cig": "75113978E3",
+   "data": "2018-06-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 809970.0,
+   "aggiudicato": 809970.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "75112618A8",
+   "data": "2018-06-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1036518.0,
+   "aggiudicato": 1036518.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "7511602211",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 144236.0,
+   "aggiudicato": 144236.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "7511597DED",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 159224.56,
+   "aggiudicato": 159224.56,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "75115918FB",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 749000.0,
+   "aggiudicato": 749000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "7511559E91",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 231120.0,
+   "aggiudicato": 231120.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "7511514970",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 756490.0,
+   "aggiudicato": 756490.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "7511465103",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 239684.28,
+   "aggiudicato": 239684.28,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "7511452647",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1011150.0,
+   "aggiudicato": 1011150.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
   },
   {
    "cig": "7399512E75",
@@ -316,7 +1825,201 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE I TALENTI",
+     "cf": "02172470417",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 6
+  },
+  {
+   "cig": "7253312669",
+   "data": "2017-10-27",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI EXTRACOMUNITARI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE PRESSO STRUTTURE UBICATE NELLA PROVINCIA DI FERMO INDIVIDUATE ",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10747952.0,
+   "aggiudicato": 5137392.84,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "71628044D9",
+   "data": "2017-08-02",
+   "oggetto": "AFFIDAMENTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA DI RICHIEDENTI/TITOLARI DI PROTEZIONE E BENFICIARI DI PROTEZIONE UMANITARIA ACCOLTI NELL'AMBITO DEL PROGETTO SPRAR ANCONA PROV",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19622436.49,
+   "aggiudicato": 18589676.66,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "7595841E46",
+   "data": "2016-08-12",
+   "oggetto": "GESTIONE PROGETTO FAMI DI SECONDA ACCOGLIENZA PER MSNA",
+   "amministrazione": "COMUNE DI FANO",
+   "ente": "LABIRINTO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1207724.16,
+   "aggiudicato": 1207724.16,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PESARO E URBINO",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 34
 }

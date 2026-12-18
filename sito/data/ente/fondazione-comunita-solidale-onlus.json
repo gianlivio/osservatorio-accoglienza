@@ -1,23 +1,74 @@
 {
  "nome": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
  "cf": "97762270011",
- "affidamenti": 1,
+ "affidamenti": 4,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 25.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "TORINO",
-   "affidamenti": 1
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "B41BD56388",
+   "data": "2024-11-05",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ACCOMPAGNAMENTO ALLINCLUSIONE PER N. 40 PERSONE SINGOLE E/O NUCLEI FAMILIARI PRESSO STRUTTURE COLLETTIVE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI",
+   "amministrazione": "COMUNE DI SETTIMO TORINESE",
+   "ente": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3032799.19,
+   "aggiudicato": 1237877.22,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
+     "cf": "97762270011",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DEI POPOLI ONLUS",
+     "cf": "97712910013",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
   {
    "cig": "9493476839",
    "data": "2022-12-07",
@@ -32,7 +83,100 @@
    "durata_gg": 730.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
+     "cf": "97762270011",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DEI POPOLI ONLUS",
+     "cf": "97712910013",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "8440332E4B",
+   "data": "2020-10-23",
+   "oggetto": "SERVIZIO PER 30 PERSONE E/O NUCLEI FAMIGLIARI PRESSO STRUTTURE COLLETTIVE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI - 31/01/2021-31/12/2022",
+   "amministrazione": "UNIONE DEI COMUNI NORD EST TORINO",
+   "ente": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1960352.16,
+   "aggiudicato": 980176.08,
+   "durata_gg": 1460.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
+     "cf": "97762270011",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DEI POPOLI ONLUS",
+     "cf": "97712910013",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "7005396BA6",
+   "data": "2017-03-17",
+   "oggetto": "SERVIZI DI ACCOGLIENZA PER I RICHIEDENTI E I BENEFICIARI DI PROTEZIONE INTERNAZIONALE E PER I TITOLARI DI PERMESSO UMANITARIO - SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGI",
+   "amministrazione": "COMUNE DI SETTIMO TORINESE",
+   "ente": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3456490.67,
+   "aggiudicato": 3392891.24,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+     "cf": "13669721006",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE COMUNITA' SOLIDALE ONLUS",
+     "cf": "97762270011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DEI POPOLI ONLUS",
+     "cf": "10050580017",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 4
 }

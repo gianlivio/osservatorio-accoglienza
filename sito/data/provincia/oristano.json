@@ -24,7 +24,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -715,7 +715,20 @@
    "aggiudicato": 1315095.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IMPARIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01205670951",
+     "ruolo": null
+    },
+    {
+     "nome": "BIANCO E NERO DI PIRAS VALENTINA",
+     "cf": "01216080950",
+     "ruolo": null
+    }
+   ]
   }
  ]
 }

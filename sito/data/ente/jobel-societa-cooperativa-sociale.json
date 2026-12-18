@@ -1,9 +1,9 @@
 {
  "nome": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01385820087",
- "affidamenti": 67,
+ "affidamenti": 70,
  "diretti": 41,
- "quota_diretti": 61.2,
+ "quota_diretti": 58.6,
  "per_anno": {
   "2016": {
    "affidamenti": 2,
@@ -16,9 +16,9 @@
    "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 33,
+   "affidamenti": 34,
    "diretti": 26,
-   "quota_diretti": 78.8
+   "quota_diretti": 76.5
   },
   "2019": {
    "affidamenti": 12,
@@ -30,10 +30,20 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 9,
    "diretti": 3,
    "quota_diretti": 33.3
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
@@ -43,7 +53,7 @@
   },
   {
    "provincia": "SAVONA",
-   "affidamenti": 15
+   "affidamenti": 18
   },
   {
    "provincia": "AREZZO",
@@ -51,6 +61,37 @@
   }
  ],
  "contratti": [
+  {
+   "cig": "B9D11A6ED8",
+   "data": "2025-12-30",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL PROGETTO SISTEMA ACCOGLIENZA ED INTEGRAZIONE - SAI (EX SIPROIMI) - ACCOGLIENZA DI CARATTERE ORDINARIO - PROSECUZIONE TRIENNIO 2026-2028",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SAVONA",
+   "ente": "FONDAZIONE DIOCESANA COMUNITA' SERVIZI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2555911.35,
+   "aggiudicato": 2555911.35,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIOCESANA COMUNITA' SERVIZI ONLUS",
+     "cf": "92057610096",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01385820087",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "B33BC401DE",
    "data": "2024-09-30",
@@ -65,7 +106,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2CE140C45",
@@ -81,7 +124,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1887E1392",
@@ -97,7 +142,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B18834ED38",
@@ -113,7 +160,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B187BB5829",
@@ -129,7 +178,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B18721FF0C",
@@ -145,7 +196,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B18692EE1B",
@@ -161,7 +214,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A05EEB145A",
@@ -177,7 +232,9 @@
    "durata_gg": 730.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A05E2D6BC8",
@@ -193,14 +250,47 @@
    "durata_gg": 730.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9507115F79",
+   "data": "2022-12-07",
+   "oggetto": "APPALTO 2094 - SERVIZIO DI GESTIONE DEL PROGETTO SISTEMA DI ACCOGLIENZA E INTEGRAZIONE - SAI (EX SIPROIMI) - ACCOGLIENZA DI CARATTERE ORDINARIO - PROSECUZIONE TRIENNIO 2023 - 2025",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SAVONA",
+   "ente": "FONDAZIONE DIOCESANA COMUNITA' SERVIZI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2566410.0,
+   "aggiudicato": 2566410.0,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIOCESANA COMUNITA' SERVIZI ONLUS",
+     "cf": "92057610096",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01385820087",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "84389287AF",
    "data": "2020-10-08",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SAVONA",
-   "ente": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "FONDAZIONE DIOCESANANA COMUNITÀSERVIZI ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -209,7 +299,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SAVONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIOCESANANA COMUNITÀSERVIZI ONLUS",
+     "cf": "01347870097",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01385820087",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8070784DA3",
@@ -225,7 +330,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8021148CB7",
@@ -241,7 +348,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8021109C88",
@@ -257,7 +366,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7915849D3B",
@@ -273,7 +384,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7915847B95",
@@ -289,7 +402,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "791583842A",
@@ -305,7 +420,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7915789BB8",
@@ -321,7 +438,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7915784799",
@@ -337,7 +456,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7897879FEA",
@@ -353,7 +474,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78438451AA",
@@ -369,7 +492,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78355303E8",
@@ -385,7 +510,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7835519AD2",
@@ -401,7 +528,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7843817A8C",
@@ -417,7 +546,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7799307FBA",
@@ -433,7 +564,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "77992776FB",
@@ -449,7 +582,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7682507D52",
@@ -465,7 +600,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7742172273",
@@ -481,7 +618,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7770689F68",
@@ -497,7 +636,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "777066184F",
@@ -513,7 +654,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7740812025",
@@ -529,7 +672,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7697030E14",
@@ -545,7 +690,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7697005974",
@@ -561,7 +708,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "76060929AC",
+   "data": "2018-08-29",
+   "oggetto": "SERVIZIO DI COPROGETTAZIONE E GESTIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, LA TUTELA E L'INTEGRAZIONE A FAVORE DI RICHIEDENTI ASILO E RIFUGIATI - SPRAR (D.M. 10 AGOSTO 2016, AR",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SAVONA",
+   "ente": "FONDAZIONE DIOCESANA COMUNITA' SERVIZI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 593929.0,
+   "aggiudicato": 475143.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIOCESANA COMUNITA' SERVIZI ONLUS",
+     "cf": "92057610096",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01385820087",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "76382134C4",
@@ -577,7 +757,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7638174495",
@@ -593,7 +775,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7611214C7A",
@@ -609,7 +793,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "761119901D",
@@ -625,7 +811,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "75916381DD",
@@ -641,7 +829,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7591567744",
@@ -657,7 +847,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "754401916C",
@@ -673,7 +865,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7543917D3C",
@@ -689,7 +883,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7429055A1E",
@@ -705,7 +901,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7429047386",
@@ -721,7 +919,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7429041E8F",
@@ -737,7 +937,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74290294AB",
@@ -753,7 +955,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74289936F5",
@@ -769,7 +973,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7428987203",
@@ -785,7 +991,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7428981D0C",
@@ -801,7 +1009,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74289768ED",
@@ -817,7 +1027,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7428969328",
@@ -833,7 +1045,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "742895686C",
@@ -849,7 +1063,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7428952520",
@@ -865,7 +1081,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7428938991",
@@ -881,7 +1099,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7475679577",
@@ -897,7 +1117,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "737601936F",
@@ -913,7 +1135,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SAVONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "JOBEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01385820087",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "73369968A1",
@@ -929,7 +1166,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SAVONA"
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7238995FA3",
@@ -945,7 +1184,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7207489015",
@@ -961,7 +1202,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7207464B70",
@@ -977,7 +1220,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7207431038",
@@ -993,7 +1238,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "72072857BA",
@@ -1009,7 +1256,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "714153444A",
@@ -1025,7 +1274,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "71401351CD",
@@ -1041,7 +1292,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7095170F7E",
@@ -1057,7 +1310,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "70936400EA",
@@ -1073,7 +1328,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7054473F44",
@@ -1089,7 +1346,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6970787B66",
@@ -1105,7 +1364,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "696888382C",
@@ -1121,7 +1382,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "IMPERIA"
+   "provincia": "IMPERIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 5
 }

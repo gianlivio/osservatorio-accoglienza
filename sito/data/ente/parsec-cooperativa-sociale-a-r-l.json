@@ -1,9 +1,9 @@
 {
  "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
  "cf": "05127301009",
- "affidamenti": 5,
+ "affidamenti": 7,
  "diretti": 1,
- "quota_diretti": 20.0,
+ "quota_diretti": 14.3,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
@@ -21,23 +21,54 @@
    "quota_diretti": 0.0
   },
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2024": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "ROMA",
-   "affidamenti": 5
+   "affidamenti": 7
   }
  ],
  "contratti": [
+  {
+   "cig": "B4376A94C0",
+   "data": "2024-11-14",
+   "oggetto": "L’ATTIVITà OGGETTO DEL SERVIZIO SI RIFERISCE ALL’ACCOGLIENZA E ALLA PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI IN STRUTTURE RESIDENZIALI AUTORIZZATE - 4 GRUPPI APPARTAMEN",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "PARSEC COOPERATIVA SOCIALE A R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4083274.88,
+   "aggiudicato": 872758.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "A0532F14AF",
    "data": "2024-03-07",
@@ -52,7 +83,45 @@
    "durata_gg": 275.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9726750007",
+   "data": "2023-03-31",
+   "oggetto": "N. 24 POSTI PER NEOMAGGIORENNI TITOLARI DI ACCOGLIENZA SAI (EX-SIPROIMI) IN STRUTTURE DI ACCOGLIENZA CON CAPIENZA FINO A 12 POSTI, RISPONDENTI AI REQUISITI PREVISTI ALL'ART. 19 DEC",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1574848.8,
+   "aggiudicato": 1125635.2,
+   "durata_gg": 915.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "9726728DDB",
@@ -68,7 +137,22 @@
    "durata_gg": 915.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PARSEC COOPERATIVA SOCIALE A R.L.",
+     "cf": "05127301009",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO COOPERATIVA SOCIALE ONLUS",
+     "cf": "07139380583",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "85833650E0",
@@ -84,7 +168,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "716320716B",
@@ -100,7 +186,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "65396165D7",
@@ -116,7 +204,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

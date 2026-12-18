@@ -1,14 +1,14 @@
 {
  "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
  "cf": "94015330304",
- "affidamenti": 24,
- "diretti": 18,
- "quota_diretti": 75.0,
+ "affidamenti": 29,
+ "diretti": 19,
+ "quota_diretti": 65.5,
  "per_anno": {
   "2015": {
-   "affidamenti": 7,
+   "affidamenti": 8,
    "diretti": 7,
-   "quota_diretti": 100.0
+   "quota_diretti": 87.5
   },
   "2016": {
    "affidamenti": 1,
@@ -16,9 +16,9 @@
    "quota_diretti": 100.0
   },
   "2017": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 2,
-   "quota_diretti": 100.0
+   "quota_diretti": 66.7
   },
   "2018": {
    "affidamenti": 2,
@@ -31,14 +31,14 @@
    "quota_diretti": 75.0
   },
   "2021": {
-   "affidamenti": 2,
-   "diretti": 1,
+   "affidamenti": 4,
+   "diretti": 2,
    "quota_diretti": 50.0
   },
   "2022": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 1,
-   "quota_diretti": 25.0
+   "quota_diretti": 20.0
   },
   "2024": {
    "affidamenti": 2,
@@ -49,7 +49,7 @@
  "province": [
   {
    "provincia": "UDINE",
-   "affidamenti": 20
+   "affidamenti": 22
   }
  ],
  "contratti": [
@@ -67,7 +67,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B096B9180E",
@@ -83,7 +85,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9465443AA8",
@@ -99,7 +103,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "93671397A2",
@@ -115,7 +121,9 @@
    "durata_gg": 141.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9229889959",
@@ -131,7 +139,9 @@
    "durata_gg": 869.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9181423DEF",
@@ -147,7 +157,60 @@
    "durata_gg": 122.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "91449993E9",
+   "data": "2022-03-25",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8300000.0,
+   "aggiudicato": 7989063.0,
+   "durata_gg": 975.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    },
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01905060305",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+     "cf": "80002170308",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HANNA HOUSE",
+     "cf": "02874500305",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "89341559EE",
@@ -163,7 +226,71 @@
    "durata_gg": 109.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "893409151F",
+   "data": "2021-10-01",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 295935.0,
+   "aggiudicato": 295935.0,
+   "durata_gg": 109.0,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "8909395955",
+   "data": "2021-09-20",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 743925.0,
+   "aggiudicato": 590529.3,
+   "durata_gg": 123.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "8700390CF2",
@@ -179,7 +306,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8560018E4E",
@@ -195,7 +324,9 @@
    "durata_gg": 47.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8506201320",
@@ -211,7 +342,9 @@
    "durata_gg": 40.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "847696981C",
@@ -227,7 +360,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8469088083",
@@ -243,7 +378,9 @@
    "durata_gg": 30.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "760661379E",
@@ -259,7 +396,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7420703DD3",
@@ -275,7 +414,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "720394102E",
@@ -291,7 +432,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "714836161B",
+   "data": "2017-07-22",
+   "oggetto": "SERVIZIO DI ACCOGLIENZARICHIEDENTI ASILO E/O PROTEZIONE INTERNAZIONALE PROVINCIA DI UDINE ANNO 2017",
+   "amministrazione": "PREFETTURA DI UDINE",
+   "ente": "CROCE ROSSA ITALIANA - COMITATO DI UDINE - ORGANIZZAZIONE DI VOLONTARIATO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 20939330.0,
+   "aggiudicato": 33.75,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI UDINE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "02761070305",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "6961156FA4",
@@ -307,7 +481,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6908167FBC",
@@ -323,7 +499,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "652576714A",
@@ -339,7 +517,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "640561725F",
@@ -355,7 +535,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "657549809C",
@@ -371,7 +553,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6542587995",
@@ -387,7 +571,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "64876913FA",
@@ -403,7 +589,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6455213249",
@@ -419,7 +607,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6084924E1F",
@@ -435,7 +625,61 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6100802D10",
+   "data": "2015-02-09",
+   "oggetto": "CENTRI ACCOGLIENZA CITTADINI EXTRACOMUNITARI RICHIEDENTI ASILO DI ACCOGLIENZA PROVINCIA DI UDINE",
+   "amministrazione": "PREFETTURA DI UDINE",
+   "ente": "CROCE ROSSA ITALIANA - COMITATO DI UDINE - ORGANIZZAZIONE DI VOLONTARIATO",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3644375.0,
+   "aggiudicato": 34.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI UDINE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "02761070305",
+     "ruolo": null
+    },
+    {
+     "nome": "ORIZZONTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "00507480317",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MOSAICO CONSORZIO DI COOPERATIVE SOCIALI -SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00496150319",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GRANDE CARRO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00473760312",
+     "ruolo": null
+    },
+    {
+     "nome": "NEMESI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00522490317",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 5
 }

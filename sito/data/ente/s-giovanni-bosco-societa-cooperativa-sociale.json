@@ -1,23 +1,84 @@
 {
  "nome": "S. GIOVANNI BOSCO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "00466160355",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2025": {
-   "affidamenti": 3,
+   "affidamenti": 4,
    "diretti": 2,
-   "quota_diretti": 66.7
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "REGGIO NELL'EMILIA",
-   "affidamenti": 3
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "B89EEC0BEF",
+   "data": "2025-10-15",
+   "oggetto": "SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA COSTITUITI DA SINGOLE UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI REGGIO EMILIA",
+   "ente": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 168176625.0,
+   "aggiudicato": 48678772.5,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "00752930354",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "S. GIOVANNI BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00466160355",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MADRE TERESA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01960840351",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "L'OVILE COOPERATIVA DI SOLIDARIETA' SOCIALE - SOCIETA' COOPERATI VA A RESPONSABILITA' LIMITATA ABBREVIABILE IN COOPERATIVA SOCIALE L'OVILE O  L'OVILE COOPERATIVA SOCIALE",
+     "cf": "01541120356",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' DI REGGIO EMILIA - ONLUS",
+     "cf": "01134820354",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "LA VIGNA - SOCIETA' COOPERATIVA SOCIALE ABBREVIABILE, OVE POSSIBI LE, IN COOP. LA VIGNA",
+     "cf": "01194850358",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "DIMORA D'ABRAMO COOPERATIVA SOCIALE E DI SOLIDARIETA' - SOCIETA' COOPERATIVA",
+     "cf": "01367610357",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "REGGIO NELL'EMILIA",
+   "ruolo": "mandante",
+   "altri": 7
+  },
   {
    "cig": "B769864181",
    "data": "2025-06-26",
@@ -32,7 +93,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO NELL'EMILIA"
+   "provincia": "REGGIO NELL'EMILIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B614FAE65C",
@@ -48,7 +111,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO NELL'EMILIA"
+   "provincia": "REGGIO NELL'EMILIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B55B1B6405",
@@ -64,7 +129,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO NELL'EMILIA"
+   "provincia": "REGGIO NELL'EMILIA",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

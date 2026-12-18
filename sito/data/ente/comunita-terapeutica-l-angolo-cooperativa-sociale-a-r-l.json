@@ -1,10 +1,20 @@
 {
  "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
  "cf": "02020970360",
- "affidamenti": 76,
- "diretti": 63,
- "quota_diretti": 82.9,
+ "affidamenti": 82,
+ "diretti": 65,
+ "quota_diretti": 79.3,
  "per_anno": {
+  "2017": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 2,
+   "diretti": 2,
+   "quota_diretti": 100.0
+  },
   "2022": {
    "affidamenti": 24,
    "diretti": 24,
@@ -16,14 +26,14 @@
    "quota_diretti": 100.0
   },
   "2024": {
-   "affidamenti": 20,
+   "affidamenti": 21,
    "diretti": 8,
-   "quota_diretti": 40.0
+   "quota_diretti": 38.1
   },
   "2025": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 3,
-   "quota_diretti": 75.0
+   "quota_diretti": 60.0
   }
  },
  "province": [
@@ -33,14 +43,22 @@
   },
   {
    "provincia": "MODENA",
-   "affidamenti": 8
+   "affidamenti": 9
   },
   {
    "provincia": "PISA",
    "affidamenti": 2
   },
   {
+   "provincia": "ROVIGO",
+   "affidamenti": 2
+  },
+  {
    "provincia": "VICENZA",
+   "affidamenti": 2
+  },
+  {
+   "provincia": "RIETI",
    "affidamenti": 1
   }
  ],
@@ -59,7 +77,75 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B75996DA29",
+   "data": "2025-06-24",
+   "oggetto": "ACCORDO QUADRO MULTI OPERATORE AI SENSI DELL'ART.59 COMMA 4 LETT. A) D.LGS.N.36/2023 PER APPALTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI",
+   "amministrazione": "PREFETTURA RIETI",
+   "ente": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 107460800.0,
+   "aggiudicato": 4012179.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "RIETI",
+   "ruolo": "singolo",
+   "altri": 8
   },
   {
    "cig": "B5B7B5C5EE",
@@ -75,7 +161,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5B563D3CF",
@@ -91,7 +179,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B535B1314C",
@@ -107,7 +197,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4CF72A261",
@@ -123,7 +215,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B43A449B62",
@@ -139,7 +233,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B3B9515F74",
@@ -155,7 +251,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B39CF8DB68",
@@ -171,7 +269,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B376F204AC",
@@ -187,7 +287,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B3538B693B",
@@ -203,7 +305,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B3046605C9",
@@ -219,7 +323,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2EED34D7F",
@@ -235,7 +341,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2D14D0942",
@@ -251,7 +359,105 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B2C803AB4E",
+   "data": "2024-08-14",
+   "oggetto": "APPALTO MIGRANTI UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI VICENZA -U.T.G.-",
+   "ente": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "ALTRA PROCEDURA A FASE UNICA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 183577363.0,
+   "aggiudicato": 3187107.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "03031900248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA A COLORI",
+     "cf": "91007300246",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SERVIZIO DI SAN VINCENZO DE' PAOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04796210237",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03168960247",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI VICENZA",
+     "cf": "95111650248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CON TE COOPERATIVA SOCIALE",
+     "cf": "02528180249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA SERVIZI S.R.L.",
+     "cf": "03232390249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' SERVIZI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02075970240",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDITERRANEO",
+     "cf": "95124100249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02650100247",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 14
   },
   {
    "cig": "B291F5D620",
@@ -267,7 +473,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B250503F11",
@@ -283,7 +491,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B229C33C91",
@@ -299,7 +509,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B20E4AC6F5",
@@ -315,7 +527,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B186F216EF",
@@ -331,7 +545,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B10F48BF8D",
@@ -347,7 +563,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B10EEF2105",
@@ -363,7 +581,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B08B9F56AD",
@@ -379,7 +599,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0784B1FDD",
@@ -395,7 +617,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B068F80941",
@@ -411,7 +635,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B02FEB45B9",
@@ -427,7 +653,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A049AFACE7",
@@ -443,7 +671,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A045515F21",
@@ -459,7 +689,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A041D52B08",
@@ -475,7 +707,9 @@
    "durata_gg": 64.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A03B906688",
@@ -491,7 +725,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A0313614D2",
@@ -507,7 +743,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A0296936D8",
@@ -523,7 +761,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A02251C481",
@@ -539,7 +779,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A01F4B74C7",
@@ -555,7 +797,9 @@
    "durata_gg": 65.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A01B16DD6C",
@@ -571,7 +815,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A010E6A7EB",
@@ -587,7 +833,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A00B11EA37",
@@ -603,7 +851,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A005E7DA35",
@@ -619,7 +869,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A0017CA273",
@@ -635,7 +887,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "99729101AF",
@@ -651,7 +905,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9950569D4B",
@@ -667,7 +923,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9902426C6F",
@@ -683,7 +941,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "98464603D7",
@@ -699,7 +959,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A04FE43BAD",
@@ -715,7 +977,9 @@
    "durata_gg": 182.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9816665839",
@@ -731,7 +995,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "979509501B",
@@ -747,7 +1013,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "97674567AC",
@@ -763,7 +1031,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9744988A7D",
@@ -779,7 +1049,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9717908F5C",
@@ -795,7 +1067,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "96867005B7",
@@ -811,7 +1085,9 @@
    "durata_gg": 210.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9670013B29",
@@ -827,7 +1103,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "964028245F",
@@ -843,7 +1121,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9605337ED5",
@@ -859,7 +1139,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9591198AF7",
@@ -875,7 +1157,9 @@
    "durata_gg": 61.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "95763795F2",
@@ -891,7 +1175,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9544665AB8",
@@ -907,7 +1193,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9514873198",
@@ -923,7 +1211,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9495786A7E",
@@ -939,7 +1229,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9463581A16",
@@ -955,7 +1247,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9495214279",
@@ -971,7 +1265,9 @@
    "durata_gg": 45.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "945075950B",
@@ -987,7 +1283,9 @@
    "durata_gg": 30.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9428982219",
@@ -1003,7 +1301,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9410152F13",
@@ -1019,7 +1319,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "93818324AF",
@@ -1035,7 +1337,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "937050622D",
@@ -1051,7 +1355,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9364154855",
@@ -1067,7 +1373,9 @@
    "durata_gg": 60.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9356038ECA",
@@ -1083,7 +1391,9 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "93557110F5",
@@ -1099,7 +1409,9 @@
    "durata_gg": 30.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "932343779A",
@@ -1115,7 +1427,9 @@
    "durata_gg": 30.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9298780BFF",
@@ -1131,7 +1445,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9261549802",
@@ -1147,7 +1463,9 @@
    "durata_gg": 25.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9244640643",
@@ -1163,7 +1481,9 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9235248FBA",
@@ -1179,7 +1499,9 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "92307331D9",
@@ -1195,7 +1517,9 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9201583A7F",
@@ -1211,7 +1535,9 @@
    "durata_gg": 40.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "916624617E",
@@ -1227,7 +1553,9 @@
    "durata_gg": 60.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9165994189",
@@ -1243,7 +1571,9 @@
    "durata_gg": 30.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9164312580",
@@ -1259,7 +1589,279 @@
    "durata_gg": 60.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "751100663A",
+   "data": "2018-08-01",
+   "oggetto": "SERVIZI TEMPORANEA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE ANNO 2018",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 314960.0,
+   "aggiudicato": 314960.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "751063433F",
+   "data": "2018-07-30",
+   "oggetto": "SERVIZI TEMPORANEA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 157329.2,
+   "aggiudicato": 157329.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "7173760606",
+   "data": "2017-08-18",
+   "oggetto": "SERVIZI DI TEMPORANEA ACCOGLIENZA STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 34748000.0,
+   "aggiudicato": 2460256.233,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "713939926F",
+   "data": "2017-07-19",
+   "oggetto": "PROCEDURA APERTA, AI SENSI DELL'ART. 60 DEL D. LGS. N. 50/2016, PER LA CONCLUSIONE DI ACCORDO QUADRO, EX ART. 54 DEL D. LGS. N. 50/2016, CON UNO O PIU' OPERATORI ECONOMICI, PER L'A",
+   "amministrazione": "PREFETTURA U.T.G. DI MODENA",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 49950250.0,
+   "aggiudicato": 15174292.05,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PORTA APERTA",
+     "cf": "94049510368",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 6
   }
- ]
+ ],
+ "condivisi": 6
 }

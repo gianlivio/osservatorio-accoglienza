@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 19,
-   "enti_gestori": 12,
+   "enti_gestori": 13,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -122,7 +122,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 80.0,
    "copertura_esito": 80.0
   },
@@ -185,7 +185,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 2,
+   "enti_gestori": 6,
    "copertura_vincitore": 50.0,
    "copertura_esito": 50.0
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 7,
    "canale_prefettura": 21,
    "canale_ente_locale": 1,
-   "enti_gestori": 18,
+   "enti_gestori": 21,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -400,11 +400,26 @@
   {
    "nome": "CASA SERVIZI S.R.L.",
    "cf": "03232390249",
-   "affidamenti": 2
+   "affidamenti": 4
+  },
+  {
+   "nome": "TANGRAM APS",
+   "cf": "03333740284",
+   "affidamenti": 3
+  },
+  {
+   "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "04096290244",
+   "affidamenti": 3
   },
   {
    "nome": "ASSOCIAZIONE MEDITERRANEO",
    "cf": "04051790246",
+   "affidamenti": 2
+  },
+  {
+   "nome": "CON TE COOPERATIVA SOCIALE",
+   "cf": "02528180249",
    "affidamenti": 2
   },
   {
@@ -413,39 +428,24 @@
    "affidamenti": 2
   },
   {
-   "nome": "TANGRAM APS",
-   "cf": "03333740284",
-   "affidamenti": 2
-  },
-  {
-   "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "04096290244",
-   "affidamenti": 2
-  },
-  {
-   "nome": "A.C.G. AUDITING & CONSULTING GROUP S.R.L.",
-   "cf": "00758240550",
-   "affidamenti": 2
-  },
-  {
-   "nome": "CON TE COOPERATIVA SOCIALE",
-   "cf": "02528180249",
-   "affidamenti": 1
-  },
-  {
-   "nome": "COMUNITA PAPA GIOVANNI XXIII",
-   "cf": "01433850409",
-   "affidamenti": 1
-  },
-  {
    "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
    "cf": "01900860287",
-   "affidamenti": 1
+   "affidamenti": 2
   },
   {
    "nome": "SERVIZIO DI SAN VINCENZO DE' PAOLI SOCIETA' COOPERATIVA SOCIALE",
    "cf": "04796210237",
-   "affidamenti": 1
+   "affidamenti": 2
+  },
+  {
+   "nome": "NOVA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "03168960247",
+   "affidamenti": 2
+  },
+  {
+   "nome": "COSMO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "02650100247",
+   "affidamenti": 2
   }
  ],
  "rapporti_ricorrenti": [],
@@ -598,7 +598,25 @@
    "aggiudicato": 892337.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDITERRANEO",
+     "cf": "95124100249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA SERVIZI S.R.L.",
+     "cf": "03232390249",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B2C803AB4E",
@@ -613,7 +631,85 @@
    "aggiudicato": 3187107.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "03031900248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA A COLORI",
+     "cf": "91007300246",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SERVIZIO DI SAN VINCENZO DE' PAOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04796210237",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03168960247",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI VICENZA",
+     "cf": "95111650248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CON TE COOPERATIVA SOCIALE",
+     "cf": "02528180249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA SERVIZI S.R.L.",
+     "cf": "03232390249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' SERVIZI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02075970240",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDITERRANEO",
+     "cf": "95124100249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02650100247",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B187365C13",
@@ -898,7 +994,35 @@
    "aggiudicato": 2535067.63,
    "durata_gg": 1247.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GEA - SOCIETA' COOPERATIVA SOCIALE IN SIGLA GEA - COOP. SOCIALE",
+     "cf": "03654940281",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A00209218F",
@@ -965,7 +1089,7 @@
    "data": "2022-10-17",
    "oggetto": "SERVIZIO DI CONSULENZA E ACCOMPAGNAMENTO PER RICHIEDENTI ASILO E RIFUGIATI - EX ART. 1 COMMA 2 LETT. A DELLA L. N. 120/2020",
    "amministrazione": "COMUNE DI VICENZA",
-   "ente": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -973,7 +1097,20 @@
    "aggiudicato": 8020.0,
    "durata_gg": 153.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "92914803DB",
@@ -1055,7 +1192,7 @@
    "data": "2020-12-11",
    "oggetto": "PROGETTO SIPROIMI 2021-2023 - SERVIZI DI ACCOGLIENZA INTEGRATA A FAVORE DI 50 BENEFICIARI",
    "amministrazione": "COMUNE DI VICENZA",
-   "ente": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1063,7 +1200,35 @@
    "aggiudicato": 2062879.17,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GEA - SOCIETA' COOPERATIVA SOCIALE IN SIGLA GEA - COOP. SOCIALE",
+     "cf": "03654940281",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8599206148",
@@ -1093,7 +1258,20 @@
    "aggiudicato": 10000.0,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO ARCOBALENO SOCIETA' COOPERATIVA SOCIALE.",
+     "cf": "01908510280",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI SETA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02705670285",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "8204760E21",
@@ -1363,7 +1541,30 @@
    "aggiudicato": 1325991.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MANINPASTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03604410245",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "743942688A",
@@ -1385,7 +1586,7 @@
    "data": "2017-04-26",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI VICENZA",
-   "ente": "TANGRAM SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1393,7 +1594,20 @@
    "aggiudicato": 515147.62,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "00584370241",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TANGRAM SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02627400241",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6923885AA5",
@@ -1430,7 +1644,7 @@
    "data": "2015-12-17",
    "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO COLLABORATORE /ATTUATORE PER PARTECIPARE ALLA COPROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA INTEGRATA DA INSE",
    "amministrazione": "COMUNE DI VICENZA",
-   "ente": "ASSOCIAZIONE CENTRO ASTALLI VICENZA",
+   "ente": "COSMO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1438,7 +1652,20 @@
    "aggiudicato": 1212860.25,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COSMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02650100247",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI VICENZA",
+     "cf": "95111650248",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

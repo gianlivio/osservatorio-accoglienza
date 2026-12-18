@@ -1,23 +1,1458 @@
 {
  "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
  "cf": "05654570489",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 18,
+ "diretti": 14,
+ "quota_diretti": 77.8,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2017": {
+   "affidamenti": 17,
+   "diretti": 13,
+   "quota_diretti": 76.5
   }
  },
  "province": [
   {
    "provincia": "FIRENZE",
    "affidamenti": 1
+  },
+  {
+   "provincia": "LIVORNO",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "PISTOIA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "7266513439",
+   "data": "2017-12-15",
+   "oggetto": "CONVENZIONE CAS MIGRANTI 2017 CONSORZIO ODM",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 288840.4,
+   "aggiudicato": 288840.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7232309231",
+   "data": "2017-10-13",
+   "oggetto": "CONVENZIONE CAS MIGRANTI 2^ - 2017 IL CAMMINO",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 50456.0,
+   "aggiudicato": 50456.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "719057495F",
+   "data": "2017-08-25",
+   "oggetto": "GESTIONE CAS MIGRANTI LA PIETRA D'ANGOLO - 2^ CONV. 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 174051.0,
+   "aggiudicato": 174051.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7212781F29",
+   "data": "2017-07-01",
+   "oggetto": "GESTIONE CAS MIGRANTI OLTREILMARE - 2^CONVENZIONE 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 510720.0,
+   "aggiudicato": 510720.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "714552843E",
+   "data": "2017-07-01",
+   "oggetto": "CONVENZIONE CAS MIGRANTI LUNAZZURRA GARA 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 68460.0,
+   "aggiudicato": 68460.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7127238ED8",
+   "data": "2017-07-01",
+   "oggetto": "GESTIONE CAS MIGRANTI GARA 2017 PAIM",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 861840.0,
+   "aggiudicato": 861840.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7126960970",
+   "data": "2017-07-01",
+   "oggetto": "CONVENZIONE CAS MIGRANTI IL CAMMINO GARA 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 320416.0,
+   "aggiudicato": 320416.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "712596110C",
+   "data": "2017-07-01",
+   "oggetto": "GESTIONE CAS MIGRANTI GARA 2017 OLTREILMARE",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 840560.0,
+   "aggiudicato": 840560.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7124482C86",
+   "data": "2017-07-01",
+   "oggetto": "GESTIONE CAS MIGRANTI LA PIETRA D'ANGOLO GARA 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 796860.0,
+   "aggiudicato": 796860.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7122929AF3",
+   "data": "2017-07-01",
+   "oggetto": "CONVENZIONE CAS MIGRANTI ARCI GARA 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 859377.6,
+   "aggiudicato": 859377.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7121669B2A",
+   "data": "2017-07-01",
+   "oggetto": "GESTIONE CAS RICHIEDENTI ASILO GARA 2017 - ARNERA",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1186633.6,
+   "aggiudicato": 1186633.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "71051825AB",
+   "data": "2017-07-01",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA MIGRANTI AGAPE 1 GARA 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 251712.0,
+   "aggiudicato": 251712.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7110409F1D",
+   "data": "2017-06-15",
+   "oggetto": "SERVIZIO CAS MIGRANTI MC MULTICONS GARA 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 251904.0,
+   "aggiudicato": 251904.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "713453655B",
+   "data": "2017-05-08",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI CAS GARA 2017 MOVIMENTO SHALOM",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 369495.0,
+   "aggiudicato": 369495.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "702452121C",
+   "data": "2017-03-28",
+   "oggetto": "PROCEDURA DI GARA SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PROVINCIA DI PISTOIA",
+   "amministrazione": "PREFETTURA DI PISTOIA",
+   "ente": "CENTRO STUDI CULTURA SVILUPPO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 25648542.0,
+   "aggiudicato": 25648542.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO STUDI CULTURA SVILUPPO",
+     "cf": "90018160474",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRGILIO - CITTA' FUTURA",
+     "cf": "01517250476",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBATROS 1973 SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "01639480852",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI MADIBA ONLUS",
+     "cf": "90052710473",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI COOPERATIVA SOCIALE",
+     "cf": "00995520475",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO ARCOBALENO APS",
+     "cf": "94014800489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GLI ALTRI - SOCIETA' COOPERATIVA SOCIALE PER AZIONI - ONLUS.",
+     "cf": "01221640475",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7001147944",
+   "data": "2017-03-03",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI LIVORNO",
+   "ente": "COOPERATIVA SOCIALE CESDI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 34619410.5,
+   "aggiudicato": 34619410.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE CESDI ONLUS",
+     "cf": "01836810497",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI LIVORNO",
+     "cf": "00100460492",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO LOCALE DI PIOMBINO",
+     "cf": "01775180498",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOCO CITTA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01237470495",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DI SAN VINCENZO",
+     "cf": "01774990491",
+     "ruolo": null
+    },
+    {
+     "nome": "CG - SRL",
+     "cf": "01835630490",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN BENEDETTO COOPERATIVA  SOCIALE ONLUS",
+     "cf": "01253470494",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARTICOLO 2",
+     "cf": "90036980499",
+     "ruolo": null
+    },
+    {
+     "nome": "PUNTO DI PARTENZA",
+     "cf": "91025700484",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE OPERA TRINITARIA S.R.L.",
+     "cf": "01092340312",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' ONLUS",
+     "cf": "80004680494",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS LIVORNO ONLUS",
+     "cf": "92089340498",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "CESDI - CENTRO SERVIZI PER DONNE IMMIGRATE",
+     "cf": "92056620492",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 20
+  },
+  {
+   "cig": "6964297FAD",
+   "data": "2017-02-03",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "LUNAZZURRA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18361000.0,
+   "aggiudicato": 33.65,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    },
+    {
+     "nome": "PAIM COOPERATIVA SOCIALE ONLUS",
+     "cf": "01399760501",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE COOPERATIVA SOCIALE A R L",
+     "cf": "01289270504",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
   {
    "cig": "6291858D76",
    "data": "2015-04-15",
@@ -32,7 +1467,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 17
 }

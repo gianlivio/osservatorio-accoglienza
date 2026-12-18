@@ -1,10 +1,15 @@
 {
  "nome": "NUOVI ORIZZONTI SOCIETA COOPERATIVA SOCIALE",
  "cf": "04539980823",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 1,
@@ -32,7 +37,56 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "provincia": "PALERMO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "A0217D92DD",
+   "data": "2023-10-30",
+   "oggetto": "FORNITURA DI BENI ED EROGAZIONE E DEI SERVIZI DI ACCOGLIENZA PER COMPLESSIVI 600 POSTI PRESSO I CENTRI, SITI NEI COMUNI DELLA PROVINCIA DI PALERMO (COMPRESO IL CAPOLUOGO), COSTITUI",
+   "amministrazione": "PREFETTURA DI PALERMO",
+   "ente": "CONSORZIO SOLIDALIA - SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 22822908.0,
+   "aggiudicato": 14063012.0,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOLIDALIA - SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "01952520813",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA GENERAZIONE COOPERATIVA SOCIALE",
+     "cf": "02732380825",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVI ORIZZONTI SOCIETA COOPERATIVA SOCIALE",
+     "cf": "04539980823",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "PARRIVECCHIO S.R.L.",
+     "cf": "03402730828",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 1
 }

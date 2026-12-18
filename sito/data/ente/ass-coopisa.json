@@ -1,7 +1,7 @@
 {
  "nome": "ASS. COOPISA",
  "cf": "92083720802",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -9,15 +9,60 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
+  {
+   "provincia": "MESSINA",
+   "affidamenti": 1
+  },
   {
    "provincia": "REGGIO CALABRIA",
    "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B94783924F",
+   "data": "2025-11-28",
+   "oggetto": "P.A. PER IL COMUNE DI BAGALADI _ APPALTO PER L'AFFIDAMENTO IN PROSECUZIONE DEL «SERVIZIO DI ACCOGLIENZA ED INTEGRAZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONALE E PER MINORI NON A",
+   "amministrazione": "COMUNE DI BAGALADI",
+   "ente": "CISME SOCIETA' COOPERATIVA - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 376772.88,
+   "aggiudicato": 358687.78,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CISME SOCIETA' COOPERATIVA - IMPRESA SOCIALE",
+     "cf": "00578690802",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CONSORZIO IDEA AGENZIA PER IL LAVORO - SOCIETA' COOPERATIVA SOCIALE SIGLABILE IDEA AGENZIA PER IL LAVORO S.C.S. OVVERO ANCHE IDEALAVORO S.C.S.",
+     "cf": "07943440011",
+     "ruolo": "ausiliaria"
+    },
+    {
+     "nome": "ASS. COOPISA",
+     "cf": "92083720802",
+     "ruolo": "ausiliaria"
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": "ausiliaria",
+   "altri": 2
+  },
   {
    "cig": "8505701682",
    "data": "2021-03-03",
@@ -32,7 +77,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

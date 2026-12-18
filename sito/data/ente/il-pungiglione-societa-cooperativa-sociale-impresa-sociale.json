@@ -1,9 +1,9 @@
 {
  "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
  "cf": "01004970453",
- "affidamenti": 7,
- "diretti": 3,
- "quota_diretti": 42.9,
+ "affidamenti": 27,
+ "diretti": 19,
+ "quota_diretti": 70.4,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
@@ -11,19 +11,24 @@
    "quota_diretti": 100.0
   },
   "2016": {
-   "affidamenti": 2,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 8,
+   "diretti": 4,
+   "quota_diretti": 50.0
   },
   "2017": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 8,
+   "diretti": 6,
+   "quota_diretti": 75.0
+  },
+  "2018": {
+   "affidamenti": 6,
+   "diretti": 6,
+   "quota_diretti": 100.0
   },
   "2019": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2020": {
    "affidamenti": 1,
@@ -39,7 +44,7 @@
  "province": [
   {
    "provincia": "MASSA-CARRARA",
-   "affidamenti": 6
+   "affidamenti": 25
   }
  ],
  "contratti": [
@@ -48,7 +53,7 @@
    "data": "2021-07-02",
    "oggetto": "SERVIZIO ACCOGLIENZA RICHIEDENTI ASILO PER 200 POSTI PRESSO CENTRI COLLETTIVI CAPIENZA MASSIMA 50 POSTI",
    "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -57,7 +62,32 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "8496989125",
@@ -73,7 +103,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MASSA-CARRARA"
+   "provincia": "MASSA-CARRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "80459006B8",
@@ -89,14 +121,668 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MASSA-CARRARA"
+   "provincia": "MASSA-CARRARA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7822278C00",
+   "data": "2019-03-16",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA MAGGIO 2019 AD APRILE 2021 NELLA PROVINCIA DI MASSA CARRARA IN CENTRI COLLETTIVI FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19625310.0,
+   "aggiudicato": 2637686.99,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "76654766E7",
+   "data": "2018-10-22",
+   "oggetto": "CIG DERIVATO IN ADESIONE ACCORDO QUADRO ASSISTENZA MIGRANTI AGOSTO DICEMBRE 2018- CAPRINI SRLS",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 160169.24,
+   "aggiudicato": 160169.24,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "7643389423",
+   "data": "2018-10-03",
+   "oggetto": "CIG DERIVATO IN ADESIONE ACCORDO QUADRO ASSISTENZA MIGRANTI AGOSTO DICEMBRE 2018- ASSOCIAZIONE SERENA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 57132.0,
+   "aggiudicato": 57132.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "7637158E24",
+   "data": "2018-10-01",
+   "oggetto": "CIG DERIVATO IN ADESIONE ACCORDO QUADRO ASSISTENZA MIGRANTI OTTOBRE DICEMBRE 2018- HOTEL VALENTINA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 142830.0,
+   "aggiudicato": 142830.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "7630159E62",
+   "data": "2018-09-20",
+   "oggetto": "CIG DERIVATO IN ADESIONE ACCORDO QUADRO ASSISTENZA MIGRANTI AGOSTO DICEMBRE 2018- SERVIZI TOSCANI COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 246158.0,
+   "aggiudicato": 246158.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "7587904876",
+   "data": "2018-08-01",
+   "oggetto": "CIG DERIVATO IN ADESIONE ACCORDO QUADRO ASSISTENZA MIGRANTI AGOSTO DICEMBRE 2018- ASSOCIAZIONE DI CASA BETANIA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2011706.16,
+   "aggiudicato": 2011706.16,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "75997052F6",
+   "data": "2018-07-10",
+   "oggetto": "CIG DERIVATO IN ADESIONE ACCORDO QUADRO ASSISTENZA MIGRANTI AGOSTO DICEMBRE 2018- ASSOCIAZIONE DELFA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1417962.0,
+   "aggiudicato": 1417962.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "7336287F89",
    "data": "2017-12-21",
    "oggetto": "PROROGA ACCOGLIENZA MIGRANTI PUNGIGLIONE GENNAIO FEBBRAIO 2018",
    "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -105,14 +791,526 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MASSA-CARRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "7184962236",
+   "data": "2017-08-25",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA 1 OTTOBRE 2017 A 31 DICEMBRE 2018 CON PROROGA TECNICA AL 28 FEBBRAIO 2019",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19598177.6,
+   "aggiudicato": 3515661.08,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA AUXILIUM FRATRUM COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA INSIGLA: OAF COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01362490458",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SE.RE.NA",
+     "cf": "01362880450",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "TONAZZINI                VALENTINA",
+     "cf": "TNZVNT35A65F023B",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CERRETA DI LAKIASUO RITTA LIISA",
+     "cf": "LKSRTL49B60Z109J",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "EZIO CAPRINI S.R.L.",
+     "cf": "01328650450",
+     "ruolo": null
+    },
+    {
+     "nome": "CAMPEGGIO VERDE DI MOSTI SILVANA FERNANDA",
+     "cf": "MSTSVN58M69F023Q",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "MAPPAMONDO S.R.L.",
+     "cf": "02390290464",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01239680455",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "71187924FF",
+   "data": "2017-06-15",
+   "oggetto": "ADESIONE ACCORDO QUADRO A SEGUITO GARA MARZO DICEMBRE 2017 MIGRANTI",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 67741.0,
+   "aggiudicato": 67741.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7029881950",
+   "data": "2017-03-28",
+   "oggetto": "ACC.MIGRANTI MARZO DICEMBRE 2017 GIOVANI E COMUNITÀ A SEGUITO GARA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 683230.68,
+   "aggiudicato": 683230.68,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7029867DC1",
+   "data": "2017-03-28",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA MARZO A DICEMBRE 2017 CASA BETANIA A SEGUITO GARA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 988380.0,
+   "aggiudicato": 988380.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7029844AC7",
+   "data": "2017-03-28",
+   "oggetto": "ACC. MIGRANTI DA MARZO A DICEMBRE 2017 GIOVANNI XXIII A SEGUITO GARA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 353736.0,
+   "aggiudicato": 353736.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7024105ACE",
+   "data": "2017-03-22",
+   "oggetto": "ACC.MIGRANTI MARZO DICEMBRE 2017",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 592155.9,
+   "aggiudicato": 592155.9,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "702254102A",
+   "data": "2017-03-21",
+   "oggetto": "ACC.MIGRANTI MARZO DICEMBRE 2017 SO E CO A SEGUITO GARA",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 166415.04,
+   "aggiudicato": 166415.04,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
   },
   {
    "cig": "69781263BE",
    "data": "2016-12-16",
    "oggetto": "PROROGA TECNICA ACCOGLIENZA MIGRANTI PAPA GIOVANNI XXIII",
    "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -121,14 +1319,233 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MASSA-CARRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "688707848E",
+   "data": "2016-12-09",
+   "oggetto": "ACCOGLIENZA MIGRANTI MARZO DICEMBRE 2017",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7532496.0,
+   "aggiudicato": 3781783.62,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "DEA S.R.L.",
+     "cf": "01160020119",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI BETANIA",
+     "cf": "91021330450",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.M.P.A.S.S. (COOPERATIVA MUTUA PROMOZIONE ATTIVITA' SOCIO SANITARIE) SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00450990452",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "6816118682",
+   "data": "2016-09-28",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA AGOSTO 2016",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 50048.0,
+   "aggiudicato": 50048.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6816113263",
+   "data": "2016-09-28",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA AGOSTO 2016",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 109737.6,
+   "aggiudicato": 109737.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6815934EA8",
+   "data": "2016-09-28",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA AGOSTO 2016",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 93315.6,
+   "aggiudicato": 93315.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "6716892A9E",
    "data": "2016-05-24",
    "oggetto": "PROROGA TENCNICA CONTRATTO ACC. MIGRANTI GIUGNO LUGLIO 2016 ATI PAPA GIOVANNI XXIII E IL PUNGIGLIONE",
    "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -137,14 +1554,106 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MASSA-CARRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "6695062BEE",
+   "data": "2016-05-20",
+   "oggetto": "ACCOGLIENZA MIGRANTI DA AGOSTO 2016",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2283837.12,
+   "aggiudicato": 206445.898,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "666073111B",
+   "data": "2016-02-25",
+   "oggetto": "PROROGA TECNICA CONTRATTO ACCOGLIENZA MIGRANTI ATI PAPA GIOVANNI XXIII E IL PUNGIGLIONE",
+   "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 90930.3,
+   "aggiudicato": 90930.3,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "65363140F3",
    "data": "2015-12-09",
    "oggetto": "PROROGA TECNICA CONVENZIONE ACCOGLIENZA MIGRANTI ATI PAPA GIOVANNI XXIII E IL PUNGIGLIONE",
    "amministrazione": "PREFETTURA DI MASSA CARRARA UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -153,7 +1662,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MASSA-CARRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL PUNGIGLIONE - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01004970453",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MASSA-CARRARA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 25
 }

@@ -1,9 +1,9 @@
 {
  "nome": "ASSOCIAZIONE CENTRO ASTALLI TRENTO",
  "cf": "96072090226",
- "affidamenti": 24,
+ "affidamenti": 25,
  "diretti": 3,
- "quota_diretti": 12.5,
+ "quota_diretti": 12.0,
  "per_anno": {
   "2015": {
    "affidamenti": 2,
@@ -16,7 +16,7 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -54,7 +54,7 @@
  "province": [
   {
    "provincia": "TRENTO",
-   "affidamenti": 23
+   "affidamenti": 24
   }
  ],
  "contratti": [
@@ -72,7 +72,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B93762E0B3",
@@ -88,7 +90,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B79BF230FA",
@@ -104,7 +108,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6D4819CCE",
@@ -120,7 +126,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6C24F7CB4",
@@ -136,7 +144,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B67E1D6F1E",
@@ -152,7 +162,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5AA8EDE2A",
@@ -168,7 +180,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B20825B4D8",
@@ -184,7 +198,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "95650576BC",
@@ -200,7 +216,9 @@
    "durata_gg": 181.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "85333073B4",
@@ -216,7 +234,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "780465905B",
@@ -232,7 +252,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7804511637",
@@ -248,7 +270,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78039653A5",
@@ -264,14 +288,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78033475A7",
    "data": "2019-02-22",
    "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO A",
    "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
-   "ente": "ASSOCIAZIONE CENTRO ASTALLI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -280,7 +306,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI TRENTO",
+     "cf": "96072090226",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "745714029A",
@@ -296,7 +337,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "73867960E6",
@@ -312,7 +355,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "737250713E",
@@ -328,7 +373,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7298389521",
@@ -344,7 +391,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7355267E54",
@@ -360,7 +409,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7354357F5F",
@@ -376,7 +427,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "735218924C",
@@ -392,7 +445,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "735209765F",
+   "data": "2017-04-27",
+   "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 769500.0,
+   "aggiudicato": 256500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI TRENTO",
+     "cf": "96072090226",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "6907837F69",
@@ -408,7 +494,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "65082455AC",
@@ -424,7 +512,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6167170DAB",
@@ -440,7 +530,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

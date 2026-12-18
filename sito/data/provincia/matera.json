@@ -105,7 +105,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 18,
    "canale_ente_locale": 5,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 8.7,
    "copertura_esito": 8.7
   },
@@ -147,7 +147,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 1,
    "canale_ente_locale": 4,
-   "enti_gestori": 3,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   }
@@ -338,7 +338,7 @@
   {
    "nome": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
    "cf": "01067650778",
-   "affidamenti": 9
+   "affidamenti": 10
   },
   {
    "nome": "ANDREA D'ONOFRIO",
@@ -348,6 +348,21 @@
   {
    "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
    "cf": "01053600761",
+   "affidamenti": 1
+  },
+  {
+   "nome": "L'ISOLA DELLE ROSE - SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "01902850765",
+   "affidamenti": 1
+  },
+  {
+   "nome": "VIRGIN 2 SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "cf": "01419570773",
+   "affidamenti": 1
+  },
+  {
+   "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "96070180763",
    "affidamenti": 1
   },
   {
@@ -419,7 +434,7 @@
    "data": "2025-04-24",
    "oggetto": "ACCORDO QUADRO PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL'ART. 11 DEL D.LGS. 142/20",
    "amministrazione": "PREFETTURA DI MATERA",
-   "ente": "GIOCANDO INSIEME  - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "L'ISOLA DELLE ROSE - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -427,7 +442,35 @@
    "aggiudicato": 22615065.0,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L'ISOLA DELLE ROSE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01902850765",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01067650778",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VIRGIN 2 SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01419570773",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GIOCANDO INSIEME  - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01894400769",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B64827210F",
@@ -772,7 +815,20 @@
    "aggiudicato": 11273807.56,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": null
+    },
+    {
+     "nome": "R.S.6. COOPERATIVA SOCIALE",
+     "cf": "01300490776",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9745063862",

@@ -1,9 +1,9 @@
 {
  "nome": "LA MANO DI FRANCESCO ETS",
  "cf": "02728290848",
- "affidamenti": 11,
+ "affidamenti": 12,
  "diretti": 4,
- "quota_diretti": 36.4,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
@@ -35,6 +35,11 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
    "affidamenti": 1,
    "diretti": 0,
@@ -44,7 +49,7 @@
  "province": [
   {
    "provincia": "AGRIGENTO",
-   "affidamenti": 6
+   "affidamenti": 7
   },
   {
    "provincia": "PALERMO",
@@ -70,7 +75,53 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "B294F8B876",
+   "data": "2024-07-26",
+   "oggetto": "INDIZIONE PROCEDURA DI GARA APERTA SU PIATTAFORMA TUTTOGARE PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROSECUZIONE DELLA CAPACITÀ DI ACCOGLIENZA DELLA RETE SAI AGRIGENTO",
+   "amministrazione": "COMUNE DI AGRIGENTO",
+   "ente": "LA MANO DI FRANCESCO ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 383144.76,
+   "aggiudicato": 383144.76,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "A002BD6D7F",
@@ -86,7 +137,27 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": null
+    },
+    {
+     "nome": "APS SAN GIUSEPPE MARIA TOMASI",
+     "cf": "93038250846",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02557710841",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "A002BB9593",
@@ -102,7 +173,22 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": null
+    },
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "9569744293",
@@ -118,7 +204,22 @@
    "durata_gg": 1000.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "893475376B",
@@ -134,7 +235,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "752276915E",
@@ -150,7 +253,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "provincia": "PALERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74116016A0",
@@ -166,7 +271,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "73598769CD",
@@ -182,7 +289,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7219446B4C",
@@ -198,7 +307,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7136172B6B",
@@ -214,7 +325,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "738808047C",
@@ -230,7 +343,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 5
 }

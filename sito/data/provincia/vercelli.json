@@ -40,7 +40,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 13,
    "canale_ente_locale": 1,
-   "enti_gestori": 5,
+   "enti_gestori": 16,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -61,7 +61,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 25,
    "canale_ente_locale": 0,
-   "enti_gestori": 8,
+   "enti_gestori": 16,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -103,7 +103,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 0,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -557,7 +557,35 @@
    "aggiudicato": 5580031.92,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LE SOLEIL SOCIETA' COOPERATIVA SOCIALE SIGLABILE LE SOLEIL SOC. COOP. SOCIALE",
+     "cf": "01069810073",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": null
+    },
+    {
+     "nome": "LE RONDINI S.R.L.",
+     "cf": "02116520046",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "853470555E",
@@ -587,7 +615,90 @@
    "aggiudicato": 48484.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7993596C16",
@@ -602,7 +713,90 @@
    "aggiudicato": 50592.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7993615BC4",
@@ -617,7 +811,90 @@
    "aggiudicato": 61491.6,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "79936432E2",
@@ -632,7 +909,90 @@
    "aggiudicato": 45853.65,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "79602752BD",
@@ -647,7 +1007,90 @@
    "aggiudicato": 75516.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "79602459F9",
@@ -662,7 +1105,90 @@
    "aggiudicato": 53568.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7960308DF5",
@@ -677,7 +1203,90 @@
    "aggiudicato": 40052.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7960290F1A",
@@ -692,7 +1301,90 @@
    "aggiudicato": 52986.44,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7887293017",
@@ -707,7 +1399,90 @@
    "aggiudicato": 90493.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "78873585B9",
@@ -722,7 +1497,90 @@
    "aggiudicato": 48403.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7887306ACE",
@@ -737,7 +1595,90 @@
    "aggiudicato": 137982.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7887343957",
@@ -752,7 +1693,90 @@
    "aggiudicato": 87108.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "788727620F",
@@ -767,7 +1791,90 @@
    "aggiudicato": 117120.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7887333119",
@@ -782,7 +1889,90 @@
    "aggiudicato": 75762.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "78873184B7",
@@ -797,7 +1987,90 @@
    "aggiudicato": 118299.13,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753669213",
@@ -812,14 +2085,97 @@
    "aggiudicato": 224400.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753665EC2",
    "data": "2019-01-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+   "ente": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -827,7 +2183,90 @@
    "aggiudicato": 81600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753662C49",
@@ -842,7 +2281,90 @@
    "aggiudicato": 392544.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "775366706D",
@@ -857,7 +2379,90 @@
    "aggiudicato": 99360.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753649192",
@@ -872,14 +2477,97 @@
    "aggiudicato": 629820.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753663D1C",
    "data": "2019-01-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "SERENI ORIZZONTI 1 SPA",
+   "ente": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -887,14 +2575,97 @@
    "aggiudicato": 418106.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "77536713B9",
    "data": "2019-01-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "SERENI ORIZZONTI 1 SPA",
+   "ente": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -902,14 +2673,97 @@
    "aggiudicato": 161460.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "775367248C",
    "data": "2019-01-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -917,14 +2771,97 @@
    "aggiudicato": 83784.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753660AA3",
    "data": "2019-01-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -932,7 +2869,90 @@
    "aggiudicato": 298080.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7753668140",
@@ -947,7 +2967,90 @@
    "aggiudicato": 289800.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75883654E5",
@@ -962,7 +3065,90 @@
    "aggiudicato": 85180.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75880511C7",
@@ -977,14 +3163,97 @@
    "aggiudicato": 399086.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7588082B59",
    "data": "2018-09-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -992,7 +3261,90 @@
    "aggiudicato": 228140.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "758836333F",
@@ -1007,7 +3359,90 @@
    "aggiudicato": 303084.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7588379074",
@@ -1022,14 +3457,97 @@
    "aggiudicato": 196195.52,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "758801975D",
    "data": "2018-09-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1037,14 +3555,97 @@
    "aggiudicato": 425074.84,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7588370904",
    "data": "2018-09-01",
    "oggetto": "AFFIDAMENTO SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI",
    "amministrazione": "PREFETTURA DI VERCELLI",
-   "ente": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1052,7 +3653,90 @@
    "aggiudicato": 101016.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7588357E48",
@@ -1067,7 +3751,90 @@
    "aggiudicato": 82960.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "758838121A",
@@ -1082,7 +3849,90 @@
    "aggiudicato": 84912.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7588373B7D",
@@ -1097,7 +3947,90 @@
    "aggiudicato": 164151.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7588376DF6",
@@ -1112,7 +4045,90 @@
    "aggiudicato": 640317.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "758836875E",
@@ -1127,7 +4143,90 @@
    "aggiudicato": 294630.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7423263E67",
@@ -1142,7 +4241,90 @@
    "aggiudicato": 3004747.16,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MARIA CECILIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01624650022",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANTEO IMPRESA COOPERATIVA SOCIALE, SIGLABILE ANTEO IMPRESA SOCIALE, SIGLABILE ANCHE ANTEO COOPERATIVA SOCIALE ONLUS, SIGLABILE ANCHE ANTEO COOP. SOC.",
+     "cf": "01758780025",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI VERCELLI- ODV",
+     "cf": "02556340020",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DON LUIGI DELL'ARAVECCHIA",
+     "cf": "01449050028",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA SOCIETA' COOPERATIVA SOCIALE SIGLABILE MINERVA S.C.S.",
+     "cf": "02374280036",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "G E P S A S.A. SOCIETE' ANONYME",
+     "cf": "11535541004",
+     "ruolo": null
+    },
+    {
+     "nome": "SERENI ORIZZONTI 1 SPA",
+     "cf": "02833470301",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "CASCINASSA SRL",
+     "cf": "02599190028",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO ING. FELICE TAVALLINI",
+     "cf": "80003730027",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA TANTINTENTI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02103600025",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME PER CRESCERE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03730810045",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SANT'EUSEBIO",
+     "cf": "94039980027",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "73829857F4",

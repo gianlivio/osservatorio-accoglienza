@@ -1,17 +1,32 @@
 {
  "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03837490287",
- "affidamenti": 3,
+ "affidamenti": 7,
  "diretti": 1,
- "quota_diretti": 33.3,
+ "quota_diretti": 14.3,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2024": {
+  "2020": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2024": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,7 +39,11 @@
  "province": [
   {
    "provincia": "PADOVA",
-   "affidamenti": 3
+   "affidamenti": 4
+  },
+  {
+   "provincia": "VICENZA",
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -42,7 +61,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B3634B6E36",
@@ -58,7 +79,281 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "B22DFA3348",
+   "data": "2024-06-21",
+   "oggetto": "SERVIZI ACCOGLIENA MIGRANTI IN SINGOLE UNIT� ABITATIVE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 189314550.0,
+   "aggiudicato": 1027656.19,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 10
+  },
+  {
+   "cig": "A03E014126",
+   "data": "2023-12-15",
+   "oggetto": "RINNOVO AFFIDAMENTO SERVIZI RELATIVI AL PROGETTO SAI (SISTEMA ACCOGLIENZA INTEGRAZIONE) PER IL TRIENNIO 2024-2026",
+   "amministrazione": "COMUNE DI VICENZA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3458469.58,
+   "aggiudicato": 2535067.63,
+   "durata_gg": 1247.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GEA - SOCIETA' COOPERATIVA SOCIALE IN SIGLA GEA - COOP. SOCIALE",
+     "cf": "03654940281",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "8774746D75",
+   "data": "2021-06-14",
+   "oggetto": "GARA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI IN CENTRI COSTITUITI DA SINGOLE UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 32101083.0,
+   "aggiudicato": 17119011.83,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDALIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04828390288",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": null
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": null
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 12
+  },
+  {
+   "cig": "8520533643",
+   "data": "2020-12-11",
+   "oggetto": "PROGETTO SIPROIMI 2021-2023 - SERVIZI DI ACCOGLIENZA INTEGRATA A FAVORE DI 50 BENEFICIARI",
+   "amministrazione": "COMUNE DI VICENZA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4429122.92,
+   "aggiudicato": 2062879.17,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GEA - SOCIETA' COOPERATIVA SOCIALE IN SIGLA GEA - COOP. SOCIALE",
+     "cf": "03654940281",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "7000072228",
@@ -74,7 +369,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 5
 }

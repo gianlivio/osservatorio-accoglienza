@@ -1,11 +1,21 @@
 {
  "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
  "cf": "91019000552",
- "affidamenti": 1,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -14,16 +24,51 @@
  "province": [
   {
    "provincia": "PERUGIA",
+   "affidamenti": 2
+  },
+  {
+   "provincia": "TERNI",
    "affidamenti": 1
   }
  ],
  "contratti": [
   {
+   "cig": "98754528CA",
+   "data": "2023-07-05",
+   "oggetto": "AVVISO PUBBLICO PER L'INDIVIDUAZIONE DI UN SOGGETTO DEL TERZO SETTORE PER LA CO-PROGETTAZIONE E LA GESTIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, LA TUTELA E L'INTEGRAZIONE A FAV",
+   "amministrazione": "COMUNE DI ORVIETO",
+   "ente": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1360297.88,
+   "aggiudicato": 1360297.88,
+   "durata_gg": 1033.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00474900552",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERNI",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
    "cig": "6960396C79",
    "data": "2017-02-03",
    "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E UMAN",
    "amministrazione": "COMUNE DI SPOLETO",
-   "ente": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+   "ente": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +77,84 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN MARTINO IMPRESA SOCIALE",
+     "cf": "91002260551",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6563936B55",
+   "data": "2016-01-22",
+   "oggetto": "PROCEDURA APERTA PER INDIVIDUAZIONE SOGGETTO ATTUATORE SERVIZI SPRAR",
+   "amministrazione": "COMUNE DI CASTEL RITALDI",
+   "ente": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 255500.0,
+   "aggiudicato": 255500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN MARTINO IMPRESA SOCIALE",
+     "cf": "91002260551",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "mandante",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 3
 }

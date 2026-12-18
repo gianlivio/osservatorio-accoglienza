@@ -1,12 +1,12 @@
 {
  "nome": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
  "cf": "00584370241",
- "affidamenti": 4,
+ "affidamenti": 5,
  "diretti": 2,
- "quota_diretti": 50.0,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "VICENZA",
-   "affidamenti": 4
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -42,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8599219BFF",
@@ -58,7 +60,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8204254C91",
@@ -74,7 +78,40 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7031021613",
+   "data": "2017-04-26",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI VICENZA",
+   "ente": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 531446.0,
+   "aggiudicato": 515147.62,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "00584370241",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TANGRAM SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02627400241",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6923885AA5",
@@ -90,7 +127,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

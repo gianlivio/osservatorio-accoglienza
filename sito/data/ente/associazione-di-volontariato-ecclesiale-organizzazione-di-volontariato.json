@@ -1,24 +1,233 @@
 {
  "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
  "cf": "90009490542",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 7,
+ "diretti": 5,
+ "quota_diretti": 71.4,
  "per_anno": {
   "2017": {
+   "affidamenti": 6,
+   "diretti": 5,
+   "quota_diretti": 83.3
+  },
+  "2019": {
    "affidamenti": 1,
-   "diretti": 1,
-   "quota_diretti": 100.0
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "PERUGIA",
+   "affidamenti": 1
+  }
+ ],
  "contratti": [
+  {
+   "cig": "780265174B",
+   "data": "2019-02-26",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI ASILO IN CENTRI COSTIUTITE DA SINGOLE UNITA",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 29182285.0,
+   "aggiudicato": 7481156.85,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "L'AURORA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03525680546",
+     "ruolo": null
+    },
+    {
+     "nome": "UNITATIS REDINTEGRATIO SOCIETA' COOPERATIVA",
+     "cf": "00278970546",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "7362359AD6",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI A.T.S. - ARCISOLIDARIETA'",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 23938448.0,
+   "aggiudicato": 23938448.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7351792AAC",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI DIOCESI DI ORVIETO - TODI",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 145500.0,
+   "aggiudicato": 145500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7351770885",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI DIOCESI DI PERUGIA E CITTA' DELLA PIEVE",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1309500.0,
+   "aggiudicato": 1309500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
   {
    "cig": "735174758B",
    "data": "2017-11-21",
    "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA CITTADINI STRANIERI ASSOCIAZIONE AVE",
    "amministrazione": "PREFETTURA DI PERUGIA",
-   "ente": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -27,7 +236,145 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "73506647D2",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA CITTADINI STRANIERI ARCA DEL MEDITERRANEO",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 843900.0,
+   "aggiudicato": 843900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7065657C99",
+   "data": "2017-06-12",
+   "oggetto": "GARA EUROPEA PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA A CITTADINI STRANIERI RICHIEDENTI ASILO",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 47179440.0,
+   "aggiudicato": 47179440.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 7
 }

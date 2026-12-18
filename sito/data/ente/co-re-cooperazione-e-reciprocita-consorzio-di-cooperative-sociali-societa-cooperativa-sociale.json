@@ -1,11 +1,21 @@
 {
  "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
  "cf": "07721970635",
- "affidamenti": 1,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2024": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -14,16 +24,72 @@
  "province": [
   {
    "provincia": "NAPOLI",
-   "affidamenti": 1
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "B376F593B6",
+   "data": "2024-10-17",
+   "oggetto": "ACCORDO QUADRO PER L'AFFIDAMENTO DELLE ATTIVITÀ DI ACCOGLIENZA INTEGRATA, SIA ORDINARIA SIA RELATIVO AMPLIAMENTO, NELL'AMBITO DELLA RETE SAI (SISTEMA ACCOGLIENZA INTEGRAZIONE) - 20",
+   "amministrazione": "COMUNE DI NAPOLI",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3256420.5,
+   "aggiudicato": 2373172.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 6
+  },
   {
    "cig": "9110070B94",
    "data": "2022-05-12",
    "oggetto": "ACCOGLIENZA RIFUGIATI E RICHIEDENTI ASILO",
    "amministrazione": "COMUNE DI NAPOLI",
-   "ente": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +98,79 @@
    "durata_gg": 911.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 5
+  },
+  {
+   "cig": "72751782CF",
+   "data": "2018-01-15",
+   "oggetto": "INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE PER L'AFFIDAMENTO DELLA GESTIONE ED ORGANIZZAZIONE DEI SERVIZI DI ACCOGLIENZA SPRAR",
+   "amministrazione": "CENTRALE UNICA DI COMMITTENZA TRA I COMUNI DI PORTICI-ERCOLANO-SAN GIORGIO A CREMANO E SAN SEBASTIANO AL VESUVIO",
+   "ente": "ARCI NAPOLI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 627991.5,
+   "aggiudicato": 470995.13,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI NAPOLI",
+     "cf": "07839331217",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "AICS C.P. NAPOLI",
+     "cf": "94028240631",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 3
 }

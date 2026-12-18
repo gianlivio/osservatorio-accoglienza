@@ -1,10 +1,15 @@
 {
  "nome": "DIOCESI PATRIARCATO DI VENEZIA",
  "cf": "80013430279",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2015": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2016": {
    "affidamenti": 1,
    "diretti": 1,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "VENEZIA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,101 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "65353483C7",
+   "data": "2015-12-24",
+   "oggetto": "SERVIZO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE ANNO 2016",
+   "amministrazione": "PREFETTURA DI VENEZIA",
+   "ente": "GESTOUR S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18273360.0,
+   "aggiudicato": 4077850.3,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GESTOUR S.R.L.",
+     "cf": "03451780278",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI PATRIARCATO DI VENEZIA",
+     "cf": "80013430279",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI ASSOCIATI C.S.S.A. SOC. COOP. A R. L.",
+     "cf": "01898930274",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GROGGIA",
+     "cf": "02917270270",
+     "ruolo": null
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "S.AR.HA. - SOCIETA' COOPERATIVA SOCIALE DI SERVIZI NELL'AREA DELL 'HANDICAP - ONLUS IN SIGLA S.AR.HA. SOC. COOP.",
+     "cf": "02393990276",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 13
   }
- ]
+ ],
+ "condivisi": 1
 }

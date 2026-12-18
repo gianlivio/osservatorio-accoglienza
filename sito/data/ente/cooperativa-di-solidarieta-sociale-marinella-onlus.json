@@ -1,38 +1,43 @@
 {
  "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
  "cf": "04842311211",
- "affidamenti": 10,
- "diretti": 8,
- "quota_diretti": 80.0,
+ "affidamenti": 15,
+ "diretti": 9,
+ "quota_diretti": 60.0,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2024": {
-   "affidamenti": 4,
+   "affidamenti": 7,
    "diretti": 3,
-   "quota_diretti": 75.0
+   "quota_diretti": 42.9
   },
   "2025": {
-   "affidamenti": 5,
+   "affidamenti": 6,
    "diretti": 5,
-   "quota_diretti": 100.0
+   "quota_diretti": 83.3
   }
  },
  "province": [
   {
    "provincia": "AVELLINO",
-   "affidamenti": 7
+   "affidamenti": 10
+  },
+  {
+   "provincia": "NAPOLI",
+   "affidamenti": 2
   },
   {
    "provincia": "UDINE",
    "affidamenti": 2
-  },
-  {
-   "provincia": "NAPOLI",
-   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -50,7 +55,40 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B74319DCEE",
+   "data": "2025-06-16",
+   "oggetto": "PROCEDURA APERTA, AI SENSI DEGLI ARTT. 14, 71 E 108 DEL D.LGS. N.36/2023, TRAMITE PIATTAFORMA TELEMATICA PER L'AFFIDAMENTO DEL <<SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRE L",
+   "amministrazione": "COMUNE DI TORRE LE NOCELLE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1604000.75,
+   "aggiudicato": 901185.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B73861E709",
@@ -66,7 +104,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6835E2AB0",
@@ -82,7 +122,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B67BE050A3",
@@ -98,7 +140,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B589E44E16",
@@ -114,7 +158,45 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B4BFD98EAB",
+   "data": "2024-12-12",
+   "oggetto": "REALIZZAZIONE DI PROGETTO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRIONI IN SENO AL SIPROIMI IN FAVORE DI BENEFICIARI SINGOLI - CATEGORIA ORDINARI -- TRIENNIO 2024-2026 A VALERE SU FI",
+   "amministrazione": "COMUNE DI TORRIONI",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 817371.3,
+   "aggiudicato": 571280.43,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "consorziata",
+   "altri": 2
   },
   {
    "cig": "B430C12ECB",
@@ -130,7 +212,55 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B27F32675F",
+   "data": "2024-07-19",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL?ART. 11 DEL D.LGS. 142/2015 NEL TERRITO",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 91886400.0,
+   "aggiudicato": 2290842.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
+     "cf": "06317480637",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIET?? COOPERATIVA A.R.L. CRESCERE INSIEME",
+     "cf": "07462780631",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 4
   },
   {
    "cig": "B227DCF850",
@@ -146,7 +276,40 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B219BF4691",
+   "data": "2024-06-17",
+   "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRE LE NOCELLE IN SENO AL SAI - SIPROIMI (EX SPRAR) A FAVORE DI RICHIEDE",
+   "amministrazione": "COMUNE DI TORRE LE NOCELLE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 134942.47,
+   "aggiudicato": 134942.47,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B1AF13315B",
@@ -162,14 +325,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B02B286829",
    "data": "2024-01-31",
    "oggetto": "IL SERVIZIO OGGETTO DI APPALTO, MEGLIO DESCRITTO NEGLI ELABORATI PROGETTUALI ALLEGATI AL PRESENTE, IN PARTICOLARE NEL CAPITOLATO SPECIALE DI APPALTO, NELLE LINEE GUIDA PER IL FUNZI",
    "amministrazione": "COMUNE DI MERCOGLIANO",
-   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
    "procedura": "ND P1_20",
    "diretto": false,
    "modalita": "altro",
@@ -178,7 +343,58 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "consorziata",
+   "altri": 2
+  },
+  {
+   "cig": "A01433ACF8",
+   "data": "2023-09-22",
+   "oggetto": "GESTIONE NUOVA STRUTTURA PER MIGRANTI VIA BRIGATA RE 60",
+   "amministrazione": "PREFETTURA DI UDINE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 139500.0,
+   "aggiudicato": 31.46,
+   "durata_gg": 61.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "72257941D8",
@@ -194,7 +410,28 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": null
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 7
 }

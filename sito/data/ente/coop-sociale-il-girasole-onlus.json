@@ -1,23 +1,85 @@
 {
  "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
  "cf": "04991520489",
- "affidamenti": 1,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 3,
+ "diretti": 1,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2023": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 3,
+   "diretti": 1,
+   "quota_diretti": 33.3
   }
  },
  "province": [
   {
    "provincia": "FIRENZE",
-   "affidamenti": 1
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "9812305A3C",
+   "data": "2023-05-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI PRIMA ACCOGLIENZA DI MINORI STRANIERI NON ACCOMPAGNATI DI CUI ALL'ACCORDO TRA COMUNE E PREFETTURA-UTG DI FIRENZE DAL 20 MAGGIO AL 19 LUGLIO 2023 CON OPZ",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 529802.08,
+   "aggiudicato": 212580.73,
+   "durata_gg": 61.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
+     "cf": "04991520489",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "97749331E5",
+   "data": "2023-04-14",
+   "oggetto": "AFFIDAMENTO DIRETTO DEL SERVIZIO DI PRIMA ACCOGLIENZA PER MINORI STRANIERI NON ACCOMPAGNATI DI CUI ALL'ACCORDO TRA COMUNE E PREFETTURA-UTG DI FIRENZE DAL 20_04_2023 AL 19_05_2023",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 104566.2,
+   "aggiudicato": 104565.2,
+   "durata_gg": 30.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
+     "cf": "04991520489",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 1
+  },
   {
    "cig": "9598211648",
    "data": "2023-01-11",
@@ -32,7 +94,23 @@
    "durata_gg": 62.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
+     "cf": "04991520489",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 3
 }

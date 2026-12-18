@@ -1,9 +1,9 @@
 {
  "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
  "cf": "96150030581",
- "affidamenti": 7,
- "diretti": 5,
- "quota_diretti": 71.4,
+ "affidamenti": 13,
+ "diretti": 7,
+ "quota_diretti": 53.8,
  "per_anno": {
   "2015": {
    "affidamenti": 2,
@@ -11,27 +11,27 @@
    "quota_diretti": 50.0
   },
   "2016": {
-   "affidamenti": 2,
-   "diretti": 2,
-   "quota_diretti": 100.0
-  },
-  "2017": {
    "affidamenti": 3,
    "diretti": 2,
    "quota_diretti": 66.7
+  },
+  "2017": {
+   "affidamenti": 8,
+   "diretti": 4,
+   "quota_diretti": 50.0
   }
  },
  "province": [
+  {
+   "provincia": "VERONA",
+   "affidamenti": 7
+  },
   {
    "provincia": "ROMA",
    "affidamenti": 2
   },
   {
    "provincia": "VENEZIA",
-   "affidamenti": 2
-  },
-  {
-   "provincia": "VERONA",
    "affidamenti": 2
   },
   {
@@ -54,7 +54,76 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "70093044A4",
+   "data": "2017-04-14",
+   "oggetto": "SELEZIONE DI UN ENTE ATTUATORE CUI AGGIUDICARE I SERVIZI DI ACCOGLIENZA INTEGRATA DEL PROGETTO SPRAR CATANIA 96 POSTI ORDINARI TRIENNIO 2017-2019.",
+   "amministrazione": "COMUNE DI CATANIA",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4385404.35,
+   "aggiudicato": 4363477.35,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "6995538494",
+   "data": "2017-03-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - CIR - IL SAMARITANO",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 157500.0,
+   "aggiudicato": 157500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "098306206D",
@@ -70,7 +139,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "09819678CB",
@@ -86,7 +157,102 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "692369912A",
+   "data": "2017-02-14",
+   "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DEGLI ENTI ATTUATORI CUI AFFIDARE LA GESTIONE DEI SERVIZI DI ACCOGLIENZA INTEGRATA DELLO SPRAR (SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E ",
+   "amministrazione": "COMUNE DI VERONA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2502704.0,
+   "aggiudicato": 1181510.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "692365198B",
+   "data": "2017-02-09",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI VERONA",
+   "ente": "ISTITUTO DON CALABRIA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2874146.0,
+   "aggiudicato": 1436602.06,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "69555838AA",
+   "data": "2017-01-24",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - CIR - IL SAMARITANO",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 252875.0,
+   "aggiudicato": 252875.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "6915791346",
@@ -102,7 +268,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "72769454FB",
+   "data": "2016-07-08",
+   "oggetto": "PROGETTO FAMI MSNA 'VERONA SOLIDALE UNDER: SERVIZI DI ACCOGLIENZA INTEGRATA IN SEMI-AUTONOMIA'",
+   "amministrazione": "COMUNE DI VERONA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 493128.0,
+   "aggiudicato": 493128.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "6769750E6A",
@@ -118,7 +322,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6470796DC5",
@@ -134,7 +340,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6308069F33",
@@ -150,7 +358,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 6
 }

@@ -1,21 +1,31 @@
 {
  "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03126080872",
- "affidamenti": 8,
+ "affidamenti": 15,
  "diretti": 3,
- "quota_diretti": 37.5,
+ "quota_diretti": 20.0,
  "per_anno": {
   "2016": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 3,
+   "affidamenti": 5,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2020": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -34,7 +44,7 @@
  "province": [
   {
    "provincia": "PALERMO",
-   "affidamenti": 4
+   "affidamenti": 5
   },
   {
    "provincia": "CALTANISSETTA",
@@ -46,6 +56,10 @@
   },
   {
    "provincia": "ENNA",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "SIRACUSA",
    "affidamenti": 1
   }
  ],
@@ -64,7 +78,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "provincia": "PALERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B219ACE3F4",
@@ -80,7 +96,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "provincia": "PALERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B21997573F",
@@ -96,14 +114,124 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "provincia": "PALERMO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "A0217D92DD",
+   "data": "2023-10-30",
+   "oggetto": "FORNITURA DI BENI ED EROGAZIONE E DEI SERVIZI DI ACCOGLIENZA PER COMPLESSIVI 600 POSTI PRESSO I CENTRI, SITI NEI COMUNI DELLA PROVINCIA DI PALERMO (COMPRESO IL CAPOLUOGO), COSTITUI",
+   "amministrazione": "PREFETTURA DI PALERMO",
+   "ente": "CONSORZIO SOLIDALIA - SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 22822908.0,
+   "aggiudicato": 14063012.0,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOLIDALIA - SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "01952520813",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA GENERAZIONE COOPERATIVA SOCIALE",
+     "cf": "02732380825",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVI ORIZZONTI SOCIETA COOPERATIVA SOCIALE",
+     "cf": "04539980823",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "PARRIVECCHIO S.R.L.",
+     "cf": "03402730828",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "9093611D2E",
+   "data": "2022-04-08",
+   "oggetto": "PROGETTO SAI - MSNA CATANIA PER 110 POSTI (75 POSTI MSNA, 35 POSTI NEOMAGGIORENNI) - NUOVA GARA-",
+   "amministrazione": "COMUNE DI CATANIA",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2124514.16,
+   "aggiudicato": 1974209.91,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "9031782E46",
+   "data": "2022-03-18",
+   "oggetto": "PROGETTO SAI - CATEGORIA MSNA CATANIA PER 74 POSTI (50 MINORI MASCHI, 5 MINORI FEMMINE E 19 NEOMAGGIORENNI MASCHI) ANNO 2022",
+   "amministrazione": "COMUNE DI CATANIA",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1430328.0,
+   "aggiudicato": 1308155.22,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "85493055AB",
    "data": "2020-12-16",
    "oggetto": "SELEZIONE DI UN SOGGETTO ENTE ATTUATORE DEL PROGETTO SIPRIOMI (EX SPRAR) ORDINARI CATANIA PER 96 POSTI - BIENNIO 2021/2022",
    "amministrazione": "COMUNE DI CATANIA",
-   "ente": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -112,7 +240,78 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "854950283C",
+   "data": "2020-12-15",
+   "oggetto": "PROGETTO SIPROIMI - SISTEMA PROTEZIONE PER RICHIEDENTI ASILO, RIFUGIATI E MINORI STRANIERI NON ACCOMPAGNATI. AMPLIAMENTO POSTI ANNO 2020",
+   "amministrazione": "COMUNE DI CATANIA",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1430228.32,
+   "aggiudicato": 1368058.31,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CIRINO LA ROSA O.N.L.U.S.",
+     "cf": "04176580878",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MARIANELLA GARCIA COOPERATIVA SOCIALE",
+     "cf": "02291910871",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROSPETTIVA SOC. COOP. SOCIALE",
+     "cf": "00856400874",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 6
   },
   {
    "cig": "7212972CC8",
@@ -128,7 +327,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CALTANISSETTA"
+   "provincia": "CALTANISSETTA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "71667404F0",
@@ -144,7 +345,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "provincia": "PALERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "71525506FA",
@@ -160,7 +363,96 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ENNA"
+   "provincia": "ENNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7050492A0C",
+   "data": "2017-05-05",
+   "oggetto": "AFFIDAMENTO BIENNALE SERVIZIO DI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALEPROVINCIA DI SIRACUSA",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO DI SIRACUSA",
+   "ente": "ASSOCIAZIONE DI PROMOZIONE SOCIALE CENTRO SPES",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 30353400.0,
+   "aggiudicato": 6179327.1,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE CENTRO SPES",
+     "cf": "02447260841",
+     "ruolo": null
+    },
+    {
+     "nome": "FRASCA ALESSANDRO SAS",
+     "cf": "01635440892",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CARRUBO S.R.L. IN LIQUIDAZIONE",
+     "cf": "01927540896",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO NUOVO SRL SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01804050894",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "C.A. DON BOSCO SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01829380896",
+     "ruolo": null
+    }
+   ],
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "70093044A4",
+   "data": "2017-04-14",
+   "oggetto": "SELEZIONE DI UN ENTE ATTUATORE CUI AGGIUDICARE I SERVIZI DI ACCOGLIENZA INTEGRATA DEL PROGETTO SPRAR CATANIA 96 POSTI ORDINARI TRIENNIO 2017-2019.",
+   "amministrazione": "COMUNE DI CATANIA",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4385404.35,
+   "aggiudicato": 4363477.35,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "6920886FC9",
@@ -176,7 +468,64 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LUIGI STURZO ONLUS IN LIQUIDAZIONE",
+     "cf": "01110520879",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "69118059EA",
+   "data": "2016-12-22",
+   "oggetto": "SPRAR CATEGORIA ORDINARI",
+   "amministrazione": "COMUNE DI PALERMO",
+   "ente": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5335165.71,
+   "aggiudicato": 5297517.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BADIA GRANDE SOCIETA COOPERATIVA SOCIALE",
+     "cf": "02265520813",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESM - CENTRO DI RICERCHE ECONOMICHE E SOCIALI PER IL MERIDIONE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00713310829",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO ASTALLI PALERMO",
+     "cf": "97226110829",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PALERMO",
+   "ruolo": "capogruppo",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 9
 }

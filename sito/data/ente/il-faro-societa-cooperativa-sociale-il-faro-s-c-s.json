@@ -1,10 +1,15 @@
 {
  "nome": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
  "cf": "01091610434",
- "affidamenti": 1,
- "diretti": 1,
+ "affidamenti": 2,
+ "diretti": 2,
  "quota_diretti": 100.0,
  "per_anno": {
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 1,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "MACERATA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,46 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "A03F170473",
+   "data": "2023-12-19",
+   "oggetto": "PERCORSI DI INCLUSIONE SOCIALE PER MSNA",
+   "amministrazione": "COMUNE DI MACERATA",
+   "ente": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 127162.35,
+   "aggiudicato": 121107.0,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
+     "cf": "01091610434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE P.A.R.S. - PREVENZIONE ASSISTENZA REINSERIMENTO SOCIALE - PIO CAROSI -  IMPRESA SOCIALE ETS",
+     "cf": "93011660433",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE GLATAD ONLUS",
+     "cf": "01040320432",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MACERATA",
+   "ruolo": "capogruppo",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 1
 }

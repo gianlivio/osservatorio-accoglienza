@@ -17,7 +17,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 0,
    "canale_ente_locale": 12,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -166,7 +166,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 2,
-   "enti_gestori": 5,
+   "enti_gestori": 15,
    "copertura_vincitore": 83.3,
    "copertura_esito": 83.3
   },
@@ -388,54 +388,54 @@
  },
  "top_enti": [
   {
+   "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "04857780284",
+   "affidamenti": 5
+  },
+  {
+   "nome": "TANGRAM APS",
+   "cf": "03333740284",
+   "affidamenti": 4
+  },
+  {
+   "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "04967470289",
+   "affidamenti": 4
+  },
+  {
+   "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "05356380286",
+   "affidamenti": 4
+  },
+  {
+   "nome": "TUENDELEE COOPERATIVA SOCIALE",
+   "cf": "05236770284",
+   "affidamenti": 4
+  },
+  {
    "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
    "cf": "05291700283",
    "affidamenti": 3
   },
   {
-   "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "04967470289",
-   "affidamenti": 3
-  },
-  {
-   "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "05356380286",
-   "affidamenti": 3
-  },
-  {
-   "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "04857780284",
-   "affidamenti": 3
-  },
-  {
    "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
    "cf": "03837490287",
-   "affidamenti": 2
-  },
-  {
-   "nome": "TANGRAM APS",
-   "cf": "03333740284",
-   "affidamenti": 2
-  },
-  {
-   "nome": "TUENDELEE COOPERATIVA SOCIALE",
-   "cf": "05236770284",
-   "affidamenti": 2
-  },
-  {
-   "nome": "COOPERATIVA SOCIALE PERCORSO VITA",
-   "cf": "04694740285",
-   "affidamenti": 1
-  },
-  {
-   "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "02976710273",
-   "affidamenti": 1
+   "affidamenti": 3
   },
   {
    "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
    "cf": "01364040285",
-   "affidamenti": 1
+   "affidamenti": 2
+  },
+  {
+   "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+   "cf": "92049690289",
+   "affidamenti": 2
+  },
+  {
+   "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+   "cf": "05024230285",
+   "affidamenti": 2
   }
  ],
  "rapporti_ricorrenti": [],
@@ -783,7 +783,20 @@
    "aggiudicato": 376178.49,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EKENE COOPERATIVA SOCIALE ONLUS",
+     "cf": "05034930288",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B3634B6E36",
@@ -798,7 +811,25 @@
    "aggiudicato": 1043809.05,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B23734470C",
@@ -813,14 +844,37 @@
    "aggiudicato": 3578292.12,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B22DFA3348",
    "data": "2024-06-21",
    "oggetto": "SERVIZI ACCOGLIENA MIGRANTI IN SINGOLE UNIT� ABITATIVE",
    "amministrazione": "PREFETTURA DI PADOVA",
-   "ente": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+   "ente": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
    "procedura": "ND P1_20",
    "diretto": false,
    "modalita": "altro",
@@ -828,7 +882,65 @@
    "aggiudicato": 1027656.19,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B19F350DC5",
@@ -948,7 +1060,20 @@
    "aggiudicato": 457041.81,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8208153E1F",
@@ -985,7 +1110,7 @@
    "data": "2018-07-23",
    "oggetto": "SERVIZI DI ACCOGLIENZA PER RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E DI PERMESSO UMANITARIO, NELL'AMBITO DEL PROGETTO TERRITORIALE ADERENTE AL SISTEMA DI PROTEZIONE PER",
    "amministrazione": "ACCORDO CONSORTILE PER LO SVOLGIMENTO DI STAZIONE APPALTANTE",
-   "ente": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -993,14 +1118,27 @@
    "aggiudicato": 1456821.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01440110284",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7547068588",
    "data": "2018-06-22",
    "oggetto": "INCARICO GESTIONE SPRAR PERIODO LUGLIO-AGOSTO-SETTEMBRE 2018",
    "amministrazione": "COMUNE PIOVE DI SACCO",
-   "ente": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "ente": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1008,14 +1146,37 @@
    "aggiudicato": 155229.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01440110284",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MIGRANTI ONLUS",
+     "cf": "92121410283",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "73412921CF",
    "data": "2018-01-03",
    "oggetto": "SPRAR AFFIDAMENTO AI SENSI ART. 63 COMMA 2 DEL G.LGS N 50/2016 1.1.2018-30.6.2018",
    "amministrazione": "COMUNE PIOVE DI SACCO",
-   "ente": "ASSOCIAZIONE MIGRANTI ONLUS",
+   "ente": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1023,7 +1184,30 @@
    "aggiudicato": 307253.33,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MIGRANTI ONLUS",
+     "cf": "92121410283",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01440110284",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "733226694F",
@@ -1038,7 +1222,20 @@
    "aggiudicato": 793693.74,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7186444930",
@@ -1225,7 +1422,7 @@
    "data": "2015-12-22",
    "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO COLLABORATORE PER LA PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE SERVIZI DI ACCOGLIENZA, RICHIEDENTI ASILO E RIFUGIATI",
    "amministrazione": "COMUNE DI ESTE",
-   "ente": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+   "ente": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1233,7 +1430,20 @@
    "aggiudicato": 432924.03,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6531349FAF",

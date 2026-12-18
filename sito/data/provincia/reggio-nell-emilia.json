@@ -44,7 +44,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 2,
    "canale_ente_locale": 5,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 14.3,
    "copertura_esito": 14.3
   },
@@ -107,7 +107,7 @@
    "prosecuzioni": 8,
    "canale_prefettura": 8,
    "canale_ente_locale": 8,
-   "enti_gestori": 8,
+   "enti_gestori": 12,
    "copertura_vincitore": 87.5,
    "copertura_esito": 87.5
   }
@@ -256,12 +256,22 @@
   {
    "nome": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
    "cf": "00752930354",
-   "affidamenti": 6
+   "affidamenti": 7
   },
   {
    "nome": "CENTRO DI SOLIDARIETA' DI REGGIO EMILIA - ONLUS",
    "cf": "01134820354",
-   "affidamenti": 6
+   "affidamenti": 7
+  },
+  {
+   "nome": "DIMORA D'ABRAMO COOPERATIVA SOCIALE E DI SOLIDARIETA' - SOCIETA' COOPERATIVA",
+   "cf": "01367610357",
+   "affidamenti": 4
+  },
+  {
+   "nome": "S. GIOVANNI BOSCO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "00466160355",
+   "affidamenti": 4
   },
   {
    "nome": "COOPERATIVA SOCIALE BUTTERFLY ONLUS",
@@ -274,18 +284,13 @@
    "affidamenti": 3
   },
   {
-   "nome": "S. GIOVANNI BOSCO SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "00466160355",
-   "affidamenti": 3
-  },
-  {
-   "nome": "DIMORA D'ABRAMO COOPERATIVA SOCIALE E DI SOLIDARIETA' - SOCIETA' COOPERATIVA",
-   "cf": "01367610357",
+   "nome": "COOPERATIVA SOCIALE LE NUVOLE",
+   "cf": "01694920339",
    "affidamenti": 2
   },
   {
-   "nome": "COOPERATIVA SOCIALE LE NUVOLE",
-   "cf": "01694920339",
+   "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+   "cf": "80039730355",
    "affidamenti": 2
   },
   {
@@ -296,11 +301,6 @@
   {
    "nome": "LABORATORIO LESIGNOLA SOCIETA' COOPERATIVA SOCIALE",
    "cf": "02101320353",
-   "affidamenti": 1
-  },
-  {
-   "nome": "PANGEA  SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "01795950359",
    "affidamenti": 1
   }
  ],
@@ -390,7 +390,50 @@
    "aggiudicato": 48678772.5,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "00752930354",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "S. GIOVANNI BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00466160355",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MADRE TERESA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01960840351",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "L'OVILE COOPERATIVA DI SOLIDARIETA' SOCIALE - SOCIETA' COOPERATI VA A RESPONSABILITA' LIMITATA ABBREVIABILE IN COOPERATIVA SOCIALE L'OVILE O  L'OVILE COOPERATIVA SOCIALE",
+     "cf": "01541120356",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' DI REGGIO EMILIA - ONLUS",
+     "cf": "01134820354",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "LA VIGNA - SOCIETA' COOPERATIVA SOCIALE ABBREVIABILE, OVE POSSIBI LE, IN COOP. LA VIGNA",
+     "cf": "01194850358",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "DIMORA D'ABRAMO COOPERATIVA SOCIALE E DI SOLIDARIETA' - SOCIETA' COOPERATIVA",
+     "cf": "01367610357",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B769864181",
@@ -907,7 +950,7 @@
    "data": "2024-02-26",
    "oggetto": "ACCOGLIENZA IN APPARTAMENTI DI MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "UNIONE TRESINARO SECCHIA",
-   "ente": "PANGEA  SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -915,7 +958,25 @@
    "aggiudicato": 90537.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "00752930354",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PANGEA  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01795950359",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIMORA D'ABRAMO COOPERATIVA SOCIALE E DI SOLIDARIETA' - SOCIETA' COOPERATIVA",
+     "cf": "01367610357",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B0898513D5",
@@ -1110,7 +1171,20 @@
    "aggiudicato": 27382300.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOLIDARIETA' SOCIALE OSCAR ROMERO. CONSORZIO COOPERATI VE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "00752930354",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZ. ONLUS CENTRO SOCIALE PAPA GIOVANNI XXIII",
+     "cf": "01838960357",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9262968B00",

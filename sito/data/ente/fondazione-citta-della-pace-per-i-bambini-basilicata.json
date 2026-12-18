@@ -1,10 +1,20 @@
 {
  "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
  "cf": "96059940765",
- "affidamenti": 2,
- "diretti": 2,
+ "affidamenti": 4,
+ "diretti": 4,
  "quota_diretti": 100.0,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2023": {
    "affidamenti": 2,
    "diretti": 2,
@@ -14,7 +24,7 @@
  "province": [
   {
    "provincia": "POTENZA",
-   "affidamenti": 2
+   "affidamenti": 4
   }
  ],
  "contratti": [
@@ -23,7 +33,7 @@
    "data": "2023-11-16",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA) FINO AL 31/12/2023",
    "amministrazione": "COMUNE DI RIVELLO",
-   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -32,14 +42,29 @@
    "durata_gg": 61.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "99939146BA",
    "data": "2023-07-29",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA) FINO AL 31/10/2023",
    "amministrazione": "COMUNE DI RIVELLO",
-   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -48,7 +73,85 @@
    "durata_gg": 95.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "9576734AE5",
+   "data": "2022-12-28",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA)",
+   "amministrazione": "COMUNE DI RIVELLO",
+   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 128865.6,
+   "aggiudicato": 128865.6,
+   "durata_gg": 166.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6925107B12",
+   "data": "2016-02-01",
+   "oggetto": "PROGETTO S.P.R.A.R. POTENZA CATEGORIA MSNA 2014/2016 PROROGA E ULTERIORE PROROGA",
+   "amministrazione": "PROVINCIA DI POTENZA",
+   "ente": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 98756.0,
+   "aggiudicato": 98756.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01067650778",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 4
 }

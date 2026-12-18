@@ -19,7 +19,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -438,7 +438,20 @@
    "aggiudicato": 67934.25,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MANTOVA",
+     "cf": "93009440202",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALCE NERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00624460200",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "71648594B0",
@@ -475,7 +488,7 @@
    "data": "2017-07-28",
    "oggetto": "ALFABETIZZAZIONE E SUPPORTO TRANSUCULTARE",
    "amministrazione": "PROGETTO SOLIDAIRETA ",
-   "ente": "KANTARA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL GIARDINO DEI VIANDANTI SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -483,7 +496,20 @@
    "aggiudicato": 112500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL GIARDINO DEI VIANDANTI SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "02292590201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "KANTARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10426590153",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "nome": "CONSORZIO OFFICINE SOLIDALI SOCIETA' IMPRESA SOCIALE CONSORTILE A RESPONSABILITA' LIMITATA IN SIGLA CONSORZIO OFFICINE SOLIDALI S.C.R.L.",
  "cf": "16080331008",
- "affidamenti": 6,
+ "affidamenti": 7,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -16,7 +16,7 @@
    "quota_diretti": 0.0
   },
   "2025": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -29,9 +29,44 @@
   {
    "provincia": "BRINDISI",
    "affidamenti": 1
+  },
+  {
+   "provincia": "REGGIO CALABRIA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B6BDF5563B",
+   "data": "2025-05-08",
+   "oggetto": "SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENTI ASILO RELATIVA AL FONDO NAZIONALE PER LE POLITICHE E I SERVIZI DELL'ASILO, PERIODO 01/06/2025 - 31/12/2025 (PRO",
+   "amministrazione": "COMUNE DI SEMINARA",
+   "ente": "CONSORZIO OFFICINE SOLIDALI SOCIETA' IMPRESA SOCIALE CONSORTILE A RESPONSABILITA' LIMITATA IN SIGLA CONSORZIO OFFICINE SOLIDALI S.C.R.L.",
+   "procedura": "PROCEDURA NEGOZIATA CON PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 152833.31,
+   "aggiudicato": 150833.31,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OFFICINE SOLIDALI SOCIETA' IMPRESA SOCIALE CONSORTILE A RESPONSABILITA' LIMITATA IN SIGLA CONSORZIO OFFICINE SOLIDALI S.C.R.L.",
+     "cf": "16080331008",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI REGGIO CALABRIA APS",
+     "cf": "92024270800",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "B66446E7CC",
    "data": "2025-04-09",
@@ -46,7 +81,9 @@
    "durata_gg": 32.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B63D9C5EF4",
@@ -62,7 +99,9 @@
    "durata_gg": 32.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5D11E51B1",
@@ -78,7 +117,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B55EAE2208",
@@ -94,7 +135,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BRINDISI"
+   "provincia": "BRINDISI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "95195862E2",
@@ -110,7 +153,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9510603DDD",
@@ -126,7 +171,10 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

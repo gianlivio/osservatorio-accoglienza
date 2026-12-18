@@ -1,29 +1,34 @@
 {
  "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
  "cf": "03003321209",
- "affidamenti": 55,
- "diretti": 22,
- "quota_diretti": 40.0,
+ "affidamenti": 100,
+ "diretti": 47,
+ "quota_diretti": 47.0,
  "per_anno": {
   "2015": {
-   "affidamenti": 9,
+   "affidamenti": 15,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2016": {
-   "affidamenti": 4,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 6,
+   "diretti": 2,
+   "quota_diretti": 33.3
   },
   "2017": {
-   "affidamenti": 3,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 32,
+   "diretti": 20,
+   "quota_diretti": 62.5
   },
   "2018": {
-   "affidamenti": 2,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 3,
+   "diretti": 1,
+   "quota_diretti": 33.3
+  },
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   },
   "2020": {
    "affidamenti": 4,
@@ -31,9 +36,14 @@
    "quota_diretti": 0.0
   },
   "2021": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 4,
-   "quota_diretti": 100.0
+   "quota_diretti": 80.0
+  },
+  "2022": {
+   "affidamenti": 4,
+   "diretti": 1,
+   "quota_diretti": 25.0
   },
   "2023": {
    "affidamenti": 2,
@@ -46,22 +56,26 @@
    "quota_diretti": 41.2
   },
   "2025": {
-   "affidamenti": 10,
+   "affidamenti": 11,
    "diretti": 9,
-   "quota_diretti": 90.0
+   "quota_diretti": 81.8
   }
  },
  "province": [
   {
    "provincia": "BOLOGNA",
-   "affidamenti": 34
+   "affidamenti": 56
+  },
+  {
+   "provincia": "LUCCA",
+   "affidamenti": 23
   },
   {
    "provincia": "FIRENZE",
    "affidamenti": 10
   },
   {
-   "provincia": "LUCCA",
+   "provincia": "PERUGIA",
    "affidamenti": 1
   }
  ],
@@ -80,7 +94,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "consorziata",
+   "altri": 0
   },
   {
    "cig": "B8ABC9FFD2",
@@ -96,7 +112,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B8822110E8",
@@ -112,7 +130,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B88201E51D",
@@ -128,7 +148,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "consorziata",
+   "altri": 0
   },
   {
    "cig": "B79AD65CC9",
@@ -144,7 +166,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7908D0B89",
@@ -160,7 +184,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B78A6CD9CA",
@@ -176,7 +202,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B72FF17971",
@@ -192,7 +220,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B6DEDBFF57",
+   "data": "2025-05-16",
+   "oggetto": "PROCEDURA TELEMATICA APERTA SVOLTA IN ATTIVITÀ DI COMMITTENZA AUSILIARIA DAL COMUNE DI CASTIGLIONE DEL LAGO EX ART 62, COMMA 5, LETT. C), COMMA 6 D.LGS 36/2023 PER L'AFFIDAMENTO DE",
+   "amministrazione": "COMUNE DI MAGIONE",
+   "ente": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 514303.85,
+   "aggiudicato": 514303.85,
+   "durata_gg": 30.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCA DI NOE' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02221381201",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "B5FBA7A402",
@@ -208,7 +274,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5B08980CB",
@@ -224,7 +292,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4E1762ADA",
@@ -240,7 +310,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4E14E2AB5",
@@ -256,7 +328,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B43141E2C6",
@@ -272,7 +346,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B3336B8057",
@@ -288,7 +364,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B28907F050",
@@ -304,7 +382,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1DCBC3271",
@@ -320,7 +400,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B15EC6D6D5",
@@ -336,7 +418,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B15E7C81A5",
@@ -352,7 +436,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B101348B3E",
@@ -368,7 +454,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B0B559CD7D",
@@ -384,7 +472,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B0B553CE44",
@@ -400,7 +490,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B0B550E850",
@@ -416,7 +508,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B07F4EBC9D",
@@ -432,7 +526,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B07EF474FF",
@@ -448,7 +544,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0705D717D",
@@ -464,7 +562,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0567D06F1",
@@ -480,7 +580,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B011164D8F",
@@ -496,7 +598,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9928250B13",
@@ -512,7 +616,9 @@
    "durata_gg": 184.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9928159FF9",
@@ -528,7 +634,184 @@
    "durata_gg": 184.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9344582104",
+   "data": "2022-08-29",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI EDUCATIVI DI SOSTEGNO IN FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI (MSNA) COLLOCATI IN VIA EMERGENZIALE IN STRUTTURE ALBERGHIERE SITE IN VIA SAN VITALE N.",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 528783.1,
+   "aggiudicato": 400074.0,
+   "durata_gg": 273.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02363141207",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "9253554255",
+   "data": "2022-06-16",
+   "oggetto": "SAI ANNO 2022 CONTRATTO DI SERVIZIO COMUNE DI BOLOGNA - MSNA AREA 4",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 387928.57,
+   "aggiudicato": 387928.57,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 5
+  },
+  {
+   "cig": "91924276BB",
+   "data": "2022-04-27",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI EDUCATIVI DI SOSTEGNO IN FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI (MSNA) COLLOCATI IN VIA EMERGENZIALE IN STRUTTURE ALBERGHIERE SITE IN VIA SAN VITALE N.",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 331051.23,
+   "aggiudicato": 331015.23,
+   "durata_gg": 91.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02363141207",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "9097300174",
+   "data": "2022-02-28",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 327377.7,
+   "aggiudicato": 326559.25,
+   "durata_gg": 90.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02363141207",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "8983383A29",
+   "data": "2021-12-06",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 512792.27,
+   "aggiudicato": 443003.48,
+   "durata_gg": 90.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA PICCOLA CAROVANA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02363141207",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "A05CFBEA14",
@@ -544,7 +827,9 @@
    "durata_gg": 30.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A0590E6DD6",
@@ -560,7 +845,9 @@
    "durata_gg": 31.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A0519DE38F",
@@ -576,7 +863,9 @@
    "durata_gg": 61.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A0488E61C5",
@@ -592,7 +881,9 @@
    "durata_gg": 60.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "955650770D",
@@ -608,7 +899,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "90353606F1",
@@ -624,7 +917,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "85758653AD",
@@ -640,7 +935,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8437481D93",
@@ -656,7 +953,45 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "78234860E3",
+   "data": "2019-03-14",
+   "oggetto": "SPRAR 2019 - AREA 11.2 ACCOGLIENZA MSNA CON RTI L'ARCOLAIO",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 574144.2,
+   "aggiudicato": 574144.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MONDODONNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03555131204",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "7606164518",
@@ -672,7 +1007,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LUCCA"
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74515616A9",
@@ -688,7 +1025,150 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "742956924B",
+   "data": "2018-03-20",
+   "oggetto": "SERVIZIO DI I^ ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PERIODO 20/03/2018 - 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 454444.0,
+   "aggiudicato": 454444.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
   },
   {
    "cig": "73346909A8",
@@ -704,7 +1184,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "733464113B",
@@ -720,7 +1202,3032 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7326545831",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1487010.0,
+   "aggiudicato": 1487010.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "73263810DD",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1116900.0,
+   "aggiudicato": 1116900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7326282F26",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 766281.0,
+   "aggiudicato": 766281.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "73261989D6",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1455933.9,
+   "aggiudicato": 1455933.9,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "732598386A",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1856025.0,
+   "aggiudicato": 1856025.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7325912DD1",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 4856544.0,
+   "aggiudicato": 4856544.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7325815DC5",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018 31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1715328.45,
+   "aggiudicato": 1715328.45,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7325754B6F",
+   "data": "2017-12-20",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1/1/2018-31/12/2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 3141752.1,
+   "aggiudicato": 3141752.1,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "73210490C2",
+   "data": "2017-12-20",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 607068.0,
+   "aggiudicato": 607068.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7321102C7B",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1146465.0,
+   "aggiudicato": 1146465.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "73210777DB",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 726094.5,
+   "aggiudicato": 726094.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7320970F8C",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 535017.0,
+   "aggiudicato": 535017.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7320927C11",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1584355.5,
+   "aggiudicato": 1584355.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7320904917",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 949912.5,
+   "aggiudicato": 949912.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "73208783A4",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2795535.0,
+   "aggiudicato": 2795535.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7320851D59",
+   "data": "2017-12-18",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 476730.15,
+   "aggiudicato": 476730.15,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "73206653DE",
+   "data": "2017-12-18",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1905300.0,
+   "aggiudicato": 1905300.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7320584107",
+   "data": "2017-12-18",
+   "oggetto": "SEWRVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 981120.0,
+   "aggiudicato": 981120.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7320500BB2",
+   "data": "2017-12-18",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1-1-2018 31-12-2019",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 13826565.0,
+   "aggiudicato": 13826565.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7319729F71",
+   "data": "2017-12-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INRERNAZIONALE.PERIODO 1/1/18-31/12/19",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1577457.0,
+   "aggiudicato": 1577457.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7248494E76",
+   "data": "2017-10-26",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI.PERIODO 01/01/2018-31/12/2019.",
+   "amministrazione": "PREFETTURA DI LUCCA",
+   "ente": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 72970800.0,
+   "aggiudicato": 71635434.36,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "SAHARA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02436150466",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ETS CENTRO ITALIANO DI SOLIDARIETA'",
+     "cf": "92000760469",
+     "ruolo": null
+    },
+    {
+     "nome": "E.M. ARCICONFRATERNITA DI MISERICORDIA DI LUCCA",
+     "cf": "00390320463",
+     "ruolo": null
+    },
+    {
+     "nome": "LE VIE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02438300465",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01508690466",
+     "ruolo": null
+    },
+    {
+     "nome": "DELFA",
+     "cf": "92043560454",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL CARLOTTO",
+     "cf": "01773850464",
+     "ruolo": null
+    },
+    {
+     "nome": "LE MACINE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02479900462",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82003230461",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA AGRITURISTICA IL LAMPONE DI BIANCHI JESSICA",
+     "cf": "BNCJSC80A46A657N",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO VOLONTARI ACCOGLIENZA IMMIGRATI",
+     "cf": "92013380461",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "L'UNIONE S.R.L.",
+     "cf": "02426340465",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DELLA MISERICORDIA",
+     "cf": "00364130468",
+     "ruolo": null
+    },
+    {
+     "nome": "AL MOLINO DELLA LUNA",
+     "cf": "01894500469",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI CAMAIORE E LIDO",
+     "cf": "01538200468",
+     "ruolo": null
+    },
+    {
+     "nome": "AZ. AGR. LE POIANE DI SPADER FORTUNATA",
+     "cf": "SPDFTN47M67D969S",
+     "ruolo": null
+    },
+    {
+     "nome": "FAYNUS",
+     "cf": "90010830462",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCERIFFO S.R.L. IN LIQUIDAZIONE",
+     "cf": "02200240469",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA DEL SORRISO DI BERNARDI SOCIETA' AGRICOLA S.S.",
+     "cf": "02292380462",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 23
+  },
+  {
+   "cig": "7166279881",
+   "data": "2017-06-30",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI PRESSO VILLA ALDINI - BO. PERIODO LUG-DIC 2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO IN ECONOMIA - COTTIMO FIDUCIARIO",
+   "diretto": false,
+   "modalita": "cottimo",
+   "base": 552000.0,
+   "aggiudicato": 552000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "715494710D",
+   "data": "2017-06-29",
+   "oggetto": "EMERGENZA SBARCHI. AFFIDAMENTO SERVIZIO DI ACCOLGIENZA DI CITTADINI MIGRANTI RICHIDENTI PROTEZIONE INTERNAZIONALE. CENTRO ZACCARELLI DI BOLOGNA.",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 311493.6,
+   "aggiudicato": 311493.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "711439694C",
@@ -736,7 +4243,300 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7034131C85",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUALI ENTI ATTUATORI D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14371375.0,
+   "aggiudicato": 14371375.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDODONNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03555131204",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 6
+  },
+  {
+   "cig": "70341181CE",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA VULNERABILI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUALI ENTI ATTU",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1981950.0,
+   "aggiudicato": 1981950.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "7034112CD7",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA DI ACCOGLIENZA ORDINARI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUA",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "ARCISOLIDARIETA' BOLOGNA ODV",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 41084300.0,
+   "aggiudicato": 41084300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' BOLOGNA ODV",
+     "cf": "91215030379",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROVINCIA S.ANTONIO DEI FRATI MINORI",
+     "cf": "01098680372",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 6
+  },
+  {
+   "cig": "70341067E5",
+   "data": "2017-03-31",
+   "oggetto": "GESTIONE DEL SITO DEDICATO AI PROGETTI SPRAR, ELABORAZIONE DI REPORTISTICA E DATI STATISTICI; INIZIATIVE DI INFORMAZIONE, DI PROMOZIONE E SENSIBILIZZAZIONE NEI CONFRONTI DI MSNA, D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 84537.5,
+   "aggiudicato": 84537.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "70340677B6",
+   "data": "2017-03-31",
+   "oggetto": "ORIENTAMENTO E ACCOMPAGNAMENTO LEGALE NEI CONFRONTI DI ORDINARI E VULNERABILI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECON",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1687172.0,
+   "aggiudicato": 1687172.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 4
+  },
+  {
+   "cig": "703405804B",
+   "data": "2017-03-31",
+   "oggetto": "FORMAZIONE E RIQUALIFICAZIONE PROFESSIONALE; ORIENTAMENTO E ACCOMPAGNAMENTO ALL'INSERIMENTO LAVORATIVO NEI CONFRONTI DI MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGE",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 676300.0,
+   "aggiudicato": 676300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "68537873F4",
@@ -752,7 +4552,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "67681462C4",
@@ -768,7 +4570,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6768142F73",
@@ -784,7 +4588,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6763582C6C",
@@ -800,7 +4606,204 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "675886148A",
+   "data": "2016-07-22",
+   "oggetto": "SPRAR AGGIUNTIVI 2 APRILE - DICEMBRE 2016",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 168042.71,
+   "aggiudicato": 168042.71,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6743766BBE",
+   "data": "2016-07-07",
+   "oggetto": "SERVIZIO SPRAR AGGIUNTIVI 1 2016: GESTIONE ACCOGLIENZA RTI ARCOLAIO - MONDO DONNA.",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 205795.0,
+   "aggiudicato": 205795.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6549008C5B",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 892000.0,
+   "aggiudicato": 892000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 4
+  },
+  {
+   "cig": "6549001696",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 305000.0,
+   "aggiudicato": 305000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "6548992F26",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 280000.0,
+   "aggiudicato": 280000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 4
   },
   {
    "cig": "65489772C9",
@@ -816,7 +4819,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6548941513",
@@ -832,7 +4837,102 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6548774B41",
+   "data": "2015-12-29",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO LA PROVINCIA DI BOLOGNA",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO IN ECONOMIA - COTTIMO FIDUCIARIO",
+   "diretto": false,
+   "modalita": "cottimo",
+   "base": 60000.0,
+   "aggiudicato": 60000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6434618EBD",
+   "data": "2015-09-10",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 281952.0,
+   "aggiudicato": 281952.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6434506254",
+   "data": "2015-09-10",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 898425.0,
+   "aggiudicato": 898425.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "64429434C2",
@@ -848,7 +4948,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6354481B99",
@@ -864,7 +4966,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6354868AF6",
@@ -880,7 +4984,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "62387993CD",
@@ -896,7 +5002,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6111922596",
@@ -912,7 +5020,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6212750B7A",
@@ -928,7 +5038,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "621270023A",
@@ -944,7 +5056,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 45
 }

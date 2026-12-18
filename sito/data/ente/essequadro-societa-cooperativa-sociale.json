@@ -42,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ENNA"
+   "provincia": "ENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7367733D99",
@@ -58,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ENNA"
+   "provincia": "ENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "727050742D",
@@ -74,14 +78,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ENNA"
+   "provincia": "ENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "681499689A",
    "data": "2016-09-30",
    "oggetto": "PREFETTURA-U.T.G. DI CALTANISSETTA - AFFIDAMENTO DELLA GESTIONE DEI CENTRI GOVERNATIVI PER IMMIGRATI E PRECISAMENTE DEL CENTRO DI PRIMA ACCOGLIENZA E DEL CENTRO DI IDENTIFICAZIONE ",
    "amministrazione": "PREFETTURA DI CALTANISSETTA",
-   "ente": "ESSEQUADRO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SAN FILIPPO NERI COOPERATIVA SOCIALE IN LIQUIDAZIONE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -90,7 +96,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAN FILIPPO NERI COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "11372891009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSEQUADRO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06491150485",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

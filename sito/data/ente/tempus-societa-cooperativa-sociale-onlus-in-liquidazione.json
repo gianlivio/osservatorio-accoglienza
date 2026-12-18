@@ -1,11 +1,16 @@
 {
  "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
  "cf": "01174800258",
- "affidamenti": 1,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 5,
+ "diretti": 2,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2016": {
+   "affidamenti": 4,
+   "diretti": 2,
+   "quota_diretti": 50.0
+  },
+  "2017": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -13,6 +18,57 @@
  },
  "province": [],
  "contratti": [
+  {
+   "cig": "692843449B",
+   "data": "2017-01-03",
+   "oggetto": "ACCOGLIENZA ED ASSISTENZA AI CITTADINI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9607500.0,
+   "aggiudicato": 4962525.53,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BLHYSTER SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01198120253",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": null
+    },
+    {
+     "nome": "CISA DI BONA GIANANTONIO",
+     "cf": "00998330252",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 5
+  },
   {
    "cig": "68438267DF",
    "data": "2016-10-05",
@@ -27,7 +83,133 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6749723F9C",
+   "data": "2016-06-16",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2882220.0,
+   "aggiudicato": 2882220.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "674957557D",
+   "data": "2016-06-16",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 551548.0,
+   "aggiudicato": 551548.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "66639999EF",
+   "data": "2016-04-15",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3252372.0,
+   "aggiudicato": 3193310.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 4
 }

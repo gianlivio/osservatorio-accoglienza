@@ -1,10 +1,15 @@
 {
  "nome": "PIO ISTITUTO SACRO CUORE DI GESU'",
  "cf": "80001230442",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
    "affidamenti": 1,
    "diretti": 1,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "ASCOLI PICENO",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,101 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ASCOLI PICENO"
+   "provincia": "ASCOLI PICENO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "7070094A21",
+   "data": "2017-05-12",
+   "oggetto": "ACCORDO QUADRO PER L' AFFIDAMENTO DEL SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI ASCOLI PICENO",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "COOPERATIVA SOCIALE LELLA 2001",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 12343276.8,
+   "aggiudicato": 1430701.93,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "AMA - AQUILONE COOPERATIVA SOCIALE",
+     "cf": "01237130446",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "ON THE ROAD SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91009900670",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI PROCURA DELL'ISTITUTO DELLE SUORE OBLATE DEL SANTISSIMO R EDENTORE",
+     "cf": "00766240584",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "VIVA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02314470440",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MISERICORDIA DI ASCOLI PICENO",
+     "cf": "92056480442",
+     "ruolo": null
+    },
+    {
+     "nome": "CONF.NAZIONALE MISERICORDIE D'ITALIA",
+     "cf": "80006790481",
+     "ruolo": null
+    },
+    {
+     "nome": "PIO ISTITUTO SACRO CUORE DI GESU'",
+     "cf": "80001230442",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ROOTS OF LIFE",
+     "cf": "97696230586",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEDI S.R.L.",
+     "cf": "02001510441",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ASCOLI PICENO",
+   "ruolo": "mandante",
+   "altri": 13
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 1,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 4,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -123,7 +123,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -144,7 +144,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 16,
    "canale_ente_locale": 9,
-   "enti_gestori": 6,
+   "enti_gestori": 8,
    "copertura_vincitore": 28.0,
    "copertura_esito": 28.0
   },
@@ -165,7 +165,7 @@
    "prosecuzioni": 5,
    "canale_prefettura": 13,
    "canale_ente_locale": 12,
-   "enti_gestori": 9,
+   "enti_gestori": 11,
    "copertura_vincitore": 48.0,
    "copertura_esito": 48.0
   },
@@ -186,7 +186,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 8,
    "canale_ente_locale": 21,
-   "enti_gestori": 14,
+   "enti_gestori": 17,
    "copertura_vincitore": 86.2,
    "copertura_esito": 86.2
   },
@@ -207,7 +207,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 22,
    "canale_ente_locale": 28,
-   "enti_gestori": 27,
+   "enti_gestori": 30,
    "copertura_vincitore": 84.0,
    "copertura_esito": 88.0
   }
@@ -524,12 +524,32 @@
   {
    "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
    "cf": "02354610640",
-   "affidamenti": 18
+   "affidamenti": 19
   },
   {
    "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
    "cf": "04842311211",
-   "affidamenti": 6
+   "affidamenti": 9
+  },
+  {
+   "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+   "cf": "02662510649",
+   "affidamenti": 5
+  },
+  {
+   "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "04745431215",
+   "affidamenti": 4
+  },
+  {
+   "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "cf": "01662340627",
+   "affidamenti": 4
+  },
+  {
+   "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "cf": "06390101217",
+   "affidamenti": 3
   },
   {
    "nome": "SOCIETA' COOPERATIVA SOCIALE UMANITAS",
@@ -542,34 +562,14 @@
    "affidamenti": 3
   },
   {
-   "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
-   "cf": "06390101217",
-   "affidamenti": 2
-  },
-  {
    "nome": "UNITY AND FRIENDSHIP",
    "cf": "93102590614",
-   "affidamenti": 2
-  },
-  {
-   "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "04745431215",
    "affidamenti": 2
   },
   {
    "nome": "LA RADICE DI COIRA SOCIETA' COOPERATIVA SOCIALE A R.L.ENTE DEL TE RZO SETTORE IN FORMA ABBREVIATA:LA RADICE DI COIRA - COOP. SOC. A R.L. - ETS",
    "cf": "09852681213",
    "affidamenti": 2
-  },
-  {
-   "nome": "LA ROCCA                 MARILENA",
-   "cf": "LRCMLN91L67H703F",
-   "affidamenti": 1
-  },
-  {
-   "nome": "ASSOCIAZIONE UNITY AND FRIENDSHIP",
-   "cf": "04244540615",
-   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [
@@ -890,7 +890,7 @@
    "data": "2025-06-16",
    "oggetto": "PROCEDURA APERTA, AI SENSI DEGLI ARTT. 14, 71 E 108 DEL D.LGS. N.36/2023, TRAMITE PIATTAFORMA TELEMATICA PER L'AFFIDAMENTO DEL <<SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRE L",
    "amministrazione": "COMUNE DI TORRE LE NOCELLE",
-   "ente": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -898,7 +898,20 @@
    "aggiudicato": 901185.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B73FE9E79C",
@@ -920,7 +933,7 @@
    "data": "2025-06-10",
    "oggetto": "PROCEDURA TELEMATICA APERTA PER AFFIDAMENTO SERVIZIO DI AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER NUMERO 69 POSTI PRESSO I COMUNI DI AVELLINO, MONTORO, ATRIPALDA E AIELLO DEL SABATO ",
    "amministrazione": "COMUNE DI PETRURO IRPINO",
-   "ente": "HOPE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -928,7 +941,35 @@
    "aggiudicato": 543662.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "HOPE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02979590649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL  MELOGRANO -  SOCIETA'  COOPERATIVA  SOCIALE  PER  AZIONI  ETS",
+     "cf": "01510890625",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B72584602C",
@@ -943,7 +984,20 @@
    "aggiudicato": 796096.13,
    "durata_gg": 30.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IDEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09701231210",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TASMJLA COOPERATIVA SOCIALE",
+     "cf": "04897571214",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B6FFB85124",
@@ -965,7 +1019,7 @@
    "data": "2025-05-21",
    "oggetto": "PROCEDURA APERTA, AI SENSI DEGLI ARTT. 14, 71 E 108 DEL D.LGS. N.36/2023, TRAMITE PIATTAFORMA TELEMATICA PREDISPOSTAAFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER NUMERO 44 POSTI PRESSO I",
    "amministrazione": "COMUNE DI PETRURO IRPINO",
-   "ente": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -973,7 +1027,30 @@
    "aggiudicato": 1216075.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "ausiliaria"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "ausiliaria"
+    },
+    {
+     "nome": "IL  MELOGRANO -  SOCIETA'  COOPERATIVA  SOCIALE  PER  AZIONI  ETS",
+     "cf": "01510890625",
+     "ruolo": "ausiliaria"
+    }
+   ]
   },
   {
    "cig": "B6B35DBAF7",
@@ -1228,7 +1305,20 @@
    "aggiudicato": 716167.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B5BAE469EC",
@@ -1378,7 +1468,25 @@
    "aggiudicato": 571280.43,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B430C12ECB",
@@ -1415,7 +1523,7 @@
    "data": "2024-10-07",
    "oggetto": "AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER NUMERO 69 POSTI PRESSO I COMUNI DI AVELLINO, MONTORO, ATRIPALDA E AIELLO DEL SABATO IN SENO AL SIPROIMI (EX SPRAR) A FAVORE DI NUCLEI FAMILI",
    "amministrazione": "COMUNE DI PETRURO IRPINO",
-   "ente": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
    "procedura": "PROCEDURA NEGOZIATA CON PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -1423,14 +1531,32 @@
    "aggiudicato": 185150.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2A466E53B",
    "data": "2024-07-31",
    "oggetto": "<P><STRONG>PROCEDURA APERTA AI SENSI DELL’ARTICOLO 71 DEL CODICE RELATIVA AD APPALTO DEL SERVIZIO DEL SAI _ PROG-1046-PR_CAMPANIA, PER DURATA DECORRENTE DALLA STIPULA DEL CONTRATTO",
    "amministrazione": "AZIENDA SPECIALE CONSORTILE PER LA GESTIONE ASSOCIATA DELLE POLITICHE SOCIALI NELL AMBITO A1",
-   "ente": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1438,7 +1564,25 @@
    "aggiudicato": 3546014.29,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOLIDARCI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "93045010613",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B27D886E9F",
@@ -1565,7 +1709,7 @@
    "data": "2024-06-17",
    "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRE LE NOCELLE IN SENO AL SAI - SIPROIMI (EX SPRAR) A FAVORE DI RICHIEDE",
    "amministrazione": "COMUNE DI TORRE LE NOCELLE",
-   "ente": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1573,7 +1717,20 @@
    "aggiudicato": 134942.47,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2043DD2E1",
@@ -1775,7 +1932,7 @@
    "data": "2024-01-31",
    "oggetto": "IL SERVIZIO OGGETTO DI APPALTO, MEGLIO DESCRITTO NEGLI ELABORATI PROGETTUALI ALLEGATI AL PRESENTE, IN PARTICOLARE NEL CAPITOLATO SPECIALE DI APPALTO, NELLE LINEE GUIDA PER IL FUNZI",
    "amministrazione": "COMUNE DI MERCOGLIANO",
-   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
    "procedura": "ND P1_20",
    "diretto": false,
    "modalita": "altro",
@@ -1783,7 +1940,25 @@
    "aggiudicato": 1840997.28,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "A042E19363",
@@ -2053,7 +2228,25 @@
    "aggiudicato": 894957.0,
    "durata_gg": 180.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9873441D41",
@@ -2233,7 +2426,20 @@
    "aggiudicato": 152874.0,
    "durata_gg": 198.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9428107007",
@@ -2308,7 +2514,20 @@
    "aggiudicato": 525691.25,
    "durata_gg": 45.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE L.E.S.S. ONLUS",
+     "cf": "05478121212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9462248E0E",
@@ -2510,7 +2729,7 @@
    "data": "2022-02-25",
    "oggetto": "AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER AMPLIAMENTO NUMERO DEI POSTI PRESSO I COMUNI DI AVELLINO- ATRIPLADA ED AIELLO DEL SABATO IN SENO AL SIPROIMI (EX SPRAR) A FAVORE DI NUCLEI F",
    "amministrazione": "COMUNE DI PETRURO IRPINO",
-   "ente": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2518,7 +2737,25 @@
    "aggiudicato": 740765.32,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "90880819AF",
@@ -2563,7 +2800,20 @@
    "aggiudicato": 356657.14,
    "durata_gg": 360.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8583391653",
@@ -2668,7 +2918,25 @@
    "aggiudicato": 1835751.33,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": null
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "733618073F",
@@ -2743,7 +3011,20 @@
    "aggiudicato": 53048.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NEW FAMILY SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN LIQUIDAZION E",
+     "cf": "07410301217",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "637884556A",

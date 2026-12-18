@@ -1,10 +1,15 @@
 {
  "nome": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
  "cf": "06317480637",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
    "affidamenti": 1,
    "diretti": 1,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "NAPOLI",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,56 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B27F32675F",
+   "data": "2024-07-19",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL?ART. 11 DEL D.LGS. 142/2015 NEL TERRITO",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 91886400.0,
+   "aggiudicato": 2290842.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
+     "cf": "06317480637",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIET?? COOPERATIVA A.R.L. CRESCERE INSIEME",
+     "cf": "07462780631",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "consorzio",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 1
 }

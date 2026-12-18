@@ -1,24 +1,65 @@
 {
  "nome": "OPERA DIOCESANA PATRONATO SAN VINCENZO",
  "cf": "80024390165",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2016": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "BERGAMO",
+   "affidamenti": 1
+  }
+ ],
  "contratti": [
+  {
+   "cig": "67705480F6",
+   "data": "2016-08-03",
+   "oggetto": "ACCOGLIENZA MIGRANTI E GESTIONE SERVIZI CONNESSI",
+   "amministrazione": "MINISTERO DELL INTERNO - PREFETTURA DI BERGAMO",
+   "ente": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3511200.0,
+   "aggiudicato": 1003939.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CORPORATE LOGISTICA SRL IN LIQUIDAZIONE",
+     "cf": "03982760716",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA DIOCESANA PATRONATO SAN VINCENZO",
+     "cf": "80024390165",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BERGAMO",
+   "ruolo": null,
+   "altri": 2
+  },
   {
    "cig": "674201137B",
    "data": "2016-07-01",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA IMMIGRATI E DEI SERVIZI CONNESSI",
    "amministrazione": "MINISTERO DELL INTERNO - PREFETTURA DI BERGAMO",
-   "ente": "OPERA DIOCESANA PATRONATO SAN VINCENZO",
+   "ente": "LA FENICE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -27,7 +68,38 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01956530164",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA PATRONATO SAN VINCENZO",
+     "cf": "80024390165",
+     "ruolo": null
+    },
+    {
+     "nome": "MANO TESA COOPERATIVA SOCIALE",
+     "cf": "02360580035",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SPORTIVA DILETTANTISTICA DI PROMOZIONE SOCIALE LA CO MUNE",
+     "cf": "97060060155",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE IL CANTIERE S.R.L.",
+     "cf": "01567980162",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 2
 }

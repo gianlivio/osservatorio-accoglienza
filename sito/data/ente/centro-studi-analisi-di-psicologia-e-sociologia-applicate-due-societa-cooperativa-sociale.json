@@ -1,12 +1,17 @@
 {
  "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03078531203",
- "affidamenti": 3,
+ "affidamenti": 5,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,7 +29,7 @@
  "province": [
   {
    "provincia": "BOLOGNA",
-   "affidamenti": 3
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -33,7 +38,7 @@
    "data": "2022-06-16",
    "oggetto": "SAI ANNO 2022 CONTRATTO DI SERVIZIO COMUNE DI BOLOGNA - MSNA AREA 4",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -42,7 +47,42 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "782348935C",
@@ -58,14 +98,123 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7034131C85",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUALI ENTI ATTUATORI D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14371375.0,
+   "aggiudicato": 14371375.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDODONNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03555131204",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "703405804B",
+   "data": "2017-03-31",
+   "oggetto": "FORMAZIONE E RIQUALIFICAZIONE PROFESSIONALE; ORIENTAMENTO E ACCOMPAGNAMENTO ALL'INSERIMENTO LAVORATIVO NEI CONFRONTI DI MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGE",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 676300.0,
+   "aggiudicato": 676300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "6548774B41",
    "data": "2015-12-29",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO LA PROVINCIA DI BOLOGNA",
    "amministrazione": "PREFETTURA DI BOLOGNA",
-   "ente": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO IN ECONOMIA - COTTIMO FIDUCIARIO",
    "diretto": false,
    "modalita": "cottimo",
@@ -74,7 +223,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 4
 }

@@ -1,11 +1,16 @@
 {
  "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
  "cf": "05459301213",
- "affidamenti": 5,
+ "affidamenti": 8,
  "diretti": 1,
- "quota_diretti": 20.0,
+ "quota_diretti": 12.5,
  "per_anno": {
   "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -20,20 +25,33 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2025": {
+  "2024": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
+  {
+   "provincia": "POTENZA",
+   "affidamenti": 3
+  },
   {
    "provincia": "AVELLINO",
    "affidamenti": 2
   },
   {
-   "provincia": "POTENZA",
-   "affidamenti": 2
+   "provincia": "FOGGIA",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "NAPOLI",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -51,7 +69,96 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B702F347B3",
+   "data": "2025-05-27",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER LINDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE NELLAMBITO DEL SAI SISTEMA ACCOGLIENZ",
+   "amministrazione": "COMUNE DI SAN SEVERINO LUCANO",
+   "ente": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1408087.97,
+   "aggiudicato": 1253572.52,
+   "durata_gg": 30.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BE HUMAN SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10429481210",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "B376F593B6",
+   "data": "2024-10-17",
+   "oggetto": "ACCORDO QUADRO PER L'AFFIDAMENTO DELLE ATTIVITÀ DI ACCOGLIENZA INTEGRATA, SIA ORDINARIA SIA RELATIVO AMPLIAMENTO, NELL'AMBITO DELLA RETE SAI (SISTEMA ACCOGLIENZA INTEGRAZIONE) - 20",
+   "amministrazione": "COMUNE DI NAPOLI",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3256420.5,
+   "aggiudicato": 2373172.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 6
   },
   {
    "cig": "9706785462",
@@ -67,7 +174,22 @@
    "durata_gg": 900.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVASS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01142200771",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9634341DB1",
@@ -83,7 +205,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "90890877DD",
@@ -99,7 +223,40 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8600673BE0",
+   "data": "2021-01-28",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI APRICENA",
+   "ente": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1292708.33,
+   "aggiudicato": 1292708.33,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ACSOM - COOPERATIVA SOCIALE",
+     "cf": "08565651216",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "85142082B6",
@@ -115,7 +272,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL MIRTO COOPERATIVA SOCIALE",
+     "cf": "07126861215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 5
 }

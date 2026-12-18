@@ -1,11 +1,26 @@
 {
  "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
  "cf": "01364040285",
- "affidamenti": 2,
- "diretti": 1,
- "quota_diretti": 50.0,
+ "affidamenti": 8,
+ "diretti": 3,
+ "quota_diretti": 37.5,
  "per_anno": {
   "2021": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 3,
+   "diretti": 2,
+   "quota_diretti": 66.7
+  },
+  "2024": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -19,7 +34,7 @@
  "province": [
   {
    "provincia": "PADOVA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -37,7 +52,279 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": "consorzio",
+   "altri": 0
+  },
+  {
+   "cig": "B22DFA3348",
+   "data": "2024-06-21",
+   "oggetto": "SERVIZI ACCOGLIENA MIGRANTI IN SINGOLE UNIT� ABITATIVE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 189314550.0,
+   "aggiudicato": 1027656.19,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "consorzio",
+   "altri": 10
+  },
+  {
+   "cig": "A02BD61CA2",
+   "data": "2023-12-01",
+   "oggetto": "SERVIZIO ACCOGLIENZA MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 533428.43,
+   "aggiudicato": 533428.43,
+   "durata_gg": 365.0,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GRUPPO R SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03681420281",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "99850671F5",
+   "data": "2023-07-25",
+   "oggetto": "AFFIDAMENTO DIRETTO ACCOGLIENZA MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 128212.54,
+   "aggiudicato": 128212.54,
+   "durata_gg": 90.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLIS NOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01269370282",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "9555710559",
+   "data": "2023-03-15",
+   "oggetto": "PROCEDURA NEGOZIATA PER L'AFFIDAMENTO SERVIZIO ACCOGLIENZA CITTADINI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "COOPERATIVA SOCIALE F.A.I. PADOVA",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 6503899.5,
+   "aggiudicato": 1460019.2,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE F.A.I. PADOVA",
+     "cf": "01889870281",
+     "ruolo": null
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO R SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03681420281",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "93290607D9",
+   "data": "2022-09-22",
+   "oggetto": "PROCEDURA NEGOZIATA PER L'AFFIDAMENTO SERVIZIO ACCOGLIENZA CITTADINI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "GRUPPO R SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 3468000.0,
+   "aggiudicato": 638979.6,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GRUPPO R SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03681420281",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDALIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04828390288",
+     "ruolo": null
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": null
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "8774766DF6",
@@ -53,7 +340,114 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": null
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "8774746D75",
+   "data": "2021-06-14",
+   "oggetto": "GARA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI IN CENTRI COSTITUITI DA SINGOLE UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 32101083.0,
+   "aggiudicato": 17119011.83,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDALIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04828390288",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": null
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": null
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 12
   }
- ]
+ ],
+ "condivisi": 7
 }

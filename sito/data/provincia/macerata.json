@@ -105,7 +105,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 6,
    "canale_ente_locale": 3,
-   "enti_gestori": 2,
+   "enti_gestori": 4,
    "copertura_vincitore": 33.3,
    "copertura_esito": 33.3
   },
@@ -147,7 +147,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 14,
    "canale_ente_locale": 2,
-   "enti_gestori": 7,
+   "enti_gestori": 8,
    "copertura_vincitore": 62.5,
    "copertura_esito": 93.8
   }
@@ -284,8 +284,18 @@
    "affidamenti": 3
   },
   {
+   "nome": "FONDAZIONE DI CULTO E RELIGIONE VATICANO II",
+   "cf": "80002750430",
+   "affidamenti": 3
+  },
+  {
    "nome": "COMUNITA' PAPA GIOVANNI XXIII",
    "cf": "00310810221",
+   "affidamenti": 2
+  },
+  {
+   "nome": "PACE IN TERRA ONLUS",
+   "cf": "90022510425",
    "affidamenti": 2
   },
   {
@@ -297,16 +307,6 @@
    "nome": "COOPERATIVA SOCIALE RAPADURA SOCIETA' COOPERATIVA IN SIGLA COOPER ATIVA SOCIALE RAPADURA S.C.",
    "cf": "01630170437",
    "affidamenti": 2
-  },
-  {
-   "nome": "FONDAZIONE DI CULTO E RELIGIONE VATICANO II",
-   "cf": "80002750430",
-   "affidamenti": 2
-  },
-  {
-   "nome": "PACE IN TERRA ONLUS",
-   "cf": "90022510425",
-   "affidamenti": 1
   },
   {
    "nome": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
@@ -382,7 +382,7 @@
    "data": "2025-02-10",
    "oggetto": "S.U.A. PER LA PREFETTURA - U.T.G. DI MACERATA. PROCEDURA APERTA PER L'AFFIDAMENTO MEDIANTE ACCORDO QUADRO CON PIÃÃÃÂ¹ OPERATORI ECONOMICI, SENZA SUCCESSIVO CONFRONTO COMPETIT",
    "amministrazione": "PREFETTURA DI MACERATA",
-   "ente": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+   "ente": "FONDAZIONE DI CULTO E RELIGIONE VATICANO II",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -390,7 +390,20 @@
    "aggiudicato": 13197159.0,
    "durata_gg": 36.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DI CULTO E RELIGIONE VATICANO II",
+     "cf": "80002750430",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B58CF5E331",
@@ -555,7 +568,20 @@
    "aggiudicato": 8576044.95,
    "durata_gg": 36.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE RAPADURA SOCIETA' COOPERATIVA IN SIGLA COOPER ATIVA SOCIALE RAPADURA S.C.",
+     "cf": "01630170437",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PACE IN TERRA ONLUS",
+     "cf": "90022510425",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B4D2AFC5D3",
@@ -982,7 +1008,7 @@
    "data": "2023-12-19",
    "oggetto": "PERCORSI DI INCLUSIONE SOCIALE PER MSNA",
    "amministrazione": "COMUNE DI MACERATA",
-   "ente": "COOPERATIVA SOCIALE P.A.R.S. - PREVENZIONE ASSISTENZA REINSERIMENTO SOCIALE - PIO CAROSI -  IMPRESA SOCIALE ETS",
+   "ente": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -990,7 +1016,25 @@
    "aggiudicato": 121107.0,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
+     "cf": "01091610434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE P.A.R.S. - PREVENZIONE ASSISTENZA REINSERIMENTO SOCIALE - PIO CAROSI -  IMPRESA SOCIALE ETS",
+     "cf": "93011660433",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE GLATAD ONLUS",
+     "cf": "01040320432",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A005975353",

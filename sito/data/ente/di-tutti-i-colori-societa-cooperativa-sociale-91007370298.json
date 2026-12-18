@@ -1,13 +1,23 @@
 {
  "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
  "cf": "91007370298",
- "affidamenti": 3,
- "diretti": 1,
+ "affidamenti": 6,
+ "diretti": 2,
  "quota_diretti": 33.3,
  "per_anno": {
-  "2018": {
+  "2016": {
    "affidamenti": 1,
-   "diretti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 2,
+   "diretti": 2,
    "quota_diretti": 100.0
   },
   "2024": {
@@ -19,7 +29,7 @@
  "province": [
   {
    "provincia": "ROVIGO",
-   "affidamenti": 3
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -37,7 +47,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROVIGO"
+   "provincia": "ROVIGO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1E6277FA6",
@@ -53,7 +65,80 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROVIGO"
+   "provincia": "ROVIGO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "751100663A",
+   "data": "2018-08-01",
+   "oggetto": "SERVIZI TEMPORANEA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE ANNO 2018",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 314960.0,
+   "aggiudicato": 314960.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 9
   },
   {
    "cig": "751063433F",
@@ -69,7 +154,180 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ROVIGO"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "7173760606",
+   "data": "2017-08-18",
+   "oggetto": "SERVIZI DI TEMPORANEA ACCOGLIENZA STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 34748000.0,
+   "aggiudicato": 2460256.233,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "6580696222",
+   "data": "2016-02-05",
+   "oggetto": "SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4966500.0,
+   "aggiudicato": 908490.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": "mandante",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 4
 }

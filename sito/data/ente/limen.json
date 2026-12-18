@@ -1,7 +1,7 @@
 {
  "nome": "LIMEN",
  "cf": "97092220793",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -15,6 +15,11 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 0,
@@ -24,7 +29,7 @@
  "province": [
   {
    "provincia": "CATANZARO",
-   "affidamenti": 3
+   "affidamenti": 4
   }
  ],
  "contratti": [
@@ -33,7 +38,7 @@
    "data": "2024-06-28",
    "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO TITOLARE DI STRUTTURA TERRITORIALMENTE RICADENTE NEL COMUNE DI TIRIOLO O DEL COMUNE PARTNER ASSOCIATO DI SETTINGIANO PER LA GESTIONE DI S.A.I. A FAVOR",
    "amministrazione": "COMUNE DI TIRIOLO",
-   "ente": "LIMEN",
+   "ente": "FONDAZIONE CITTA' SOLIDALE - ENTE DEL TERZO SETTORE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -42,14 +47,60 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA' SOLIDALE - ENTE DEL TERZO SETTORE",
+     "cf": "02273080792",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIMEN",
+     "cf": "97092220793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "8964631786",
+   "data": "2021-12-09",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "UNIONE DEI COMUNI DEL VERSANTE IONICO",
+   "ente": "FONDAZIONE CITTA' SOLIDALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 839177.88,
+   "aggiudicato": 839177.88,
+   "durata_gg": 670.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA' SOLIDALE ONLUS",
+     "cf": "02273080792",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIMEN",
+     "cf": "97092220793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "84909265CB",
    "data": "2020-11-04",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "UNIONE DEI COMUNI DEL VERSANTE IONICO",
-   "ente": "LIMEN",
+   "ente": "FONDAZIONE CITTA' SOLIDALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -58,14 +109,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA' SOLIDALE ONLUS",
+     "cf": "02273080792",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIMEN",
+     "cf": "97092220793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "72164177B1",
    "data": "2017-10-04",
    "oggetto": "INDIVIDUARE IL SOGGETTO CHE COPROGETTA CON IL COMUNE DI SATRIANO ED IN SEGUITO ATTUA IL PROGETTO 'SPRAR CAT. ORDINARI', PER IL QUALE IL COMUNE DI SATRIANO HA CHIESTO LA PROSECUZION",
    "amministrazione": "COMUNE DI SATRIANO",
-   "ente": "LIMEN",
+   "ente": "FONDAZIONE CITTA' SOLIDALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -74,7 +140,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA' SOLIDALE ONLUS",
+     "cf": "02273080792",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIMEN",
+     "cf": "97092220793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 4
 }

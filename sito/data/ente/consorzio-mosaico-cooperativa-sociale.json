@@ -1,9 +1,9 @@
 {
  "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
  "cf": "03694380407",
- "affidamenti": 9,
+ "affidamenti": 11,
  "diretti": 2,
- "quota_diretti": 22.2,
+ "quota_diretti": 18.2,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
@@ -11,7 +11,7 @@
    "quota_diretti": 0.0
   },
   "2020": {
-   "affidamenti": 3,
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,15 +24,51 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "RIMINI",
-   "affidamenti": 9
+   "affidamenti": 11
   }
  ],
  "contratti": [
+  {
+   "cig": "B99DFC6052",
+   "data": "2025-12-17",
+   "oggetto": "AFFIDAMENTO DIRETTO SAI CAT MSNA CUP C95I25000330001 PER IL PERIODO 01 01 2026- 31. 10. 2026 RTI 01433850409 DEL 51% MANDATARIA, E 49% 03694380407 MANDANTE",
+   "amministrazione": "COMUNE DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "ALTRA PROCEDURA A FASE UNICA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 728098.24,
+   "aggiudicato": 728098.24,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+     "cf": "03694380407",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "96904246DB",
    "data": "2023-03-08",
@@ -47,14 +83,16 @@
    "durata_gg": 944.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9516723841",
    "data": "2022-12-27",
    "oggetto": "RINNOVO PROGETTO ATTUATIVO E GESTIONE DI SERVIZI DIACCOGLIENZA INTEGRATA IN FAVORE DI MINORI STRANIERI NONACCOMPAGNATI (QUALI I CITTADINI DI STATI NON APPARTENENTI ALL'UNIONEEUROPE",
    "amministrazione": "COMUNE DI RIMINI",
-   "ente": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -63,7 +101,22 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+     "cf": "03694380407",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "951667724D",
@@ -79,7 +132,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9170624E51",
@@ -95,7 +150,9 @@
    "durata_gg": 275.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9170653642",
@@ -111,7 +168,9 @@
    "durata_gg": 275.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84641716DE",
@@ -127,7 +186,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "838136485E",
@@ -143,7 +204,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "81490329EF",
+   "data": "2020-01-17",
+   "oggetto": "RINNOVO CONTRATTO DI APPALTO PROGETTO SPRAR CATEGORIA MSNA 01/01/2020-30/06/2020 DM. 18/11/2019",
+   "amministrazione": "COMUNE DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 391712.82,
+   "aggiudicato": 391712.82,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+     "cf": "03694380407",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "814900754F",
@@ -159,7 +253,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6996609864",
@@ -175,7 +271,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

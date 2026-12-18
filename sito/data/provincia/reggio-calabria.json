@@ -39,7 +39,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 5,
-   "enti_gestori": 5,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 3,
+   "enti_gestori": 5,
    "copertura_vincitore": 75.0,
    "copertura_esito": 75.0
   },
@@ -124,7 +124,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 3,
    "canale_ente_locale": 8,
-   "enti_gestori": 4,
+   "enti_gestori": 7,
    "copertura_vincitore": 36.4,
    "copertura_esito": 36.4
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 1,
    "canale_ente_locale": 15,
-   "enti_gestori": 10,
+   "enti_gestori": 13,
    "copertura_vincitore": 62.5,
    "copertura_esito": 62.5
   }
@@ -535,8 +535,8 @@
    "affidamenti": 1
   },
   {
-   "nome": "ARCI REGGIO CALABRIA APS",
-   "cf": "92024270800",
+   "nome": "CONSORZIO OFFICINE SOLIDALI SOCIETA' IMPRESA SOCIALE CONSORTILE A RESPONSABILITA' LIMITATA IN SIGLA CONSORZIO OFFICINE SOLIDALI S.C.R.L.",
+   "cf": "16080331008",
    "affidamenti": 1
   }
  ],
@@ -613,7 +613,7 @@
    "data": "2025-08-12",
    "oggetto": "RECUPERO DI EDIFICI RESIDENZIALI NEL CENTRO STORICO DI FERRUZZANO",
    "amministrazione": "COMUNE DI FERRUZZANO",
-   "ente": "RONDINELLI GIUSEPPE",
+   "ente": "CSA COSTRUZIONI S.R.L",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -621,7 +621,20 @@
    "aggiudicato": 153417.1,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CSA COSTRUZIONI S.R.L",
+     "cf": "03288200805",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "RONDINELLI GIUSEPPE",
+     "cf": "RNDGPP46P12D049B",
+     "ruolo": "ausiliaria"
+    }
+   ]
   },
   {
    "cig": "B7C2C4A84C",
@@ -681,7 +694,20 @@
    "aggiudicato": 525772.42,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EUROCOOP SERVIZI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01617330806",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02434660805",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B6C6017755",
@@ -703,7 +729,7 @@
    "data": "2025-05-08",
    "oggetto": "SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENTI ASILO RELATIVA AL FONDO NAZIONALE PER LE POLITICHE E I SERVIZI DELL'ASILO, PERIODO 01/06/2025 - 31/12/2025 (PRO",
    "amministrazione": "COMUNE DI SEMINARA",
-   "ente": "ARCI REGGIO CALABRIA APS",
+   "ente": "CONSORZIO OFFICINE SOLIDALI SOCIETA' IMPRESA SOCIALE CONSORTILE A RESPONSABILITA' LIMITATA IN SIGLA CONSORZIO OFFICINE SOLIDALI S.C.R.L.",
    "procedura": "PROCEDURA NEGOZIATA CON PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -711,7 +737,20 @@
    "aggiudicato": 150833.31,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OFFICINE SOLIDALI SOCIETA' IMPRESA SOCIALE CONSORTILE A RESPONSABILITA' LIMITATA IN SIGLA CONSORZIO OFFICINE SOLIDALI S.C.R.L.",
+     "cf": "16080331008",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI REGGIO CALABRIA APS",
+     "cf": "92024270800",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B62C36CBD2",
@@ -1251,7 +1290,25 @@
    "aggiudicato": 5173866.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "F&N S.R.L.S. - SOCIETA' A RESPONSABILITA' LIMITATA UNIPERSONALE SEMPLIFICATA",
+     "cf": "02998350801",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERI DI FARE - S.R.L.",
+     "cf": "02923310805",
+     "ruolo": null
+    },
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "917212442B",
@@ -1266,7 +1323,20 @@
    "aggiudicato": 2050765.39,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": null
+    },
+    {
+     "nome": "WE4YOU  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03011770801",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "91770472C2",
@@ -1303,7 +1373,7 @@
    "data": "2022-02-09",
    "oggetto": "SERVIZI DI ACCOGLIENZA DEL SISTEMA DI PROTEZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONALE (SAI)",
    "amministrazione": "COMUNE DI MONASTERACE",
-   "ente": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABCOOP SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -1311,7 +1381,20 @@
    "aggiudicato": 674218.32,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABCOOP SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02791150804",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02434660805",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8787135D2F",
@@ -1476,7 +1559,25 @@
    "aggiudicato": 49995.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO SUORE DELLA CARITÀ SOTTO LA PROTEZIONE DI SAN VINCENZO DE PAOLI",
+     "cf": "01066191006",
+     "ruolo": null
+    },
+    {
+     "nome": "PROVINCIA ITALIANA DELLA CONGREGAZIONE DEI FIGLI DELL'IMMACOLATA CONCEZIONE",
+     "cf": "13322581003",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERAZIONE SUD PER LEUROPA",
+     "cf": "02660160793",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7383881B5A",
@@ -1536,7 +1637,25 @@
    "aggiudicato": 44415.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PROVINCIA ITALIANA DELLA CONGREGAZIONE DEI FIGLI DELL'IMMACOLATA CONCEZIONE",
+     "cf": "13322581003",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERAZIONE SUD PER LEUROPA",
+     "cf": "02660160793",
+     "ruolo": null
+    },
+    {
+     "nome": "ISTITUTO SUORE DELLA CARITÀ SOTTO LA PROTEZIONE DI SAN VINCENZO DE PAOLI",
+     "cf": "01066191006",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "71089879A6",
@@ -1626,7 +1745,20 @@
    "aggiudicato": 67320.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERAZIONE SUD PER LEUROPA",
+     "cf": "02660160793",
+     "ruolo": null
+    },
+    {
+     "nome": "ISTITUTO SUORE DELLA CARITÀ SOTTO LA PROTEZIONE DI SAN VINCENZO DE PAOLI",
+     "cf": "01066191006",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6971326833",
@@ -1641,7 +1773,20 @@
    "aggiudicato": 70650.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO SUORE DELLA CARITÀ SOTTO LA PROTEZIONE DI SAN VINCENZO DE PAOLI",
+     "cf": "01066191006",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERAZIONE SUD PER LEUROPA",
+     "cf": "02660160793",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6809824C87",
@@ -1671,7 +1816,20 @@
    "aggiudicato": 62145.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERAZIONE SUD PER LEUROPA",
+     "cf": "02660160793",
+     "ruolo": null
+    },
+    {
+     "nome": "ISTITUTO SUORE DELLA CARITÀ SOTTO LA PROTEZIONE DI SAN VINCENZO DE PAOLI",
+     "cf": "01066191006",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6782313DBB",
@@ -1686,7 +1844,20 @@
    "aggiudicato": 54225.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PROVINCIA ITALIANA DELLA CONGREGAZIONE DEI FIGLI DELL'IMMACOLATA CONCEZIONE",
+     "cf": "13322581003",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERAZIONE SUD PER LEUROPA",
+     "cf": "02660160793",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "67839157C0",

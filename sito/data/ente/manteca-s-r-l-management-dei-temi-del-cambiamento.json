@@ -1,14 +1,14 @@
 {
  "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
  "cf": "01742590761",
- "affidamenti": 7,
- "diretti": 5,
- "quota_diretti": 71.4,
+ "affidamenti": 19,
+ "diretti": 15,
+ "quota_diretti": 78.9,
  "per_anno": {
   "2015": {
-   "affidamenti": 5,
-   "diretti": 3,
-   "quota_diretti": 60.0
+   "affidamenti": 17,
+   "diretti": 13,
+   "quota_diretti": 76.5
   },
   "2017": {
    "affidamenti": 1,
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "POTENZA",
-   "affidamenti": 7
+   "affidamenti": 19
   }
  ],
  "contratti": [
@@ -42,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "706838362C",
@@ -58,7 +60,147 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "66638005B8",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALL'ATI SOC.COOP.VA SOCIALE MULTISERVICE SUD (P.I. 01650770769) + ASSOCIAZIONE LE ROSE DI ATACAMA SERVIZIO DI ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - PROROGA TE",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 207669.0,
+   "aggiudicato": 207669.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "66637761EB",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC. OPERA A R.L. - P.I. 01156280768 - SERVIZIO ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - II PROROGA TECNICA - PERIODO 15 APRILE 2016 / 30 GIUGNO 2016",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 58932.72,
+   "aggiudicato": 58932.72,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6663772E9A",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC.COOP.VA SOCIALE SOLIDARIETA' - P.I. 04753020728 - SERVIZIO DI ACCOGLIENZA MIGRANTI SEGUITO ACCORDO QUADRO - II PROROGA TECNICA - PERIODO 15 APRILE 2016 / 30 GI",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 72949.8,
+   "aggiudicato": 72949.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "666375616A",
@@ -74,7 +216,129 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6663739362",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC.COOP.VA SOC. GLOBAL SERVICE - P.I. 01855170765 -SERVIZIO ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - II PROROGA TECNICA - PERIODO 15 APRILE 2016 / 30 GIUGN",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 395010.0,
+   "aggiudicato": 395010.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6612063EFC",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC.COOP.VA SOCIALE SOLIDARIETA' - P.I. 04753020728 - SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1^ MARZO 2016 /14 APRILE 2016 - PROROGA TECNCIA",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 42633.0,
+   "aggiudicato": 42633.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "6612000B00",
@@ -90,7 +354,379 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6611970241",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC.COOP.VA SOCIALE GLOBAL SERVICE - P.I.01855170765 - SERVIZIO ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - PERIODO 1^ MARZO 2016/14 APRILE 2016 - PROROGA TECN",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 192375.0,
+   "aggiudicato": 192375.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6609693B34",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALL'ATI SOCIETÀ COOPERATIVA SOCIALE MULTISERVICE SUD (P.I. 01650770769) + ASSOCIAZIONE DI PROMOZIONE SOCIALE LE ROSE DI ATACAMA - SEGUITO ACCORDO QUADRO 6406354290 - SE",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 142941.0,
+   "aggiudicato": 142941.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6540806BDA",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC. COOP.VA SOCIALE SOLIDARIETA' - P.I. 04753020728 - SERVIZIO ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - PERIODO 31 DICEMBRE 2015 /29 EBBRAIO 2016",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 57791.4,
+   "aggiudicato": 57791.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6540751E76",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA SOC. MANTECA SRL - P.I. 01742590761 - SERVIZIO ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - PERIODO 31 DICEMBRE 2015 / 29 FEBBRAIO 2016 -",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 264313.0,
+   "aggiudicato": 264313.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6540695044",
+   "data": "2015-12-30",
+   "oggetto": "AFFIDAMENTO ALLA GLOBAL SERVICE - P.I.01855170765 - SERVIZIO DI ACCOGLIENZA MIGRANTI A SEGUITO ACCORDO QUADRO - PERIODO 31 DICEMBRE 2015 / 29 FEBBRAIO 2016 -",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 260775.0,
+   "aggiudicato": 260775.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "652955573D",
+   "data": "2015-12-21",
+   "oggetto": "PROCEDURA APERTA VOLTA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON PIU' SOGGETTI ECONOMICI PER ASSICURARE I SERVIZI DI ACCOGLIENZA, E LA GESTIONE DEI SERVIZI CONNESSI, AI CITTADINI S",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8851968.0,
+   "aggiudicato": 5743769.76,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LE ROSE DI ATACAMA",
+     "cf": "01897300768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE S.S.I. - IN LIQUIDAZIONE",
+     "cf": "01934300763",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 8
+  },
+  {
+   "cig": "6406354290",
+   "data": "2015-09-24",
+   "oggetto": "PROCEDURA APERTA PER CONCLUSIONE ACCORDO QUADRO CON PIU' SOGGETTI ECONOMICI OPERANTI IN PROVINCIA DI POTENZA PER ASSICURARE SERVIZI ACCOGLIENZA AI CITTADINI STRANIERI RICHIEDENTI P",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 595200.0,
+   "aggiudicato": 582379.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "6399363966",
@@ -106,7 +742,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6370500EE4",
@@ -122,7 +760,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6339536E97",
@@ -138,7 +778,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 14
 }

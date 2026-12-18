@@ -1,24 +1,34 @@
 {
  "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
  "cf": "02616260283",
- "affidamenti": 16,
- "diretti": 14,
- "quota_diretti": 87.5,
+ "affidamenti": 22,
+ "diretti": 15,
+ "quota_diretti": 68.2,
  "per_anno": {
   "2015": {
-   "affidamenti": 7,
+   "affidamenti": 9,
    "diretti": 5,
-   "quota_diretti": 71.4
+   "quota_diretti": 55.6
   },
   "2016": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
   },
+  "2018": {
+   "affidamenti": 3,
+   "diretti": 1,
+   "quota_diretti": 33.3
+  },
   "2020": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2024": {
    "affidamenti": 7,
@@ -29,7 +39,7 @@
  "province": [
   {
    "provincia": "PADOVA",
-   "affidamenti": 7
+   "affidamenti": 10
   },
   {
    "provincia": "BELLUNO",
@@ -37,10 +47,14 @@
   },
   {
    "provincia": "VENEZIA",
-   "affidamenti": 2
+   "affidamenti": 4
   },
   {
    "provincia": "CUNEO",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "ROVIGO",
    "affidamenti": 1
   },
   {
@@ -63,7 +77,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CUNEO"
+   "provincia": "CUNEO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B364623F8B",
@@ -79,7 +95,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2A9C0DD5A",
@@ -95,7 +113,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BELLUNO"
+   "provincia": "BELLUNO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2A0FDBBFD",
@@ -111,7 +131,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BELLUNO"
+   "provincia": "BELLUNO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2198ED704",
@@ -127,7 +149,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BELLUNO"
+   "provincia": "BELLUNO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B219540E78",
@@ -143,7 +167,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BELLUNO"
+   "provincia": "BELLUNO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B09EB0DC21",
@@ -159,7 +185,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BELLUNO"
+   "provincia": "BELLUNO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "8891947AC9",
+   "data": "2021-10-06",
+   "oggetto": "ACCORDO QUADRO BIENNALE PER L'AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA PER CITTADINISTRANIERI RICHIEDENTI LA PROT. INT.LE COSTITUITI DA SINGOLE UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4280144.4,
+   "aggiudicato": 2509162.46,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EKENE COOPERATIVA SOCIALE ONLUS",
+     "cf": "05034930288",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "8581946DDD",
@@ -175,7 +239,122 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "75471129D6",
+   "data": "2018-07-23",
+   "oggetto": "SERVIZI DI ACCOGLIENZA PER RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E DI PERMESSO UMANITARIO, NELL'AMBITO DEL PROGETTO TERRITORIALE ADERENTE AL SISTEMA DI PROTEZIONE PER",
+   "amministrazione": "ACCORDO CONSORTILE PER LO SVOLGIMENTO DI STAZIONE APPALTANTE",
+   "ente": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1780559.0,
+   "aggiudicato": 1456821.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01440110284",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "7547068588",
+   "data": "2018-06-22",
+   "oggetto": "INCARICO GESTIONE SPRAR PERIODO LUGLIO-AGOSTO-SETTEMBRE 2018",
+   "amministrazione": "COMUNE PIOVE DI SACCO",
+   "ente": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 155229.0,
+   "aggiudicato": 155229.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01440110284",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MIGRANTI ONLUS",
+     "cf": "92121410283",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "73412921CF",
+   "data": "2018-01-03",
+   "oggetto": "SPRAR AFFIDAMENTO AI SENSI ART. 63 COMMA 2 DEL G.LGS N 50/2016 1.1.2018-30.6.2018",
+   "amministrazione": "COMUNE PIOVE DI SACCO",
+   "ente": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 307253.33,
+   "aggiudicato": 307253.33,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MIGRANTI ONLUS",
+     "cf": "92121410283",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01440110284",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "6689714E9E",
@@ -191,7 +370,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6537105DB0",
@@ -207,7 +388,100 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "65353483C7",
+   "data": "2015-12-24",
+   "oggetto": "SERVIZO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE ANNO 2016",
+   "amministrazione": "PREFETTURA DI VENEZIA",
+   "ente": "GESTOUR S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18273360.0,
+   "aggiudicato": 4077850.3,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GESTOUR S.R.L.",
+     "cf": "03451780278",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI PATRIARCATO DI VENEZIA",
+     "cf": "80013430279",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI ASSOCIATI C.S.S.A. SOC. COOP. A R. L.",
+     "cf": "01898930274",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GROGGIA",
+     "cf": "02917270270",
+     "ruolo": null
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "S.AR.HA. - SOCIETA' COOPERATIVA SOCIALE DI SERVIZI NELL'AREA DELL 'HANDICAP - ONLUS IN SIGLA S.AR.HA. SOC. COOP.",
+     "cf": "02393990276",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 13
   },
   {
    "cig": "6257872F53",
@@ -223,7 +497,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6244937D07",
@@ -239,7 +515,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6189321543",
@@ -255,7 +533,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6163087448",
@@ -271,7 +551,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "61630727E6",
+   "data": "2015-03-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - TERRITORIO DI COMPETENZA ULSS 13 MIRANO",
+   "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
+   "ente": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2126600.0,
+   "aggiudicato": 657506.44,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "6156155BCE",
@@ -287,7 +605,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6114505924",
@@ -303,7 +623,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 6
 }

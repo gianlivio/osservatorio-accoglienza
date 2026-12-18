@@ -1,17 +1,17 @@
 {
  "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03043241201",
- "affidamenti": 12,
- "diretti": 2,
- "quota_diretti": 16.7,
+ "affidamenti": 21,
+ "diretti": 3,
+ "quota_diretti": 14.3,
  "per_anno": {
   "2015": {
-   "affidamenti": 6,
+   "affidamenti": 10,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 3,
+   "affidamenti": 7,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,15 +24,71 @@
    "affidamenti": 2,
    "diretti": 2,
    "quota_diretti": 100.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "BOLOGNA",
-   "affidamenti": 12
+   "affidamenti": 21
   }
  ],
  "contratti": [
+  {
+   "cig": "9253554255",
+   "data": "2022-06-16",
+   "oggetto": "SAI ANNO 2022 CONTRATTO DI SERVIZIO COMUNE DI BOLOGNA - MSNA AREA 4",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 387928.57,
+   "aggiudicato": 387928.57,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 5
+  },
   {
    "cig": "78234860E3",
    "data": "2019-03-14",
@@ -47,14 +103,34 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MONDODONNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03555131204",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "7823358740",
    "data": "2019-03-14",
    "oggetto": "SPRAR 2019 - AREA 3.2 FORMAZIONE ORDINARI E VULNERABILI CON RTI CIDAS",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -63,7 +139,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "74112916CE",
@@ -79,7 +170,65 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7034131C85",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUALI ENTI ATTUATORI D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14371375.0,
+   "aggiudicato": 14371375.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDODONNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03555131204",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 6
   },
   {
    "cig": "70341181CE",
@@ -95,14 +244,95 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "7034112CD7",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA DI ACCOGLIENZA ORDINARI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUA",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "ARCISOLIDARIETA' BOLOGNA ODV",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 41084300.0,
+   "aggiudicato": 41084300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' BOLOGNA ODV",
+     "cf": "91215030379",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROVINCIA S.ANTONIO DEI FRATI MINORI",
+     "cf": "01098680372",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 6
   },
   {
    "cig": "70341067E5",
    "data": "2017-03-31",
    "oggetto": "GESTIONE DEL SITO DEDICATO AI PROGETTI SPRAR, ELABORAZIONE DI REPORTISTICA E DATI STATISTICI; INIZIATIVE DI INFORMAZIONE, DI PROMOZIONE E SENSIBILIZZAZIONE NEI CONFRONTI DI MSNA, D",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -111,14 +341,136 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "70340677B6",
+   "data": "2017-03-31",
+   "oggetto": "ORIENTAMENTO E ACCOMPAGNAMENTO LEGALE NEI CONFRONTI DI ORDINARI E VULNERABILI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECON",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1687172.0,
+   "aggiudicato": 1687172.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "703405804B",
+   "data": "2017-03-31",
+   "oggetto": "FORMAZIONE E RIQUALIFICAZIONE PROFESSIONALE; ORIENTAMENTO E ACCOMPAGNAMENTO ALL'INSERIMENTO LAVORATIVO NEI CONFRONTI DI MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGE",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 676300.0,
+   "aggiudicato": 676300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "70340444BC",
    "data": "2017-03-31",
    "oggetto": "FORMAZIONE E RIQUALIFICAZIONE PROFESSIONALE, ORIENTAMENTO E ACCOMPAGNAMENTO ALL'INSERIMENTO LAVORATIVO NEI CONFRONTI DI ORDINARI E VULNERABILI DI CUI ALLA PROCEDURA AD EVIDENZA PUB",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -127,7 +479,160 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "6549008C5B",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 892000.0,
+   "aggiudicato": 892000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6549001696",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 305000.0,
+   "aggiudicato": 305000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "6548992F26",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 280000.0,
+   "aggiudicato": 280000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "65489035B7",
@@ -143,14 +648,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6434506254",
    "data": "2015-09-10",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI BOLOGNA",
-   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -159,7 +666,53 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "639266520B",
+   "data": "2015-09-10",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO LA PROVINCIA DI BOLOGNA",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 281952.0,
+   "aggiudicato": 281952.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "641633819F",
@@ -175,7 +728,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6416917F69",
@@ -191,7 +746,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6416873B1B",
@@ -207,7 +764,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6236818108",
@@ -223,7 +782,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 15
 }

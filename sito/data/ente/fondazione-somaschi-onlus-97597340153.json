@@ -1,10 +1,15 @@
 {
  "nome": "FONDAZIONE SOMASCHI ONLUS",
  "cf": "97597340153",
- "affidamenti": 7,
- "diretti": 1,
- "quota_diretti": 14.3,
+ "affidamenti": 10,
+ "diretti": 2,
+ "quota_diretti": 20.0,
  "per_anno": {
+  "2015": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2017": {
    "affidamenti": 1,
    "diretti": 0,
@@ -16,9 +21,14 @@
    "quota_diretti": 0.0
   },
   "2020": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 1,
-   "quota_diretti": 25.0
+   "quota_diretti": 20.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   },
   "2023": {
    "affidamenti": 1,
@@ -29,7 +39,7 @@
  "province": [
   {
    "provincia": "MILANO",
-   "affidamenti": 4
+   "affidamenti": 7
   },
   {
    "provincia": "COMO",
@@ -51,14 +61,52 @@
    "durata_gg": 1461.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COMO"
+   "provincia": "COMO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "917646634D",
+   "data": "2022-04-06",
+   "oggetto": "RDO NON VINCOLANTE PER L'ENTE PER L'AFFIDAMENTO URGENTE DELLA GESTIONE DEL SISTEMA DI PRIMA ACCOGLIENZA 'CAS' IN RISPOSTA ALL'EMERGENZA PROFUGHI UCRAINI IN ACCORDO CON LA PREFETTUR",
+   "amministrazione": "COMUNE DI CERNUSCO SUL NAVIGLIO",
+   "ente": "FONDAZIONE SOMASCHI ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 117000.0,
+   "aggiudicato": 117000.0,
+   "durata_gg": 260.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOMASCHI ONLUS",
+     "cf": "97597340153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERA COMPAGNIA DI ARTI &AMP; MESTIERI SOC.COOP.SOCIALE A RL",
+     "cf": "11222820158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMIN - COOPERATIVA SOCIALE DI SOLIDARIETA'",
+     "cf": "02340750153",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "85592959AC",
    "data": "2020-12-21",
    "oggetto": "RINNOVO AFFIDAMENTO PROGETTO SPRAR IL SOLE CHE ACCOGLIE 'CATEGORIA ORDINARI' CON CAPOFILA COMUNE DI LEGNANO PERIODO 1/1/2021 -30/9/2023",
    "amministrazione": "COMUNE DI LEGNANO",
-   "ente": "FONDAZIONE SOMASCHI ONLUS",
+   "ente": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -67,7 +115,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE SOMASCHI ONLUS",
+     "cf": "97597340153",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "852820730D",
@@ -83,7 +146,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8567426F94",
@@ -99,7 +164,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "872122133E",
@@ -115,7 +182,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "848218045E",
+   "data": "2020-10-26",
+   "oggetto": "SERVIZIO SIPROIMI 2021-2023",
+   "amministrazione": "COMUNE DI MELZO",
+   "ente": "COOPERATIVA SOCIALE ELLEPIKAPPA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1277205.0,
+   "aggiudicato": 1213687.35,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE ELLEPIKAPPA - ONLUS",
+     "cf": "02961270168",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE SOMASCHI ONLUS",
+     "cf": "97597340153",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7577353581",
@@ -131,7 +231,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7303801740",
@@ -147,7 +249,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6113061186",
+   "data": "2015-02-02",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2015",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5145000.0,
+   "aggiudicato": 5145000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE AMICI DEI BAMBINI",
+     "cf": "92504680155",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ELLEPIKAPPA - ONLUS",
+     "cf": "02961270168",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SOMASCHI ONLUS",
+     "cf": "97597340153",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI MILANO - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "08466210963",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "LA TUA ISOLA SOCIETA' COOPERATIVA SOCIALE S.R.L. IN LIQUIDAZIONE",
+     "cf": "07469290964",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 11
   }
- ]
+ ],
+ "condivisi": 4
 }

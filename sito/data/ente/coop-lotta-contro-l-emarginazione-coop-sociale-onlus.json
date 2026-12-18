@@ -1,16 +1,31 @@
 {
  "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
  "cf": "94502230157",
- "affidamenti": 7,
- "diretti": 4,
- "quota_diretti": 57.1,
+ "affidamenti": 22,
+ "diretti": 15,
+ "quota_diretti": 68.2,
  "per_anno": {
   "2015": {
-   "affidamenti": 6,
-   "diretti": 4,
-   "quota_diretti": 66.7
+   "affidamenti": 17,
+   "diretti": 14,
+   "quota_diretti": 82.4
   },
   "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
+  },
+  "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -19,20 +34,149 @@
  "province": [
   {
    "provincia": "VARESE",
-   "affidamenti": 5
+   "affidamenti": 16
   },
   {
    "provincia": "MILANO",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "A020151AF3",
+   "data": "2023-10-24",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DELLA GESTIONE E ORGANIZZAZIONE DI N. 46 POSTI DI ACCOGLIENZA RIVOLTI A PERSONE DESTINATARIE DEGLI INTERVENTI DEL SISTEMA SAI AI S",
+   "amministrazione": "COMUNI INSIEME PER LO SVILUPPO SOCIALE AZ.SPEC.CONSORTILE",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2416943.9,
+   "aggiudicato": 1680148.98,
+   "durata_gg": 1096.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "9471590B52",
+   "data": "2022-11-09",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA INTEGRATA NELL'AMBITO DEL SISTEMA SAI/SIPROIMI IN FAVORE DI TITOLARI DI PROTEZIONE INTERNAZIONALE -ANNI 2023/2025",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SONDRIO",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2947977.69,
+   "aggiudicato": 2947977.69,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "93441669B6",
+   "data": "2022-07-26",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA INTEGRATA NELL'AMBITO DEL SISTEMA SAI/SIPROIMI IN FAVORE DI TITOLARI DI PROTEZIONE INTERNAZIONALE - AMPLIAMENTO",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SONDRIO",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 138500.0,
+   "aggiudicato": 138500.0,
+   "durata_gg": 180.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "85193863BB",
+   "data": "2020-11-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA INTEGRATA NELL'AMBITO DEL SISTEMA SIPROIMI IN FAVORE DI TITOLARI DI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SONDRIO",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1307041.18,
+   "aggiudicato": 1307041.18,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "71186385E9",
    "data": "2017-06-27",
    "oggetto": "ACCORDO QUADRO PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENT",
    "amministrazione": "COMUNI INSIEME PER LO SVILUPPO SOCIALE AZ.SPEC.CONSORTILE",
-   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "ente": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -41,7 +185,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO FARSI PROSSIMO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "12632510157",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "65603013A5",
@@ -57,7 +221,155 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561990573",
+   "data": "2015-11-27",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 79170.0,
+   "aggiudicato": 79170.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561881B7E",
+   "data": "2015-11-27",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 54129.53,
+   "aggiudicato": 54129.53,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561690DDF",
+   "data": "2015-11-26",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 60342.1,
+   "aggiudicato": 60342.1,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "6561849119",
@@ -73,7 +385,237 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6490747DDB",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 508760.0,
+   "aggiudicato": 508760.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6490689DFE",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 80040.0,
+   "aggiudicato": 80040.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6490596143",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 57724.36,
+   "aggiudicato": 57724.36,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6489815CBF",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 61005.2,
+   "aggiudicato": 61005.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561790069",
+   "data": "2015-09-09",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 47638.5,
+   "aggiudicato": 47638.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "6371031519",
@@ -89,7 +631,32 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "6405114348",
@@ -105,7 +672,73 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6388635461",
+   "data": "2015-07-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 80095.5,
+   "aggiudicato": 80095.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "6342221655",
@@ -121,7 +754,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6376060B27",
+   "data": "2015-06-19",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/8/2015 - 31/12/2015.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 107100.0,
+   "aggiudicato": 107100.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6270596384",
+   "data": "2015-05-26",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1338750.0,
+   "aggiudicato": 1338750.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "6113061186",
@@ -137,7 +854,73 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE AMICI DEI BAMBINI",
+     "cf": "92504680155",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ELLEPIKAPPA - ONLUS",
+     "cf": "02961270168",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SOMASCHI ONLUS",
+     "cf": "97597340153",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI MILANO - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "08466210963",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "LA TUA ISOLA SOCIETA' COOPERATIVA SOCIALE S.R.L. IN LIQUIDAZIONE",
+     "cf": "07469290964",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 11
   }
- ]
+ ],
+ "condivisi": 21
 }

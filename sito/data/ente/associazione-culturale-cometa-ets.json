@@ -1,9 +1,9 @@
 {
  "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
  "cf": "02407710843",
- "affidamenti": 6,
+ "affidamenti": 7,
  "diretti": 3,
- "quota_diretti": 50.0,
+ "quota_diretti": 42.9,
  "per_anno": {
   "2019": {
    "affidamenti": 1,
@@ -14,6 +14,11 @@
    "affidamenti": 2,
    "diretti": 1,
    "quota_diretti": 50.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2023": {
    "affidamenti": 2,
@@ -55,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A030F9EA1F",
@@ -71,7 +78,37 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+     "cf": "13669721006",
+     "ruolo": null
+    },
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "9763968948",
@@ -87,14 +124,72 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "874844445F",
+   "data": "2021-05-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PRESSO CENTRI COLLETTIVI DA 101 A 300 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "ORS ITALIA S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 48134871.0,
+   "aggiudicato": 45518443.5,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+     "cf": "13669721006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03765640366",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "85206674D8",
    "data": "2020-12-23",
    "oggetto": "SPRAR SIPROIMI PROG-207-PR-2 MILETO - ORD - TRIENNIO 01 GENNAIO 2021 31 DICEMBRE 2023 - D.M. INTERNO 7 AGOSTO 2015 - D.M. INTERNO 10 AGOSTO 2016 - FNPSA DM 18 NOVEMBRE 2019 - PROSE",
    "amministrazione": "COMUNE DI MILETO",
-   "ente": "ASSOCIAZIONE CULTURALE COMETA ETS",
+   "ente": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -103,7 +198,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8386913B8B",
@@ -119,7 +229,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8037708E75",
@@ -135,7 +247,10 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

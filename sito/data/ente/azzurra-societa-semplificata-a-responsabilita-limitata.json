@@ -1,9 +1,9 @@
 {
  "nome": "AZZURRA - SOCIETA' SEMPLIFICATA A RESPONSABILITA' LIMITATA",
  "cf": "01890890765",
- "affidamenti": 18,
+ "affidamenti": 21,
  "diretti": 2,
- "quota_diretti": 11.1,
+ "quota_diretti": 9.5,
  "per_anno": {
   "2021": {
    "affidamenti": 1,
@@ -16,7 +16,7 @@
    "quota_diretti": 33.3
   },
   "2025": {
-   "affidamenti": 11,
+   "affidamenti": 14,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -27,15 +27,136 @@
    "affidamenti": 15
   },
   {
+   "provincia": "LECCE",
+   "affidamenti": 2
+  },
+  {
    "provincia": "CATANZARO",
    "affidamenti": 1
   },
   {
    "provincia": "CHIETI",
    "affidamenti": 1
+  },
+  {
+   "provincia": "CROTONE",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B752ECDCC9",
+   "data": "2025-06-19",
+   "oggetto": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZ",
+   "amministrazione": "PREFETTURA",
+   "ente": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+   "procedura": "PROCEDURA RISTRETTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 725040.0,
+   "aggiudicato": 130442.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+     "cf": "02481880751",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AZZURRA - SOCIETA' SEMPLIFICATA A RESPONSABILITA' LIMITATA",
+     "cf": "01890890765",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 1
+  },
+  {
+   "cig": "B752D653B7",
+   "data": "2025-06-19",
+   "oggetto": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZ",
+   "amministrazione": "PREFETTURA",
+   "ente": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+   "procedura": "PROCEDURA RISTRETTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 679500.0,
+   "aggiudicato": 54244.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+     "cf": "02481880751",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AZZURRA - SOCIETA' SEMPLIFICATA A RESPONSABILITA' LIMITATA",
+     "cf": "01890890765",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SOUTH EUROPE YOUTH FORUM",
+     "cf": "90036240753",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.C.U.S. ONLUS SOCIETA' COOPERATIVA SOCIALE ACCOGLIENZA COLLETTIVA, UMANITARIA, SOCIALE",
+     "cf": "02490200744",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 3
+  },
+  {
+   "cig": "B7283CCAD4",
+   "data": "2025-06-10",
+   "oggetto": "ACCORDO QUADRO AI SENSI DELL’ART. 59 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E GESTIONE DEI SERVIZI CONNESSI IN FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "PREFETTURA DI CROTONE",
+   "ente": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 4169979.0,
+   "aggiudicato": 1249797.74,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03525720797",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SABIR SRL SOCIALE",
+     "cf": "91057010794",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AZZURRA - SOCIETA' SEMPLIFICATA A RESPONSABILITA' LIMITATA",
+     "cf": "01890890765",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO A COLORI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03630980799",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CROTONE",
+   "ruolo": "singolo",
+   "altri": 3
+  },
   {
    "cig": "B704979559",
    "data": "2025-05-27",
@@ -50,7 +171,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B704574431",
@@ -66,7 +189,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7042399B9",
@@ -82,7 +207,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B703B2FAAA",
@@ -98,7 +225,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7037A6FD4",
@@ -114,7 +243,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6AA4F5808",
@@ -130,7 +261,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6A9876822",
@@ -146,7 +279,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6A97EB56E",
@@ -162,7 +297,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6A9735F3A",
@@ -178,7 +315,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6A96415E2",
@@ -194,7 +333,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B61879F06E",
@@ -210,7 +351,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2937374F5",
@@ -226,7 +369,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B290F78847",
@@ -242,7 +387,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B290F38378",
@@ -258,7 +405,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B28F94DD1D",
@@ -274,7 +423,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B23ADB72E9",
@@ -290,7 +441,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B12CA90EE2",
@@ -306,7 +459,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "866742488C",
@@ -322,7 +477,10 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

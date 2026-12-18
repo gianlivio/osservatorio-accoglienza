@@ -1,10 +1,15 @@
 {
  "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02557710841",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 2,
- "quota_diretti": 100.0,
+ "quota_diretti": 66.7,
  "per_anno": {
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 2,
    "diretti": 2,
@@ -32,7 +37,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B16147930E",
@@ -48,7 +55,46 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "A002BD6D7F",
+   "data": "2023-09-05",
+   "oggetto": "LOTTO 2 - CENTRI COLLETTIVI CON CAPIENZA FINO A N. 50 POSTI -",
+   "amministrazione": "PREFETTURA DI AGRIGENTO",
+   "ente": "LA MANO DI FRANCESCO ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11260000.0,
+   "aggiudicato": 2252067.76,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": null
+    },
+    {
+     "nome": "APS SAN GIUSEPPE MARIA TOMASI",
+     "cf": "93038250846",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02557710841",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 1
 }

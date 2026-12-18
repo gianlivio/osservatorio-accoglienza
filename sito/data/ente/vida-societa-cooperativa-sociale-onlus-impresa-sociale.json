@@ -1,20 +1,20 @@
 {
  "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
  "cf": "01995210760",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "POTENZA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -23,7 +23,7 @@
    "data": "2023-11-21",
    "oggetto": "CO-PROGETTAZIONE E SUCCESSIVA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA, INCLUSIONE E ACCOMPAGNAMENTO ALL'AUTONOMIA DEI MINORI STRANIERI NON ACCOMPAGNATI (MSNA) NELLA RE",
    "amministrazione": "COMUNE DI RIPACANDIDA",
-   "ente": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -32,7 +32,54 @@
    "durata_gg": 61.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+     "cf": "01995210760",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "A044F3DC98",
+   "data": "2023-10-06",
+   "oggetto": "CO-PROGETTAZIONE E SUCCESSIVA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA, INCLUSIONE E ACCOMPAGNAMENTO ALL'AUTONOMIA DEI MINORI STRANIERI NON ACCOMPAGNATI (MSNA) NELLA RE",
+   "amministrazione": "COMUNE DI RIPACANDIDA",
+   "ente": "ARCI BASILICATA APS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 704719.55,
+   "aggiudicato": 704719.55,
+   "durata_gg": 669.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+     "cf": "01995210760",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

@@ -1,7 +1,7 @@
 {
  "nome": "SDP SERVIZI SOCIETA' COOPERATIVA SOCIALE A R.L.",
  "cf": "02492440900",
- "affidamenti": 2,
+ "affidamenti": 4,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -11,6 +11,11 @@
    "quota_diretti": 0.0
   },
   "2019": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -23,6 +28,42 @@
   }
  ],
  "contratti": [
+  {
+   "cig": "8993159D91",
+   "data": "2021-12-23",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO CENTRI COLLETTIVI CON CAPIENZA DA 51 A 100 POSTI",
+   "amministrazione": "PREFETTURA DI SASSARI",
+   "ente": "4 ESSE S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10081340.85,
+   "aggiudicato": 6615940.5,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 ESSE S.R.L.",
+     "cf": "02625970906",
+     "ruolo": null
+    },
+    {
+     "nome": "SDP SERVIZI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02492440900",
+     "ruolo": null
+    },
+    {
+     "nome": "AMP IMMOBILIARE S.R.L.",
+     "cf": "01784050906",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
   {
    "cig": "7833292D0A",
    "data": "2019-03-20",
@@ -37,7 +78,68 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SDP SERVIZI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02492440900",
+     "ruolo": null
+    },
+    {
+     "nome": "4 ESSE S.R.L.",
+     "cf": "02625970906",
+     "ruolo": null
+    },
+    {
+     "nome": "AMP IMMOBILIARE S.R.L.",
+     "cf": "01784050906",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7833193B58",
+   "data": "2019-03-18",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO CENTRI COLLETTIVI CON CAPIENZA FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI SASSARI",
+   "ente": "PARTECIPAZIONE E SVILUPPO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5893713.0,
+   "aggiudicato": 4572305.55,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
+     "cf": "02157090909",
+     "ruolo": null
+    },
+    {
+     "nome": "PIANDELIDEI SOCIETA' COOPERATIVA SOCIALE AGRICOLA A.R.L.",
+     "cf": "02729240909",
+     "ruolo": null
+    },
+    {
+     "nome": "SDP SERVIZI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02492440900",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "7495587212",
@@ -53,7 +155,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SASSARI"
+   "provincia": "SASSARI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

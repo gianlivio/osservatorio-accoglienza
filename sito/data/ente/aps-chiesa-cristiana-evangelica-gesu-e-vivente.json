@@ -37,14 +37,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "SONDRIO"
+   "provincia": "SONDRIO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9554656F8C",
    "data": "2022-12-21",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E ASSISTENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI SONDRIO - U.T.G.",
-   "ente": "APS CHIESA CRISTIANA EVANGELICA GESU' E' VIVENTE",
+   "ente": "ALTRA VIA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -53,7 +55,33 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SONDRIO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALTRA VIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00996420147",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "APS CHIESA CRISTIANA EVANGELICA GESU' E' VIVENTE",
+     "cf": "93014980143",
+     "ruolo": null
+    },
+    {
+     "nome": "NISIDA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00619150147",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FORME SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00605190149",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SONDRIO",
+   "ruolo": null,
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 1
 }

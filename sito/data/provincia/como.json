@@ -105,7 +105,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 8,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 80.0,
    "copertura_esito": 80.0
   },
@@ -147,7 +147,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 15,
    "canale_ente_locale": 6,
-   "enti_gestori": 12,
+   "enti_gestori": 13,
    "copertura_vincitore": 81.0,
    "copertura_esito": 95.2
   }
@@ -318,6 +318,11 @@
  },
  "top_enti": [
   {
+   "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "02931280131",
+   "affidamenti": 4
+  },
+  {
    "nome": "ALMA SOCIETA' COOPERATIVA SOCIALE",
    "cf": "10195821219",
    "affidamenti": 3
@@ -325,11 +330,6 @@
   {
    "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
    "cf": "03991940960",
-   "affidamenti": 3
-  },
-  {
-   "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "02931280131",
    "affidamenti": 3
   },
   {
@@ -584,7 +584,30 @@
    "aggiudicato": 49966656.42,
    "durata_gg": 36.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ACLI SOLIDARIETA' E SERVIZI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01372740132",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02931280131",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SYMPLOKE' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03569770138",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LAVORO E SOLIDARIETA' - SOCIETA' COOPERATIVA",
+     "cf": "02081060135",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B6765D5A52",
@@ -1619,7 +1642,20 @@
    "aggiudicato": 173448.0,
    "durata_gg": 400.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN MARTINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03816050128",
+     "ruolo": null
+    },
+    {
+     "nome": "FABER SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06983710960",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "A0024B182A",
@@ -1709,7 +1745,20 @@
    "aggiudicato": 125316.18,
    "durata_gg": 289.0,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN MARTINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03816050128",
+     "ruolo": null
+    },
+    {
+     "nome": "FABER SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06983710960",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9298463668",

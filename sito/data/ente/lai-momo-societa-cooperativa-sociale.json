@@ -1,12 +1,12 @@
 {
  "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "04253920377",
- "affidamenti": 24,
+ "affidamenti": 26,
  "diretti": 4,
- "quota_diretti": 16.7,
+ "quota_diretti": 15.4,
  "per_anno": {
   "2015": {
-   "affidamenti": 8,
+   "affidamenti": 9,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -16,7 +16,7 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 9,
+   "affidamenti": 10,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -39,7 +39,7 @@
  "province": [
   {
    "provincia": "BOLOGNA",
-   "affidamenti": 23
+   "affidamenti": 25
   }
  ],
  "contratti": [
@@ -48,7 +48,7 @@
    "data": "2021-11-08",
    "oggetto": "PROCEDURA NEGOZIATA RELATIVA ALL'AFFIDAMENTO DELL'ACCORDO QUADRO PER LA GESTIONE DEL SERVIZIO 'PUNTO MIGRANTI - AZIONI DI INTEGRAZIONE SOCIALE A FAVORE DEI CITTADINI STRANIERI IMMI",
    "amministrazione": "UNIONE RENO GALLIERA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
    "diretto": false,
    "modalita": "negoziata",
@@ -57,14 +57,29 @@
    "durata_gg": 1642.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "78234578F2",
    "data": "2019-03-14",
    "oggetto": "SPRAR 2019 - AREA 7.2 GESTIONE SITO E COMUNICAZIONE ORDINARI E VULNERABILI CON CIDAS",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CAMELOT SOCIETA' COOPERATIVA SOCIALE - ORGANIZZAZIONE NON LUCRATI VA DI UTILITA' SOCIALE (O BREVEMENTE CAMELOT - S.C.S. - ONLUS)",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -73,7 +88,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CAMELOT SOCIETA' COOPERATIVA SOCIALE - ORGANIZZAZIONE NON LUCRATI VA DI UTILITA' SOCIALE (O BREVEMENTE CAMELOT - S.C.S. - ONLUS)",
+     "cf": "02187120346",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7823451400",
@@ -89,14 +119,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78233500A8",
    "data": "2019-03-14",
    "oggetto": "SPRAR 2019 - AREA 3.1 FORMAZIONE ORDINARI E VULNERABILI CON RTI ABANTU",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -105,14 +137,29 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "770481025A",
    "data": "2018-11-23",
    "oggetto": "'PUNTO MIGRANTI - AZIONI DI INTEGRAZIONE SOCIALE A FAVORE DEI CITTADINI STRANIERI IMMIGRATI' NEI COMUNI DEL DISTRETTO PIANURA EST",
    "amministrazione": "UNIONE RENO GALLIERA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -121,7 +168,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7334668781",
@@ -137,14 +199,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7291270259",
    "data": "2017-07-31",
    "oggetto": "'PUNTO MIGRANTI - AZIONI DI INTEGRAZIONE SOCIALE A FAVORE DEI CITTADINI STRANIERI IMMIGRATI' NEI COMUNI DEL DISTRETTO PIANURA EST",
    "amministrazione": "UNIONE RENO GALLIERA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -153,14 +217,29 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7166131E5D",
    "data": "2017-07-31",
    "oggetto": "ACCORDO QUADRO PER LA GESTIONE DEL SERVIZIO 'PUNTO MIGRANTI' - AZIONI DI INTEGRAZIONE SOCIALE A FAVORE DEI CITTADINI STRANIERI IMMIGRATI NEI COMUNI DEL DISTRETTO DI PIANURA",
    "amministrazione": "UNIONE RENO GALLIERA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -169,14 +248,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8117667EB6",
    "data": "2017-07-28",
    "oggetto": "ACCORDO QUADRO PER LA GESTIONE DEL SERVIZIO 'PUNTO MIGRANTI - AZIONI DI INTEGRAZIONE SOCIALE A FAVORE DEI CITTADINI STRANIERI IMMIGRATI' NEI COMUNI DEL DISTRETTO PIANURA EST",
    "amministrazione": "UNIONE RENO GALLIERA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -185,14 +279,29 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7166279881",
    "data": "2017-06-30",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI PRESSO VILLA ALDINI - BO. PERIODO LUG-DIC 2017.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO IN ECONOMIA - COTTIMO FIDUCIARIO",
    "diretto": false,
    "modalita": "cottimo",
@@ -201,7 +310,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7166565486",
@@ -217,14 +341,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7034112CD7",
    "data": "2017-03-31",
    "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA DI ACCOGLIENZA ORDINARI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUA",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ARCISOLIDARIETA' BOLOGNA ODV",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -233,14 +372,95 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' BOLOGNA ODV",
+     "cf": "91215030379",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROVINCIA S.ANTONIO DEI FRATI MINORI",
+     "cf": "01098680372",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "70341067E5",
+   "data": "2017-03-31",
+   "oggetto": "GESTIONE DEL SITO DEDICATO AI PROGETTI SPRAR, ELABORAZIONE DI REPORTISTICA E DATI STATISTICI; INIZIATIVE DI INFORMAZIONE, DI PROMOZIONE E SENSIBILIZZAZIONE NEI CONFRONTI DI MSNA, D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 84537.5,
+   "aggiudicato": 84537.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "703407919F",
    "data": "2017-03-31",
    "oggetto": "GESTIONE DEL SITO DEDICATO AI PROGETTI SPRAR, ELABORAZIONE DI REPORTISTICA E DATI STATISTICI; INIZIATIVE DI INFORMAZIONE, DI PROMOZIONE E SENSIBILIZZAZIONE NEI CONFRONTI DI ORDINAR",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -249,14 +469,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "70340677B6",
    "data": "2017-03-31",
    "oggetto": "ORIENTAMENTO E ACCOMPAGNAMENTO LEGALE NEI CONFRONTI DI ORDINARI E VULNERABILI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECON",
    "amministrazione": "ASP CITTA' DI BOLOGNA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -265,7 +500,37 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "6768137B54",
@@ -281,14 +546,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6631406957",
    "data": "2016-07-08",
    "oggetto": "COTTIMO FIDUCIARIO PER L'AFFIDAMENTO DEL SERVIZIO 'PUNTO MIGRANTI - AZIONI DI INTEGRAZIONE SOCIALE A FAVORE DEI CITTADINI STRANIERI IMMIGRATI' NEI COMUNI DEL DISTRETTO PIANURA EST,",
    "amministrazione": "UNIONE RENO GALLIERA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO IN ECONOMIA - COTTIMO FIDUCIARIO",
    "diretto": false,
    "modalita": "cottimo",
@@ -297,14 +564,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "6549008C5B",
    "data": "2015-12-29",
    "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI BOLOGNA",
-   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -313,7 +595,37 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "6549001696",
@@ -329,7 +641,78 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "6548992F26",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 280000.0,
+   "aggiudicato": 280000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "6548981615",
@@ -345,7 +728,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6548815D16",
@@ -361,7 +759,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6557065536",
@@ -377,7 +777,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6527528E7F",
@@ -393,7 +795,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "639266520B",
@@ -409,7 +813,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "62028799AC",
@@ -425,7 +844,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 19
 }

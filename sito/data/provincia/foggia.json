@@ -39,7 +39,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 9,
    "canale_ente_locale": 3,
-   "enti_gestori": 7,
+   "enti_gestori": 11,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -83,7 +83,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -146,7 +146,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 5,
    "canale_ente_locale": 12,
-   "enti_gestori": 12,
+   "enti_gestori": 14,
    "copertura_vincitore": 70.6,
    "copertura_esito": 70.6
   },
@@ -447,6 +447,16 @@
    "affidamenti": 1
   },
   {
+   "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+   "cf": "01495820886",
+   "affidamenti": 1
+  },
+  {
+   "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "cf": "06390101217",
+   "affidamenti": 1
+  },
+  {
    "nome": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
    "cf": "04872830759",
    "affidamenti": 1
@@ -459,16 +469,6 @@
   {
    "nome": "SOCIETA' COOPERATIVA SOCIALE DIBENEDETTO A R.L.",
    "cf": "03827220710",
-   "affidamenti": 1
-  },
-  {
-   "nome": "GLOBAL C@RE COOPERATIVA SOCIALE ONLUS",
-   "cf": "04448650715",
-   "affidamenti": 1
-  },
-  {
-   "nome": "CICCONE",
-   "cf": "CCCNTN62C01F631T",
    "affidamenti": 1
   }
  ],
@@ -764,7 +764,7 @@
    "data": "2024-06-20",
    "oggetto": "AFFIDAMENTO, IN PROVINCIA DI FOGGIA DEI SERVIZI DI ACCOGLIENZA IN FAVORE DI CITTADINI EXTRACOMUNITARI RICHIEDENTI ASILO, IN STRUTTURE DA UN MINIMO DI 15 AD UN MASSIMO DI 50 POSTI, ",
    "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
+   "ente": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -772,7 +772,25 @@
    "aggiudicato": 2239822.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "04872830759",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B22A6B6941",
@@ -1289,7 +1307,7 @@
    "data": "2021-01-28",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI APRICENA",
-   "ente": "ACSOM - COOPERATIVA SOCIALE",
+   "ente": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1297,7 +1315,20 @@
    "aggiudicato": 1292708.33,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ACSOM - COOPERATIVA SOCIALE",
+     "cf": "08565651216",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "85368195E5",
@@ -1342,7 +1373,50 @@
    "aggiudicato": 637249.25,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "733755451C",
@@ -1357,7 +1431,50 @@
    "aggiudicato": 375820.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "73376536CE",
@@ -1372,7 +1489,50 @@
    "aggiudicato": 976573.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "733770628C",
@@ -1387,7 +1547,50 @@
    "aggiudicato": 267804.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7337680D14",
@@ -1402,7 +1605,50 @@
    "aggiudicato": 247970.25,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7337637999",
@@ -1417,7 +1663,50 @@
    "aggiudicato": 255484.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7337626088",
@@ -1432,7 +1721,50 @@
    "aggiudicato": 1125525.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "73376070DA",
@@ -1447,7 +1779,50 @@
    "aggiudicato": 144050.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7096457592",
@@ -1507,7 +1882,50 @@
    "aggiudicato": 24360000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7258152083",

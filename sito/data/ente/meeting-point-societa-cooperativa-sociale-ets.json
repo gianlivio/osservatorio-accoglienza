@@ -1,23 +1,95 @@
 {
  "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
  "cf": "01668190380",
- "affidamenti": 3,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 5,
+ "diretti": 1,
+ "quota_diretti": 20.0,
  "per_anno": {
   "2024": {
-   "affidamenti": 3,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 5,
+   "diretti": 1,
+   "quota_diretti": 20.0
   }
  },
  "province": [
   {
    "provincia": "FERRARA",
-   "affidamenti": 3
+   "affidamenti": 5
   }
  ],
  "contratti": [
+  {
+   "cig": "B35CB6A96C",
+   "data": "2024-10-09",
+   "oggetto": "ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 11230320.0,
+   "aggiudicato": 11230320.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ECCOCI - SOCIETA' COOPERATIVA",
+     "cf": "01993980380",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VIALE K ODV",
+     "cf": "93018890389",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "B22532318D",
+   "data": "2024-06-19",
+   "oggetto": "ACCOGLIENZA RICHIEDENTI ASILO IN SINGOLE UNIT� ABITATIVE",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 74005575.0,
+   "aggiudicato": 10572225.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "01673120380",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AMICI DELLA CARITAS DI FERRARA-COMACCHIO ONLUS",
+     "cf": "93080120384",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
   {
    "cig": "B2055F1E03",
    "data": "2024-06-10",
@@ -32,7 +104,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1A0A63863",
@@ -48,7 +122,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B108EEC34F",
@@ -64,7 +140,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

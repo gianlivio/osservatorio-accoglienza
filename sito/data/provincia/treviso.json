@@ -17,7 +17,7 @@
    "prosecuzioni": 10,
    "canale_prefettura": 0,
    "canale_ente_locale": 42,
-   "enti_gestori": 12,
+   "enti_gestori": 18,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 56,
-   "enti_gestori": 15,
+   "enti_gestori": 20,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 53,
    "canale_ente_locale": 9,
-   "enti_gestori": 18,
+   "enti_gestori": 25,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 13,
    "canale_prefettura": 58,
    "canale_ente_locale": 0,
-   "enti_gestori": 15,
+   "enti_gestori": 21,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 15,
    "canale_ente_locale": 0,
-   "enti_gestori": 8,
+   "enti_gestori": 12,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -122,7 +122,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 1,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -1803,7 +1803,20 @@
    "aggiudicato": 531337.5,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "8519748E73",
@@ -1818,7 +1831,20 @@
    "aggiudicato": 2146440.36,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7976555D68",
@@ -1833,7 +1859,20 @@
    "aggiudicato": 157916.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7971006A3B",
@@ -1968,7 +2007,20 @@
    "aggiudicato": 676972.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7898457CE6",
@@ -1983,14 +2035,32 @@
    "aggiudicato": 188563.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03109790265",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02069890263",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7898305F76",
    "data": "2019-05-17",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE MAGGIO-LUGLIO2019 -68 POSTI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1998,14 +2068,27 @@
    "aggiudicato": 164407.68,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7903328097",
    "data": "2019-05-17",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - MAGGIO-LUGLIO 2019 62 POSTI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "CIVICO 1 S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2013,7 +2096,25 @@
    "aggiudicato": 123206.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7906097DA0",
@@ -2028,7 +2129,20 @@
    "aggiudicato": 865734.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "77672075FB",
@@ -2043,14 +2157,27 @@
    "aggiudicato": 2191185.99,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "77505926D9",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA- CONSORZIO RESTITUIRE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2058,14 +2185,112 @@
    "aggiudicato": 558640.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750836036",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - LUNAZZURRA",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+   "ente": "CIVICO 1 S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2073,14 +2298,112 @@
    "aggiudicato": 65520.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750911E16",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - UNA CASA PER L'UOMO-",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2088,14 +2411,112 @@
    "aggiudicato": 248544.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750758FD3",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - COOP. INTEGRA",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2103,14 +2524,112 @@
    "aggiudicato": 688435.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "77508560B7",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - RTI NOVA FACILITY SRL",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2118,14 +2637,112 @@
    "aggiudicato": 337824.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750717DFE",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - GEA SRL",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2133,14 +2750,112 @@
    "aggiudicato": 221506.56,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "77508034F9",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - LA GOCCIA",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2148,14 +2863,112 @@
    "aggiudicato": 50385.6,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750631708",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - CPS",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2163,14 +2976,112 @@
    "aggiudicato": 387391.68,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750748795",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - HILAL COOP.",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2178,14 +3089,112 @@
    "aggiudicato": 607852.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "775077912C",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - LA ESSE S.C.S",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2193,14 +3202,112 @@
    "aggiudicato": 387728.64,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750708693",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - FONDAZIONE CARITAS VV",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2208,14 +3315,112 @@
    "aggiudicato": 516672.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750539B1B",
    "data": "2018-12-28",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - RTI CIVICO 1 SRL",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2223,14 +3428,112 @@
    "aggiudicato": 458508.96,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "752711649F",
    "data": "2018-07-20",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2238,14 +3541,112 @@
    "aggiudicato": 1179341.28,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75572063AD",
    "data": "2018-07-04",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2253,7 +3654,25 @@
    "aggiudicato": 2239362.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7557185259",
@@ -2275,7 +3694,7 @@
    "data": "2018-07-04",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2283,14 +3702,27 @@
    "aggiudicato": 91080.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75274139B5",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2298,14 +3730,112 @@
    "aggiudicato": 764310.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75273326DE",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2313,14 +3843,112 @@
    "aggiudicato": 153256.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "752710183D",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2328,14 +3956,112 @@
    "aggiudicato": 1270059.84,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7668253A8D",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2343,14 +4069,112 @@
    "aggiudicato": 70819.76,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "752737063A",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2358,14 +4182,112 @@
    "aggiudicato": 454644.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527403177",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2373,14 +4295,112 @@
    "aggiudicato": 673749.12,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527305098",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2388,14 +4408,112 @@
    "aggiudicato": 1873220.88,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527320CF5",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2403,14 +4521,112 @@
    "aggiudicato": 1699199.1,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7750566166",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA CARITAS TV",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2418,14 +4634,112 @@
    "aggiudicato": 149472.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527086BDB",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2433,14 +4747,112 @@
    "aggiudicato": 1848885.6,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "752719342A",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2448,14 +4860,112 @@
    "aggiudicato": 755988.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527394A07",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2463,14 +4973,112 @@
    "aggiudicato": 199290.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527480102",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI TREVISO",
+   "ente": "CIVICO 1 S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2478,14 +5086,112 @@
    "aggiudicato": 1394631.42,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527382023",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI TREVISO",
+   "ente": "CIVICO 1 S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2493,14 +5199,112 @@
    "aggiudicato": 1571544.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527021639",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI TREVISO",
+   "ente": "CIVICO 1 S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2508,14 +5312,112 @@
    "aggiudicato": 2093990.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7527363075",
    "data": "2018-06-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -2523,14 +5425,112 @@
    "aggiudicato": 241705.92,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7513100640",
    "data": "2018-06-04",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE MAGGIO -GIUGNO 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2538,7 +5538,20 @@
    "aggiudicato": 62220.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "751312393A",
@@ -2560,7 +5573,7 @@
    "data": "2018-06-04",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "CIVICO 1 S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2568,7 +5581,25 @@
    "aggiudicato": 330750.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7513148DDA",
@@ -2643,14 +5674,27 @@
    "aggiudicato": 73500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7439369980",
    "data": "2018-04-09",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2658,7 +5702,35 @@
    "aggiudicato": 404919.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "743932445F",
@@ -2703,7 +5775,25 @@
    "aggiudicato": 1107510.95,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7439333BCA",
@@ -2733,7 +5823,25 @@
    "aggiudicato": 1128927.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7439306584",
@@ -2770,7 +5878,7 @@
    "data": "2018-01-22",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 140 POSTI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2778,14 +5886,27 @@
    "aggiudicato": 372816.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7345490A19",
    "data": "2018-01-22",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 440 POSTI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2793,7 +5914,30 @@
    "aggiudicato": 1366992.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "73454801DB",
@@ -2830,7 +5974,7 @@
    "data": "2018-01-22",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -2838,7 +5982,20 @@
    "aggiudicato": 81000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7345144C91",
@@ -2920,7 +6077,7 @@
    "data": "2017-12-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE DALLA DATA DI ATTIVAZIONE E PER ANNI UNO - 2018",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2928,7 +6085,105 @@
    "aggiudicato": 4553469.9,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIVICO 1 S.R.L.",
+     "cf": "04913820264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CARITAS VITTORIO VENETO - ONLUS",
+     "cf": "91043810265",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNAZZURRA COOPERATIVA SOCIALE",
+     "cf": "04292260280",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": null
+    },
+    {
+     "nome": "AURYN SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "04836850265",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": null
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7318644017",
@@ -3078,7 +6333,25 @@
    "aggiudicato": 717416.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7187829023",
@@ -3175,7 +6448,7 @@
    "data": "2017-07-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NR. 66 OSPITI VARIE STRUTTURE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3183,7 +6456,20 @@
    "aggiudicato": 302940.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7156507865",
@@ -3250,7 +6536,7 @@
    "data": "2017-06-29",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 102 OSPITI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3258,7 +6544,25 @@
    "aggiudicato": 560224.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7118141BC4",
@@ -3400,7 +6704,7 @@
    "data": "2017-05-12",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3408,7 +6712,20 @@
    "aggiudicato": 182160.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "706991131F",
@@ -3460,7 +6777,7 @@
    "data": "2017-05-02",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - 397 POSTI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI VITTORIO VENETO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3468,7 +6785,30 @@
    "aggiudicato": 204852.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7057015102",
@@ -3513,14 +6853,32 @@
    "aggiudicato": 1667992.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7009342400",
    "data": "2017-03-16",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3528,7 +6886,20 @@
    "aggiudicato": 251076.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7009283350",
@@ -3558,14 +6929,27 @@
    "aggiudicato": 102522.7,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7009328871",
    "data": "2017-03-16",
    "oggetto": "SERVIZIO ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI VITTORIO VENETO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3573,7 +6957,35 @@
    "aggiudicato": 8330064.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7009416112",
@@ -3640,7 +7052,7 @@
    "data": "2017-03-16",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3648,7 +7060,20 @@
    "aggiudicato": 44066.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7009758B49",
@@ -3678,7 +7103,20 @@
    "aggiudicato": 157380.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7009804142",
@@ -3708,7 +7146,25 @@
    "aggiudicato": 211039.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "68225301DD",
@@ -3820,7 +7276,7 @@
    "data": "2017-01-12",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE GEN-FEB 2017",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3828,14 +7284,27 @@
    "aggiudicato": 242844.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6938179E6C",
    "data": "2017-01-12",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE GEN-FEB 2017",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "DIOCESI DI TREVISO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3843,7 +7312,25 @@
    "aggiudicato": 817928.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69331600A1",
@@ -3895,7 +7382,7 @@
    "data": "2016-12-29",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 49 OSPITI",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3903,7 +7390,20 @@
    "aggiudicato": 99161.3,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "692840195E",
@@ -3955,7 +7455,7 @@
    "data": "2016-12-29",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE -",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3963,7 +7463,25 @@
    "aggiudicato": 501160.75,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "685219957E",
@@ -4135,7 +7653,7 @@
    "data": "2016-12-06",
    "oggetto": "SERVIZIO DI ASSISTENZA ED ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 56 OSPITI",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4143,7 +7661,25 @@
    "aggiudicato": 104493.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6822856EDF",
@@ -4165,7 +7701,7 @@
    "data": "2016-12-06",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 250 OSPITI",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4173,7 +7709,25 @@
    "aggiudicato": 640550.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6889877A5B",
@@ -4195,7 +7749,7 @@
    "data": "2016-11-18",
    "oggetto": "2017 - BANDO DI GARA ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE DALLA DATA DI ATTIVAZIONE AL 31.12.2017",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4203,7 +7757,65 @@
    "aggiudicato": 6030267.48,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA RELIGIOSA DOMUS NOSTRA SUORE DI NOSTRA SIGNORA DELLA CARITA' DEL BUON PASTORE",
+     "cf": "00594320269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6822837F31",
@@ -4278,14 +7890,32 @@
    "aggiudicato": 253045.1,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6755907ECF",
    "data": "2016-09-27",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 80 OSPITI",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4293,14 +7923,32 @@
    "aggiudicato": 131452.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6798953182",
    "data": "2016-09-27",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NR. 80 SERENA",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "RISTORAZIONE OTTAVIAN S.P.A.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4308,7 +7956,25 @@
    "aggiudicato": 66840.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6748204A19",
@@ -4443,14 +8109,32 @@
    "aggiudicato": 141617.25,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6706272EB6",
    "data": "2016-06-01",
    "oggetto": "SERVIZIO DI AFFIDAMENTO CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - 40 POSTI",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4458,7 +8142,20 @@
    "aggiudicato": 54000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6637963C58",
@@ -4533,7 +8230,40 @@
    "aggiudicato": 782797.14,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6609846977",
@@ -4548,7 +8278,25 @@
    "aggiudicato": 289528.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "660927309F",
@@ -4585,7 +8333,7 @@
    "data": "2016-03-03",
    "oggetto": "SERVIZIO DI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - 81 POSTI",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "DIOCESI DI TREVISO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4593,7 +8341,20 @@
    "aggiudicato": 111423.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "660940096A",
@@ -4675,7 +8436,7 @@
    "data": "2016-01-16",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - GEN-FEB 2017",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4683,7 +8444,20 @@
    "aggiudicato": 46680.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "654013849C",
@@ -4698,7 +8472,20 @@
    "aggiudicato": 54000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "65298033E6",
@@ -4720,7 +8507,7 @@
    "data": "2015-12-31",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - 81 POSTI - LOTTO 2",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "DIOCESI DI TREVISO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4728,14 +8515,32 @@
    "aggiudicato": 167135.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6540367197",
    "data": "2015-12-31",
    "oggetto": "SERVIZIO DI ACCOGLIENZA E ASSISTENZA CITTADINI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+   "ente": "NOVA FACILITY S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4743,7 +8548,25 @@
    "aggiudicato": 69000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RISTORAZIONE OTTAVIAN S.P.A.",
+     "cf": "00305360265",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6528207ED3",
@@ -4765,7 +8588,7 @@
    "data": "2015-12-31",
    "oggetto": "PROROGA AFFIDAMENTO SERVIZIO DI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "DIOCESI DI VITTORIO VENETO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -4773,7 +8596,20 @@
    "aggiudicato": 338397.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6528341D68",
@@ -4788,7 +8624,45 @@
    "aggiudicato": 17935180.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI SOCIALI LA GOCCIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "00882110240",
+     "ruolo": null
+    },
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "653719257E",
@@ -4893,7 +8767,20 @@
    "aggiudicato": 44100.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NOVA FACILITY S.R.L.",
+     "cf": "03406100275",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROVINCIALE SERVIZI SOC.COOP.SOC.",
+     "cf": "00792090268",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6428838CEF",
@@ -4915,7 +8802,7 @@
    "data": "2015-12-11",
    "oggetto": "INDIVIDUAZIONE SOGGETTO ATTUATORE COPROGETTAZIONE SPRAR",
    "amministrazione": "COMUNE DI TREVISO",
-   "ente": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4923,7 +8810,20 @@
    "aggiudicato": 1103916.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6428926590",
@@ -5163,7 +9063,25 @@
    "aggiudicato": 1548000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SERVIRE COOPERATIVA SOCIALE",
+     "cf": "02171000264",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6243347CEB",
@@ -5178,7 +9096,35 @@
    "aggiudicato": 1290436.16,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CODESS SOCIALE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03174760276",
+     "ruolo": null
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "62009219E1",

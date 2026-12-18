@@ -1,9 +1,9 @@
 {
  "nome": "DELTA INTERCULTURAL CLUB",
  "cf": "90026880113",
- "affidamenti": 5,
- "diretti": 3,
- "quota_diretti": 60.0,
+ "affidamenti": 8,
+ "diretti": 5,
+ "quota_diretti": 62.5,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
@@ -16,9 +16,9 @@
    "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 2,
-   "diretti": 2,
-   "quota_diretti": 100.0
+   "affidamenti": 5,
+   "diretti": 4,
+   "quota_diretti": 80.0
   },
   "2019": {
    "affidamenti": 1,
@@ -29,7 +29,7 @@
  "province": [
   {
    "provincia": "LA SPEZIA",
-   "affidamenti": 5
+   "affidamenti": 8
   }
  ],
  "contratti": [
@@ -47,7 +47,81 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7706497282",
+   "data": "2018-12-28",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 162716.4,
+   "aggiudicato": 162716.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "77064793A7",
+   "data": "2018-12-28",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 65604.0,
+   "aggiudicato": 65604.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "7706451C89",
@@ -63,7 +137,63 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "75705328A2",
+   "data": "2018-08-20",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 7549548.96,
+   "aggiudicato": 644280.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "758027834B",
@@ -79,7 +209,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "71569104F7",
@@ -95,7 +227,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6843247A10",
@@ -111,7 +245,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 4
 }

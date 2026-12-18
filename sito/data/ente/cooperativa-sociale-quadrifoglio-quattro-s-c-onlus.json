@@ -1,23 +1,43 @@
 {
  "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
  "cf": "11473920012",
- "affidamenti": 6,
- "diretti": 6,
- "quota_diretti": 100.0,
+ "affidamenti": 40,
+ "diretti": 37,
+ "quota_diretti": 92.5,
  "per_anno": {
+  "2017": {
+   "affidamenti": 10,
+   "diretti": 9,
+   "quota_diretti": 90.0
+  },
   "2018": {
-   "affidamenti": 1,
-   "diretti": 1,
+   "affidamenti": 9,
+   "diretti": 9,
    "quota_diretti": 100.0
+  },
+  "2019": {
+   "affidamenti": 6,
+   "diretti": 5,
+   "quota_diretti": 83.3
   },
   "2020": {
-   "affidamenti": 1,
-   "diretti": 1,
+   "affidamenti": 5,
+   "diretti": 5,
    "quota_diretti": 100.0
   },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
-   "affidamenti": 3,
-   "diretti": 3,
+   "affidamenti": 4,
+   "diretti": 4,
+   "quota_diretti": 100.0
+  },
+  "2023": {
+   "affidamenti": 4,
+   "diretti": 4,
    "quota_diretti": 100.0
   },
   "2025": {
@@ -28,11 +48,11 @@
  },
  "province": [
   {
-   "provincia": "ALESSANDRIA",
-   "affidamenti": 1
+   "provincia": "TERAMO",
+   "affidamenti": 19
   },
   {
-   "provincia": "TERAMO",
+   "provincia": "ALESSANDRIA",
    "affidamenti": 1
   }
  ],
@@ -51,7 +71,173 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ALESSANDRIA"
+   "provincia": "ALESSANDRIA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9660106BA5",
+   "data": "2023-02-01",
+   "oggetto": "CONVENZIONE SERVIZI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI PRESSO CENTRI COLLETTIVI -- ANNUALITÀ 20223-2024 - N. 4",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1375189.0,
+   "aggiudicato": 1375189.0,
+   "durata_gg": 365.0,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "9660086B24",
+   "data": "2023-02-01",
+   "oggetto": "CONVENZIONE SERVIZI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI PRESSO CENTRI COLLETTIVI -- ANNUALITÀ 20223-2024 - N. 3",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "ASSOCIAZIONE SOCIAL DOMUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 641852.0,
+   "aggiudicato": 641852.0,
+   "durata_gg": 365.0,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "96600659D0",
+   "data": "2023-02-01",
+   "oggetto": "CONVENZIONE SERVIZI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI PRESSO CENTRI COLLETTIVI -- ANNUALITÀ 20223-2024 - N. 2",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "ASSOCIAZIONE SOCIAL DOMUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 313433.0,
+   "aggiudicato": 313433.0,
+   "durata_gg": 365.0,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "9660048BC8",
+   "data": "2023-02-01",
+   "oggetto": "CONVENZIONE SERVIZI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI PRESSO CENTRI COLLETTIVI -- ANNUALITÀ 20223-2024 - N. 1",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "ASSOCIAZIONE SOCIAL DOMUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 766619.0,
+   "aggiudicato": 766619.0,
+   "durata_gg": 365.0,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "9071026F72",
@@ -67,7 +253,73 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "9071010242",
+   "data": "2022-02-01",
+   "oggetto": "CONVENZIONE SERVIZI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI PRESSO CENTRI COLLETTIVI -- ANNUALITÀ 20222-2023 - N. 3",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "ASSOCIAZIONE SOCIAL DOMUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 291796.0,
+   "aggiudicato": 291796.0,
+   "durata_gg": 365.0,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "907099343A",
@@ -83,7 +335,32 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "9070984CCA",
@@ -99,7 +376,119 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "8753168EBA",
+   "data": "2021-05-21",
+   "oggetto": "GARA PER ACCORDO QUADRO FINALIZZATTO ALL'AFFIDAMENTO DI SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI PRESSO CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "ASSOCIAZIONE SOCIAL DOMUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8307560.0,
+   "aggiudicato": 2358352.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE SOCIAL DOMUS",
+     "cf": "96055750069",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "83730592DF",
+   "data": "2020-07-01",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - S.C.A.T.A. S.C.S.",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 435859.0,
+   "aggiudicato": 435859.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "8373052D15",
@@ -115,14 +504,620 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "837303925E",
+   "data": "2020-07-01",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - COOP. SOC. QUADRIFOGLIO",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 411056.0,
+   "aggiudicato": 411056.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "8373029A1B",
+   "data": "2020-07-01",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO DI SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - VERSOPROBO S.C.S.",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1720774.0,
+   "aggiudicato": 1720774.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "837299915C",
+   "data": "2020-07-01",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO DI SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - COOP. SOC. VILLA TICINUM",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 679245.0,
+   "aggiudicato": 679245.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "7980790440",
+   "data": "2019-06-24",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - S.C.A.T.A. S.C.S.",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 435859.0,
+   "aggiudicato": 435859.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "79807860F4",
+   "data": "2019-06-24",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - AGHATON S.R.L.",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 870986.0,
+   "aggiudicato": 870986.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "7980784F49",
+   "data": "2019-06-24",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - COOP. SOC. QUADRIFOGLIO",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 411056.0,
+   "aggiudicato": 411056.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "7980778A57",
+   "data": "2019-06-24",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO DI SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - VERSOPROBO S.C.S.",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "AGATHON SRL",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1720774.0,
+   "aggiudicato": 1720774.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "7980768219",
+   "data": "2019-06-24",
+   "oggetto": "CONVENZIONE PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI) - COOP. SOC. VILLA TICINUM",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 679245.0,
+   "aggiudicato": 679245.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "784728586F",
+   "data": "2019-04-03",
+   "oggetto": "GARA PER AFFIDAMENTO SERVIZI DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI (PRESSO CENTRI COLLETTIVI)",
+   "amministrazione": "PREFETTURA UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7694000.0,
+   "aggiudicato": 4117920.37,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VILLA TICINUM COOPERATIVA SOCIALE ONLUS",
+     "cf": "96019270188",
+     "ruolo": null
+    },
+    {
+     "nome": "AGATHON SRL",
+     "cf": "03509370049",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "S.C.A.T.A. - SOCIETA' COOPERATIVA ASSISTENZA TUTELARE ALESSANDRIN A - SOCIETA' COOPERATIVA SOCIALE - ONLUS  SIGLABILE S.C.A.T.A. - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00160240065",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "738627749A",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 3449250.0,
+   "aggiudicato": 3449250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "73862763C7",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1724625.0,
+   "aggiudicato": 1724625.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
   },
   {
    "cig": "738627207B",
    "data": "2018-01-01",
    "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
    "amministrazione": "PREFETTURA DI TERAMO",
-   "ente": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+   "ente": "SALAM ONG",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -131,7 +1126,1369 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "TERAMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7386266B84",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 306074.4,
+   "aggiudicato": 306074.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7386262838",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 314812.5,
+   "aggiudicato": 314812.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7386256346",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1133325.0,
+   "aggiudicato": 1133325.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7386252FF5",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 284700.0,
+   "aggiudicato": 284700.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7386248CA9",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 385638.02,
+   "aggiudicato": 385638.02,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "73862362C5",
+   "data": "2018-01-01",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 904908.0,
+   "aggiudicato": 904908.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7222665BB3",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1052400.0,
+   "aggiudicato": 1052400.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7222661867",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 850500.0,
+   "aggiudicato": 850500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "72226596C1",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 151989.0,
+   "aggiudicato": 151989.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7222655375",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1701000.0,
+   "aggiudicato": 1701000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7222651029",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 155250.0,
+   "aggiudicato": 155250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7222647CD8",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 558900.0,
+   "aggiudicato": 558900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "72226417E6",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 287625.0,
+   "aggiudicato": 287625.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "722263314E",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 141375.0,
+   "aggiudicato": 141375.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7222625AB1",
+   "data": "2017-10-13",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI TERAMO",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "SALAM ONG",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 446256.0,
+   "aggiudicato": 446256.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7068708260",
+   "data": "2017-05-18",
+   "oggetto": "GARA EUROPEA APERTA, AI SENSI DEGLI ARTT. 59 E 60 DEL D. L.VO 18/04/2016, N. 50, VOLTA ALLA CONCLUSIONE DI UN ACCORDO QUADRO PER L' AFFIDAMENTO DEL SERVIZIO DI TEMPORANEA ACCOGLIEN",
+   "amministrazione": "PREFETTURA DI TERAMO",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 16625185.83,
+   "aggiudicato": 1918433.897,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALAM ONG",
+     "cf": "90195320735",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO SOLIDARIETA' APRUTINA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01923730673",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ABBRACCIO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "03379810611",
+     "ruolo": null
+    },
+    {
+     "nome": "FIGLI DELLE STELLE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02573770696",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE QUADRIFOGLIO QUATTRO S.C. - ONLUS",
+     "cf": "11473920012",
+     "ruolo": null
+    },
+    {
+     "nome": "NEW EDIL ROSETO SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "01844910677",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01739110672",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "AL - FALLAH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02970670739",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TERAMO",
+   "ruolo": null,
+   "altri": 11
   }
- ]
+ ],
+ "condivisi": 39
 }

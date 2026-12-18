@@ -1,10 +1,25 @@
 {
  "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "03765640366",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 5,
+ "diretti": 3,
+ "quota_diretti": 60.0,
  "per_anno": {
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
+  "2021": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 1,
@@ -12,6 +27,10 @@
   }
  },
  "province": [
+  {
+   "provincia": "MILANO",
+   "affidamenti": 2
+  },
   {
    "provincia": "BERGAMO",
    "affidamenti": 1
@@ -32,7 +51,174 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BERGAMO"
+   "provincia": "BERGAMO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "874844445F",
+   "data": "2021-05-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PRESSO CENTRI COLLETTIVI DA 101 A 300 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "ORS ITALIA S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 48134871.0,
+   "aggiudicato": 45518443.5,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+     "cf": "13669721006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03765640366",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 6
+  },
+  {
+   "cig": "8748436DC2",
+   "data": "2021-05-13",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI PRESSO CENTRI COLLETTIVI DA 51 A 100 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 16461236.0,
+   "aggiudicato": 6503552.54,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03765640366",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "8386867597",
+   "data": "2020-07-29",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA MIGRANTI PRESSO STRUTTURE COLLETTIVE FINO DA 51 A 300 POSTI/ RTI FONDAZIONE FRATELLI SAN FRANCESCO D'ASSISI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 5506079.48,
+   "aggiudicato": 5506079.48,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANGELSERVICE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA - ONLUS",
+     "cf": "04498310962",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03765640366",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "803765638F",
+   "data": "2019-10-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA MIGRANTI PRESSO LE STRUTTURE COLLETTIVE TRA I 51 E I 300 POSTI",
+   "amministrazione": "PREFETTURA DI MILANO",
+   "ente": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 11012158.95,
+   "aggiudicato": 11012158.95,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE FRATELLI DI SAN FRANCESCO D'ASSISI - ONLUS -",
+     "cf": "97237140153",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANGELSERVICE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA - ONLUS",
+     "cf": "04498310962",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCADIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03765640366",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 4
 }

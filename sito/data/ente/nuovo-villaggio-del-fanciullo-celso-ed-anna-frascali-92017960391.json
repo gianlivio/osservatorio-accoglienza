@@ -1,14 +1,19 @@
 {
  "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
  "cf": "92017960391",
- "affidamenti": 8,
+ "affidamenti": 10,
  "diretti": 7,
- "quota_diretti": 87.5,
+ "quota_diretti": 70.0,
  "per_anno": {
   "2020": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2022": {
    "affidamenti": 1,
@@ -29,7 +34,7 @@
  "province": [
   {
    "provincia": "RAVENNA",
-   "affidamenti": 5
+   "affidamenti": 7
   },
   {
    "provincia": "UDINE",
@@ -55,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B8253CCEBC",
@@ -71,7 +78,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B287631B3A",
@@ -87,7 +96,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1D877EBF4",
@@ -103,7 +114,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B07663CD94",
@@ -119,7 +132,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B07512ED9C",
@@ -135,14 +150,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "95449451CB",
    "data": "2022-12-23",
    "oggetto": "N.69 MINORI STRANIERI NON ACCOMPAGNATI DI CUI 5 NEOMAGGIORENNI",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -151,7 +168,68 @@
    "durata_gg": 1006.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOBALENO ODV",
+     "cf": "92025640399",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "903116404D",
+   "data": "2021-12-17",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI RAVENNA",
+   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1226277.36,
+   "aggiudicato": 1200729.91,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "8487522CB7",
@@ -167,7 +245,46 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8477861836",
+   "data": "2020-10-27",
+   "oggetto": "ACCOGLIENZA INTEGRATA DI N. 40 M.S.N.A. PER LA DURATA DI ANNI UNO - FINO AL 31/12/2021 CON OPZIONE DI RINNOVO DI UN ULTERIORE ANNO",
+   "amministrazione": "COMUNE DI RAVENNA",
+   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2861600.0,
+   "aggiudicato": 1021897.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "capogruppo",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 3
 }

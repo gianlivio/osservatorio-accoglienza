@@ -1,12 +1,12 @@
 {
  "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
  "cf": "00463980383",
- "affidamenti": 29,
- "diretti": 13,
- "quota_diretti": 44.8,
+ "affidamenti": 38,
+ "diretti": 14,
+ "quota_diretti": 36.8,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -16,24 +16,29 @@
    "quota_diretti": 100.0
   },
   "2020": {
-   "affidamenti": 14,
+   "affidamenti": 15,
    "diretti": 2,
-   "quota_diretti": 14.3
+   "quota_diretti": 13.3
   },
   "2021": {
-   "affidamenti": 9,
+   "affidamenti": 10,
    "diretti": 8,
-   "quota_diretti": 88.9
+   "quota_diretti": 80.0
+  },
+  "2022": {
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
   },
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2024": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2025": {
    "affidamenti": 2,
@@ -44,15 +49,15 @@
  "province": [
   {
    "provincia": "FERRARA",
-   "affidamenti": 8
+   "affidamenti": 11
   },
   {
    "provincia": "BOLOGNA",
-   "affidamenti": 5
+   "affidamenti": 9
   },
   {
    "provincia": "RAVENNA",
-   "affidamenti": 3
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -70,7 +75,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B546D9051B",
@@ -86,7 +93,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B46F7D85DB",
@@ -102,7 +111,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B2F21BA57F",
+   "data": "2024-09-09",
+   "oggetto": "REALIZZAZIONE DEL PROGETTO TERRITORIALE DEL COMUNE DI ARGENTA ADERENTE A SAI - CATEGORIA ORDINARI 2025-2026",
+   "amministrazione": "COMUNE DI ARGENTA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4648496.95,
+   "aggiudicato": 1575761.68,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "01673120380",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "A020AA6E69",
@@ -118,7 +160,168 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "95756013EC",
+   "data": "2023-01-09",
+   "oggetto": "RINNOVO DELL'AFFIDAMENTO DELLA PROSECUZIONE DEI SERVIZI DI ACCOGLIENZA ED INTEGRAZIONE (SAI), CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI PERIODO 1 GENNAIO 2023-31 DICEMBRE 2025",
+   "amministrazione": "COMUNE DI FERRARA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2702169.0,
+   "aggiudicato": 2468730.57,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "95449451CB",
+   "data": "2022-12-23",
+   "oggetto": "N.69 MINORI STRANIERI NON ACCOMPAGNATI DI CUI 5 NEOMAGGIORENNI",
+   "amministrazione": "COMUNE DI RAVENNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 13218763.32,
+   "aggiudicato": 5099378.04,
+   "durata_gg": 1006.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOBALENO ODV",
+     "cf": "92025640399",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "9253554255",
+   "data": "2022-06-16",
+   "oggetto": "SAI ANNO 2022 CONTRATTO DI SERVIZIO COMUNE DI BOLOGNA - MSNA AREA 4",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 387928.57,
+   "aggiudicato": 387928.57,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
+  {
+   "cig": "903116404D",
+   "data": "2021-12-17",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI RAVENNA",
+   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1226277.36,
+   "aggiudicato": 1200729.91,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "88641965F1",
@@ -134,7 +337,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A05CFD4C3B",
@@ -150,7 +355,9 @@
    "durata_gg": 30.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A05CFCE749",
@@ -166,7 +373,9 @@
    "durata_gg": 30.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A059199191",
@@ -182,7 +391,9 @@
    "durata_gg": 31.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A05918F94E",
@@ -198,7 +409,9 @@
    "durata_gg": 31.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A051A0FBFC",
@@ -214,7 +427,9 @@
    "durata_gg": 61.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A051A06491",
@@ -230,7 +445,9 @@
    "durata_gg": 61.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A048B5EB4D",
@@ -246,7 +463,9 @@
    "durata_gg": 60.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A048B50FBE",
@@ -262,7 +481,9 @@
    "durata_gg": 60.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8527140289",
@@ -278,7 +499,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "850515431D",
+   "data": "2020-11-30",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI FERRARA",
+   "ente": "ISTITUTO DON CALABRIA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3285698.0,
+   "aggiudicato": 1572779.78,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "85051331C9",
@@ -294,7 +548,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8505097413",
@@ -310,7 +566,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9035180268",
@@ -326,7 +584,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8518284654",
@@ -342,7 +602,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8504674700",
@@ -358,14 +620,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8477861836",
    "data": "2020-10-27",
    "oggetto": "ACCOGLIENZA INTEGRATA DI N. 40 M.S.N.A. PER LA DURATA DI ANNI UNO - FINO AL 31/12/2021 CON OPZIONE DI RINNOVO DI UN ULTERIORE ANNO",
    "amministrazione": "COMUNE DI RAVENNA",
-   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "ente": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -374,7 +638,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "847783311D",
@@ -390,7 +674,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "95566415A2",
@@ -406,7 +692,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9556597154",
@@ -422,7 +710,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9035233E21",
@@ -438,7 +728,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8576794250",
@@ -454,7 +746,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "843776471F",
@@ -470,7 +764,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "843762546B",
@@ -486,7 +782,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7823485010",
@@ -502,7 +800,162 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7034131C85",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA MSNA, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUALI ENTI ATTUATORI D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14371375.0,
+   "aggiudicato": 14371375.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDODONNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03555131204",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 6
+  },
+  {
+   "cig": "70341181CE",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA VULNERABILI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUALI ENTI ATTU",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1981950.0,
+   "aggiudicato": 1981950.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "7034112CD7",
+   "data": "2017-03-31",
+   "oggetto": "SERVIZI COLLEGATI ALL'ACCOGLIENZA PER L'AREA DI ACCOGLIENZA ORDINARI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECONOMICI QUA",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "ARCISOLIDARIETA' BOLOGNA ODV",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 41084300.0,
+   "aggiudicato": 41084300.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' BOLOGNA ODV",
+     "cf": "91215030379",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROVINCIA S.ANTONIO DEI FRATI MINORI",
+     "cf": "01098680372",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "703405804B",
@@ -518,7 +971,43 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.D.I.A.I. - COOPERATIVA ASSISTENZA DOMICILIARE INFERMI ANZIANI INFANZIA SOCIETA' COOPERATIVA SOCIALE SOC. A R.L. IN SIGLA C.A.D.I.A.I. COOPERATIVA",
+     "cf": "00672690377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO STUDI ANALISI DI PSICOLOGIA E SOCIOLOGIA APPLICATE DUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03078531203",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 11
 }

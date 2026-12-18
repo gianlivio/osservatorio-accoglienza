@@ -17,7 +17,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 7,
    "canale_ente_locale": 0,
-   "enti_gestori": 4,
+   "enti_gestori": 8,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 6,
    "canale_prefettura": 8,
    "canale_ente_locale": 1,
-   "enti_gestori": 5,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -103,7 +103,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 5,
    "canale_ente_locale": 7,
-   "enti_gestori": 7,
+   "enti_gestori": 17,
    "copertura_vincitore": 66.7,
    "copertura_esito": 91.7
   }
@@ -464,8 +464,13 @@
    "affidamenti": 1
   },
   {
-   "nome": "IMAGNA BUS S.R.L.",
-   "cf": "03107540167",
+   "nome": "RIELLO S.P.A.",
+   "cf": "02641790239",
+   "affidamenti": 1
+  },
+  {
+   "nome": "SOCIETA' COOPERATIVA SOCIALE S.CASSIANO - ONLUS",
+   "cf": "00251720165",
    "affidamenti": 1
   }
  ],
@@ -640,7 +645,65 @@
    "aggiudicato": 28000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PASINETTI CARLO",
+     "cf": "PSNCRL62S27I628Y",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIELLO S.P.A.",
+     "cf": "02641790239",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE S.CASSIANO - ONLUS",
+     "cf": "00251720165",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALBANI ROCCHETTI TOMMASO",
+     "cf": "LBNTMS72T19A794O",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SPURGHI LOCHIS S.R.L.",
+     "cf": "03085040164",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "A2A ENERGIA S.P.A.",
+     "cf": "12883420155",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "2V DI VALLE SILVANO",
+     "cf": "VLLSVN70H24L388A",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "G.T. SERVICE S.N.C. DI GOTTINI LUCA & C.",
+     "cf": "04180980163",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE L'INNESTO O.N.L.U.S.",
+     "cf": "02703450169",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GALDINI GIUSEPPE",
+     "cf": "GLDGPP78A12I628D",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELETTRONICA PERLETTI",
+     "cf": "PRLCSR78D09L388X",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B574F8612D",
@@ -1832,7 +1895,7 @@
    "data": "2021-10-29",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI BERGAMO",
-   "ente": "ISTITUTO DELLE SUORE DELLE POVERELLE ISTITUTO PALAZZOLO",
+   "ente": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1840,7 +1903,20 @@
    "aggiudicato": 2847392.0,
    "durata_gg": 1096.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02835640166",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DELLE SUORE DELLE POVERELLE ISTITUTO PALAZZOLO",
+     "cf": "00533470167",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8528241F18",
@@ -1870,7 +1946,20 @@
    "aggiudicato": 1719330.57,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02835640166",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CASA AMICA",
+     "cf": "95048290167",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8461116DCB",
@@ -1892,7 +1981,7 @@
    "data": "2018-03-27",
    "oggetto": "CONVENZIONE CON L'ATI CON CAPOFILA CONSORZIO SOLCO CITTÀ APERTA PER L'ATTUAZIONE DEL PROGETTO SPRAR FINALIZZATO ALL'ACCOGLIENZA, INTEGRAZIONE E TUTELA A FAVORE DI RICHIEDENTI ASILO",
    "amministrazione": "COMUNE DI BERGAMO",
-   "ente": "FONDAZIONE DIAKONIA - ONLUS",
+   "ente": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -1900,7 +1989,20 @@
    "aggiudicato": 410180.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02835640166",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIAKONIA - ONLUS",
+     "cf": "95019860162",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69794074DB",
@@ -1915,7 +2017,20 @@
    "aggiudicato": 500428.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02835640166",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIAKONIA - ONLUS",
+     "cf": "95019860162",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "67705480F6",
@@ -1930,7 +2045,25 @@
    "aggiudicato": 1003939.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CORPORATE LOGISTICA SRL IN LIQUIDAZIONE",
+     "cf": "03982760716",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA DIOCESANA PATRONATO SAN VINCENZO",
+     "cf": "80024390165",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "66002846A8",
@@ -2042,7 +2175,7 @@
    "data": "2015-12-31",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI 2016",
    "amministrazione": "MINISTERO DELL INTERNO - PREFETTURA DI BERGAMO",
-   "ente": "COOPERATIVA IMPRESA SOCIALE RUAH - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA FENICE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -2050,7 +2183,45 @@
    "aggiudicato": 20239800.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01956530164",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA IMPRESA SOCIALE RUAH - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03549340168",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIAKONIA - ONLUS",
+     "cf": "95019860162",
+     "ruolo": null
+    },
+    {
+     "nome": "AREA 21 - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03769220165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SPORTIVA DILETTANTISTICA DI PROMOZIONE SOCIALE LA CO MUNE",
+     "cf": "97060060155",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE IL CANTIERE S.R.L.",
+     "cf": "01567980162",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "65185258FE",
@@ -2095,7 +2266,20 @@
    "aggiudicato": 249696.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA IMPRESA SOCIALE RUAH - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03549340168",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "62435650D5",
@@ -2110,7 +2294,20 @@
    "aggiudicato": 2268000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA IMPRESA SOCIALE RUAH - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03549340168",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "61476999B2",
@@ -2125,7 +2322,20 @@
    "aggiudicato": 5087250.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIAKONIA - ONLUS",
+     "cf": "95019860162",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6371332D7B",
@@ -2140,7 +2350,20 @@
    "aggiudicato": 335000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIAKONIA - ONLUS",
+     "cf": "95019860162",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    }
+   ]
   }
  ]
 }

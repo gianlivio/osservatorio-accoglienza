@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 3,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 6,
    "canale_prefettura": 8,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 6,
    "copertura_vincitore": 33.3,
    "copertura_esito": 33.3
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 20,
    "canale_prefettura": 24,
    "canale_ente_locale": 27,
-   "enti_gestori": 15,
+   "enti_gestori": 18,
    "copertura_vincitore": 96.1,
    "copertura_esito": 96.1
   },
@@ -227,7 +227,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 8,
    "canale_ente_locale": 15,
-   "enti_gestori": 9,
+   "enti_gestori": 12,
    "copertura_vincitore": 95.7,
    "copertura_esito": 95.7
   }
@@ -502,12 +502,12 @@
   {
    "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
    "cf": "01663020368",
-   "affidamenti": 21
+   "affidamenti": 22
   },
   {
    "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
    "cf": "03228620369",
-   "affidamenti": 15
+   "affidamenti": 17
   },
   {
    "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
@@ -517,12 +517,27 @@
   {
    "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
    "cf": "02538910361",
-   "affidamenti": 4
+   "affidamenti": 5
   },
   {
    "nome": "ASSOCIAZIONE PORTA APERTA",
    "cf": "94049510368",
    "affidamenti": 4
+  },
+  {
+   "nome": "FONDAZIONE CEIS ONLUS",
+   "cf": "94004500362",
+   "affidamenti": 3
+  },
+  {
+   "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+   "cf": "01753850369",
+   "affidamenti": 3
+  },
+  {
+   "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+   "cf": "80039730355",
+   "affidamenti": 3
   },
   {
    "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
@@ -533,21 +548,6 @@
    "nome": "I VESUVIANI SOC COOP.",
    "cf": "10419561211",
    "affidamenti": 3
-  },
-  {
-   "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
-   "cf": "01220050395",
-   "affidamenti": 3
-  },
-  {
-   "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
-   "cf": "80039730355",
-   "affidamenti": 2
-  },
-  {
-   "nome": "DOMUS ASSISTENZA SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "01403100363",
-   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [
@@ -564,7 +564,7 @@
   {
    "amministrazione": "PREFETTURA U.T.G. DI MODENA",
    "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
-   "affidamenti_diretti": 5
+   "affidamenti_diretti": 6
   },
   {
    "amministrazione": "AZIENDA SPECIALE SERVIZI BASSA REGGIANA",
@@ -643,7 +643,7 @@
    "data": "2025-10-23",
    "oggetto": "AFFIDAMENTO DI SERVIZI ATTI A FAVORIRE L'INTEGRAZIONE DEI CITTADINI STRANIERI E L'INCLUSIONE SOCIALE DELLA POPOLAZIONE E DELLE ATTIVITÀ DEL CENTRO SERVIZI DISTRETTUALE PER IL CONTR",
    "amministrazione": "UNIONE COMUNI DEL SORBARA",
-   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "ente": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -651,14 +651,32 @@
    "aggiudicato": 1039099.6,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B8BA7FCA2D",
    "data": "2025-10-22",
    "oggetto": "SERVIZIO DI ACCOGLIENZA RESIDENZIALE PER MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "COMUNE DI MODENA",
-   "ente": "FONDAZIONE SAN FILIPPO NERI",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -666,7 +684,30 @@
    "aggiudicato": 6748922.9,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ETS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B89F0F7FD5",
@@ -958,7 +999,7 @@
    "data": "2024-12-31",
    "oggetto": "SERVIZIO DI SEGRETARIATO SOCIALE",
    "amministrazione": "UNIONE COMUNI MODENESI AREA NORD",
-   "ente": "IL MIRTO COOPERATIVA SOCIALE",
+   "ente": "GAFGA SOCIETA' COOPERATIVA SOCIALE IN SIGLA GAFGA SOC. COOP. SOC.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -966,7 +1007,20 @@
    "aggiudicato": 165400.48,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GAFGA SOCIETA' COOPERATIVA SOCIALE IN SIGLA GAFGA SOC. COOP. SOC.",
+     "cf": "05429741217",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL MIRTO COOPERATIVA SOCIALE",
+     "cf": "07126861215",
+     "ruolo": "ausiliaria"
+    }
+   ]
   },
   {
    "cig": "B4A5CFD37E",
@@ -1236,7 +1290,25 @@
    "aggiudicato": 15256.58,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B2648A403E",
@@ -1543,7 +1615,7 @@
    "data": "2024-04-02",
    "oggetto": "PROROGA SERVIZIO ACCOGLIENZA MIGRANTI VARI OPERATORI",
    "amministrazione": "PREFETTURA U.T.G. DI MODENA",
-   "ente": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1551,7 +1623,30 @@
    "aggiudicato": 27523.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CALEIDOS A R.L.",
+     "cf": "1663020368",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B10F85D6A2",
@@ -1611,7 +1706,25 @@
    "aggiudicato": 153300.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B0A6DCAF9E",
@@ -1896,7 +2009,20 @@
    "aggiudicato": 440733.41,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "A01B731F74",
@@ -2106,7 +2232,20 @@
    "aggiudicato": 1839600.0,
    "durata_gg": 720.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "96295636C5",
@@ -2196,7 +2335,20 @@
    "aggiudicato": 735183.0,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI SOLIDARIETA' SOCIALE DI MODENA - SOCIETA' COOPERATIV A SOCIALE.",
+     "cf": "02312660364",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9515042D0B",
@@ -2211,7 +2363,25 @@
    "aggiudicato": 1494600.0,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "03321910360",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9475899F37",
@@ -2391,7 +2561,20 @@
    "aggiudicato": 765682.4,
    "durata_gg": 1460.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "8874466105",
@@ -2421,7 +2604,25 @@
    "aggiudicato": 5506769.6,
    "durata_gg": 1460.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "878563140E",
@@ -2511,7 +2712,45 @@
    "aggiudicato": 15174292.05,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PORTA APERTA",
+     "cf": "94049510368",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69507081B2",

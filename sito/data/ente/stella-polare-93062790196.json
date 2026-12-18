@@ -56,7 +56,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "946518883A",
@@ -72,7 +74,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9336719841",
@@ -88,7 +92,32 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "STELLA POLARE",
+     "cf": "93062790196",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "STRADE BLU - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00781270335",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    }
+   ],
+   "provincia": "PIACENZA",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "8930898A2B",
@@ -104,7 +133,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "83005885E8",
@@ -120,7 +151,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7906730800",
@@ -136,7 +169,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7842244878",
@@ -152,7 +187,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

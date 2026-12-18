@@ -1,9 +1,9 @@
 {
  "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
  "cf": "94022540481",
- "affidamenti": 19,
- "diretti": 6,
- "quota_diretti": 31.6,
+ "affidamenti": 27,
+ "diretti": 7,
+ "quota_diretti": 25.9,
  "per_anno": {
   "2016": {
    "affidamenti": 3,
@@ -11,29 +11,29 @@
    "quota_diretti": 33.3
   },
   "2017": {
-   "affidamenti": 2,
-   "diretti": 1,
-   "quota_diretti": 50.0
-  },
-  "2018": {
    "affidamenti": 4,
    "diretti": 1,
    "quota_diretti": 25.0
   },
-  "2020": {
+  "2018": {
    "affidamenti": 5,
+   "diretti": 2,
+   "quota_diretti": 40.0
+  },
+  "2020": {
+   "affidamenti": 8,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2021": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2023": {
    "affidamenti": 2,
@@ -43,6 +43,10 @@
  },
  "province": [
   {
+   "provincia": "SIENA",
+   "affidamenti": 4
+  },
+  {
    "provincia": "AREZZO",
    "affidamenti": 3
   },
@@ -51,12 +55,12 @@
    "affidamenti": 3
   },
   {
-   "provincia": "SIENA",
-   "affidamenti": 3
+   "provincia": "FIRENZE",
+   "affidamenti": 2
   },
   {
-   "provincia": "FIRENZE",
-   "affidamenti": 1
+   "provincia": "PRATO",
+   "affidamenti": 2
   },
   {
    "provincia": "PISA",
@@ -78,7 +82,9 @@
    "durata_gg": 1094.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "96696385B5",
@@ -94,7 +100,45 @@
    "durata_gg": 120.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9537008BF6",
+   "data": "2022-12-09",
+   "oggetto": "PROCEDURA DI AFFIDAMENTO PER L'INDIVIDUAZIONE DELL'ENTE ATTUATORE DEL PROGETTO TERRITORIALE ADERENTE AL SISTEMA DI ACCOGLIENZA E INTEGRAZIONE (S.A.I.)/SISTEMA DI PROTEZIONE PER TIT",
+   "amministrazione": "COMUNE DI PRATO",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 112654.22,
+   "aggiudicato": 112654.22,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "9114665B7E",
@@ -110,7 +154,45 @@
    "durata_gg": 305.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8833788079",
+   "data": "2021-07-28",
+   "oggetto": "PROCEDURA DI AFFIDAMENTO PER L'INDIVIDUAZIONE DELL'ENTE ATTUATORE DEL PROGETTO TERRITORIALE ADERENTE AL SISTEMA DI ACCOGLIENZA E INTEGRAZIONE (S.A.I.)/SISTEMA DI PROTEZIONE PER TIT",
+   "amministrazione": "COMUNE DI PRATO",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8104113.19,
+   "aggiudicato": 1308397.56,
+   "durata_gg": 457.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "8653604BEB",
@@ -126,7 +208,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8548443E50",
@@ -142,7 +226,76 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8826301DFD",
+   "data": "2020-12-22",
+   "oggetto": "PROGETTO SIPROIMI/SAI",
+   "amministrazione": "SOCIETA' DELLA SALUTE DELLA ZONA ALTA VAL D'ELSA",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 512719.41,
+   "aggiudicato": 512719.41,
+   "durata_gg": 579.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI",
+     "cf": "92010170527",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SIENA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "854943729A",
+   "data": "2020-11-27",
+   "oggetto": "SERVIZI DI ACCOGLIENZA SIPROIMI CAT. ORDINARI (RIPETIZIONE PER 3 MESI)",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 345631.5,
+   "aggiudicato": 345631.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "85800132B7",
@@ -158,7 +311,9 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8515580EE8",
@@ -174,7 +329,9 @@
    "durata_gg": 720.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "850325867B",
@@ -190,7 +347,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8465555CF9",
+   "data": "2020-11-06",
+   "oggetto": "SERVIZI DI ACCOGLIENZA IN FAVORE DELLA CATEGORIA 'ORDINARI'",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5256479.06,
+   "aggiudicato": 2453023.56,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "8361545537",
@@ -206,7 +401,22 @@
    "durata_gg": 184.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G. DI VITTORIO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "00194480455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "817098809C",
@@ -222,7 +432,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G. DI VITTORIO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "00194480455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7942744FAF",
@@ -238,7 +463,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "SIENA"
+   "provincia": "SIENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74127212E2",
@@ -254,7 +481,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI",
+     "cf": "92010170527",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SIENA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7369062655",
@@ -270,7 +512,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "G. DI VITTORIO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "00194480455",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7621862F7B",
@@ -286,7 +543,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIENA"
+   "provincia": "SIENA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7373639764",
+   "data": "2018-01-01",
+   "oggetto": "CONTRATTO ATTUATIVO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI R.A.R.U. (RICHIEDENTI ASILO, RIFUGIATI E UMANITARI) NELL'AMBITO DEL PROGETTO TERR",
+   "amministrazione": "COMUNE DI PRATO",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1927677.76,
+   "aggiudicato": 1927677.76,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "71534849BC",
+   "data": "2017-08-02",
+   "oggetto": "GARA N. 590 - PROCEDURA APERTA PER L'INDIVIDUAZIONE DI ENTE ATTUATORE CON CUI CONCLUDERE ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI ",
+   "amministrazione": "COMUNE DI PRATO",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11881695.0,
+   "aggiudicato": 11881695.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "7143919474",
@@ -302,7 +643,45 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7069715161",
+   "data": "2017-05-19",
+   "oggetto": "SERVIZIO PER ACCOGLIENZA INTEGRATA NELL'AMBITO DEL PROGETTO SPRAR CATEGORIA ORDINARI",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7407759.7,
+   "aggiudicato": 7259604.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "7026043A18",
@@ -318,7 +697,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "69329925FC",
@@ -334,7 +715,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "693341965B",
@@ -350,7 +733,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "686061676B",
@@ -366,7 +751,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 12
 }

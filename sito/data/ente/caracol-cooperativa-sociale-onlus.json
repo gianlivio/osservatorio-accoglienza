@@ -37,7 +37,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "8802847326",
@@ -53,7 +55,23 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VENEZIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CARACOL COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03149330270",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

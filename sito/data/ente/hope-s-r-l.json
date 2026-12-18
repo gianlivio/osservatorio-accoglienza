@@ -1,9 +1,9 @@
 {
  "nome": "HOPE S.R.L.",
  "cf": "04169050616",
- "affidamenti": 8,
+ "affidamenti": 9,
  "diretti": 7,
- "quota_diretti": 87.5,
+ "quota_diretti": 77.8,
  "per_anno": {
   "2023": {
    "affidamenti": 1,
@@ -11,9 +11,9 @@
    "quota_diretti": 100.0
   },
   "2024": {
-   "affidamenti": 5,
+   "affidamenti": 6,
    "diretti": 4,
-   "quota_diretti": 80.0
+   "quota_diretti": 66.7
   },
   "2025": {
    "affidamenti": 2,
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "CASERTA",
-   "affidamenti": 6
+   "affidamenti": 7
   },
   {
    "provincia": "NAPOLI",
@@ -46,7 +46,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6451D8597",
@@ -62,7 +64,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4F08E4749",
@@ -78,7 +82,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B46BCF800E",
@@ -94,7 +100,78 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "HOPE S.R.L.",
+     "cf": "04169050616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 1
+  },
+  {
+   "cig": "B46BCF7F36",
+   "data": "2024-11-22",
+   "oggetto": "NEGOZIATA CENTRI DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "APEIRON - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 11485800.0,
+   "aggiudicato": 182922.93,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "HUMANITAS",
+     "cf": "91162080401",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "HOPE S.R.L.",
+     "cf": "04169050616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 6
   },
   {
    "cig": "B31125CB16",
@@ -110,7 +187,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2CB3CFC6A",
@@ -126,7 +205,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B07E2ABD28",
@@ -142,7 +223,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A01461DECF",
@@ -158,7 +241,10 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

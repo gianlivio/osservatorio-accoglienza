@@ -40,7 +40,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -63,7 +63,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 50.0,
    "copertura_esito": 50.0
   },
@@ -126,7 +126,7 @@
    "prosecuzioni": 6,
    "canale_prefettura": 4,
    "canale_ente_locale": 16,
-   "enti_gestori": 10,
+   "enti_gestori": 12,
    "copertura_vincitore": 60.0,
    "copertura_esito": 60.0
   },
@@ -381,8 +381,8 @@
    "affidamenti": 1
   },
   {
-   "nome": "CRISTINA ANGELA LELLA",
-   "cf": "LLLNLC70C54E372T",
+   "nome": "EXPERIA - COOPERATIVA SOCIALE",
+   "cf": "02778840690",
    "affidamenti": 1
   }
  ],
@@ -611,7 +611,25 @@
    "aggiudicato": 2412861.76,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EXPERIA - COOPERATIVA SOCIALE",
+     "cf": "02778840690",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "05622000650",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B333E4B074",
@@ -1151,7 +1169,20 @@
    "aggiudicato": 771211.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SOLE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02508550692",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SANTA MARTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02555480694",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "923655999B",
@@ -1196,7 +1227,20 @@
    "aggiudicato": 737416.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI COMITATO PROVINCIALE DI PESCARA",
+     "cf": "91017810689",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SAMIDAD SOCIETA' COOPERATIVA SOCIALE PER AZIONI",
+     "cf": "01687900694",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7374087917",

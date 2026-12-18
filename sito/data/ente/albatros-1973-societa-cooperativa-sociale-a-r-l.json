@@ -1,10 +1,20 @@
 {
  "nome": "ALBATROS 1973 SOCIETA' COOPERATIVA SOCIALE A.R.L.",
  "cf": "01639480852",
- "affidamenti": 8,
+ "affidamenti": 11,
  "diretti": 8,
- "quota_diretti": 100.0,
+ "quota_diretti": 72.7,
  "per_anno": {
+  "2016": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 3,
    "diretti": 3,
@@ -20,6 +30,14 @@
   {
    "provincia": "FIRENZE",
    "affidamenti": 8
+  },
+  {
+   "provincia": "CATANZARO",
+   "affidamenti": 2
+  },
+  {
+   "provincia": "PISTOIA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -37,7 +55,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7D3C23E40",
@@ -53,7 +73,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6D444219F",
@@ -69,7 +91,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5FBA18323",
@@ -85,7 +109,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B56A5AC6B0",
@@ -101,7 +127,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B353EBF436",
@@ -117,7 +145,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B103ED3A0A",
@@ -133,7 +163,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B027E3B0DE",
@@ -149,7 +181,183 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "702452121C",
+   "data": "2017-03-28",
+   "oggetto": "PROCEDURA DI GARA SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PROVINCIA DI PISTOIA",
+   "amministrazione": "PREFETTURA DI PISTOIA",
+   "ente": "CENTRO STUDI CULTURA SVILUPPO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 25648542.0,
+   "aggiudicato": 25648542.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO STUDI CULTURA SVILUPPO",
+     "cf": "90018160474",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRGILIO - CITTA' FUTURA",
+     "cf": "01517250476",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBATROS 1973 SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "01639480852",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI MADIBA ONLUS",
+     "cf": "90052710473",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVANI E COMUNITA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01018520468",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI COOPERATIVA SOCIALE",
+     "cf": "00995520475",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO ARCOBALENO APS",
+     "cf": "94014800489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GLI ALTRI - SOCIETA' COOPERATIVA SOCIALE PER AZIONI - ONLUS.",
+     "cf": "01221640475",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "6843035B1D",
+   "data": "2016-10-31",
+   "oggetto": "AFFIDAMENTO MEDIANTE ACCORDO QUADRO-CONVENZIONE DEI SERVIZI DI ACCOGLIENZA A FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE, GIÀ ASSEGNATI ED IN ARRIVO NEL TER",
+   "amministrazione": "PREFETTURA DI CATANZARO",
+   "ente": "GEMES S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10092250.0,
+   "aggiudicato": 10092250.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GEMES S.R.L.",
+     "cf": "03123700795",
+     "ruolo": null
+    },
+    {
+     "nome": "MALGRADO TUTTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00564360790",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBATROS 1973 SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "01639480852",
+     "ruolo": null
+    },
+    {
+     "nome": "DEDALO SOCIETA' COOPERATIVA",
+     "cf": "01699830798",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVI ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03179070796",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6570895A15",
+   "data": "2016-02-03",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA, PRESSO STRUTTURE TEMPORANEE DA INDIVIDUARSI NELLA PROVINCIA DI CATANZARO AI SENSI DELL'ART. 11 DEL D. LGS. N. 142/2015, IN FAVORE DI CITTADIN",
+   "amministrazione": "PREFETTURA DI CATANZARO",
+   "ente": "NUOVI ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5670000.0,
+   "aggiudicato": 5670000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUOVI ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03179070796",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROSERVICES S.R.L.",
+     "cf": "01927400794",
+     "ruolo": null
+    },
+    {
+     "nome": "ERIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03466370792",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBATROS 1973 SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "01639480852",
+     "ruolo": null
+    },
+    {
+     "nome": "GEMES S.R.L.",
+     "cf": "03123700795",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": null,
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 3
 }

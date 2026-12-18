@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 10,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 1,
    "canale_ente_locale": 6,
-   "enti_gestori": 3,
+   "enti_gestori": 13,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 8,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -102,7 +102,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -123,7 +123,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 5,
    "copertura_vincitore": 75.0,
    "copertura_esito": 75.0
   },
@@ -144,7 +144,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 50.0,
    "copertura_esito": 50.0
   },
@@ -207,7 +207,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 9,
    "canale_ente_locale": 8,
-   "enti_gestori": 9,
+   "enti_gestori": 11,
    "copertura_vincitore": 82.4,
    "copertura_esito": 88.2
   }
@@ -445,7 +445,7 @@
   {
    "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
    "cf": "91046680541",
-   "affidamenti": 2
+   "affidamenti": 3
   },
   {
    "nome": "SALVATORE CALACIURA",
@@ -578,7 +578,25 @@
    "aggiudicato": 514303.85,
    "durata_gg": 30.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCA DI NOE' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02221381201",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B6DBC120F5",
@@ -818,7 +836,20 @@
    "aggiudicato": 610000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B28F5C74C5",
@@ -1035,7 +1066,7 @@
    "data": "2022-10-13",
    "oggetto": "SISTEMA PER L'ACCOGLIENZA, LA TUTELA E L'INTEGRAZIONE A FAVORE DI RICHIEDENTI ASILO E RIFUGIATI (SIPROIMI EX SPRAR) DEL COMUNE DI GUBBIO",
    "amministrazione": "COMUNE DI GUBBIO",
-   "ente": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1043,7 +1074,30 @@
    "aggiudicato": 2188685.0,
    "durata_gg": 1309.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02567670548",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "931480329B",
@@ -1080,7 +1134,7 @@
    "data": "2021-02-17",
    "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER I TITOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DEL SISTEMA SIPROIMI - CATEGORIA ORDINARI - 1.5.2021-31.12.2022",
    "amministrazione": "COMUNE DI FOLIGNO",
-   "ente": "CIDIS ONLUS",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1088,7 +1142,25 @@
    "aggiudicato": 1034394.95,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIDIS ONLUS",
+     "cf": "94015970547",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "86042779FE",
@@ -1133,7 +1205,20 @@
    "aggiudicato": 546708.06,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIDIS ONLUS",
+     "cf": "94015970547",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONFRATERNITA DI MARIA SS ED ANNA DEL SUFFRAGIO",
+     "cf": "91016110545",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "76632401B4",
@@ -1163,14 +1248,32 @@
    "aggiudicato": 322270.71,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "746854022E",
    "data": "2018-05-24",
    "oggetto": "SERVIZI DI CO-PROGETTAZIONE ED ACCOGLIENZA, INTEGRAZIONE E TUTELA, RIVOLTI AI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E UMANITARIA NELL'AMBITO DEL PROGETTO TERRITORIALE",
    "amministrazione": "COMUNE DI GUBBIO",
-   "ente": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1178,7 +1281,30 @@
    "aggiudicato": 1776503.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02567670548",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "736568645F",
@@ -1208,7 +1334,20 @@
    "aggiudicato": 2103346.22,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7065657C99",
@@ -1223,7 +1362,40 @@
    "aggiudicato": 47179440.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7086247C01",
@@ -1275,7 +1447,7 @@
    "data": "2017-02-03",
    "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E UMAN",
    "amministrazione": "COMUNE DI SPOLETO",
-   "ente": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+   "ente": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1283,14 +1455,42 @@
    "aggiudicato": 1238301.37,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN MARTINO IMPRESA SOCIALE",
+     "cf": "91002260551",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6907118E13",
    "data": "2017-02-02",
    "oggetto": "INDIVIDUAZIONE DI N SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA NELL'AMBITO DEL PROGETTO SPRAR",
    "amministrazione": "COMUNE DI FOLIGNO",
-   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "ente": "CONFRATERNITA DI MARIA SS ED ANNA DEL SUFFRAGIO",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1298,7 +1498,20 @@
    "aggiudicato": 1639012.44,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONFRATERNITA DI MARIA SS ED ANNA DEL SUFFRAGIO",
+     "cf": "91016110545",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "68797082A4",
@@ -1320,7 +1533,7 @@
    "data": "2016-08-05",
    "oggetto": "COOPROGETTAZIONE, GESTIONE ED EROGAZIONE SERVIZI SPRAR",
    "amministrazione": "COMUNE DI GUBBIO",
-   "ente": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1328,7 +1541,30 @@
    "aggiudicato": 740000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02567670548",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6563936B55",
@@ -1343,7 +1579,35 @@
    "aggiudicato": 255500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN MARTINO IMPRESA SOCIALE",
+     "cf": "91002260551",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6384458D66",

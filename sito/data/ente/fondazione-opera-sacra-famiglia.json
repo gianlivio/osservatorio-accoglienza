@@ -1,12 +1,12 @@
 {
  "nome": "FONDAZIONE OPERA SACRA FAMIGLIA",
  "cf": "01683400939",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -19,6 +19,10 @@
  "province": [
   {
    "provincia": "PORDENONE",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "UDINE",
    "affidamenti": 1
   }
  ],
@@ -37,14 +41,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "7248661848",
    "data": "2017-11-08",
    "oggetto": "AFFIDAMENTO SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/1/2018 - 31/12/2019.",
    "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI PORDENONE",
-   "ente": "FONDAZIONE OPERA SACRA FAMIGLIA",
+   "ente": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -53,7 +59,69 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01745670933",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERA SACRA FAMIGLIA",
+     "cf": "01683400939",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ACLI SOCIETA COOPERATIVA O.N.L.U.S.",
+     "cf": "00587650938",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "695452713C",
+   "data": "2017-02-27",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI TARVISIO",
+   "ente": "IAL FVG",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5890140.0,
+   "aggiudicato": 3264256.69,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IAL FVG",
+     "cf": "01256370931",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERA SACRA FAMIGLIA",
+     "cf": "01683400939",
+     "ruolo": null
+    },
+    {
+     "nome": "FILOXENIA COOPERATIVA SOCIALE ONLUS",
+     "cf": "01233110939",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 2
 }

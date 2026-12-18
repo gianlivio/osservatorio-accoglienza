@@ -1,17 +1,22 @@
 {
  "nome": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
  "cf": "01745670933",
- "affidamenti": 12,
+ "affidamenti": 14,
  "diretti": 3,
- "quota_diretti": 25.0,
+ "quota_diretti": 21.4,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
   },
-  "2017": {
+  "2016": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -50,6 +55,10 @@
   {
    "provincia": "PORDENONE",
    "affidamenti": 8
+  },
+  {
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -67,7 +76,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B8807B1CF7",
@@ -83,7 +94,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B35602DA7D",
@@ -99,7 +112,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "977498901C",
@@ -115,7 +130,9 @@
    "durata_gg": 244.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9526131BFA",
@@ -131,7 +148,9 @@
    "durata_gg": 990.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "948773676D",
@@ -147,7 +166,9 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9352321370",
@@ -163,7 +184,9 @@
    "durata_gg": 123.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8495500461",
@@ -179,7 +202,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84632552F7",
@@ -195,7 +220,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7563617E30",
@@ -211,7 +238,68 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01745670933",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABITAMONDO COOPERATIVA SOCIALE",
+     "cf": "01589220936",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA ITACA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "01220590937",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PORDENONE",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "7248661848",
+   "data": "2017-11-08",
+   "oggetto": "AFFIDAMENTO SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/1/2018 - 31/12/2019.",
+   "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI PORDENONE",
+   "ente": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 27703500.0,
+   "aggiudicato": 20497824.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01745670933",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERA SACRA FAMIGLIA",
+     "cf": "01683400939",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ACLI SOCIETA COOPERATIVA O.N.L.U.S.",
+     "cf": "00587650938",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "6938752749",
@@ -227,7 +315,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "73352854AC",
+   "data": "2016-04-06",
+   "oggetto": "AVVISO PUBBLICO PER L'INDIVIDUAZIONE DI UN SOGGETTO PER LA CO-PROGETTAZIONE, ORGANIZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, IN FAVORE DI RICHIEDENTI E DI TITOLARI DI PROTEZIO",
+   "amministrazione": "COMUNE DI SAN FERDINANDO DI PUGLIA",
+   "ente": "APS ONLUS ETNIE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 90899.0,
+   "aggiudicato": 80899.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "APS ONLUS ETNIE",
+     "cf": "92031660720",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVI VICINI SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01745670933",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "61172588FD",
@@ -243,7 +364,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

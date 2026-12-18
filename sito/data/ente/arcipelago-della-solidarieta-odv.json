@@ -1,11 +1,16 @@
 {
  "nome": "ARCIPELAGO DELLA SOLIDARIETA' ODV",
  "cf": "95068820638",
- "affidamenti": 8,
+ "affidamenti": 9,
  "diretti": 5,
- "quota_diretti": 62.5,
+ "quota_diretti": 55.6,
  "per_anno": {
   "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -45,7 +50,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B99127A5BB",
@@ -61,7 +68,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B8D2619E9D",
@@ -77,7 +86,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B822F36DAB",
@@ -93,7 +104,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7A2F6979E",
@@ -109,7 +122,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B648A38B3F",
@@ -125,7 +140,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5356F1833",
@@ -141,7 +158,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9640776C06",
+   "data": "2023-02-10",
+   "oggetto": "AFFIDAMENTO DEI SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A FAVORE DI PERSONE TITOLARI DI PROTEZIONE INTERNAZIONALE PER",
+   "amministrazione": "AGENZIA AREA NOLANA S.C.P.A",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1409892.0,
+   "aggiudicato": 1238484.5,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCIPELAGO DELLA SOLIDARIETA' ODV",
+     "cf": "95068820638",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "97961262E9",
@@ -157,7 +207,10 @@
    "durata_gg": 220.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SALERNO"
+   "provincia": "SALERNO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

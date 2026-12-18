@@ -1,9 +1,9 @@
 {
  "nome": "LA CITTA' DELLA LUNA COOPERATIVA SOCIALE",
  "cf": "03783230653",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2020": {
    "affidamenti": 1,
@@ -11,14 +11,18 @@
    "quota_diretti": 0.0
   },
   "2025": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "AVELLINO",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "SALERNO",
    "affidamenti": 1
   },
   {
@@ -41,7 +45,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B6E38D128D",
+   "data": "2025-05-19",
+   "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER L'AMPLIAMENTO DI ULTERIORI 10 POSTI, NELL'AMBITO DEL COMUNE DI SANTOMENNA (SA), DELLE ATTIVITA' RELATIVE AI SERVI",
+   "amministrazione": "COMUNE DI LACEDONIA",
+   "ente": "LA CITTA' DELLA LUNA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 297889.98,
+   "aggiudicato": 297889.98,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CITTA' DELLA LUNA COOPERATIVA SOCIALE",
+     "cf": "03783230653",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO 82 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01732420656",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SALERNO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "8466877FEB",
@@ -57,7 +94,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

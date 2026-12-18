@@ -39,7 +39,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -126,7 +126,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 0,
-   "enti_gestori": 4,
+   "enti_gestori": 10,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -256,6 +256,16 @@
    "affidamenti": 2
   },
   {
+   "nome": "IDEALCOOP - SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+   "cf": "00966230500",
+   "affidamenti": 2
+  },
+  {
+   "nome": "OSPITA S.R.L.",
+   "cf": "01592480535",
+   "affidamenti": 2
+  },
+  {
    "nome": "ASSOCIAZIONE ARCISOLIDARIETÀ BASSA VAL DI CECINA",
    "cf": null,
    "affidamenti": 1
@@ -266,18 +276,23 @@
    "affidamenti": 1
   },
   {
-   "nome": "ASSOCIAZIONE ARCI COMITATO DEL LA VALDERA",
-   "cf": "90009850505",
+   "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "01769310507",
    "affidamenti": 1
   },
   {
-   "nome": "IDEALCOOP - SOCIETA' COOPERATIVA SOCIALE  ONLUS",
-   "cf": "00966230500",
+   "nome": "TERANGA S.R.L.S.",
+   "cf": "02353150507",
    "affidamenti": 1
   },
   {
-   "nome": "OSPITA S.R.L.",
-   "cf": "01592480535",
+   "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+   "cf": "01401640501",
+   "affidamenti": 1
+  },
+  {
+   "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+   "cf": "91003210506",
    "affidamenti": 1
   }
  ],
@@ -416,7 +431,20 @@
    "aggiudicato": 4515236.55,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI PISA - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "93081060506",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B300C6E462",
@@ -431,7 +459,40 @@
    "aggiudicato": 10568478.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TERANGA S.R.L.S.",
+     "cf": "02353150507",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IDEALCOOP - SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "00966230500",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B08FC5E459",
@@ -558,7 +619,7 @@
    "data": "2017-03-10",
    "oggetto": "ACCOGLIENZA MATERIALE",
    "amministrazione": "SOCIETA' DELLA SALUTE EMPOLESE VALDARNO VALDELSA",
-   "ente": "LE QUERCE DI MAMRE ONLUS - COMITATO DI GESTIONE CENTRO DI ACCOGL.NOTTURNA",
+   "ente": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -566,7 +627,20 @@
    "aggiudicato": 327888.57,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LE QUERCE DI MAMRE ONLUS - COMITATO DI GESTIONE CENTRO DI ACCOGL.NOTTURNA",
+     "cf": "91008230509",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "686061676B",

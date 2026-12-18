@@ -37,7 +37,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A002BECFA6",
@@ -53,7 +55,28 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OLTRE IL MARE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02823730847",
+     "ruolo": null
+    },
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE IL SORRISO",
+     "cf": "01145440291",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 1
 }

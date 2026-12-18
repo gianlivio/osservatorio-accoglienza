@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 6,
    "canale_ente_locale": 0,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 16,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 0,
-   "enti_gestori": 4,
+   "enti_gestori": 10,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -104,7 +104,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 1,
+   "enti_gestori": 3,
    "copertura_vincitore": 33.3,
    "copertura_esito": 33.3
   },
@@ -167,7 +167,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 9,
    "canale_ente_locale": 3,
-   "enti_gestori": 5,
+   "enti_gestori": 13,
    "copertura_vincitore": 50.0,
    "copertura_esito": 58.3
   }
@@ -337,14 +337,14 @@
    "affidamenti": 2
   },
   {
-   "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
-   "cf": "08890720967",
+   "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+   "cf": "03991940960",
    "affidamenti": 2
   },
   {
-   "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
-   "cf": "03991940960",
-   "affidamenti": 1
+   "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "cf": "08890720967",
+   "affidamenti": 2
   },
   {
    "nome": "INSIEME SI PUO' - SOCIETA' COOPERATIVA SOCIALE A R.L. ONLUS",
@@ -367,8 +367,18 @@
    "affidamenti": 1
   },
   {
-   "nome": "DIAPASON COOPERATIVA SOCIALE A.R.L. - ONLUS",
-   "cf": "07882420156",
+   "nome": "ASSOCIAZIONE NATURA& - ETS",
+   "cf": "91048180151",
+   "affidamenti": 1
+  },
+  {
+   "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "10073520156",
+   "affidamenti": 1
+  },
+  {
+   "nome": "META - METODOLOGIE EDUCATIVE TERRITORIO E AMBIENTE - COOPERATIVA SOCIALE - ONLUS",
+   "cf": "10301980156",
    "affidamenti": 1
   }
  ],
@@ -492,7 +502,55 @@
    "aggiudicato": 17820000.0,
    "durata_gg": 48.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE NATURA& - ETS",
+     "cf": "91048180151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "03991940960",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10073520156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "META - METODOLOGIE EDUCATIVE TERRITORIO E AMBIENTE - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "10301980156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BUENAVISTA COOPERATIVA SOCIALE",
+     "cf": "03343780965",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SPAZIO GIOVANI - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02366640965",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ELOHI APS",
+     "cf": "94064620159",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POP SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09661130964",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B5C1E6D6FE",
@@ -769,7 +827,7 @@
    "data": "2022-12-07",
    "oggetto": "PROCEDURA APERTA, EX ART. 60 DEL D. LGS. 50/2016, PER L' AFFIDAMENTO DELLA PROGETTAZIONE, DELL'ORGANIZZAZIONE E DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A F",
    "amministrazione": "COMUNE DI MONZA",
-   "ente": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -777,7 +835,25 @@
    "aggiudicato": 2014328.19,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+     "cf": "03295120152",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A066DA8AAB",
@@ -814,7 +890,7 @@
    "data": "2020-09-30",
    "oggetto": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A FAVORE DI PERSONE TITOLARI DI PROTEZIONE I",
    "amministrazione": "COMUNE DI MONZA",
-   "ente": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -822,7 +898,25 @@
    "aggiudicato": 1360420.88,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+     "cf": "03295120152",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7135321D26",
@@ -837,7 +931,20 @@
    "aggiudicato": 235766.75,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "713529253A",
@@ -859,7 +966,7 @@
    "data": "2017-03-06",
    "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
    "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
-   "ente": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -867,7 +974,50 @@
    "aggiudicato": 11942587.86,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE DELLA BRIANZA IN LIQUIDAZIONE",
+     "cf": "03212040962",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69862156FE",
@@ -897,7 +1047,90 @@
    "aggiudicato": 14577500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "TRATTORIA MERCATO S.R.L.",
+     "cf": "02931300962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA GRANDE CASA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "07501030154",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": null
+    },
+    {
+     "nome": "STRIPES SOCIETA' COOPERATIVA SOCIALE - CONSULENZA, PROGETTAZIONE E SERVIZI ALLA PERSONA - ONLUS IN FORMA ABBREVIATA STRIPES COOP. SOCIALE ONLUS",
+     "cf": "09635360150",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORI IN CORSO 1994 - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIO NE",
+     "cf": "02378820969",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE AZALEA - ONLUS",
+     "cf": "02420420966",
+     "ruolo": null
+    },
+    {
+     "nome": "BUENAVISTA COOPERATIVA SOCIALE",
+     "cf": "03343780965",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10073520156",
+     "ruolo": null
+    },
+    {
+     "nome": "META - METODOLOGIE EDUCATIVE TERRITORIO E AMBIENTE - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "10301980156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE DELLA BRIANZA IN LIQUIDAZIONE",
+     "cf": "03212040962",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE AERIS A R.L.",
+     "cf": "02399480967",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "64522515F6",
@@ -957,7 +1190,25 @@
    "aggiudicato": 189144.7,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6240945EB9",
@@ -972,14 +1223,32 @@
    "aggiudicato": 4996675.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6153348F64",
    "data": "2015-02-27",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 MAGGIO /31 DICEMBRE 2015",
    "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
-   "ente": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -987,7 +1256,25 @@
    "aggiudicato": 5185820.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

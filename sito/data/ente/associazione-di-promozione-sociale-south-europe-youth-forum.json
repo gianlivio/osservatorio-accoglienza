@@ -1,7 +1,7 @@
 {
  "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SOUTH EUROPE YOUTH FORUM",
  "cf": "90036240753",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -9,15 +9,61 @@
    "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "LECCE",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "B752D653B7",
+   "data": "2025-06-19",
+   "oggetto": "INDAGINE DI MERCATO PER L'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZ",
+   "amministrazione": "PREFETTURA",
+   "ente": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+   "procedura": "PROCEDURA RISTRETTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 679500.0,
+   "aggiudicato": 54244.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+     "cf": "02481880751",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AZZURRA - SOCIETA' SEMPLIFICATA A RESPONSABILITA' LIMITATA",
+     "cf": "01890890765",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SOUTH EUROPE YOUTH FORUM",
+     "cf": "90036240753",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.C.U.S. ONLUS SOCIETA' COOPERATIVA SOCIALE ACCOGLIENZA COLLETTIVA, UMANITARIA, SOCIALE",
+     "cf": "02490200744",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 3
+  },
   {
    "cig": "B162EDEB19",
    "data": "2024-04-25",
@@ -32,7 +78,37 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LECCE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SOUTH EUROPE YOUTH FORUM",
+     "cf": "90036240753",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "DALIAZZURRA SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "05020990759",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.C.U.S. ONLUS SOCIETA' COOPERATIVA SOCIALE ACCOGLIENZA COLLETTIVA, UMANITARIA, SOCIALE",
+     "cf": "02490200744",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+     "cf": "02481880751",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE EMMANUEL - DON FRANCESCO TARANTINI PER LE MIGRAZIONI E IL SUD DEL MONDO ETS",
+     "cf": "93025880753",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 4
   },
   {
    "cig": "B16207AAF7",
@@ -48,7 +124,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LECCE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE SOUTH EUROPE YOUTH FORUM",
+     "cf": "90036240753",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA NATURA - SOCIETA' COOPERATIVA AGRICOLA",
+     "cf": "02481880751",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 3
 }

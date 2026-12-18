@@ -1,9 +1,9 @@
 {
  "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "02870950306",
- "affidamenti": 27,
+ "affidamenti": 28,
  "diretti": 19,
- "quota_diretti": 70.4,
+ "quota_diretti": 67.9,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
@@ -26,9 +26,9 @@
    "quota_diretti": 50.0
   },
   "2022": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 2,
-   "quota_diretti": 50.0
+   "quota_diretti": 40.0
   },
   "2023": {
    "affidamenti": 1,
@@ -79,7 +79,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B42E4E38F5",
@@ -95,7 +97,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2651F2DEA",
@@ -111,7 +115,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4864D5881",
@@ -127,7 +133,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B434930E48",
@@ -143,7 +151,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SUD SARDEGNA"
+   "provincia": "SUD SARDEGNA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B06EA8ED45",
@@ -159,7 +169,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0539CCDC5",
@@ -175,7 +187,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COMO"
+   "provincia": "COMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A037E6765D",
@@ -191,7 +205,9 @@
    "durata_gg": 540.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COMO"
+   "provincia": "COMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9543080EBB",
@@ -207,7 +223,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "92299847BF",
@@ -223,7 +241,9 @@
    "durata_gg": 869.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9200406F33",
@@ -239,7 +259,9 @@
    "durata_gg": 255.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9153292F7F",
@@ -255,7 +277,60 @@
    "durata_gg": 261.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "91449993E9",
+   "data": "2022-03-25",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8300000.0,
+   "aggiudicato": 7989063.0,
+   "durata_gg": 975.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    },
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01905060305",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+     "cf": "80002170308",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HANNA HOUSE",
+     "cf": "02874500305",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "9041098617",
@@ -271,7 +346,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "898246549C",
@@ -287,7 +364,9 @@
    "durata_gg": 1029.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8965941094",
@@ -303,7 +382,9 @@
    "durata_gg": 28.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "893409151F",
@@ -319,7 +400,22 @@
    "durata_gg": 109.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "89233369CF",
@@ -335,7 +431,9 @@
    "durata_gg": 1096.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "89209096FD",
@@ -351,7 +449,9 @@
    "durata_gg": 38.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8909395955",
@@ -367,7 +467,22 @@
    "durata_gg": 123.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "888053949D",
@@ -383,7 +498,27 @@
    "durata_gg": 1090.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HANNA HOUSE",
+     "cf": "02874500305",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "888001435F",
@@ -399,7 +534,9 @@
    "durata_gg": 106.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "88075414C2",
@@ -415,7 +552,42 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+     "cf": "80002170308",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    },
+    {
+     "nome": "ISTITUTO SALESIANO G. BEARZI",
+     "cf": "00467590303",
+     "ruolo": null
+    },
+    {
+     "nome": "O.I.K.O.S.-ORGANIZATION FOR INTERNATIONAL KOOPERATION AND SOLIDARITY-ONLUS",
+     "cf": "94092400301",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01905060305",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "844507692C",
@@ -431,7 +603,9 @@
    "durata_gg": 100.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8411472647",
@@ -447,7 +621,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8614364E0B",
@@ -463,7 +639,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "79577910E1",
@@ -479,7 +657,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84856281C0",
@@ -495,7 +675,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 5
 }

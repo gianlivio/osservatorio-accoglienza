@@ -1,28 +1,223 @@
 {
  "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
  "cf": "06374500962",
- "affidamenti": 10,
- "diretti": 8,
- "quota_diretti": 80.0,
+ "affidamenti": 58,
+ "diretti": 53,
+ "quota_diretti": 91.4,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 9,
-   "diretti": 8,
-   "quota_diretti": 88.9
+   "affidamenti": 56,
+   "diretti": 53,
+   "quota_diretti": 94.6
   }
  },
  "province": [
   {
+   "provincia": "CREMONA",
+   "affidamenti": 21
+  },
+  {
+   "provincia": "LODI",
+   "affidamenti": 20
+  },
+  {
    "provincia": "LECCO",
-   "affidamenti": 8
+   "affidamenti": 14
+  },
+  {
+   "provincia": "MONZA E DELLA BRIANZA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "7635763EF3",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - 01.09.2018 - 31.08.2019 - ENTE GESTORE TRE FONTANE LOTTO 2",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 485000.0,
+   "aggiudicato": 485000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7622982BBD",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - 01.09.2018 - 31.08.2019 - ENTE GESTORE TRE FONTANE - LOTTO 3 BIS",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1001049.0,
+   "aggiudicato": 1001049.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "762295771D",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - PERIODO 01.09.2018 - 31.08.2019 - ENTE GESTORE FONDAZIONE PROGETTO ARCA - LOTTO 3",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1987206.0,
+   "aggiudicato": 1987206.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
   {
    "cig": "7622899740",
    "data": "2018-09-18",
@@ -37,7 +232,52 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7622887D57",
@@ -53,7 +293,52 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7622875373",
@@ -69,7 +354,52 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7622865B30",
@@ -85,7 +415,52 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7622848D28",
@@ -101,7 +476,113 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7618060DF9",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZI DI ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 - 31.08.2019 - ENTE TRE FONTANE S:C:",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "FONDAZIONE PROGETTO ARCA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 245000.0,
+   "aggiudicato": 245000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "761803053A",
@@ -117,7 +598,113 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7618017A7E",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI PERIODO 01.09.2018 -31.08.2019 - ENTE SACRA FAMIGLIA",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 91717.0,
+   "aggiudicato": 91717.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7618004FC2",
@@ -133,7 +720,113 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "76179871BF",
+   "data": "2018-09-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 01.092018 - 31.08.2019 - ENTE PROGETTO ITACA - LOTTO 1",
+   "amministrazione": "PREFETTURA UTG DI LECCO",
+   "ente": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1854400.0,
+   "aggiudicato": 1854400.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7617922C18",
@@ -149,7 +842,980 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "LECCO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7466575C99",
+   "data": "2018-07-13",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 75403.2,
+   "aggiudicato": 75403.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466416964",
+   "data": "2018-06-11",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 172116.0,
+   "aggiudicato": 172116.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "74662998D7",
+   "data": "2018-06-11",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 428400.0,
+   "aggiudicato": 428400.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "746652642C",
+   "data": "2018-06-08",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 245520.0,
+   "aggiudicato": 245520.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "749555145C",
+   "data": "2018-06-07",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 603000.0,
+   "aggiudicato": 603000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466589828",
+   "data": "2018-06-07",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 402732.0,
+   "aggiudicato": 402732.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466534AC4",
+   "data": "2018-05-30",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 662904.0,
+   "aggiudicato": 662904.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "74663177B2",
+   "data": "2018-05-30",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 297600.0,
+   "aggiudicato": 297600.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
   },
   {
    "cig": "74985005F3",
@@ -165,14 +1831,3992 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ISTITUTO SACRA FAMIGLIA ONLUS",
+     "cf": "00795470152",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7466392597",
+   "data": "2018-05-28",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 147312.0,
+   "aggiudicato": 147312.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466564388",
+   "data": "2018-05-24",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1327752.0,
+   "aggiudicato": 1327752.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466519E62",
+   "data": "2018-05-22",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1229040.0,
+   "aggiudicato": 1229040.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466405053",
+   "data": "2018-05-22",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 799110.0,
+   "aggiudicato": 799110.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7435359C57",
+   "data": "2018-05-21",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - GELSO SOC. COOPERATIVA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 547232.0,
+   "aggiudicato": 547232.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "746650747E",
+   "data": "2018-05-18",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 171864.0,
+   "aggiudicato": 171864.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466372516",
+   "data": "2018-05-15",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 122400.0,
+   "aggiudicato": 122400.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7455566FAE",
+   "data": "2018-05-15",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 194112.0,
+   "aggiudicato": 194112.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466553A72",
+   "data": "2018-05-14",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 762228.0,
+   "aggiudicato": 762228.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7466304CF6",
+   "data": "2018-05-14",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 954720.0,
+   "aggiudicato": 954720.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "74555323A3",
+   "data": "2018-05-14",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 703656.0,
+   "aggiudicato": 703656.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7436531384",
+   "data": "2018-04-27",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - EMERGENCY TRANSPORT",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "MINERVA S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 514080.0,
+   "aggiudicato": 514080.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7455591453",
+   "data": "2018-04-20",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 491760.0,
+   "aggiudicato": 491760.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7436521B41",
+   "data": "2018-04-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - S. OMOBONO FONDAZ. CASA FAMIGLIA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 74755.8,
+   "aggiudicato": 74755.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "74362679A6",
+   "data": "2018-04-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI ANNO 2018 - KOALA SOC. COOP. SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 171360.0,
+   "aggiudicato": 171360.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743606856F",
+   "data": "2018-04-18",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - NAZARETH SOC. COOP. SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 524790.0,
+   "aggiudicato": 524790.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436408E00",
+   "data": "2018-04-16",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - MINERVA SRL",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2811283.2,
+   "aggiudicato": 2811283.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436017B57",
+   "data": "2018-04-16",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - A BRACCIA LARGHE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 257040.0,
+   "aggiudicato": 257040.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7436550332",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - EKOPRA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 158355.0,
+   "aggiudicato": 158355.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "74363405E5",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - SENTIERO COOP. SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "MINERVA S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1281528.0,
+   "aggiudicato": 1281528.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435768DDB",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - DHARMA SOC. COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 374850.0,
+   "aggiudicato": 374850.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435397BB3",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - HOPE SOC. COOPERATIVA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 983606.4,
+   "aggiudicato": 983606.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743519228A",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - RINNOVAMENTO SOC. COOP.",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 299880.0,
+   "aggiudicato": 299880.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743479179E",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI 2018 TECNOPROGET",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 535500.0,
+   "aggiudicato": 535500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7434684F4F",
+   "data": "2018-04-13",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - CONVENZIONE A DOMICILIO",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 192504.6,
+   "aggiudicato": 192504.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435971563",
+   "data": "2018-04-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - ASS. A. MARVELLI",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 289170.0,
+   "aggiudicato": 289170.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435864D14",
+   "data": "2018-04-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - CAPITANI DI RIVOLTELLA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 299880.0,
+   "aggiudicato": 299880.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743643002C",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - BENTABIB NAJAT",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 182070.0,
+   "aggiudicato": 182070.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743637639B",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - LA CASA DI ALE",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 212976.0,
+   "aggiudicato": 212976.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "743630482F",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - SERVIZI PER L'ACCOGLIENZA",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1606500.0,
+   "aggiudicato": 1606500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7435710DFE",
+   "data": "2018-04-09",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ANNO 2018 - FORTY FIVE ENSEMBLE SRLS",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 514080.0,
+   "aggiudicato": 514080.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "7352252648",
+   "data": "2018-01-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI DAL 1^.3.2018 AL 31.12.2018 (COMPRESA EVENTUALE RIPETIZIONE)",
+   "amministrazione": "PREFETTURA DI CREMONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 36949500.0,
+   "aggiudicato": 36949500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 19
+  },
+  {
+   "cig": "734304693F",
+   "data": "2018-01-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10784296.8,
+   "aggiudicato": 9087058.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO PER LA LOTTA CONTRO LA FAME NEL MONDO",
+     "cf": "84511630158",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 18
   },
   {
    "cig": "7247104369",
    "data": "2017-10-30",
    "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PERIODO 01.01.2018 - 31.12.2018",
    "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
-   "ente": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -181,7 +5825,134 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA -  COMITATO DI AGRATE BRIANZA",
+     "cf": "08466360966",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02931280131",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "TELEFONO DONNA ONLUS",
+     "cf": "97094510159",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SOLIDALE",
+     "cf": "91142040152",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7003813154",
+   "data": "2017-03-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 16897440.0,
+   "aggiudicato": 11942587.86,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE DELLA BRIANZA IN LIQUIDAZIONE",
+     "cf": "03212040962",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": null,
+   "altri": 7
   }
- ]
+ ],
+ "condivisi": 58
 }

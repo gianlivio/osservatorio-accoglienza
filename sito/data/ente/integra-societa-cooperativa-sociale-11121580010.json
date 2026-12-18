@@ -1,10 +1,25 @@
 {
  "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "11121580010",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 15,
+ "diretti": 11,
+ "quota_diretti": 73.3,
  "per_anno": {
+  "2017": {
+   "affidamenti": 12,
+   "diretti": 10,
+   "quota_diretti": 83.3
+  },
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 1,
@@ -32,7 +47,729 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8774289457",
+   "data": "2021-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI - STRUTTURE COLLETTIVE FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 15784176.66,
+   "aggiudicato": 13927360.31,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERAZIONE E SPERANZA SOCIETA' COOPERATIVA SOCIALE IN BREVE: LIBERAZIONE E SPERANZA S.C.S. O LES S.C.S.",
+     "cf": "94037360032",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7349253B6C",
+   "data": "2018-01-15",
+   "oggetto": "AFFIDAMENTO NEL TERRITORIO DEL COMUNE DI NOVARA DEL SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8124900.0,
+   "aggiudicato": 4489914.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "7165341273",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 701190.0,
+   "aggiudicato": 701190.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+     "cf": "91005540033",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02495260032",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "716532446B",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2325852.0,
+   "aggiudicato": 2325852.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02495260032",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+     "cf": "91005540033",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7165315CFB",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 262906.5,
+   "aggiudicato": 262906.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02495260032",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+     "cf": "91005540033",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "71653043EA",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 451671.3,
+   "aggiudicato": 451671.3,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02495260032",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+     "cf": "91005540033",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7165292A01",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 86496.0,
+   "aggiudicato": 86496.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+     "cf": "91005540033",
+     "ruolo": null
+    },
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02495260032",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "716528001D",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 194218.5,
+   "aggiudicato": 194218.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7165196AC8",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1296645.0,
+   "aggiudicato": 1296645.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7165123E89",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 146916.0,
+   "aggiudicato": 146916.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "71650924F7",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 828849.68,
+   "aggiudicato": 828849.68,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7164935368",
+   "data": "2017-08-10",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 419760.0,
+   "aggiudicato": 419760.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "6961632875",
+   "data": "2017-01-31",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7700000.0,
+   "aggiudicato": 6687983.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EDUCAMONDO - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "07622480015",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02495260032",
+     "ruolo": null
+    },
+    {
+     "nome": "MAMRE - ASSOCIAZIONE PER L'ACCOGLIENZA",
+     "cf": "91005540033",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "69616138C7",
+   "data": "2017-01-31",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "MEDIHOSPES COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5293750.0,
+   "aggiudicato": 5252742.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   }
- ]
+ ],
+ "condivisi": 14
 }

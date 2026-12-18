@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 12,
-   "enti_gestori": 11,
+   "enti_gestori": 20,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -186,7 +186,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 36,
    "canale_ente_locale": 15,
-   "enti_gestori": 20,
+   "enti_gestori": 21,
    "copertura_vincitore": 90.2,
    "copertura_esito": 94.1
   },
@@ -1362,7 +1362,20 @@
    "aggiudicato": null,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO PER LA RICERCA SOCIALE SOCIETA' COOPERATIVA",
+     "cf": "01767140153",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EULAB CONSULTING S.R.L.",
+     "cf": "10989761001",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "A04D850A9B",
@@ -1647,7 +1660,35 @@
    "aggiudicato": 14099187.15,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "KYMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227200894",
+     "ruolo": null
+    },
+    {
+     "nome": "FRASCA ALESSANDRO SAS",
+     "cf": "01635440892",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE S.ANGELA MERICI - ONLUS",
+     "cf": "93030690890",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM ONLUS IN LIQUIDAZIONE",
+     "cf": "01840010894",
+     "ruolo": null
+    },
+    {
+     "nome": "C.A. DON BOSCO SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01829380896",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7925464BC8",
@@ -1887,14 +1928,47 @@
    "aggiudicato": 6179327.1,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE CENTRO SPES",
+     "cf": "02447260841",
+     "ruolo": null
+    },
+    {
+     "nome": "FRASCA ALESSANDRO SAS",
+     "cf": "01635440892",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CARRUBO S.R.L. IN LIQUIDAZIONE",
+     "cf": "01927540896",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO NUOVO SRL SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01804050894",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "C.A. DON BOSCO SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01829380896",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7050513B60",
    "data": "2017-05-05",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO DI SIRACUSA",
-   "ente": "KYMA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "PASSWORK - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1902,7 +1976,45 @@
    "aggiudicato": 5551139.3,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PASSWORK - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01331190890",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "KYMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227200894",
+     "ruolo": null
+    },
+    {
+     "nome": "HAPPY LIFE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00922720891",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE STELLA MARIS ONLUS",
+     "cf": "01848280895",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SANTO STEFANO ONLUS",
+     "cf": "01235300892",
+     "ruolo": null
+    },
+    {
+     "nome": "IL S.OL.E. SOSTEGNO OLTRE L'EMARGINAZIONE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01373710894",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IRIS",
+     "cf": "00671650893",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "70674292E9",

@@ -1,9 +1,9 @@
 {
  "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
  "cf": "03228620369",
- "affidamenti": 40,
- "diretti": 28,
- "quota_diretti": 70.0,
+ "affidamenti": 43,
+ "diretti": 30,
+ "quota_diretti": 69.8,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
@@ -36,24 +36,24 @@
    "quota_diretti": 62.5
   },
   "2024": {
-   "affidamenti": 15,
-   "diretti": 15,
+   "affidamenti": 17,
+   "diretti": 17,
    "quota_diretti": 100.0
   },
   "2025": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 3,
-   "quota_diretti": 75.0
+   "quota_diretti": 60.0
   }
  },
  "province": [
   {
    "provincia": "MODENA",
-   "affidamenti": 27
+   "affidamenti": 29
   },
   {
    "provincia": "PARMA",
-   "affidamenti": 5
+   "affidamenti": 6
   },
   {
    "provincia": "BOLOGNA",
@@ -75,7 +75,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B9759BCF75",
@@ -91,14 +93,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B8BCADF447",
    "data": "2025-10-23",
    "oggetto": "AFFIDAMENTO DI SERVIZI ATTI A FAVORIRE L'INTEGRAZIONE DEI CITTADINI STRANIERI E L'INCLUSIONE SOCIALE DELLA POPOLAZIONE E DELLE ATTIVITÀ DEL CENTRO SERVIZI DISTRETTUALE PER IL CONTR",
    "amministrazione": "UNIONE COMUNI DEL SORBARA",
-   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "ente": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -107,7 +111,68 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "B8BA7FCA2D",
+   "data": "2025-10-22",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RESIDENZIALE PER MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "COMUNE DI MODENA",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 6750215.0,
+   "aggiudicato": 6748922.9,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ETS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "B5B7B5D6C1",
@@ -123,7 +188,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4EAE5E380",
@@ -139,7 +206,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B4B4B9691F",
@@ -155,7 +242,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B3A3BBC20E",
@@ -171,7 +260,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B379A9A570",
@@ -187,7 +278,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B384DDE4B7",
@@ -203,7 +314,45 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B36FDA70AF",
+   "data": "2024-10-15",
+   "oggetto": "INSERIMENTO MSNA ID 300752561 DAL 21/10/2024 AL 05/09/2025 - GARA UTDA",
+   "amministrazione": "UNIONE DELLE TERRE D ARGINE",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 47414.4,
+   "aggiudicato": 47414.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "PARMA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B30728FBE9",
@@ -219,7 +368,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B2DFDDFCB8",
@@ -235,7 +404,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2AD71A84D",
@@ -251,7 +422,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PARMA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "PARMA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B2A4DF1823",
@@ -267,7 +458,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2998370FA",
@@ -283,7 +476,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B1E075397B",
@@ -299,7 +512,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B12C212CD8",
@@ -315,7 +530,50 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B1104FE298",
+   "data": "2024-04-02",
+   "oggetto": "PROROGA SERVIZIO ACCOGLIENZA MIGRANTI VARI OPERATORI",
+   "amministrazione": "PREFETTURA U.T.G. DI MODENA",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 743126.3999999999,
+   "aggiudicato": 27523.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CALEIDOS A R.L.",
+     "cf": "1663020368",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "consorzio",
+   "altri": 3
   },
   {
    "cig": "B0F8FF4B24",
@@ -331,7 +589,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "B058C88412",
@@ -347,7 +625,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0584DCF50",
@@ -363,7 +643,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A01D2DD55E",
@@ -379,7 +661,9 @@
    "durata_gg": 367.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PARMA"
+   "provincia": "PARMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A017B42A04",
@@ -395,7 +679,22 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "A0090BD1ED",
@@ -411,7 +710,9 @@
    "durata_gg": 203.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A056215B81",
@@ -427,7 +728,9 @@
    "durata_gg": 31.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A04FE3E78E",
@@ -443,7 +746,9 @@
    "durata_gg": 60.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9626689313",
@@ -459,7 +764,22 @@
    "durata_gg": 720.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "96266670EC",
@@ -475,7 +795,9 @@
    "durata_gg": 810.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9605587D24",
@@ -491,7 +813,9 @@
    "durata_gg": 59.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "95328092D9",
@@ -507,7 +831,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PARMA"
+   "provincia": "PARMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9515042D0B",
@@ -523,7 +849,27 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "03321910360",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "9111645F4E",
@@ -539,7 +885,9 @@
    "durata_gg": 1460.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "89932497D8",
@@ -555,7 +903,9 @@
    "durata_gg": 1460.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "899316200F",
@@ -571,7 +921,9 @@
    "durata_gg": 1460.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "899309371C",
@@ -587,7 +939,9 @@
    "durata_gg": 1460.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "887449374B",
@@ -603,7 +957,22 @@
    "durata_gg": 1460.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "8874480C8F",
@@ -619,7 +988,27 @@
    "durata_gg": 1460.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "8874466105",
@@ -635,7 +1024,9 @@
    "durata_gg": 1460.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8470640143",
@@ -651,7 +1042,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8462694403",
@@ -667,7 +1060,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PARMA"
+   "provincia": "PARMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8143793694",
@@ -683,7 +1078,9 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PARMA"
+   "provincia": "PARMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "713939926F",
@@ -699,7 +1096,48 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PORTA APERTA",
+     "cf": "94049510368",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 6
   }
- ]
+ ],
+ "condivisi": 16
 }

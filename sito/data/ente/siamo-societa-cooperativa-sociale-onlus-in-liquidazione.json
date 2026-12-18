@@ -1,11 +1,16 @@
 {
  "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
  "cf": "04965380282",
- "affidamenti": 2,
- "diretti": 2,
- "quota_diretti": 100.0,
+ "affidamenti": 5,
+ "diretti": 4,
+ "quota_diretti": 80.0,
  "per_anno": {
   "2017": {
+   "affidamenti": 3,
+   "diretti": 2,
+   "quota_diretti": 66.7
+  },
+  "2018": {
    "affidamenti": 2,
    "diretti": 2,
    "quota_diretti": 100.0
@@ -14,10 +19,152 @@
  "province": [
   {
    "provincia": "ROVIGO",
-   "affidamenti": 2
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "751100663A",
+   "data": "2018-08-01",
+   "oggetto": "SERVIZI TEMPORANEA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE ANNO 2018",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 314960.0,
+   "aggiudicato": 314960.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "751063433F",
+   "data": "2018-07-30",
+   "oggetto": "SERVIZI TEMPORANEA ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 157329.2,
+   "aggiudicato": 157329.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 9
+  },
   {
    "cig": "7228805698",
    "data": "2017-10-13",
@@ -32,7 +179,80 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROVIGO"
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7173760606",
+   "data": "2017-08-18",
+   "oggetto": "SERVIZI DI TEMPORANEA ACCOGLIENZA STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI ROVIGO",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 34748000.0,
+   "aggiudicato": 2460256.233,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 9
   },
   {
    "cig": "705548633C",
@@ -48,7 +268,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROVIGO"
+   "provincia": "ROVIGO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

@@ -32,7 +32,7 @@
    "data": "2021-10-29",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI BERGAMO",
-   "ente": "ISTITUTO DELLE SUORE DELLE POVERELLE ISTITUTO PALAZZOLO",
+   "ente": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -41,7 +41,22 @@
    "durata_gg": 1096.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BERGAMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO CITTA' APERTA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02835640166",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DELLE SUORE DELLE POVERELLE ISTITUTO PALAZZOLO",
+     "cf": "00533470167",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BERGAMO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8600589690",
@@ -57,7 +72,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8599131363",
@@ -73,7 +90,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8208448194",
@@ -89,7 +108,10 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

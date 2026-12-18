@@ -1,42 +1,78 @@
 {
  "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
  "cf": "01473160388",
- "affidamenti": 26,
- "diretti": 9,
- "quota_diretti": 34.6,
+ "affidamenti": 35,
+ "diretti": 10,
+ "quota_diretti": 28.6,
  "per_anno": {
   "2015": {
+   "affidamenti": 13,
+   "diretti": 3,
+   "quota_diretti": 23.1
+  },
+  "2016": {
+   "affidamenti": 6,
+   "diretti": 1,
+   "quota_diretti": 16.7
+  },
+  "2017": {
    "affidamenti": 10,
    "diretti": 3,
    "quota_diretti": 30.0
-  },
-  "2016": {
-   "affidamenti": 5,
-   "diretti": 1,
-   "quota_diretti": 20.0
-  },
-  "2017": {
-   "affidamenti": 6,
-   "diretti": 3,
-   "quota_diretti": 50.0
   },
   "2018": {
    "affidamenti": 5,
    "diretti": 2,
    "quota_diretti": 40.0
+  },
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "BOLOGNA",
-   "affidamenti": 13
+   "affidamenti": 21
   },
   {
    "provincia": "FERRARA",
-   "affidamenti": 10
+   "affidamenti": 11
   }
  ],
  "contratti": [
+  {
+   "cig": "7823358740",
+   "data": "2019-03-14",
+   "oggetto": "SPRAR 2019 - AREA 3.2 FORMAZIONE ORDINARI E VULNERABILI CON RTI CIDAS",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 234486.95,
+   "aggiudicato": 234486.95,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "7743369E3B",
    "data": "2018-12-24",
@@ -51,7 +87,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7743336303",
@@ -67,7 +105,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7451704CA9",
@@ -83,7 +123,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "745169446B",
@@ -99,7 +141,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7411385461",
@@ -115,7 +159,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "733472133F",
@@ -131,7 +177,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "72766880E7",
@@ -147,7 +195,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7186061D1F",
@@ -163,14 +213,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "715494710D",
    "data": "2017-06-29",
    "oggetto": "EMERGENZA SBARCHI. AFFIDAMENTO SERVIZIO DI ACCOLGIENZA DI CITTADINI MIGRANTI RICHIDENTI PROTEZIONE INTERNAZIONALE. CENTRO ZACCARELLI DI BOLOGNA.",
    "amministrazione": "PREFETTURA DI BOLOGNA",
-   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -179,7 +231,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "72766490B8",
@@ -195,7 +262,81 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "70341067E5",
+   "data": "2017-03-31",
+   "oggetto": "GESTIONE DEL SITO DEDICATO AI PROGETTI SPRAR, ELABORAZIONE DI REPORTISTICA E DATI STATISTICI; INIZIATIVE DI INFORMAZIONE, DI PROMOZIONE E SENSIBILIZZAZIONE NEI CONFRONTI DI MSNA, D",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 84537.5,
+   "aggiudicato": 84537.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "703407919F",
+   "data": "2017-03-31",
+   "oggetto": "GESTIONE DEL SITO DEDICATO AI PROGETTI SPRAR, ELABORAZIONE DI REPORTISTICA E DATI STATISTICI; INIZIATIVE DI INFORMAZIONE, DI PROMOZIONE E SENSIBILIZZAZIONE NEI CONFRONTI DI ORDINAR",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 416318.0,
+   "aggiudicato": 416318.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7034071B02",
@@ -211,7 +352,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "70340677B6",
+   "data": "2017-03-31",
+   "oggetto": "ORIENTAMENTO E ACCOMPAGNAMENTO LEGALE NEI CONFRONTI DI ORDINARI E VULNERABILI, DI CUI ALLA PROCEDURA AD EVIDENZA PUBBLICA DI CO-PROGETTAZIONE PER L'INDIVIDUAZIONE DI OPERATORI ECON",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1687172.0,
+   "aggiudicato": 1687172.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "70340444BC",
+   "data": "2017-03-31",
+   "oggetto": "FORMAZIONE E RIQUALIFICAZIONE PROFESSIONALE, ORIENTAMENTO E ACCOMPAGNAMENTO ALL'INSERIMENTO LAVORATIVO NEI CONFRONTI DI ORDINARI E VULNERABILI DI CUI ALLA PROCEDURA AD EVIDENZA PUB",
+   "amministrazione": "ASP CITTA' DI BOLOGNA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3374344.0,
+   "aggiudicato": 3374344.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABANTU SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03279811206",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "6909353278",
@@ -227,7 +452,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6925353615",
+   "data": "2016-12-23",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI FERRARA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1595757.65,
+   "aggiudicato": 1650891.08,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6925347123",
@@ -243,7 +501,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "69253378E0",
@@ -259,7 +519,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6853774938",
@@ -275,7 +537,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "676814953D",
@@ -291,14 +555,103 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6549008C5B",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 892000.0,
+   "aggiudicato": 892000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6549001696",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 305000.0,
+   "aggiudicato": 305000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "6548992F26",
    "data": "2015-12-29",
    "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI BOLOGNA",
-   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -307,7 +660,68 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO INDACO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03043241201",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE MONDO DONNA",
+     "cf": "92041820371",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6548981615",
+   "data": "2015-12-29",
+   "oggetto": "EMERGENZA SBARCHI - AFFIDAMENTO SERVIZIO DI ACCOGLIENZA CITTADINI MIGRANTI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BOLOGNA",
+   "ente": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 390000.0,
+   "aggiudicato": 390000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LAI-MOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04253920377",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "654896373A",
@@ -323,7 +737,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6527436297",
@@ -339,14 +755,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6434618EBD",
    "data": "2015-09-10",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI BOLOGNA",
-   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+   "ente": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -355,7 +773,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO DI COOPERATIVE L'ARCOLAIO - COOPERATIVA SOCIALE",
+     "cf": "03003321209",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLOGNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "637184332F",
@@ -371,7 +804,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6386834625",
@@ -387,7 +822,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "63261708A0",
@@ -403,7 +840,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6325669B2F",
@@ -419,7 +858,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6273726A77",
@@ -435,7 +876,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6176728D2E",
@@ -451,7 +894,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLOGNA"
+   "provincia": "BOLOGNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 12
 }

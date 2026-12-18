@@ -1,7 +1,7 @@
 {
  "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "91006960842",
- "affidamenti": 5,
+ "affidamenti": 8,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -10,25 +10,30 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2024": {
+  "2022": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2024": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
-   "affidamenti": 3,
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
  "province": [
   {
-   "provincia": "VERONA",
-   "affidamenti": 2
+   "provincia": "AGRIGENTO",
+   "affidamenti": 3
   },
   {
-   "provincia": "AGRIGENTO",
-   "affidamenti": 1
+   "provincia": "VERONA",
+   "affidamenti": 3
   },
   {
    "provincia": "PORDENONE",
@@ -54,7 +59,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5F5A70300",
@@ -70,7 +77,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B53A7C7D6C",
+   "data": "2025-01-20",
+   "oggetto": "INDIVIDUAZIONE SOGGETTO ATTUATORE PER PROSECUZIONE CAPACITà DI ACCOGLIENZA ED IL SOCCORSO PER 92 POSTI RETE SAI SICILIA-AGRIGENTO CAT. ORDINARI (PROG.664-PR-3) PER LA PROTEZIONE TE",
+   "amministrazione": "COMUNE DI AGRIGENTO",
+   "ente": "LA MANO DI FRANCESCO ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1003988.27,
+   "aggiudicato": 1003988.27,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B52C651F05",
@@ -86,14 +126,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 1
   },
   {
    "cig": "B294F8B876",
    "data": "2024-07-26",
    "oggetto": "INDIZIONE PROCEDURA DI GARA APERTA SU PIATTAFORMA TUTTOGARE PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROSECUZIONE DELLA CAPACITÀ DI ACCOGLIENZA DELLA RETE SAI AGRIGENTO",
    "amministrazione": "COMUNE DI AGRIGENTO",
-   "ente": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA MANO DI FRANCESCO ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -102,7 +157,84 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B294F30D5C",
+   "data": "2024-07-25",
+   "oggetto": "SERVIZIO ACCOGLIENZA 315 RICHIEDENTI ASILO IN CENTRI COLLETTIVI FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 6442290.0,
+   "aggiudicato": 358250.73,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "9569744293",
+   "data": "2022-12-30",
+   "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE, MEDIANTE PROCEDURA DI GARA APERTA SU PIATTAFORMA SITAS E-PROCUREMENT PER LA PROSECUZIONE DI N. 184 POSTI DEL PROG-664-PR-3 INTERVENTI DI AC",
+   "amministrazione": "COMUNE DI AGRIGENTO",
+   "ente": "LA MANO DI FRANCESCO ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 6278771.82,
+   "aggiudicato": 6090455.06,
+   "durata_gg": 1000.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AGRIGENTO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8306586B9B",
@@ -118,7 +250,10 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 5
 }

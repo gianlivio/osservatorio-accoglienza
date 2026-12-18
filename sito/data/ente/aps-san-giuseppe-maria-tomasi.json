@@ -1,9 +1,9 @@
 {
  "nome": "APS SAN GIUSEPPE MARIA TOMASI",
  "cf": "93038250846",
- "affidamenti": 6,
+ "affidamenti": 7,
  "diretti": 1,
- "quota_diretti": 16.7,
+ "quota_diretti": 14.3,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
@@ -24,6 +24,11 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
@@ -33,6 +38,42 @@
   }
  ],
  "contratti": [
+  {
+   "cig": "A002BD6D7F",
+   "data": "2023-09-05",
+   "oggetto": "LOTTO 2 - CENTRI COLLETTIVI CON CAPIENZA FINO A N. 50 POSTI -",
+   "amministrazione": "PREFETTURA DI AGRIGENTO",
+   "ente": "LA MANO DI FRANCESCO ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11260000.0,
+   "aggiudicato": 2252067.76,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": null
+    },
+    {
+     "nome": "APS SAN GIUSEPPE MARIA TOMASI",
+     "cf": "93038250846",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02557710841",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
   {
    "cig": "94702433C0",
    "data": "2022-11-18",
@@ -47,7 +88,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84867049AF",
@@ -63,7 +106,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6876405CE8",
@@ -79,7 +124,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6875125C9E",
@@ -95,7 +142,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6580546658",
@@ -111,7 +160,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "608566841A",
@@ -127,7 +178,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AGRIGENTO"
+   "provincia": "AGRIGENTO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

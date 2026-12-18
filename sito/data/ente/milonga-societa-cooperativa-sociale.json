@@ -1,9 +1,9 @@
 {
  "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03476710235",
- "affidamenti": 3,
+ "affidamenti": 5,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
@@ -19,15 +19,127 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "VERONA",
-   "affidamenti": 3
+   "affidamenti": 5
   }
  ],
  "contratti": [
+  {
+   "cig": "B53B225B93",
+   "data": "2025-01-20",
+   "oggetto": "PROCEDURA APERTA PER STIPULAZIONE ACCORDO QUADRO SERVIZIO ACCOGLIENZA N. 900 MIGRANTI IN SINGOLE UNITA' ABITATIVE CON CAPIENZA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 95154280.2,
+   "aggiudicato": 3982614.225,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "JOY SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04286750239",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.CROSS IMPRESA SOCIALE",
+     "cf": "93256820239",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FAMIGLIA FELICE ONLUS",
+     "cf": "03960090235",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 6
+  },
+  {
+   "cig": "B53A333644",
+   "data": "2025-01-20",
+   "oggetto": "PROCEDURA APERTA PER STIPULAZIONE ACCORDO QUADRO SERVIZIO ACCOGLIENZA N. 650 MIGRANTI IN CENTRI COLLETTIVI DI ACCOGLIENZA CON CAPIENZA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 73547346.6,
+   "aggiudicato": 3586108.32,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 5
+  },
   {
    "cig": "8987713F62",
    "data": "2022-01-11",
@@ -42,7 +154,9 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "739680870E",
@@ -58,7 +172,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7003812081",
@@ -74,7 +190,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

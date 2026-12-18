@@ -1,7 +1,7 @@
 {
  "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "05403810871",
- "affidamenti": 2,
+ "affidamenti": 5,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -11,7 +11,12 @@
    "quota_diretti": 0.0
   },
   "2020": {
-   "affidamenti": 1,
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -19,10 +24,123 @@
  "province": [
   {
    "provincia": "CATANIA",
-   "affidamenti": 2
+   "affidamenti": 5
   }
  ],
  "contratti": [
+  {
+   "cig": "95357963CC",
+   "data": "2023-02-15",
+   "oggetto": "ACCOGLIENZA DI CARATTERE ORDINARIO - SOGGETTI INSERITI NELLE RESTANTI CATEGORIE DI BENEFICIARI",
+   "amministrazione": "COMUNE DI VIZZINI",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14508057.9,
+   "aggiudicato": 14508057.9,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "9535072E52",
+   "data": "2023-02-15",
+   "oggetto": "MINORI STRANIERI NON ACCOMPAGNATI (MSNA)",
+   "amministrazione": "COMUNE DI VIZZINI",
+   "ente": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1285035.0,
+   "aggiudicato": 1285035.0,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8461175E7B",
+   "data": "2020-10-09",
+   "oggetto": "ACCOGLIENZA DI CARATTERE ORDINARIO - SOGGETTI INSERITI NELLE RESTANTI CATEGORIE DI BENEFICIARI",
+   "amministrazione": "COMUNE DI VIZZINI",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9607343.0,
+   "aggiudicato": 9607343.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
   {
    "cig": "8461034A21",
    "data": "2020-10-09",
@@ -37,14 +155,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6932322D13",
    "data": "2017-01-04",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI VIZZINI",
-   "ente": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -53,7 +186,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 5
 }

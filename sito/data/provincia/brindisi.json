@@ -19,7 +19,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 5,
-   "enti_gestori": 6,
+   "enti_gestori": 11,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -40,7 +40,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 5,
-   "enti_gestori": 6,
+   "enti_gestori": 8,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -103,7 +103,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 1,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -124,7 +124,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 60.0,
    "copertura_esito": 60.0
   },
@@ -906,7 +906,20 @@
    "aggiudicato": 670000.0,
    "durata_gg": 455.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PROGRAMMA SVILUPPO",
+     "cf": "90133200734",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LYSITHEA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02601300730",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9451469EF1",
@@ -958,7 +971,7 @@
    "data": "2021-07-20",
    "oggetto": "CAS ACCORDO QUADRO PER AFFIDAMENTO GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI ASILO",
    "amministrazione": "PREFETTURA",
-   "ente": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ENGEL ITALIA S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -966,14 +979,32 @@
    "aggiudicato": 7726320.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ENGEL ITALIA S.R.L.",
+     "cf": "05044560653",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TAKE CARE  S.R.L.",
+     "cf": "02316980743",
+     "ruolo": null
+    },
+    {
+     "nome": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093910739",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8606104DAD",
    "data": "2021-02-04",
    "oggetto": "PROCEDURA APERTA MEDIANTE AGGIUDICAZIONE ALL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA PER LA GESTIONE DELLE ATTIVITÀ DI ? SERVIZIO PUA E SEGRETARIATO SOCIALE ? P.I.S. PRONTO INTERVEN",
    "amministrazione": "CONSORZIO PER L'INTEGRAZIONE E L'INCLUSIONE SOCIALE DELL'AMBITO TERRITORIALE SOCIALE DI CISTERNINO FASANO OSTUNI",
-   "ente": "LYSITHEA - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "PROGRAMMA SVILUPPO",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -981,14 +1012,27 @@
    "aggiudicato": 682000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PROGRAMMA SVILUPPO",
+     "cf": "90133200734",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LYSITHEA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02601300730",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8526820A74",
    "data": "2020-12-09",
    "oggetto": "ACCORDO QUADRO PER AFFIDAMENTO GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI ASILO",
    "amministrazione": "PREFETTURA",
-   "ente": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ENGEL ITALIA S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -996,7 +1040,25 @@
    "aggiudicato": 7726320.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ENGEL ITALIA S.R.L.",
+     "cf": "05044560653",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TAKE CARE  S.R.L.",
+     "cf": "02316980743",
+     "ruolo": null
+    },
+    {
+     "nome": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093910739",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "85248554E4",
@@ -1131,7 +1193,20 @@
    "aggiudicato": 426666.67,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO HERA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02433480817",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INCERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02264670742",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7672345B60",
@@ -1146,7 +1221,20 @@
    "aggiudicato": 1241080.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO HERA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02433480817",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INCERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02264670742",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7547427DC7",
@@ -1243,7 +1331,7 @@
    "data": "2017-03-30",
    "oggetto": "GARA PROCEDURA APERRTA SERVIZIO ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "PREFETTURA",
-   "ente": "TAKE CARE  S.R.L.",
+   "ente": "IL MELOGRANO - COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1251,7 +1339,40 @@
    "aggiudicato": 14057600.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL MELOGRANO - COOPERATIVA SOCIALE",
+     "cf": "02142100748",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TAKE CARE  S.R.L.",
+     "cf": "02316980743",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE INTEGRA ONLUS",
+     "cf": "04521900755",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "AGH RESORT S.R.L.",
+     "cf": "02377120742",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

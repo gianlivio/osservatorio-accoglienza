@@ -1,10 +1,15 @@
 {
  "nome": "AGAPE S.R.L. IMPRESA SOCIALE",
  "cf": "07677081213",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 2,
    "diretti": 1,
@@ -20,6 +25,10 @@
   {
    "provincia": "NAPOLI",
    "affidamenti": 3
+  },
+  {
+   "provincia": "SALERNO",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -37,7 +46,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B27F327832",
@@ -53,7 +64,32 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AGAPE S.R.L. IMPRESA SOCIALE",
+     "cf": "07677081213",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CENTRO REGIONALE DI ACCOGLIENZA E FORMAZIONE S.R.L.",
+     "cf": "08582151216",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SENZA FRONTIERE S.R.L.",
+     "cf": "08399761215",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 3
   },
   {
    "cig": "B0CAB8DB4F",
@@ -69,7 +105,81 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "78442743AF",
+   "data": "2019-04-08",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA E SERVIZI CONNESSI AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DELLA PROVINCIA DI SALERNO",
+   "amministrazione": "PREFETTURA",
+   "ente": "COMMUNICATION CENTRE MULTILINGUE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 29492000.0,
+   "aggiudicato": 15462642.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMMUNICATION CENTRE MULTILINGUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04515990655",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ERMES ACCOGLIENZA S.R.L.",
+     "cf": "04207060650",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SENTIERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "92010430657",
+     "ruolo": null
+    },
+    {
+     "nome": "LE SELVE DI COSTABILE ALESSIO S.R.L. SEMPLIFICATA A SOCIO UNICO",
+     "cf": "05524730651",
+     "ruolo": null
+    },
+    {
+     "nome": "AMANUEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05655490653",
+     "ruolo": null
+    },
+    {
+     "nome": "RGC S.R.L.",
+     "cf": "05122640658",
+     "ruolo": null
+    },
+    {
+     "nome": "AMETISTA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01640890628",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE S.R.L. IMPRESA SOCIALE",
+     "cf": "07677081213",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA & DEVELOPMENT SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "05320260655",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CTS SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "08176990961",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SALERNO",
+   "ruolo": null,
+   "altri": 9
   }
- ]
+ ],
+ "condivisi": 2
 }

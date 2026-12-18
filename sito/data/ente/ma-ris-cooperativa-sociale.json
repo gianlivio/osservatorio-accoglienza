@@ -1,9 +1,9 @@
 {
  "nome": "MA.RIS. COOPERATIVA SOCIALE",
  "cf": "00973310113",
- "affidamenti": 10,
- "diretti": 4,
- "quota_diretti": 40.0,
+ "affidamenti": 11,
+ "diretti": 5,
+ "quota_diretti": 45.5,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
@@ -16,9 +16,9 @@
    "quota_diretti": 50.0
   },
   "2018": {
-   "affidamenti": 3,
-   "diretti": 2,
-   "quota_diretti": 66.7
+   "affidamenti": 4,
+   "diretti": 3,
+   "quota_diretti": 75.0
   },
   "2022": {
    "affidamenti": 2,
@@ -29,7 +29,7 @@
  "province": [
   {
    "provincia": "LA SPEZIA",
-   "affidamenti": 10
+   "affidamenti": 11
   }
  ],
  "contratti": [
@@ -47,7 +47,9 @@
    "durata_gg": 30.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9306172015",
@@ -63,7 +65,9 @@
    "durata_gg": 62.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7706497282",
@@ -79,7 +83,27 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "77064793A7",
@@ -95,7 +119,63 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7706451C89",
+   "data": "2018-12-28",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "DELTA INTERCULTURAL CLUB",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 415960.16,
+   "aggiudicato": 415960.16,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "75705328A2",
@@ -111,7 +191,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "7066532EAB",
@@ -127,14 +227,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6678062F15",
    "data": "2016-07-27",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -143,14 +245,44 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "6691523377",
    "data": "2016-05-19",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -159,14 +291,44 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "65629952CE",
    "data": "2016-01-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -175,7 +337,37 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "64971165BB",
@@ -191,7 +383,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 7
 }

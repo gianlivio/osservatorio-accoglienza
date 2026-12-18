@@ -1,9 +1,9 @@
 {
  "nome": "FARSI PROSSIMO ODV",
  "cf": "90007180392",
- "affidamenti": 8,
- "diretti": 4,
- "quota_diretti": 50.0,
+ "affidamenti": 9,
+ "diretti": 5,
+ "quota_diretti": 55.6,
  "per_anno": {
   "2016": {
    "affidamenti": 3,
@@ -11,9 +11,9 @@
    "quota_diretti": 33.3
   },
   "2018": {
-   "affidamenti": 4,
-   "diretti": 2,
-   "quota_diretti": 50.0
+   "affidamenti": 5,
+   "diretti": 3,
+   "quota_diretti": 60.0
   },
   "2019": {
    "affidamenti": 1,
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "RAVENNA",
-   "affidamenti": 8
+   "affidamenti": 9
   }
  ],
  "contratti": [
@@ -42,7 +42,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7610675FAD",
+   "data": "2018-08-31",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI NEL COMUNE DI RUSSI PRESSO STRUTTURE INDIVIDUAT",
+   "amministrazione": "COMUNE DI RUSSI",
+   "ente": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 674688.0,
+   "aggiudicato": 674688.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ODV",
+     "cf": "90007180392",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "761066576F",
@@ -58,14 +91,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7506576E77",
    "data": "2018-06-11",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI NEL COMUNE DI RUSSI PRESSO STRUTTURE INDIVIDUAT",
    "amministrazione": "CUC - COMUNI DI CERVIA, CESENATICO E RUSSI",
-   "ente": "FARSI PROSSIMO ODV",
+   "ente": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -74,7 +109,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ODV",
+     "cf": "90007180392",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7506564493",
@@ -90,7 +140,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "743955422D",
@@ -106,7 +158,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "698642544B",
@@ -122,7 +176,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "70496470BE",
@@ -138,7 +194,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6581094A90",
@@ -154,7 +212,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

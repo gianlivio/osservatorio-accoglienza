@@ -1,12 +1,22 @@
 {
  "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
  "cf": "03834700613",
- "affidamenti": 10,
- "diretti": 7,
- "quota_diretti": 70.0,
+ "affidamenti": 21,
+ "diretti": 14,
+ "quota_diretti": 66.7,
  "per_anno": {
-  "2021": {
+  "2017": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 7,
+   "diretti": 7,
+   "quota_diretti": 100.0
+  },
+  "2021": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -14,6 +24,11 @@
    "affidamenti": 6,
    "diretti": 4,
    "quota_diretti": 66.7
+  },
+  "2024": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2025": {
    "affidamenti": 3,
@@ -24,7 +39,7 @@
  "province": [
   {
    "provincia": "CASERTA",
-   "affidamenti": 7
+   "affidamenti": 18
   },
   {
    "provincia": "AVELLINO",
@@ -46,7 +61,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B8317DA8D7",
@@ -62,7 +79,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B589F94360",
@@ -78,7 +97,131 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B16BAAA84B",
+   "data": "2024-04-26",
+   "oggetto": "UNIT� ABITATIVE CON CAPIENZA FINO A 50 POSTI",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "APEIRON - COOPERATIVA SOCIALE",
+   "procedura": "ALTRA PROCEDURA A PIU' FASI",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 15499861.88,
+   "aggiudicato": 2057083.43,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVA ERA  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "04746170614",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 5
+  },
+  {
+   "cig": "B16BAA9778",
+   "data": "2024-04-26",
+   "oggetto": "SERVIZIO ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONEINTERNAZIONALE -ART 11 D LGS.18 -08 -2015 N 142 E SS.MM IN CENTRI COLLETTIVI FINO A 50 POSTI",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA SOCIALE FREEDOM",
+   "procedura": "ALTRA PROCEDURA A PIU' FASI",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 115799945.63,
+   "aggiudicato": 3617368.47,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ARTA S.R.L.",
+     "cf": "10347291212",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "singolo",
+   "altri": 9
   },
   {
    "cig": "A03AD95572",
@@ -94,7 +237,9 @@
    "durata_gg": 50.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A03ACFA589",
@@ -110,7 +255,9 @@
    "durata_gg": 65.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "993869890A",
@@ -126,7 +273,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9856054110",
@@ -142,7 +291,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A06662BCB5",
@@ -158,7 +309,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A04B4EE7B6",
@@ -174,7 +327,70 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8929019B91",
+   "data": "2021-10-22",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA MIGRANTI IN CENTRI COSTITUITI DA CENTRI COLLETTIVI CON CAPIENZA MASSIMA DI 50 POSTI",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 41537800.0,
+   "aggiudicato": 24.69,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "8929004F2F",
@@ -190,7 +406,756 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "DELL'ANGELO - COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663880621",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7599968BFC",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. NUOVA AURORA",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 322380.0,
+   "aggiudicato": 322380.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "759996270A",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - BFL",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 85968.0,
+   "aggiudicato": 85968.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "7599956218",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. FREEDOM",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 358200.0,
+   "aggiudicato": 358200.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "7599952EC7",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ARCHÈ",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 401184.0,
+   "aggiudicato": 401184.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "7599936197",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. LA RINASCENTE",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1203552.0,
+   "aggiudicato": 1203552.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "7599930CA0",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. ALBA",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 780876.0,
+   "aggiudicato": 780876.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "75999182BC",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. SAMIRA",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 852516.0,
+   "aggiudicato": 852516.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
+  },
+  {
+   "cig": "7327625371",
+   "data": "2017-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA N. 540 CITTADINI STRANIERI RICHIEDENTI ASILO LOTTO N. 6",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "MY WAY S.R.L. IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4346784.0,
+   "aggiudicato": 29.85,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARIETE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04201270610",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBA SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "03834700613",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCHE' - COOPERATIVA SOCIALE",
+     "cf": "04048370615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVA AURORA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04113330619",
+     "ruolo": null
+    },
+    {
+     "nome": "SAMIRA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "06437661215",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME PER LA VITA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08119501214",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPATTO SOCIALE S.R.L.",
+     "cf": "08501421211",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 13
   }
- ]
+ ],
+ "condivisi": 12
 }

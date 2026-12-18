@@ -1,10 +1,15 @@
 {
  "nome": "ASSOCIAZIONE PORTA APERTA",
  "cf": "94049510368",
- "affidamenti": 5,
+ "affidamenti": 6,
  "diretti": 5,
- "quota_diretti": 100.0,
+ "quota_diretti": 83.3,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 1,
@@ -24,7 +29,7 @@
  "province": [
   {
    "provincia": "MODENA",
-   "affidamenti": 5
+   "affidamenti": 6
   }
  ],
  "contratti": [
@@ -42,7 +47,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B55DAFD42F",
@@ -58,7 +65,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B377104415",
@@ -74,7 +83,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B10F85D6A2",
@@ -90,7 +101,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A0515598C4",
@@ -106,7 +119,66 @@
    "durata_gg": 182.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MODENA"
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "713939926F",
+   "data": "2017-07-19",
+   "oggetto": "PROCEDURA APERTA, AI SENSI DELL'ART. 60 DEL D. LGS. N. 50/2016, PER LA CONCLUSIONE DI ACCORDO QUADRO, EX ART. 54 DEL D. LGS. N. 50/2016, CON UNO O PIU' OPERATORI ECONOMICI, PER L'A",
+   "amministrazione": "PREFETTURA U.T.G. DI MODENA",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 49950250.0,
+   "aggiudicato": 15174292.05,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO SOCIALE PAPA GIOVANNI XXIII SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S. ABBREVIABILE IN CENTRO SOCIALE PAPA GIOVANNI XXIII SCS - ONLUS",
+     "cf": "80039730355",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MANTELLO COOPERATIVA SOCIALE ARL",
+     "cf": "02538910361",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PORTA APERTA",
+     "cf": "94049510368",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 6
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -41,7 +41,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1475C7B64",
@@ -57,7 +59,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B12DABB681",
@@ -73,14 +77,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A03F170473",
    "data": "2023-12-19",
    "oggetto": "PERCORSI DI INCLUSIONE SOCIALE PER MSNA",
    "amministrazione": "COMUNE DI MACERATA",
-   "ente": "COOPERATIVA SOCIALE P.A.R.S. - PREVENZIONE ASSISTENZA REINSERIMENTO SOCIALE - PIO CAROSI -  IMPRESA SOCIALE ETS",
+   "ente": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -89,7 +95,27 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL FARO  SOCIETA' COOPERATIVA SOCIALE - IL FARO S.C.S.-",
+     "cf": "01091610434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE P.A.R.S. - PREVENZIONE ASSISTENZA REINSERIMENTO SOCIALE - PIO CAROSI -  IMPRESA SOCIALE ETS",
+     "cf": "93011660433",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE GLATAD ONLUS",
+     "cf": "01040320432",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MACERATA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "9582324FE7",
@@ -105,7 +131,10 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

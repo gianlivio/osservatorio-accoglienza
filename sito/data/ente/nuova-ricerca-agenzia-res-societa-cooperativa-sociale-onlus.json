@@ -1,8 +1,8 @@
 {
  "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "00358530434",
- "affidamenti": 18,
- "diretti": 4,
+ "affidamenti": 27,
+ "diretti": 6,
  "quota_diretti": 22.2,
  "per_anno": {
   "2015": {
@@ -11,22 +11,27 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 1,
-   "diretti": 1,
-   "quota_diretti": 100.0
+   "affidamenti": 3,
+   "diretti": 2,
+   "quota_diretti": 66.7
+  },
+  "2019": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2020": {
-   "affidamenti": 8,
+   "affidamenti": 9,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -36,32 +41,78 @@
    "quota_diretti": 33.3
   },
   "2025": {
-   "affidamenti": 3,
-   "diretti": 2,
-   "quota_diretti": 66.7
+   "affidamenti": 4,
+   "diretti": 3,
+   "quota_diretti": 75.0
   }
  },
  "province": [
   {
    "provincia": "FERMO",
-   "affidamenti": 12
+   "affidamenti": 14
   },
   {
    "provincia": "ANCONA",
-   "affidamenti": 4
+   "affidamenti": 9
   },
   {
    "provincia": "ASCOLI PICENO",
-   "affidamenti": 2
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "B9CCC27542",
+   "data": "2025-12-24",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER MIGRANTI - LOTTO 2 - CATEGORIA MINORI COD. 552",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 5102134.29,
+   "aggiudicato": 5102134.29,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
   {
    "cig": "B7AC282B27",
    "data": "2025-07-18",
    "oggetto": "U.O. IMMIGRAZIONE - GARA EUROPEA A PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO IN APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA DEI MINORI STRANIERI NO",
    "amministrazione": "ASP AMBITO IX",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -70,14 +121,49 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE OIKOS ENTE DEL TERZO SETTORE",
+     "cf": "91004970421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "B7768E0D75",
    "data": "2025-06-30",
    "oggetto": "SECONDO CONTRATTO APPLICATIVO LOTTO 2 PROGETTO SAIA MIGRANTI",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -86,14 +172,44 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "B6AC0D8B51",
    "data": "2025-04-30",
    "oggetto": "AFFIDAMENTO PRIMO CONTRATTO ATTUATIVO - ADESIONE ACCORDO QUADRO LOTTO 2 ACCOGLIENZA INTEGRATA PER MIGRANTI CATEGORIA MINORI (COD. 552)CUP E31424000110001CUI S00351040423202400025",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -102,14 +218,44 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "B4EAEDCB78",
    "data": "2024-12-20",
    "oggetto": "LOTTO 2: ACCOGLIENZA INTEGRATA PER MIGRANTI - CATEGORIA MINORI (COD. 552)CUP E31424000110001CUI S00351040423202400025",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -118,7 +264,37 @@
    "durata_gg": 48.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "B49156A0DC",
@@ -134,7 +310,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B41B5F195F",
@@ -150,7 +328,60 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "96397079DC",
+   "data": "2023-03-30",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO CATEGORIA MINORI COD.552",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2767688.0,
+   "aggiudicato": 2767688.0,
+   "durata_gg": 731.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "9672065887",
@@ -166,7 +397,60 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8495256B04",
+   "data": "2020-12-18",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO - CATEGORIA MINORI (COD. 552) - BIENNIO 2021/2022 E OPZIONE DI RINNOVO P",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5352094.29,
+   "aggiudicato": 1784031.43,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "8636542BE9",
@@ -182,7 +466,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "85274198C4",
@@ -198,7 +484,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "85273900D8",
@@ -214,7 +502,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8507108F97",
@@ -230,7 +520,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ASCOLI PICENO"
+   "provincia": "ASCOLI PICENO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8503773F76",
@@ -246,7 +538,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84797818A5",
@@ -262,7 +556,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ASCOLI PICENO"
+   "provincia": "ASCOLI PICENO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84751803C9",
@@ -278,7 +574,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "84582565A8",
@@ -294,7 +592,181 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ON THE ROAD SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91009900670",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8046098A1C",
+   "data": "2019-10-07",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI MINORI STRANIERI NON ACCOMPAGNATI E/O RICHIEDENTI PROTEZIONE INTERNAZIONALE (MSNA) NELL'AMBITO DEL PROGETTO",
+   "amministrazione": "UNIONE DEI COMUNI LE TERRE DELLA MARCA SENONE",
+   "ente": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2078123.2,
+   "aggiudicato": 2078123.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "78195966C0",
+   "data": "2019-03-15",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1595986.0,
+   "aggiudicato": 1062149.07,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 5
+  },
+  {
+   "cig": "755501104F",
+   "data": "2018-06-22",
+   "oggetto": "SERVIZIO DI GESTIONE DEL SISTEMA DI PROTEZIONE DI RICHIEDENTI ASILO E RIFUGIATI",
+   "amministrazione": "COMUNE DI GROTTAMMARE",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 931573.65,
+   "aggiudicato": 931573.65,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ASCOLI PICENO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "7472013430",
+   "data": "2018-05-07",
+   "oggetto": "SUA PC COMUNE DI GROTTAMMARE: AFFIDAMENTO SERVIZIO DI GESTIONE DEL SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI",
+   "amministrazione": "PROVINCIA DI FERMO",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 931573.65,
+   "aggiudicato": 698890.23,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ASCOLI PICENO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "74457825AE",
@@ -310,7 +782,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "73268514B7",
@@ -326,7 +800,71 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "72586771C1",
+   "data": "2017-11-06",
+   "oggetto": "PC COMUNE DI PORTO SAN GIORGIO: INDIVIDUAZIONE PARTNER DEL COMUNE DI PORTO S. GIORGIO PER LA GESTIONE E LA COPROGETTAZIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, TUTELA E INTEGRAZ",
+   "amministrazione": "PROVINCIA DI FERMO",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 814500.0,
+   "aggiudicato": 814500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.V.M. - COMUNITA' VOLONTARI PER IL MONDO",
+     "cf": "00316140433",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "7008494834",
+   "data": "2017-03-17",
+   "oggetto": "SUA P/C COMUNE DI PORTO SANT'ELPIDIO: GESTIONE PROGETTO SPRAR NUOVI INIZI - ACCOGLIENZA, TUTELA E INTEGRAZIONE A FAVORE DEI RICHIEDENTI ASILO E RIFUGIATI - 34SERV01/17",
+   "amministrazione": "PROVINCIA DI FERMO",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1333111.08,
+   "aggiudicato": 1333111.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ON THE ROAD SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91009900670",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6728155924",
@@ -342,7 +880,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 14
 }

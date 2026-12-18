@@ -1,10 +1,15 @@
 {
  "nome": "OIKO ODV",
  "cf": "01318330428",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 2,
- "quota_diretti": 100.0,
+ "quota_diretti": 66.7,
  "per_anno": {
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 2,
    "diretti": 2,
@@ -32,7 +37,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "provincia": "ANCONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9622368545",
@@ -48,7 +55,61 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "provincia": "ANCONA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "918033299E",
+   "data": "2022-04-13",
+   "oggetto": "PROCEDURA APERTA PER L'APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, PROTEZIONE E TUTELA DEI MINORI STRANIERI NON ACCOMPAGNATI PROGETTO SAI 'JESI PER I MINORI' PERIODO 01.07.2",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5489085.89,
+   "aggiudicato": 3874648.86,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA NUOVA RICERCA RES",
+     "cf": "01316910445",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OIKO ODV",
+     "cf": "01318330428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 1
 }

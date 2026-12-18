@@ -1,11 +1,26 @@
 {
  "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
  "cf": "01297440404",
- "affidamenti": 2,
+ "affidamenti": 6,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2015": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2018": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -19,7 +34,7 @@
  "province": [
   {
    "provincia": "RIMINI",
-   "affidamenti": 2
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -37,7 +52,65 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": "capogruppo",
+   "altri": 0
+  },
+  {
+   "cig": "9622763B3A",
+   "data": "2023-01-30",
+   "oggetto": "ACCORDO QUADRO SERVIZIO ACCOGLIENZA MIGRANTI UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11623665.0,
+   "aggiudicato": 10909850.37,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "04111370401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "768021276F",
@@ -53,7 +126,241 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL MILLEPIEDI - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01932240409",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "7358273EF5",
+   "data": "2018-01-19",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE IN PROVINCIA DI RIMINI ANNI 2018.2020 AMBITO 1",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "ASSOCIAZIONE DI VOLONTARIATO CROCE D'ORO CESENA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 48380385.0,
+   "aggiudicato": 13910566.1,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO CROCE D'ORO CESENA",
+     "cf": "90070680401",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMANITAS",
+     "cf": "91162080401",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE EDITH STEIN SOC. COOP. A R.L.",
+     "cf": "02165830403",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": null
+    },
+    {
+     "nome": "CAD SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN SIGLA CAD SOC. COOP. SOCIALE O.N.L.U.S.",
+     "cf": "00699780409",
+     "ruolo": null
+    },
+    {
+     "nome": "ARDEA",
+     "cf": "91130800401",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "6668093C68",
+   "data": "2016-04-15",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NEL TERRITORIO DELLA PROVINCIA DI RIMINI ANNO 2016",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4000000.0,
+   "aggiudicato": 4000000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARDEA",
+     "cf": "91130800401",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE EDITH STEIN SOC. COOP. A R.L.",
+     "cf": "02165830403",
+     "ruolo": null
+    },
+    {
+     "nome": "CAD SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN SIGLA CAD SOC. COOP. SOCIALE O.N.L.U.S.",
+     "cf": "00699780409",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI DI ONFERNO - GEMMANO - SOCIETA' COOPERATIVA",
+     "cf": "03653440408",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APG23 - SRL",
+     "cf": "03977310402",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "6338026084",
+   "data": "2015-07-16",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NEL TERRITORIO DELLA PROVINCIA DI RIMINI",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1680000.0,
+   "aggiudicato": 1680000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE EDITH STEIN SOC. COOP. A R.L.",
+     "cf": "02165830403",
+     "ruolo": null
+    },
+    {
+     "nome": "CAD SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN SIGLA CAD SOC. COOP. SOCIALE O.N.L.U.S.",
+     "cf": "00699780409",
+     "ruolo": null
+    },
+    {
+     "nome": "ARDEA",
+     "cf": "91130800401",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 7
   }
- ]
+ ],
+ "condivisi": 5
 }

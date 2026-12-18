@@ -55,7 +55,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B692FE39FC",
@@ -71,7 +73,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0C17177C5",
@@ -87,14 +91,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "TARANTO"
+   "provincia": "TARANTO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "881857457A",
    "data": "2021-07-20",
    "oggetto": "CAS ACCORDO QUADRO PER AFFIDAMENTO GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI ASILO",
    "amministrazione": "PREFETTURA",
-   "ente": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ENGEL ITALIA S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -103,14 +109,34 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BRINDISI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ENGEL ITALIA S.R.L.",
+     "cf": "05044560653",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TAKE CARE  S.R.L.",
+     "cf": "02316980743",
+     "ruolo": null
+    },
+    {
+     "nome": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093910739",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BRINDISI",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "8526820A74",
    "data": "2020-12-09",
    "oggetto": "ACCORDO QUADRO PER AFFIDAMENTO GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI ASILO",
    "amministrazione": "PREFETTURA",
-   "ente": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ENGEL ITALIA S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -119,7 +145,28 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BRINDISI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ENGEL ITALIA S.R.L.",
+     "cf": "05044560653",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TAKE CARE  S.R.L.",
+     "cf": "02316980743",
+     "ruolo": null
+    },
+    {
+     "nome": "RI.PRO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093910739",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BRINDISI",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 2
 }

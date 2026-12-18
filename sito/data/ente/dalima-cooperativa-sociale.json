@@ -1,7 +1,7 @@
 {
  "nome": "DALIMA COOPERATIVA SOCIALE",
  "cf": "93099740727",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -14,15 +14,51 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "BARI",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "8455363248",
+   "data": "2020-10-02",
+   "oggetto": "PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO DEL PROGETTO 'SIPROIMI' CAT. ORDINARI' 2021-2022",
+   "amministrazione": "COMUNE DI PUTIGNANO",
+   "ente": "DALIMA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1795800.0,
+   "aggiudicato": 1715090.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DALIMA COOPERATIVA SOCIALE",
+     "cf": "93099740727",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "QUASAR",
+     "cf": "06028050729",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "7599784427",
    "data": "2018-08-28",
@@ -37,7 +73,32 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DALIMA COOPERATIVA SOCIALE",
+     "cf": "93099740727",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MESTIERI PUGLIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07806650722",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "QUASAR",
+     "cf": "06028050729",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "6527312C40",
@@ -53,7 +114,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

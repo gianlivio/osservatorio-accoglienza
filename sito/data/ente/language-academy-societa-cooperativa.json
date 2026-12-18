@@ -1,23 +1,63 @@
 {
  "nome": "LANGUAGE ACADEMY - SOCIETA' COOPERATIVA",
  "cf": "11565681001",
- "affidamenti": 1,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 2,
+ "diretti": 1,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2019": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   }
  },
  "province": [
+  {
+   "provincia": "ANCONA",
+   "affidamenti": 1
+  },
   {
    "provincia": "MILANO",
    "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B0D932BE43",
+   "data": "2024-03-15",
+   "oggetto": "SERVIZIO DI INTERPRETARIATO IN CONSECUTIVA E DI TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI ANCONA",
+   "amministrazione": "PREFETTURA DI ANCONA",
+   "ente": "INTERPRETI TRADUTTORI MEDIATORI S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 78375.0,
+   "aggiudicato": null,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERPRETI TRADUTTORI MEDIATORI S.R.L.",
+     "cf": "16505751004",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LANGUAGE ACADEMY - SOCIETA' COOPERATIVA",
+     "cf": "11565681001",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
+   "altri": 1
+  },
   {
    "cig": "8009454A86",
    "data": "2019-08-28",
@@ -32,7 +72,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

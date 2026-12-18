@@ -1,10 +1,15 @@
 {
  "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
  "cf": "03295120152",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
    "affidamenti": 1,
    "diretti": 0,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "MONZA E DELLA BRIANZA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -23,7 +28,7 @@
    "data": "2022-12-07",
    "oggetto": "PROCEDURA APERTA, EX ART. 60 DEL D. LGS. 50/2016, PER L' AFFIDAMENTO DELLA PROGETTAZIONE, DELL'ORGANIZZAZIONE E DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A F",
    "amministrazione": "COMUNE DI MONZA",
-   "ente": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +37,64 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+     "cf": "03295120152",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "8438685F25",
+   "data": "2020-09-30",
+   "oggetto": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A FAVORE DI PERSONE TITOLARI DI PROTEZIONE I",
+   "amministrazione": "COMUNE DI MONZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1700801.63,
+   "aggiudicato": 1360420.88,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+     "cf": "03295120152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 2
 }

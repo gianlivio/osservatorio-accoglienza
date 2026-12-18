@@ -1,10 +1,15 @@
 {
  "nome": "MONDO NUOVO SRL SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
  "cf": "01804050894",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 2,
- "quota_diretti": 100.0,
+ "quota_diretti": 66.7,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
    "affidamenti": 1,
    "diretti": 1,
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "SIRACUSA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -37,7 +42,9 @@
    "durata_gg": 40.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A03BD8C226",
@@ -53,7 +60,61 @@
    "durata_gg": 78.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7050492A0C",
+   "data": "2017-05-05",
+   "oggetto": "AFFIDAMENTO BIENNALE SERVIZIO DI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALEPROVINCIA DI SIRACUSA",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO DI SIRACUSA",
+   "ente": "ASSOCIAZIONE DI PROMOZIONE SOCIALE CENTRO SPES",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 30353400.0,
+   "aggiudicato": 6179327.1,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE CENTRO SPES",
+     "cf": "02447260841",
+     "ruolo": null
+    },
+    {
+     "nome": "FRASCA ALESSANDRO SAS",
+     "cf": "01635440892",
+     "ruolo": null
+    },
+    {
+     "nome": "IL CARRUBO S.R.L. IN LIQUIDAZIONE",
+     "cf": "01927540896",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO NUOVO SRL SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01804050894",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "C.A. DON BOSCO SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01829380896",
+     "ruolo": null
+    }
+   ],
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 1
 }

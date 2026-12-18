@@ -1,17 +1,17 @@
 {
  "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "04229280872",
- "affidamenti": 22,
+ "affidamenti": 28,
  "diretti": 9,
- "quota_diretti": 40.9,
+ "quota_diretti": 32.1,
  "per_anno": {
   "2016": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 2,
-   "quota_diretti": 100.0
+   "quota_diretti": 66.7
   },
   "2017": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -21,7 +21,7 @@
    "quota_diretti": 0.0
   },
   "2020": {
-   "affidamenti": 3,
+   "affidamenti": 5,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -31,14 +31,14 @@
    "quota_diretti": 75.0
   },
   "2023": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2024": {
-   "affidamenti": 3,
+   "affidamenti": 4,
    "diretti": 3,
-   "quota_diretti": 100.0
+   "quota_diretti": 75.0
   },
   "2025": {
    "affidamenti": 3,
@@ -49,15 +49,15 @@
  "province": [
   {
    "provincia": "CATANIA",
-   "affidamenti": 14
+   "affidamenti": 17
   },
   {
    "provincia": "MESSINA",
-   "affidamenti": 3
+   "affidamenti": 4
   },
   {
    "provincia": "VIBO VALENTIA",
-   "affidamenti": 3
+   "affidamenti": 4
   },
   {
    "provincia": "CATANZARO",
@@ -74,7 +74,7 @@
    "data": "2025-10-09",
    "oggetto": "INDIVIDUAZIONE DI ENTI ATTUATORI PER LA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA INTEGRATA INSERITO NEL SISTEMA DI ACCOGLIENZA INTEGRATA (SAI) PER N. 73 MINORI STRANIER",
    "amministrazione": "COMUNE DI SCORDIA",
-   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -83,14 +83,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B7E1393721",
    "data": "2025-08-05",
    "oggetto": "INDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEL PROGETTO SAI ( GIÀ SPRAR- SIPROIMI), CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI (MSNA) PER N. 15 POSTI, AUTORIZZATO DAL MINISTERO DELL'IN",
    "amministrazione": "COMUNE DI FONDACHELLI-FANTINA",
-   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -99,7 +114,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B650ADE540",
@@ -115,7 +145,40 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B40B3DD058",
+   "data": "2024-10-30",
+   "oggetto": "L'APPALTO CONSISTE NEI SERVIZI RIGUARDANTI IL PROGETTO SOCIALE DI ACCOGLIENZA INTEGRATA PER RIFUGIATI E/O RICHIEDENTI ASILO, PROPONENDOSI DI ATTIVARE SERVIZI DI ACCOGLIENZA, INTEGR",
+   "amministrazione": "COMUNE DI FILADELFIA",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4068907.5,
+   "aggiudicato": 4068907.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B27C7F9626",
@@ -131,7 +194,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B27C7942CE",
@@ -147,7 +212,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1A1D30C32",
@@ -163,7 +230,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9682304A04",
@@ -179,7 +248,40 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIRACUSA"
+   "provincia": "SIRACUSA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9273089B1D",
+   "data": "2023-02-23",
+   "oggetto": "BANDO DI GARA EUROPEO RELATIVO ALLA PROCEDURA APERTA TELEMATICA PER L'INDIVIDUAZIONE DI ENTI ATTUATORI PER LA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA INTEGRATA INSERIT",
+   "amministrazione": "COMUNE DI SCORDIA",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2068633.93,
+   "aggiudicato": 2068633.93,
+   "durata_gg": 821.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "95357963CC",
@@ -195,7 +297,32 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "9535765A35",
@@ -211,7 +338,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9577697598",
@@ -227,7 +356,9 @@
    "durata_gg": 975.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9578774E5A",
@@ -243,14 +374,16 @@
    "durata_gg": 120.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9427480A99",
    "data": "2022-12-02",
    "oggetto": "SPRAR/SIPROMI CAT. MSNA",
    "amministrazione": "COMUNE DI FONDACHELLI-FANTINA",
-   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -259,7 +392,22 @@
    "durata_gg": 893.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9459945193",
@@ -275,7 +423,9 @@
    "durata_gg": 205.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9349553735",
@@ -291,7 +441,65 @@
    "durata_gg": 289.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "854950283C",
+   "data": "2020-12-15",
+   "oggetto": "PROGETTO SIPROIMI - SISTEMA PROTEZIONE PER RICHIEDENTI ASILO, RIFUGIATI E MINORI STRANIERI NON ACCOMPAGNATI. AMPLIAMENTO POSTI ANNO 2020",
+   "amministrazione": "COMUNE DI CATANIA",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1430228.32,
+   "aggiudicato": 1368058.31,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CIRINO LA ROSA O.N.L.U.S.",
+     "cf": "04176580878",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MARIANELLA GARCIA COOPERATIVA SOCIALE",
+     "cf": "02291910871",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA PROSPETTIVA SOC. COOP. SOCIALE",
+     "cf": "00856400874",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 6
   },
   {
    "cig": "84267283EE",
@@ -307,7 +515,50 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8461175E7B",
+   "data": "2020-10-09",
+   "oggetto": "ACCOGLIENZA DI CARATTERE ORDINARIO - SOGGETTI INSERITI NELLE RESTANTI CATEGORIE DI BENEFICIARI",
+   "amministrazione": "COMUNE DI VIZZINI",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9607343.0,
+   "aggiudicato": 9607343.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "8461153C54",
@@ -323,7 +574,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8438444846",
@@ -339,7 +592,9 @@
    "durata_gg": 458.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7321992AEF",
@@ -355,7 +610,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6931360338",
@@ -371,7 +641,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6934492BD1",
@@ -387,7 +659,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "693236830C",
+   "data": "2017-01-04",
+   "oggetto": "SOGGETTI INSERITI NELLE RESTANTI CATEGORIE DI BENEFICIARI",
+   "amministrazione": "COMUNE DI VIZZINI",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 15138843.0,
+   "aggiudicato": 13472880.39,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANIA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "702273938E",
@@ -403,7 +713,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "693435391D",
@@ -419,7 +731,41 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANIA"
+   "provincia": "CATANIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6964663DB6",
+   "data": "2016-09-30",
+   "oggetto": "AFFIDAMENTO PER GESTIONE SPRAR TRIENNIO 2017/2019",
+   "amministrazione": "COMUNE DI FONDACHELLI-FANTINA",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 969006.0,
+   "aggiudicato": 969006.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 11
 }

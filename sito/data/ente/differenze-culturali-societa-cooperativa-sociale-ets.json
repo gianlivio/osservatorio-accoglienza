@@ -1,9 +1,9 @@
 {
  "nome": "DIFFERENZE CULTURALI - SOCIETA' COOPERATIVA SOCIALE - ETS",
  "cf": "06716450488",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 3,
- "quota_diretti": 100.0,
+ "quota_diretti": 75.0,
  "per_anno": {
   "2023": {
    "affidamenti": 1,
@@ -16,18 +16,73 @@
    "quota_diretti": 100.0
   },
   "2025": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "FIRENZE",
    "affidamenti": 2
+  },
+  {
+   "provincia": "SIENA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B82340123C",
+   "data": "2025-09-08",
+   "oggetto": "CENTRI COLLETTIVI CON UNA CAPIENZA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI SIENA",
+   "ente": "DIFFERENZE CULTURALI - SOCIETA' COOPERATIVA SOCIALE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 27561150.0,
+   "aggiudicato": 2291835.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DIFFERENZE CULTURALI - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "06716450488",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CONFRATERNITA DI S. MARIA DELLA MISERICORDIA",
+     "cf": "81001270529",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SANTA CATERINA",
+     "cf": "01461840520",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "THABAYA S.R.L.",
+     "cf": "06987230486",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SIENA",
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
   {
    "cig": "B79AA8E4DB",
    "data": "2025-07-10",
@@ -42,7 +97,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0E34D898D",
@@ -58,7 +115,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A03CFDF149",
@@ -74,7 +133,10 @@
    "durata_gg": 294.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

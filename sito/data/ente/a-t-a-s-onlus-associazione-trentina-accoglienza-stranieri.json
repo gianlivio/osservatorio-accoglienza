@@ -1,7 +1,7 @@
 {
  "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
  "cf": "01280230226",
- "affidamenti": 9,
+ "affidamenti": 14,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -16,7 +16,7 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 3,
+   "affidamenti": 6,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -26,7 +26,7 @@
    "quota_diretti": 0.0
   },
   "2019": {
-   "affidamenti": 1,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -34,10 +34,46 @@
  "province": [
   {
    "provincia": "TRENTO",
-   "affidamenti": 9
+   "affidamenti": 14
   }
  ],
  "contratti": [
+  {
+   "cig": "78041257AD",
+   "data": "2019-02-22",
+   "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO A",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 118689.2,
+   "aggiudicato": 124267.59,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
   {
    "cig": "7803415DC2",
    "data": "2019-02-22",
@@ -52,7 +88,53 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "78033475A7",
+   "data": "2019-02-22",
+   "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO A",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 376200.0,
+   "aggiudicato": 376200.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI TRENTO",
+     "cf": "96072090226",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "74035209F8",
@@ -68,7 +150,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7298340CAF",
@@ -84,7 +168,117 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7355191F9C",
+   "data": "2017-04-27",
+   "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 162773.76,
+   "aggiudicato": 54257.92,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "7352315A44",
+   "data": "2017-04-27",
+   "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 691788.48,
+   "aggiudicato": 230596.16,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "7352162C01",
+   "data": "2017-04-27",
+   "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 763002.0,
+   "aggiudicato": 254334.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "735209765F",
@@ -100,7 +294,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI TRENTO",
+     "cf": "96072090226",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6984685865",
@@ -116,7 +325,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6907874DF2",
@@ -132,7 +343,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6508102FA7",
@@ -148,7 +361,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "616639916F",
@@ -164,7 +379,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "606556783A",
@@ -180,7 +397,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 7
 }

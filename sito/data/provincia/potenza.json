@@ -17,7 +17,7 @@
    "prosecuzioni": 17,
    "canale_prefettura": 27,
    "canale_ente_locale": 0,
-   "enti_gestori": 6,
+   "enti_gestori": 10,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 5,
    "canale_ente_locale": 7,
-   "enti_gestori": 6,
+   "enti_gestori": 11,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 6,
    "canale_ente_locale": 12,
-   "enti_gestori": 8,
+   "enti_gestori": 9,
    "copertura_vincitore": 50.0,
    "copertura_esito": 50.0
   },
@@ -185,7 +185,7 @@
    "prosecuzioni": 7,
    "canale_prefettura": 6,
    "canale_ente_locale": 18,
-   "enti_gestori": 11,
+   "enti_gestori": 13,
    "copertura_vincitore": 58.3,
    "copertura_esito": 58.3
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 3,
    "canale_ente_locale": 10,
-   "enti_gestori": 7,
+   "enti_gestori": 8,
    "copertura_vincitore": 69.2,
    "copertura_esito": 76.9
   },
@@ -227,7 +227,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 2,
    "canale_ente_locale": 8,
-   "enti_gestori": 7,
+   "enti_gestori": 8,
    "copertura_vincitore": 90.0,
    "copertura_esito": 90.0
   }
@@ -623,6 +623,11 @@
    "affidamenti": 2
   },
   {
+   "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "96070180763",
+   "affidamenti": 2
+  },
+  {
    "nome": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
    "cf": "01067650778",
    "affidamenti": 1
@@ -648,13 +653,8 @@
    "affidamenti": 1
   },
   {
-   "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "96070180763",
-   "affidamenti": 1
-  },
-  {
-   "nome": "BE HUMAN SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "10429481210",
+   "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "05459301213",
    "affidamenti": 1
   }
  ],
@@ -725,7 +725,7 @@
    "data": "2025-05-27",
    "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER LINDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE NELLAMBITO DEL SAI SISTEMA ACCOGLIENZ",
    "amministrazione": "COMUNE DI SAN SEVERINO LUCANO",
-   "ente": "BE HUMAN SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -733,7 +733,20 @@
    "aggiudicato": 1253572.52,
    "durata_gg": 30.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BE HUMAN SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10429481210",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B66446E7CC",
@@ -868,7 +881,20 @@
    "aggiudicato": 476105.64,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LE ROSE DI ATACAMA ASSOCIAZIONE  - IMPRESA SOCIALE",
+     "cf": "96068490760",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B2BF93C526",
@@ -1040,7 +1066,7 @@
    "data": "2023-11-21",
    "oggetto": "CO-PROGETTAZIONE E SUCCESSIVA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA, INCLUSIONE E ACCOMPAGNAMENTO ALL'AUTONOMIA DEI MINORI STRANIERI NON ACCOMPAGNATI (MSNA) NELLA RE",
    "amministrazione": "COMUNE DI RIPACANDIDA",
-   "ente": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1048,7 +1074,20 @@
    "aggiudicato": 64260.45,
    "durata_gg": 61.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+     "cf": "01995210760",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A02E877AE1",
@@ -1070,7 +1109,7 @@
    "data": "2023-11-16",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA) FINO AL 31/12/2023",
    "amministrazione": "COMUNE DI RIVELLO",
-   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1078,7 +1117,20 @@
    "aggiudicato": 51460.0,
    "durata_gg": 61.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A044F3DC98",
@@ -1093,7 +1145,20 @@
    "aggiudicato": 704719.55,
    "durata_gg": 669.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+     "cf": "01995210760",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A0337139BB",
@@ -1145,7 +1210,7 @@
    "data": "2023-07-29",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA) FINO AL 31/10/2023",
    "amministrazione": "COMUNE DI RIVELLO",
-   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1153,7 +1218,20 @@
    "aggiudicato": 77980.0,
    "durata_gg": 95.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9966188682",
@@ -1303,14 +1381,27 @@
    "aggiudicato": 649667.07,
    "durata_gg": 900.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVASS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01142200771",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "95221452A3",
    "data": "2023-02-24",
    "oggetto": "AFFIDAMENTO SERVIZI DI ACCOGLIENZA E INTEGRAZIONE (SAI) - CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI (MSNA) -",
    "amministrazione": "PROVINCIA DI POTENZA",
-   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "ente": "ENTE LUCANO PER LA DIFFUSIONE DELL'AUTOMAZIONE INDUSTRIALE E FORMAZIONE PROFESSIONALE S.R.L. IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1318,7 +1409,20 @@
    "aggiudicato": 724278.69,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ENTE LUCANO PER LA DIFFUSIONE DELL'AUTOMAZIONE INDUSTRIALE E FORMAZIONE PROFESSIONALE S.R.L. IMPRESA SOCIALE",
+     "cf": "96016970764",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "95195862E2",
@@ -1385,7 +1489,7 @@
    "data": "2022-12-28",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA)",
    "amministrazione": "COMUNE DI RIVELLO",
-   "ente": "ARCI BASILICATA APS",
+   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1393,7 +1497,20 @@
    "aggiudicato": 128865.6,
    "durata_gg": 166.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9510603DDD",
@@ -2480,7 +2597,7 @@
    "data": "2017-04-12",
    "oggetto": "PROGETTO SECONDA ACCOGLIENZA TUTELA ED INTEGRAZIONE MSNA RICHIEDENTI ASILO E NON",
    "amministrazione": "COMUNE DI RIONERO IN VULTURE",
-   "ente": "ASSOCIAZIONE TOLBA' MEDICI VOLONTARI PER LAVORATORI STRANIERI",
+   "ente": "ARCI BASILICATA APS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2488,7 +2605,20 @@
    "aggiudicato": 1388920.01,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE TOLBA' MEDICI VOLONTARI PER LAVORATORI STRANIERI",
+     "cf": "93009070777",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "70246837CA",
@@ -2563,7 +2693,40 @@
    "aggiudicato": 936000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LE ROSE DI ATACAMA",
+     "cf": "01897300768",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMAN FLOWERS - IMPRESA SOCIALE",
+     "cf": "96081780767",
+     "ruolo": null
+    },
+    {
+     "nome": "LACERENZA MULTISERVICE S.R.L.",
+     "cf": "01877530764",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6765305A4A",
@@ -2578,7 +2741,30 @@
    "aggiudicato": 1513655.22,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "HUMAN FLOWERS - IMPRESA SOCIALE",
+     "cf": "96081780767",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMUNICATION CENTRE MULTILINGUE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04515990655",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6888968C39",
@@ -2638,7 +2824,20 @@
    "aggiudicato": 98756.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL SICOMORO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01067650778",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "678492051B",
@@ -2698,7 +2897,35 @@
    "aggiudicato": 57791.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6612063EFC",
@@ -2713,7 +2940,35 @@
    "aggiudicato": 42633.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "666366457D",
@@ -2728,7 +2983,35 @@
    "aggiudicato": 142912.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6609693B34",
@@ -2743,7 +3026,35 @@
    "aggiudicato": 142941.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6610375E01",
@@ -2758,7 +3069,35 @@
    "aggiudicato": 83520.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "66635707EA",
@@ -2773,7 +3112,35 @@
    "aggiudicato": 57565.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6663533961",
@@ -2788,7 +3155,35 @@
    "aggiudicato": 126366.24,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "666363800A",
@@ -2803,7 +3198,35 @@
    "aggiudicato": 571246.83,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6611970241",
@@ -2818,7 +3241,35 @@
    "aggiudicato": 192375.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6663772E9A",
@@ -2833,7 +3284,35 @@
    "aggiudicato": 72949.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6540751E76",
@@ -2848,7 +3327,35 @@
    "aggiudicato": 264313.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6540695044",
@@ -2863,7 +3370,35 @@
    "aggiudicato": 260775.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6612000B00",
@@ -2878,7 +3413,35 @@
    "aggiudicato": 194985.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "666375616A",
@@ -2893,7 +3456,35 @@
    "aggiudicato": 333641.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6610222FBE",
@@ -2908,7 +3499,35 @@
    "aggiudicato": 73850.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6663739362",
@@ -2923,7 +3542,35 @@
    "aggiudicato": 395010.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "66638005B8",
@@ -2938,7 +3585,35 @@
    "aggiudicato": 207669.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6663603327",
@@ -2953,7 +3628,35 @@
    "aggiudicato": 105705.6,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "66637761EB",
@@ -2968,7 +3671,35 @@
    "aggiudicato": 58932.72,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6610379152",
@@ -2983,7 +3714,35 @@
    "aggiudicato": 333845.55,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6610339050",
@@ -2998,7 +3757,35 @@
    "aggiudicato": 61776.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "AUXILIUM SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01053600761",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "652955573D",
@@ -3013,7 +3800,55 @@
    "aggiudicato": 5743769.76,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LE ROSE DI ATACAMA",
+     "cf": "01897300768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE S.S.I. - IN LIQUIDAZIONE",
+     "cf": "01934300763",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6406354290",
@@ -3028,7 +3863,35 @@
    "aggiudicato": 582379.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6404878088",

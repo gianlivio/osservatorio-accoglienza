@@ -1,7 +1,7 @@
 {
  "nome": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02434660805",
- "affidamenti": 4,
+ "affidamenti": 5,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -19,21 +19,57 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "REGGIO CALABRIA",
-   "affidamenti": 3
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "B74B7E6DBA",
+   "data": "2025-06-18",
+   "oggetto": "P. A. PER CONTO DEL COMUNE DI FERRUZZANO APPALTO AFFIDAMENTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA ED INTEGRAZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONALE CAT ORDINARI PRG-22",
+   "amministrazione": "COMUNE DI FERRUZZANO",
+   "ente": "EUROCOOP SERVIZI - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 525825.0,
+   "aggiudicato": 525772.42,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EUROCOOP SERVIZI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01617330806",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02434660805",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "90520579BD",
    "data": "2022-02-09",
    "oggetto": "SERVIZI DI ACCOGLIENZA DEL SISTEMA DI PROTEZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONALE (SAI)",
    "amministrazione": "COMUNE DI MONASTERACE",
-   "ente": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ABCOOP SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -42,7 +78,22 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ABCOOP SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02791150804",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02434660805",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8787135D2F",
@@ -58,7 +109,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8678657E4E",
@@ -74,14 +127,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8504684F3E",
    "data": "2020-11-16",
    "oggetto": "GESTIONE DEL PROGETTO 'SIPROIMI - SISTEMA DI PROTEZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONALE E PER MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "CUC TRA I COMUNI DI FRANCAVILLA MARITTIMA, CERCHIARA DI CALABRIA, PLATACI, SAN LORENZO BELLIZZI, NOCARA, ROCCA IMPERIALE, VILLAPIANA",
-   "ente": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE CULTURALE JETE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -90,7 +145,28 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CULTURALE JETE",
+     "cf": "94030000783",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PATHOS - G.A.M. TERESA VESUVIANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02434660805",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE NUOVE FRONTIERE",
+     "cf": "02894260807",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 3
 }

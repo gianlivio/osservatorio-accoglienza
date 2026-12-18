@@ -1,23 +1,313 @@
 {
  "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03573370610",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 8,
+ "diretti": 6,
+ "quota_diretti": 75.0,
  "per_anno": {
-  "2018": {
+  "2017": {
    "affidamenti": 1,
-   "diretti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 6,
+   "diretti": 6,
    "quota_diretti": 100.0
+  },
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "CASERTA",
-   "affidamenti": 1
+   "affidamenti": 8
   }
  ],
  "contratti": [
+  {
+   "cig": "79263349BB",
+   "data": "2019-06-10",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA MIGRANTI COSTITUI DA CENTRI COLLETTIVI DA 51 A 100 POSTI",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "GAMA S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 53268480.0,
+   "aggiudicato": 21.68,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RINASCENTE 2.0 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01962150668",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7599836F0D",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI LA VELA/XENIA/PROMETEO",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 83212.8,
+   "aggiudicato": 83212.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03692540614",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7599823456",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. MONDO SOLIDALE",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 469017.6,
+   "aggiudicato": 469017.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03692540614",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7599812B40",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. IL GIRASOLE",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 143184.0,
+   "aggiudicato": 143184.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03692540614",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "75997865CD",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - B.F.L.",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 204249.6,
+   "aggiudicato": 204249.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03692540614",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
+  },
   {
    "cig": "7599664121",
    "data": "2018-07-18",
@@ -32,7 +322,132 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "75995681E8",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - GAMA SRL",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 526512.0,
+   "aggiudicato": 526512.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03692540614",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7327560DCA",
+   "data": "2017-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA N. 530 CITTADINI STRANIERI RICHIEDENTI ASILO LOTTO N. 1",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4266288.0,
+   "aggiudicato": 31.52,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GIRASOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03692540614",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "SPAZIO BIANCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03573370610",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 7
   }
- ]
+ ],
+ "condivisi": 7
 }

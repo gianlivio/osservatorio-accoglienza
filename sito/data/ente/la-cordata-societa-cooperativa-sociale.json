@@ -1,28 +1,182 @@
 {
  "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "09906020152",
- "affidamenti": 2,
- "diretti": 1,
- "quota_diretti": 50.0,
+ "affidamenti": 8,
+ "diretti": 5,
+ "quota_diretti": 62.5,
  "per_anno": {
-  "2017": {
+  "2016": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2017": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2018": {
-   "affidamenti": 1,
-   "diretti": 1,
+   "affidamenti": 2,
+   "diretti": 2,
+   "quota_diretti": 100.0
+  },
+  "2019": {
+   "affidamenti": 3,
+   "diretti": 3,
    "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "MILANO",
-   "affidamenti": 2
+   "affidamenti": 6
   }
  ],
  "contratti": [
+  {
+   "cig": "8589588042",
+   "data": "2019-12-03",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 366861.04,
+   "aggiudicato": 366861.04,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "8534232F06",
+   "data": "2019-11-19",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FUORILUOGHI SCS ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 218418.2,
+   "aggiudicato": 218418.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "8534104568",
+   "data": "2019-11-19",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 366861.04,
+   "aggiudicato": 366861.04,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "7711535000",
+   "data": "2018-10-26",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FUORILUOGHI SCS ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 989958.66,
+   "aggiudicato": 989958.66,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "7711456ECA",
    "data": "2018-10-26",
@@ -37,14 +191,39 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "72857528BE",
    "data": "2017-12-13",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "FUORILUOGHI SCS ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -53,7 +232,125 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "7285708470",
+   "data": "2017-12-13",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "SPAZIO APERTO SERVIZI SOCIETA' COOPERATIVA SOCIALE O ANCHE,IN FORMA BREVE,SAS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9447174.23,
+   "aggiudicato": 9447174.23,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SPAZIO APERTO SERVIZI SOCIETA' COOPERATIVA SOCIALE O ANCHE,IN FORMA BREVE,SAS COOPERATIVA SOCIALE",
+     "cf": "10860990158",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
+  {
+   "cig": "6792275AA3",
+   "data": "2016-09-01",
+   "oggetto": "ACCOGLIENZA PRESSO STRTTURE DELL'ENTE FINO A 50 CITTADINI STRANIERI TEMPORANEAMENTE PRESENTI SUL TERRITORIO (FAMIGLIE E UOMINI)",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "FUORILUOGHI SCS ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 182400.0,
+   "aggiudicato": 112734.51,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROGETTO INTEGRAZIONE COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04063970372",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EQUA COOPERATIVA SOCIALE",
+     "cf": "12481880156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 8
 }

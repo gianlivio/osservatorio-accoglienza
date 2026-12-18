@@ -1,14 +1,24 @@
 {
  "nome": "TANGRAM APS",
  "cf": "03333740284",
- "affidamenti": 4,
+ "affidamenti": 9,
  "diretti": 3,
- "quota_diretti": 75.0,
+ "quota_diretti": 33.3,
  "per_anno": {
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
-   "affidamenti": 2,
+   "affidamenti": 5,
    "diretti": 1,
-   "quota_diretti": 50.0
+   "quota_diretti": 20.0
   },
   "2025": {
    "affidamenti": 2,
@@ -19,11 +29,11 @@
  "province": [
   {
    "provincia": "PADOVA",
-   "affidamenti": 2
+   "affidamenti": 4
   },
   {
    "provincia": "VICENZA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -41,7 +51,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B52099B45C",
@@ -57,7 +69,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2C86A78CE",
@@ -73,7 +87,240 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VICENZA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDITERRANEO",
+     "cf": "95124100249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA SERVIZI S.R.L.",
+     "cf": "03232390249",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 2
+  },
+  {
+   "cig": "B2C803AB4E",
+   "data": "2024-08-14",
+   "oggetto": "APPALTO MIGRANTI UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI VICENZA -U.T.G.-",
+   "ente": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "ALTRA PROCEDURA A FASE UNICA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 183577363.0,
+   "aggiudicato": 3187107.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "03031900248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA A COLORI",
+     "cf": "91007300246",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SERVIZIO DI SAN VINCENZO DE' PAOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04796210237",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03168960247",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI VICENZA",
+     "cf": "95111650248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CON TE COOPERATIVA SOCIALE",
+     "cf": "02528180249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA SERVIZI S.R.L.",
+     "cf": "03232390249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' SERVIZI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02075970240",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDITERRANEO",
+     "cf": "95124100249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02650100247",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 14
+  },
+  {
+   "cig": "B23734470C",
+   "data": "2024-06-26",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI IN CENTRI COLLETTIVI CON CAPACITA RICETTIVA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 78604575.0,
+   "aggiudicato": 3578292.12,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 3
+  },
+  {
+   "cig": "B22DFA3348",
+   "data": "2024-06-21",
+   "oggetto": "SERVIZI ACCOGLIENA MIGRANTI IN SINGOLE UNIT� ABITATIVE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 189314550.0,
+   "aggiudicato": 1027656.19,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 10
   },
   {
    "cig": "B16648E902",
@@ -89,7 +336,102 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "93290607D9",
+   "data": "2022-09-22",
+   "oggetto": "PROCEDURA NEGOZIATA PER L'AFFIDAMENTO SERVIZIO ACCOGLIENZA CITTADINI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "GRUPPO R SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 3468000.0,
+   "aggiudicato": 638979.6,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GRUPPO R SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03681420281",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDALIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04828390288",
+     "ruolo": null
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": null
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "8774766DF6",
+   "data": "2021-06-25",
+   "oggetto": "GARA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI IN CENTRI COSTITUITI DA CENTRI COLLETTIVI MAX 50 POSTI",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7330200.0,
+   "aggiudicato": 6875483.43,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": null
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 6
 }

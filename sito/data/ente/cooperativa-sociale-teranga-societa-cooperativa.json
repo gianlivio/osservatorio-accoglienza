@@ -1,9 +1,9 @@
 {
  "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
  "cf": "02539380390",
- "affidamenti": 12,
- "diretti": 7,
- "quota_diretti": 58.3,
+ "affidamenti": 25,
+ "diretti": 15,
+ "quota_diretti": 60.0,
  "per_anno": {
   "2016": {
    "affidamenti": 2,
@@ -21,11 +21,21 @@
    "quota_diretti": 100.0
   },
   "2019": {
-   "affidamenti": 2,
-   "diretti": 1,
-   "quota_diretti": 50.0
+   "affidamenti": 12,
+   "diretti": 9,
+   "quota_diretti": 75.0
   },
   "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2024": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -34,10 +44,123 @@
  "province": [
   {
    "provincia": "RAVENNA",
-   "affidamenti": 10
+   "affidamenti": 14
   }
  ],
  "contratti": [
+  {
+   "cig": "B2C643D292",
+   "data": "2024-08-14",
+   "oggetto": "CENTRI COLLETTIVI FINO A 50 POSTI GARA EUROPEA A PROCEDURA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO PER L'AFFIDAMENTO, NEL TERRITORIO DELLA PROVINCIA DI RAVENNA, DEI SERVIZI ",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 13742142.0,
+   "aggiudicato": 9932567.06,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "04111370401",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "singolo",
+   "altri": 2
+  },
+  {
+   "cig": "8821818A81",
+   "data": "2021-08-05",
+   "oggetto": "CENTRI COLLETTIVI ACCORDO QUADRO - SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 12217000.0,
+   "aggiudicato": 4844571.4,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "882179250E",
+   "data": "2021-08-05",
+   "oggetto": "UNITA' ABITATIVE ACCORDO QUADRO - SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 12588660.0,
+   "aggiudicato": 7520936.48,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
+  },
   {
    "cig": "8540476FBC",
    "data": "2020-10-07",
@@ -52,7 +175,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "800298829F",
@@ -68,7 +193,347 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "80262227EB",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 526671.75,
+   "aggiudicato": 526671.75,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "8026215226",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 470333.85,
+   "aggiudicato": 470333.85,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "802620276A",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 794803.85,
+   "aggiudicato": 794803.85,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "80261940D2",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 315379.68,
+   "aggiudicato": 315379.68,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "8026179470",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 99097.35,
+   "aggiudicato": 99097.35,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "8026153EF8",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 426698.25,
+   "aggiudicato": 426698.25,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "80261360F5",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 855503.0,
+   "aggiudicato": 855503.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "8026082464",
+   "data": "2019-06-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE IN UNITA ABITATIVE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1937481.45,
+   "aggiudicato": 1937481.45,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "788309689B",
@@ -84,7 +549,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7787186D2A",
+   "data": "2019-02-15",
+   "oggetto": "UNITA' ABITATIVE - ACCORDO QUADRO SERVIZI DI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9350160.0,
+   "aggiudicato": 6439365.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "7784217B12",
+   "data": "2019-02-08",
+   "oggetto": "ACCORDO QUADRO SERVIZI ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA - UFFICIO TERRITORIALE DEL GOVERNO DI RAVENNA",
+   "ente": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11540160.0,
+   "aggiudicato": 4412572.96,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE DI LUGO",
+     "cf": "91020090394",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERANGA SOCIETA' COOPERATIVA",
+     "cf": "02539380390",
+     "ruolo": null
+    },
+    {
+     "nome": "AURORA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02022791202",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE ACCOGLIENZE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04290790403",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  S. ROCCO",
+     "cf": "92053930399",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "74507644F5",
@@ -100,7 +649,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74507476ED",
@@ -116,7 +667,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7395962CE8",
@@ -132,7 +685,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7337780F99",
@@ -148,7 +703,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "69728219E9",
@@ -164,7 +721,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6972787DD9",
@@ -180,7 +739,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6972767D58",
@@ -196,7 +757,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "70551226D9",
@@ -212,7 +775,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "698571498D",
@@ -228,7 +793,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 13
 }

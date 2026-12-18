@@ -1,10 +1,15 @@
 {
  "nome": "INTEGRO SOCIETA' COOPERATIVA",
  "cf": "02295700500",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
    "affidamenti": 1,
    "diretti": 1,
@@ -32,7 +37,69 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PISTOIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTEGRO SOCIETA' COOPERATIVA",
+     "cf": "02295700500",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DOPPIAELLE S.R.L. SEMPLIFICATA",
+     "cf": "01864930472",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "77872913D3",
+   "data": "2019-02-07",
+   "oggetto": "GESTIONE E FUNZIONAMENTO CENTRI DI ACCOGLIENZA STRAORDINARIA RICHIEDENTI ASILO PROVINCIA DI PISA PRESSO STRUTTURE ABITATIVE ANNO 2019",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 17219557.55,
+   "aggiudicato": 6229806.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRO SOCIETA' COOPERATIVA",
+     "cf": "02295700500",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 2
 }

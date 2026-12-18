@@ -166,7 +166,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 8,
-   "enti_gestori": 8,
+   "enti_gestori": 13,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 2,
    "canale_ente_locale": 11,
-   "enti_gestori": 9,
+   "enti_gestori": 10,
    "copertura_vincitore": 84.6,
    "copertura_esito": 84.6
   }
@@ -379,6 +379,11 @@
    "affidamenti": 2
   },
   {
+   "nome": "NUOVO FUTURO SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "cf": "02179760661",
+   "affidamenti": 2
+  },
+  {
    "nome": "CRESCERE INSIEME SOCIETA' A RESPONSABILITA' LIMITATA - IMPRESA SO CIALE",
    "cf": "01961930664",
    "affidamenti": 2
@@ -394,23 +399,18 @@
    "affidamenti": 1
   },
   {
-   "nome": "LA FENICE ONLUS",
-   "cf": "01984370666",
+   "nome": "EUREKA S.R.L. IMPRESA SOCIALE",
+   "cf": "13480991002",
    "affidamenti": 1
   },
   {
-   "nome": "CASA DI ACCOGLIENZA EMPATIA S.R.L.",
-   "cf": "02171540665",
+   "nome": "CIVITAS SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+   "cf": "02297070688",
    "affidamenti": 1
   },
   {
-   "nome": "KALEIDOS SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "01721100681",
-   "affidamenti": 1
-  },
-  {
-   "nome": "NOVAE TERRAE SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "02183310669",
+   "nome": "EDIL SAM S.R.L.",
+   "cf": "01906900665",
    "affidamenti": 1
   }
  ],
@@ -495,7 +495,20 @@
    "aggiudicato": 1134244.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NOVAE TERRAE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02183310669",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVO FUTURO SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02179760661",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B786ED6AC6",
@@ -690,7 +703,40 @@
    "aggiudicato": 4700894.13,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EUREKA S.R.L. IMPRESA SOCIALE",
+     "cf": "13480991002",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVO FUTURO SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02179760661",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CIVITAS SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02297070688",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EDIL SAM S.R.L.",
+     "cf": "01906900665",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CREATE ENTE FILANTROPICO ETS",
+     "cf": "02145250664",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B175A34030",

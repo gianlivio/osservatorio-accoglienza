@@ -37,7 +37,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6955084CDF",
@@ -53,7 +55,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BELLACICCO NICOLO & FIGLIO S.A.S.",
+     "cf": "05043830727",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

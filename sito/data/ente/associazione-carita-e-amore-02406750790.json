@@ -37,7 +37,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7126879699",
@@ -53,7 +55,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CARITA E AMORE",
+     "cf": "02406750790",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONECARITAS DIOCESANA DI LAMEZIA TERME",
+     "cf": "92031120790",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

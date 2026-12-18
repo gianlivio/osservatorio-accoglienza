@@ -1,17 +1,32 @@
 {
  "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02239200963",
- "affidamenti": 5,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 12,
+ "diretti": 3,
+ "quota_diretti": 25.0,
  "per_anno": {
   "2015": {
+   "affidamenti": 3,
+   "diretti": 2,
+   "quota_diretti": 66.7
+  },
+  "2016": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2017": {
+   "affidamenti": 3,
+   "diretti": 1,
+   "quota_diretti": 33.3
+  },
   "2020": {
    "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,7 +39,7 @@
  "province": [
   {
    "provincia": "MONZA E DELLA BRIANZA",
-   "affidamenti": 4
+   "affidamenti": 10
   }
  ],
  "contratti": [
@@ -42,7 +57,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "capogruppo",
+   "altri": 0
   },
   {
    "cig": "B12B3ADBE3",
@@ -58,7 +75,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9487011125",
+   "data": "2022-12-07",
+   "oggetto": "PROCEDURA APERTA, EX ART. 60 DEL D. LGS. 50/2016, PER L' AFFIDAMENTO DELLA PROGETTAZIONE, DELL'ORGANIZZAZIONE E DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A F",
+   "amministrazione": "COMUNE DI MONZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2643832.14,
+   "aggiudicato": 2014328.19,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+     "cf": "03295120152",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "8528160C41",
@@ -74,14 +129,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8438685F25",
    "data": "2020-09-30",
    "oggetto": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA A FAVORE DI PERSONE TITOLARI DI PROTEZIONE I",
    "amministrazione": "COMUNE DI MONZA",
-   "ente": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -90,14 +147,380 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MINIME OBLATE DEL CUORE IMMACOLATO DI MARIA",
+     "cf": "03295120152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "7247104369",
+   "data": "2017-10-30",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PERIODO 01.01.2018 - 31.12.2018",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 47499802.43,
+   "aggiudicato": 24106276.32,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA -  COMITATO DI AGRATE BRIANZA",
+     "cf": "08466360966",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02931280131",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "TELEFONO DONNA ONLUS",
+     "cf": "97094510159",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SOLIDALE",
+     "cf": "91142040152",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 11
+  },
+  {
+   "cig": "7135321D26",
+   "data": "2017-07-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI - CONSORZIO -STRUTTURA VIA SPALLANZANI PERIODO 1 LUGLIO - 31 DICEMBRE 2017",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 430560.0,
+   "aggiudicato": 235766.75,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "7003813154",
+   "data": "2017-03-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 16897440.0,
+   "aggiudicato": 11942587.86,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE DELLA BRIANZA IN LIQUIDAZIONE",
+     "cf": "03212040962",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 7
+  },
+  {
+   "cig": "6559520F21",
+   "data": "2016-02-02",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 GIUGNO -31 DICEMBRE 2016",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14577500.0,
+   "aggiudicato": 14577500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "TRATTORIA MERCATO S.R.L.",
+     "cf": "02931300962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA GRANDE CASA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "07501030154",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": null
+    },
+    {
+     "nome": "STRIPES SOCIETA' COOPERATIVA SOCIALE - CONSULENZA, PROGETTAZIONE E SERVIZI ALLA PERSONA - ONLUS IN FORMA ABBREVIATA STRIPES COOP. SOCIALE ONLUS",
+     "cf": "09635360150",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORI IN CORSO 1994 - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIO NE",
+     "cf": "02378820969",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE AZALEA - ONLUS",
+     "cf": "02420420966",
+     "ruolo": null
+    },
+    {
+     "nome": "BUENAVISTA COOPERATIVA SOCIALE",
+     "cf": "03343780965",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10073520156",
+     "ruolo": null
+    },
+    {
+     "nome": "META - METODOLOGIE EDUCATIVE TERRITORIO E AMBIENTE - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "10301980156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE DELLA BRIANZA IN LIQUIDAZIONE",
+     "cf": "03212040962",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE AERIS A R.L.",
+     "cf": "02399480967",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": null,
+   "altri": 15
+  },
+  {
+   "cig": "6280723893",
+   "data": "2015-06-05",
+   "oggetto": "ACCOGLLIENZA MIGRANTI",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 189144.7,
+   "aggiudicato": 189144.7,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "6240945EB9",
+   "data": "2015-04-30",
+   "oggetto": "ACCOGLIENZA MIGRANTI",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 4996675.8,
+   "aggiudicato": 4996675.8,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "6153348F64",
    "data": "2015-02-27",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 MAGGIO /31 DICEMBRE 2015",
    "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
-   "ente": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -106,7 +529,28 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 9
 }

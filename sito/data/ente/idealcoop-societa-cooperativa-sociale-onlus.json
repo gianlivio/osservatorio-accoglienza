@@ -1,14 +1,19 @@
 {
  "nome": "IDEALCOOP - SOCIETA' COOPERATIVA SOCIALE  ONLUS",
  "cf": "00966230500",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 2,
- "quota_diretti": 100.0,
+ "quota_diretti": 66.7,
  "per_anno": {
   "2022": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2025": {
    "affidamenti": 1,
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "PISA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -37,7 +42,60 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B300C6E462",
+   "data": "2024-09-12",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA PER MIGRANTI COSTITUITI DA SINGOLE UNITÀ ",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 95150025.0,
+   "aggiudicato": 10568478.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TERANGA S.R.L.S.",
+     "cf": "02353150507",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IDEALCOOP - SOCIETA' COOPERATIVA SOCIALE  ONLUS",
+     "cf": "00966230500",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 5
   },
   {
    "cig": "91550699EE",
@@ -53,7 +111,10 @@
    "durata_gg": 160.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

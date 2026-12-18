@@ -1,9 +1,9 @@
 {
  "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "08435881217",
- "affidamenti": 5,
+ "affidamenti": 6,
  "diretti": 3,
- "quota_diretti": 60.0,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2024": {
    "affidamenti": 4,
@@ -11,18 +11,54 @@
    "quota_diretti": 50.0
   },
   "2025": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "NAPOLI",
-   "affidamenti": 5
+   "affidamenti": 6
   }
  ],
  "contratti": [
+  {
+   "cig": "B76D873E5F",
+   "data": "2025-06-27",
+   "oggetto": "PROCEDURA DI GARA APERTA, AI SENSI DELL'ART. 71 DEL D.LGS. N. 36 2023, FINALIZZATA ALLA SELEZIONE DI PIU' OPERATORI ECONOMICI, CON CUI CONCLUDERE UN ACCORDO QUADRO TRIENNALE PER L'",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 45943200.0,
+   "aggiudicato": 2294167.35,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08435881217",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRO-VITA COOPERATIVA A  RESPONSABILITA' LIMITATA",
+     "cf": "00885950626",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SAN TOMMASO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10650201212",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 2
+  },
   {
    "cig": "B517775958",
    "data": "2025-01-08",
@@ -37,7 +73,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B359C52C7E",
@@ -53,7 +91,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B226426B66",
@@ -69,7 +109,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B00389D9A4",
@@ -85,7 +127,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B00280AC34",
@@ -101,7 +145,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

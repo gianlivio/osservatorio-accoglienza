@@ -1,24 +1,34 @@
 {
  "nome": "XENIA OSPITALITA'",
  "cf": "92084910535",
- "affidamenti": 5,
- "diretti": 3,
- "quota_diretti": 60.0,
+ "affidamenti": 23,
+ "diretti": 20,
+ "quota_diretti": 87.0,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2017": {
-   "affidamenti": 5,
-   "diretti": 3,
-   "quota_diretti": 60.0
+   "affidamenti": 21,
+   "diretti": 19,
+   "quota_diretti": 90.5
+  },
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "GENOVA",
-   "affidamenti": 3
+   "affidamenti": 20
   },
   {
    "provincia": "LIVORNO",
-   "affidamenti": 1
+   "affidamenti": 2
   },
   {
    "provincia": "VERONA",
@@ -27,11 +37,435 @@
  ],
  "contratti": [
   {
+   "cig": "73134111AE",
+   "data": "2018-01-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - ASS. GLI ANGELI LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 949000.0,
+   "aggiudicato": 949000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "731353472D",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - LA STRADA GIUSTA LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 511000.0,
+   "aggiudicato": 511000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "7313506014",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - VILLAGGIO DEL RAGAZZO LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 281050.0,
+   "aggiudicato": 281050.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "7313461AEE",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - LIBERITUTTI LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 497940.3,
+   "aggiudicato": 497940.3,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
    "cig": "73134387F4",
    "data": "2017-12-15",
    "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - IL DONO LOTTO 2",
    "amministrazione": "PREFETTURA DI GENOVA",
-   "ente": "XENIA OSPITALITA'",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -40,14 +474,528 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "GENOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "731339761F",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - LANZA DEL VASTO LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 203816.0,
+   "aggiudicato": 203816.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "7313384B63",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - SAN BENEDETTO AL PORTO LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "ASSOCIAZIONE IL CE.STO.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 152862.0,
+   "aggiudicato": 152862.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "73132458AF",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - CEIS LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1366925.0,
+   "aggiudicato": 1366925.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "7313217196",
+   "data": "2017-12-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICH. PROT, INTERNAZ. - IL CE.STO LOTTO 2",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 151110.0,
+   "aggiudicato": 151110.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
   },
   {
    "cig": "7313110947",
    "data": "2017-11-29",
    "oggetto": "SERVIZI DI ACCOGLIENZA E DI ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI GENOVA",
-   "ente": "XENIA OSPITALITA'",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -56,14 +1004,316 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "GENOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 16
+  },
+  {
+   "cig": "6792511D63",
+   "data": "2017-09-08",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI LIVORNO",
+   "ente": "COOPERATIVA SOCIALE CESDI ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 394541.75,
+   "aggiudicato": 394541.75,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE CESDI ONLUS",
+     "cf": "01836810497",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DI SAN VINCENZO",
+     "cf": "01774990491",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS LIVORNO ONLUS",
+     "cf": "92089340498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' ONLUS",
+     "cf": "80004680494",
+     "ruolo": null
+    },
+    {
+     "nome": "CG - SRL",
+     "cf": "01835630490",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO LOCALE DI PIOMBINO",
+     "cf": "01775180498",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOCO CITTA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01237470495",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CESDI - CENTRO SERVIZI PER DONNE IMMIGRATE",
+     "cf": "92056620492",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 14
+  },
+  {
+   "cig": "7075030374",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 394000.0,
+   "aggiudicato": 394000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
   },
   {
    "cig": "7075023DAA",
    "data": "2017-05-11",
    "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI GENOVA",
-   "ente": "XENIA OSPITALITA'",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -72,7 +1322,919 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "GENOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "707501356C",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 390710.04,
+   "aggiudicato": 390710.04,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "707498919F",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 78937.44,
+   "aggiudicato": 78937.44,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "7074981B02",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 733200.0,
+   "aggiudicato": 733200.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "70749701F1",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 314937.6,
+   "aggiudicato": 314937.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "7074961A81",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 118101.6,
+   "aggiudicato": 118101.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "70749544BC",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1056090.0,
+   "aggiudicato": 1056090.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
+  },
+  {
+   "cig": "7074905C4A",
+   "data": "2017-05-11",
+   "oggetto": "SERV. ACCOGLIENZA CITTADINI STRANIERI RICH. PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 116748.0,
+   "aggiudicato": 116748.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
   },
   {
    "cig": "70038163CD",
@@ -88,14 +2250,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7001147944",
    "data": "2017-03-03",
    "oggetto": "ACCOGLIENZA PROFUGHI",
    "amministrazione": "PREFETTURA DI LIVORNO",
-   "ente": "XENIA OSPITALITA'",
+   "ente": "COOPERATIVA SOCIALE CESDI ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -104,7 +2268,234 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE CESDI ONLUS",
+     "cf": "01836810497",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI LIVORNO",
+     "cf": "00100460492",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO LOCALE DI PIOMBINO",
+     "cf": "01775180498",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOCO CITTA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01237470495",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DI SAN VINCENZO",
+     "cf": "01774990491",
+     "ruolo": null
+    },
+    {
+     "nome": "CG - SRL",
+     "cf": "01835630490",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN BENEDETTO COOPERATIVA  SOCIALE ONLUS",
+     "cf": "01253470494",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARTICOLO 2",
+     "cf": "90036980499",
+     "ruolo": null
+    },
+    {
+     "nome": "PUNTO DI PARTENZA",
+     "cf": "91025700484",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE OPERA TRINITARIA S.R.L.",
+     "cf": "01092340312",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' ONLUS",
+     "cf": "80004680494",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS LIVORNO ONLUS",
+     "cf": "92089340498",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "CESDI - CENTRO SERVIZI PER DONNE IMMIGRATE",
+     "cf": "92056620492",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 20
+  },
+  {
+   "cig": "691676570A",
+   "data": "2016-12-21",
+   "oggetto": "SERVIZI DI PRIMA ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E GESTIONE SERVIZI CONNESSI",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 17845450.0,
+   "aggiudicato": 3925331.9,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA DIOCESANA MADONNA DEI BAMBINI-VILLAGGIO DEL RAGAZZO",
+     "cf": "00893280107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA ZOE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04544560487",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE IL CE.STO.",
+     "cf": "95015370109",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CENTRO DI SOLIDARIETA' - ONLUS -",
+     "cf": "95080550106",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DONO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03791900107",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03486790102",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ANGELI ONLUS",
+     "cf": "97339620581",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SAN BENEDETTO AL PORTO APS",
+     "cf": "02471280103",
+     "ruolo": null
+    },
+    {
+     "nome": "LANZA DEL VASTO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02764000101",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGIS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02206380996",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE UN'OCCASIONE",
+     "cf": "01603990993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SENTIERO DI ARIANNA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01089500993",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GIARDINI LUZZATI NUOVA ASSOCIAZIONE",
+     "cf": "95156500100",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL CE.STO COOPERATIVA SOCIALE",
+     "cf": "02340800990",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA DIMORA ACCOGLIENTE",
+     "cf": "95131190100",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "mandante",
+   "altri": 18
   }
- ]
+ ],
+ "condivisi": 22
 }

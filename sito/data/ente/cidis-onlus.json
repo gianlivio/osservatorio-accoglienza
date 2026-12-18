@@ -56,14 +56,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COSENZA"
+   "provincia": "COSENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8584610447",
    "data": "2021-02-17",
    "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER I TITOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DEL SISTEMA SIPROIMI - CATEGORIA ORDINARI - 1.5.2021-31.12.2022",
    "amministrazione": "COMUNE DI FOLIGNO",
-   "ente": "CIDIS ONLUS",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -72,7 +74,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIDIS ONLUS",
+     "cf": "94015970547",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "83746671D6",
@@ -88,7 +110,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIDIS ONLUS",
+     "cf": "94015970547",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONFRATERNITA DI MARIA SS ED ANNA DEL SUFFRAGIO",
+     "cf": "91016110545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "76632401B4",
@@ -104,7 +141,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7285891B72",
@@ -120,7 +159,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COSENZA"
+   "provincia": "COSENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6986196750",
@@ -136,7 +177,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COSENZA"
+   "provincia": "COSENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6579071523",
@@ -152,7 +195,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "COSENZA"
+   "provincia": "COSENZA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

@@ -1,38 +1,225 @@
 {
  "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
  "cf": "03666600139",
- "affidamenti": 2,
- "diretti": 1,
- "quota_diretti": 50.0,
+ "affidamenti": 11,
+ "diretti": 7,
+ "quota_diretti": 63.6,
  "per_anno": {
   "2016": {
-   "affidamenti": 1,
-   "diretti": 1,
-   "quota_diretti": 100.0
+   "affidamenti": 8,
+   "diretti": 7,
+   "quota_diretti": 87.5
   },
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
  "province": [
   {
-   "provincia": "MONZA E DELLA BRIANZA",
-   "affidamenti": 1
+   "provincia": "VARESE",
+   "affidamenti": 8
   },
   {
-   "provincia": "VARESE",
+   "provincia": "MONZA E DELLA BRIANZA",
    "affidamenti": 1
   }
  ],
  "contratti": [
   {
+   "cig": "7247104369",
+   "data": "2017-10-30",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PERIODO 01.01.2018 - 31.12.2018",
+   "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 47499802.43,
+   "aggiudicato": 24106276.32,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA -  COMITATO DI AGRATE BRIANZA",
+     "cf": "08466360966",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02931280131",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "TELEFONO DONNA ONLUS",
+     "cf": "97094510159",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE COMUNITA' SOLIDALE",
+     "cf": "91142040152",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7075226532",
+   "data": "2017-06-11",
+   "oggetto": "GESTIONE DEI SERVIZI DI ACCOGLIENZA E DEI SERVIZI CONNESSI A FAVORE DEI RICHIEDENTI ASILO GIUNTI O IN ARRIVO NELLA PROVINCIA DI BERGAMO",
+   "amministrazione": "MINISTERO DELL INTERNO - PREFETTURA DI BERGAMO",
+   "ente": "FONDAZIONE DIAKONIA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 106162875.0,
+   "aggiudicato": 418.25,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIAKONIA - ONLUS",
+     "cf": "95019860162",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01956530164",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA DIOCESANA PATRONATO S. VINCENZO",
+     "cf": "01332770161",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CORPORATE LOGISTICA SRL IN LIQUIDAZIONE",
+     "cf": "03982760716",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARINA DI SOPRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01428720161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SPORTIVA DILETTANTISTICA DI PROMOZIONE SOCIALE LA CO MUNE",
+     "cf": "97060060155",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUGNO APERTO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02097190165",
+     "ruolo": null
+    },
+    {
+     "nome": "MANO TESA COOPERATIVA SOCIALE",
+     "cf": "02360580035",
+     "ruolo": null
+    },
+    {
+     "nome": "AREA 21 - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03769220165",
+     "ruolo": null
+    },
+    {
+     "nome": "ALCHIMIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01738900164",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "FA - FAMIGLIE E ACCOGLIENZA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02277040164",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA IMPRESA SOCIALE RUAH - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03549340168",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL MOSAICO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02040840163",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE IL CANTIERE S.R.L.",
+     "cf": "01567980162",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 16
+  },
+  {
    "cig": "7003813154",
    "data": "2017-03-06",
    "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
    "amministrazione": "PREFETTURA DI MONZA E DELLA BRIANZA",
-   "ente": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+   "ente": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -41,7 +228,205 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MONZA E DELLA BRIANZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO COMUNITA' BRIANZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04352990966",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "STUDIO D. E G. RESEARCH",
+     "cf": "91079440151",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03276410986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE DELLA BRIANZA IN LIQUIDAZIONE",
+     "cf": "03212040962",
+     "ruolo": null
+    },
+    {
+     "nome": "CSEL CONSORZIO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02239200963",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MONZA E DELLA BRIANZA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "68974682A8",
+   "data": "2016-12-05",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 06/10/2016 -31/12/2016.",
+   "amministrazione": "PREFETTURA",
+   "ente": "ALBERGO MONTE MARZIO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 158652.0,
+   "aggiudicato": 158652.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "68825224D3",
+   "data": "2016-11-24",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE, NELL'AMBITO DI VARESE E PROVINCIA, DELLA GESTIONE DEI SERVIZI CONNESSI E LA MESSA A DISPOSIZIO",
+   "amministrazione": "PREFETTURA",
+   "ente": "ALBERGO MONTE MARZIO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 41740.4,
+   "aggiudicato": 41740.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "687448192D",
+   "data": "2016-11-17",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE, NELL'AMBITO DI VARESE E PROVINCIA, DELLA GESTIONE DEI SERVIZI CONNESSI E LA MESSA A DISPOSIZIO",
+   "amministrazione": "PREFETTURA",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 93353.32,
+   "aggiudicato": 93353.32,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "6968265A2E",
@@ -57,7 +442,247 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6968196140",
+   "data": "2016-11-07",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "ALBERGO MONTE MARZIO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 45804.0,
+   "aggiudicato": 45804.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6967959DA8",
+   "data": "2016-11-07",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 54444.0,
+   "aggiudicato": 54444.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6967555048",
+   "data": "2016-11-07",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "ALBERGO MONTE MARZIO",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 121765.2,
+   "aggiudicato": 121765.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "67645424A6",
+   "data": "2016-07-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE, NELL'AMBITO DI VARESE E PROVINCIA, DELLA GESTIONE DEI SERVIZI CONNESSI E LA MESSA A DISPOSIZIO",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "ALBERGO MONTE MARZIO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1159200.0,
+   "aggiudicato": 1159200.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 11
 }

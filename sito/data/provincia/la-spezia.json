@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 15,
    "canale_ente_locale": 0,
-   "enti_gestori": 5,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 28,
    "canale_ente_locale": 0,
-   "enti_gestori": 13,
+   "enti_gestori": 14,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 6,
    "canale_ente_locale": 0,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -651,7 +651,25 @@
    "aggiudicato": 65604.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7706451C89",
@@ -666,7 +684,25 @@
    "aggiudicato": 415960.16,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7706497282",
@@ -681,7 +717,25 @@
    "aggiudicato": 162716.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "772800791D",
@@ -711,7 +765,25 @@
    "aggiudicato": 644280.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LA FALENA",
+     "cf": "90016820459",
+     "ruolo": null
+    },
+    {
+     "nome": "DELTA INTERCULTURAL CLUB",
+     "cf": "90026880113",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "758027834B",
@@ -891,7 +963,30 @@
    "aggiudicato": 85655.52,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7158978F85",
@@ -981,7 +1076,30 @@
    "aggiudicato": 53534.7,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7156901D87",
@@ -1168,7 +1286,7 @@
    "data": "2017-07-20",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 AGOSTO -31 DICEMBRE 2017",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1176,7 +1294,20 @@
    "aggiudicato": 294440.85,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7156817837",
@@ -1386,7 +1517,20 @@
    "aggiudicato": 221976.56,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7029245C77",
@@ -1498,7 +1642,7 @@
    "data": "2016-12-27",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "COOPERATIVA SOCIALE MONDO APERTO",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1506,7 +1650,30 @@
    "aggiudicato": 4496800.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7066532EAB",
@@ -1686,7 +1853,30 @@
    "aggiudicato": 274741.48,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6857039F93",
@@ -1753,7 +1943,7 @@
    "data": "2016-07-27",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1761,7 +1951,35 @@
    "aggiudicato": 2693040.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6736497D2C",
@@ -1798,7 +2016,7 @@
    "data": "2016-05-19",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1806,7 +2024,35 @@
    "aggiudicato": 80127.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6708810D23",
@@ -1858,7 +2104,7 @@
    "data": "2016-03-23",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1 APRILE - 16 MAGGIO 2016 ATI",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1866,7 +2112,20 @@
    "aggiudicato": 334880.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6644517CE0",
@@ -1881,7 +2140,20 @@
    "aggiudicato": 69320.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "66445285F6",
@@ -1903,7 +2175,7 @@
    "data": "2016-01-25",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "MA.RIS. COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1911,7 +2183,35 @@
    "aggiudicato": 2773167.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "653821735A",
@@ -1971,7 +2271,20 @@
    "aggiudicato": 183610.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6495361D73",
@@ -2046,7 +2359,20 @@
    "aggiudicato": 152100.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6367046C90",
@@ -2136,7 +2462,30 @@
    "aggiudicato": 2041760.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

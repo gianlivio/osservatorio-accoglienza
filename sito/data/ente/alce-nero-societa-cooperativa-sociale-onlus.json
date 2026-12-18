@@ -1,10 +1,20 @@
 {
  "nome": "ALCE NERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "00624460200",
- "affidamenti": 3,
+ "affidamenti": 5,
  "diretti": 3,
- "quota_diretti": 100.0,
+ "quota_diretti": 60.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
    "affidamenti": 3,
    "diretti": 3,
@@ -13,11 +23,11 @@
  },
  "province": [
   {
-   "provincia": "FERRARA",
-   "affidamenti": 1
+   "provincia": "MANTOVA",
+   "affidamenti": 2
   },
   {
-   "provincia": "MANTOVA",
+   "provincia": "FERRARA",
    "affidamenti": 1
   },
   {
@@ -40,7 +50,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7B0B1C4D0",
@@ -56,7 +68,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MANTOVA"
+   "provincia": "MANTOVA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4167CCCB8",
@@ -72,7 +86,72 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "8244527EE5",
+   "data": "2020-03-23",
+   "oggetto": "LOTTO 1 - PRESA IN CARICO E GESTIONE ALLOGGI",
+   "amministrazione": "PROGETTO SOLIDAIRETA ",
+   "ente": "ALCE NERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1314000.0,
+   "aggiudicato": 850143.26,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALCE NERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00624460200",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "HIKE SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA ONLUS",
+     "cf": "01654490208",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "716490282B",
+   "data": "2017-07-28",
+   "oggetto": "ASSISTENZA DIRETTA E SOCIALIZZAIZONE",
+   "amministrazione": "PROGETTO SOLIDAIRETA ",
+   "ente": "ARCI MANTOVA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 158513.25,
+   "aggiudicato": 67934.25,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MANTOVA",
+     "cf": "93009440202",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALCE NERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00624460200",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MANTOVA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

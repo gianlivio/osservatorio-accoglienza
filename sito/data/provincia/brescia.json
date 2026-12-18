@@ -39,7 +39,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 1,
    "canale_ente_locale": 21,
-   "enti_gestori": 13,
+   "enti_gestori": 14,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -999,7 +999,20 @@
    "aggiudicato": 1806800.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE AMBASCIATA DEMOCRATICA LOCALE A ZAVIDOVICI E.T.S. IMPRESA SOCIALE",
+     "cf": "98071100170",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "K-PAX -SOCIETA' COOP SOC ONLUS",
+     "cf": "03018010987",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7680607D64",
@@ -1014,7 +1027,25 @@
    "aggiudicato": 63500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE - SOCIETA' COOPERATIVA SOCIA LE - ONLUS",
+     "cf": "01988650170",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN ALTRO MONDO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03931280980",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA NUVOLA NEL SACCO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01475620173",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8496328FA7",
@@ -1074,7 +1105,20 @@
    "aggiudicato": 1123400.65,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE AMBASCIATA DEMOCRATICA LOCALE A ZAVIDOVICI E.T.S. IMPRESA SOCIALE",
+     "cf": "98071100170",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASCINA CLARABELLA - CONSORZIO STABILE DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE - ETS",
+     "cf": "03122290988",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7254651763",
@@ -1104,7 +1148,20 @@
    "aggiudicato": 964382.14,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' FRATERNITA' - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03221920170",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRATERNITA' GIOVANI IMPRESA SOCIALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03550510170",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7235936349",

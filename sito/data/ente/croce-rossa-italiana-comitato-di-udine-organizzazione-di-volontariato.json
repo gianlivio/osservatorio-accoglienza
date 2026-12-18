@@ -37,7 +37,9 @@
    "durata_gg": 46.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "714836161B",
@@ -53,7 +55,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI UDINE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "02761070305",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "6100802D10",
@@ -69,7 +86,43 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI UDINE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "02761070305",
+     "ruolo": null
+    },
+    {
+     "nome": "ORIZZONTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "00507480317",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MOSAICO CONSORZIO DI COOPERATIVE SOCIALI -SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00496150319",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GRANDE CARRO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00473760312",
+     "ruolo": null
+    },
+    {
+     "nome": "NEMESI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00522490317",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 2
 }

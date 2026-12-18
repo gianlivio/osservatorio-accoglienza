@@ -1,10 +1,15 @@
 {
  "nome": "ASSOCIAZIONE ALMATERRA APS",
  "cf": "97557260011",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2017": {
    "affidamenti": 1,
    "diretti": 0,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "TORINO",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -23,7 +28,7 @@
    "data": "2017-10-11",
    "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER RIFUGIATI E/O RICHIEDENTI PROTEZIONE INTERNAZIONALE O UMANITARIA",
    "amministrazione": "COMUNE DI TORINO",
-   "ente": "ASSOCIAZIONE ALMATERRA APS",
+   "ente": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +37,109 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALMATERRA APS",
+     "cf": "97557260011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' IMPEGNO SERVIZIO VOLONTARIATO ETS",
+     "cf": "80101280016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "6867096AE1",
+   "data": "2016-11-14",
+   "oggetto": "ACCOGLIENZA INTEGRATA PER RICHIEDENTI ASILO E TITOLARI DI PROTEZIONE INTER. E UMANITARIA",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5118030.0,
+   "aggiudicato": 5449791.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IMPEGNO SERVIZIO VOLONTARIATO ETS",
+     "cf": "80101280016",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+     "cf": "06800370014",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "G.C.R. IL NODO",
+     "cf": "97579930013",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOC. CENTRO COME NOI - S.PERTINI ORG.NE SERMIG DI VOL.TO",
+     "cf": "97555980016",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ALMATERRA APS",
+     "cf": "97557260011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 10
   }
- ]
+ ],
+ "condivisi": 2
 }

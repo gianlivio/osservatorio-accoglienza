@@ -1,9 +1,9 @@
 {
  "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02634890418",
- "affidamenti": 22,
+ "affidamenti": 25,
  "diretti": 20,
- "quota_diretti": 90.9,
+ "quota_diretti": 80.0,
  "per_anno": {
   "2022": {
    "affidamenti": 2,
@@ -11,29 +11,29 @@
    "quota_diretti": 100.0
   },
   "2023": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 3,
-   "quota_diretti": 75.0
+   "quota_diretti": 60.0
   },
   "2024": {
-   "affidamenti": 8,
+   "affidamenti": 9,
    "diretti": 8,
-   "quota_diretti": 100.0
+   "quota_diretti": 88.9
   },
   "2025": {
-   "affidamenti": 8,
+   "affidamenti": 9,
    "diretti": 7,
-   "quota_diretti": 87.5
+   "quota_diretti": 77.8
   }
  },
  "province": [
   {
    "provincia": "PESARO E URBINO",
-   "affidamenti": 7
+   "affidamenti": 8
   },
   {
    "provincia": "RIMINI",
-   "affidamenti": 6
+   "affidamenti": 7
   },
   {
    "provincia": "ANCONA",
@@ -67,7 +67,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B880C367C2",
@@ -83,7 +85,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B76E7BBAA9",
@@ -99,7 +103,55 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "provincia": "PADOVA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B6DB8A4C65",
+   "data": "2025-05-15",
+   "oggetto": "GARA CENTRI COLLETTIVI PER MIGRANTI RIMINI",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 56574882.0,
+   "aggiudicato": 447880.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "singolo",
+   "altri": 4
   },
   {
    "cig": "B6D4125FE6",
@@ -115,7 +167,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FORLÌ-CESENA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": "singolo",
+   "altri": 1
   },
   {
    "cig": "B66F382270",
@@ -131,7 +198,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5DAA1045F",
@@ -147,7 +216,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B58C2248F8",
@@ -163,7 +234,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ASCOLI PICENO"
+   "provincia": "ASCOLI PICENO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B54529D7DE",
@@ -179,7 +252,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B50C8D1B22",
@@ -195,7 +270,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4E54F286B",
@@ -211,7 +288,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B35B6EAEA1",
@@ -227,7 +306,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2E16B6C55",
@@ -243,7 +324,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ASCOLI PICENO"
+   "provincia": "ASCOLI PICENO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2429D5FA1",
@@ -259,7 +342,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B1F36DC5AE",
+   "data": "2024-06-04",
+   "oggetto": "GARA EUROPEA PER LA CONCLUSIONE DI UN ACCORDO QUADRO TRIENNALE AI SENSI ART. 59 COMMA 4, LETTERA A), ARTICOLO 71 E 128 DEL D.LGS 36/2023 PER L'AFFIDAMENTO NEL TERRITORIO DELLA PROV",
+   "amministrazione": "PREFETTURA UTG PESARO E URBINO",
+   "ente": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 56146125.0,
+   "aggiudicato": 11443058.96,
+   "durata_gg": 36.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ETS ORGANIZZAZIONE DI VOLONTARIATO SAN PATERNIANO",
+     "cf": "01446530410",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B13CCEF5D3",
@@ -275,7 +396,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B08B31E1B6",
@@ -291,7 +414,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B004D1B2C9",
@@ -307,7 +432,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ANCONA"
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A043D86E31",
@@ -323,7 +450,9 @@
    "durata_gg": 120.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A045F89F6F",
@@ -339,7 +468,9 @@
    "durata_gg": 91.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9696108970",
@@ -355,7 +486,9 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FORLÌ-CESENA"
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9689601FAF",
@@ -371,7 +504,55 @@
    "durata_gg": 305.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9622907212",
+   "data": "2023-01-30",
+   "oggetto": "ACCORDO QUADRO SERVIZI ACCOGLIENZA MIGRANTI CENTRI COLLETTIVI",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10970822.5,
+   "aggiudicato": 10909850.37,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "9580302B4D",
@@ -387,7 +568,9 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "921675205D",
@@ -403,7 +586,10 @@
    "durata_gg": 250.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 4
 }

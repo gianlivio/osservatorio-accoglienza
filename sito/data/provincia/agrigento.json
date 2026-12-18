@@ -164,7 +164,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 0,
    "canale_ente_locale": 12,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 33.3,
    "copertura_esito": 33.3
   },
@@ -185,7 +185,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 25,
-   "enti_gestori": 4,
+   "enti_gestori": 7,
    "copertura_vincitore": 23.1,
    "copertura_esito": 23.1
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 7,
    "canale_ente_locale": 11,
-   "enti_gestori": 7,
+   "enti_gestori": 8,
    "copertura_vincitore": 88.9,
    "copertura_esito": 88.9
   },
@@ -227,7 +227,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 5,
    "canale_ente_locale": 11,
-   "enti_gestori": 7,
+   "enti_gestori": 8,
    "copertura_vincitore": 87.5,
    "copertura_esito": 87.5
   }
@@ -534,6 +534,16 @@
    "affidamenti": 3
   },
   {
+   "nome": "LA MANO DI FRANCESCO ETS",
+   "cf": "02728290848",
+   "affidamenti": 2
+  },
+  {
+   "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "91006960842",
+   "affidamenti": 2
+  },
+  {
    "nome": "DI MARTINO MARIO",
    "cf": "01749640858",
    "affidamenti": 1
@@ -544,11 +554,6 @@
    "affidamenti": 1
   },
   {
-   "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "91006960842",
-   "affidamenti": 1
-  },
-  {
    "nome": "OLTRE IL MARE SOCIETA' COOPERATIVA SOCIALE",
    "cf": "02823730847",
    "affidamenti": 1
@@ -556,11 +561,6 @@
   {
    "nome": "IMPREL S.R.L.",
    "cf": "03077210841",
-   "affidamenti": 1
-  },
-  {
-   "nome": "LA MANO DI FRANCESCO ETS",
-   "cf": "02728290848",
    "affidamenti": 1
   },
   {
@@ -820,7 +820,20 @@
    "aggiudicato": 1003988.27,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B4DA64A6E9",
@@ -977,7 +990,7 @@
    "data": "2024-07-26",
    "oggetto": "INDIZIONE PROCEDURA DI GARA APERTA SU PIATTAFORMA TUTTOGARE PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROSECUZIONE DELLA CAPACITÀ DI ACCOGLIENZA DELLA RETE SAI AGRIGENTO",
    "amministrazione": "COMUNE DI AGRIGENTO",
-   "ente": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA MANO DI FRANCESCO ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -985,7 +998,20 @@
    "aggiudicato": 383144.76,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B26860EE6E",
@@ -1120,7 +1146,20 @@
    "aggiudicato": 136800.0,
    "durata_gg": 91.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01694340843",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLE IDEE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02677340842",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "A040F2AC69",
@@ -1135,7 +1174,20 @@
    "aggiudicato": 139657.14,
    "durata_gg": 92.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01694340843",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLE IDEE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02677340842",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "A03CC87EE0",
@@ -1165,7 +1217,20 @@
    "aggiudicato": 130400.0,
    "durata_gg": 92.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01694340843",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLE IDEE SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02677340842",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "A002BECFA6",
@@ -1180,7 +1245,25 @@
    "aggiudicato": 2703965.88,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OLTRE IL MARE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02823730847",
+     "ruolo": null
+    },
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE IL SORRISO",
+     "cf": "01145440291",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "A003AEBFB1",
@@ -1495,7 +1578,20 @@
    "aggiudicato": 6090455.06,
    "durata_gg": 1000.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA MANO DI FRANCESCO ETS",
+     "cf": "02728290848",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "95638946FF",

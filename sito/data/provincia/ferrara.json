@@ -38,7 +38,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -432,14 +432,19 @@
  },
  "top_enti": [
   {
+   "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+   "cf": "01668190380",
+   "affidamenti": 5
+  },
+  {
    "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
    "cf": "01673120380",
    "affidamenti": 5
   },
   {
-   "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
-   "cf": "01668190380",
-   "affidamenti": 3
+   "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "cf": "00463980383",
+   "affidamenti": 4
   },
   {
    "nome": "ASSOCIAZIONE TAMATA",
@@ -447,13 +452,13 @@
    "affidamenti": 3
   },
   {
-   "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
-   "cf": "00463980383",
-   "affidamenti": 3
-  },
-  {
    "nome": "SOCIETA'COOPERATIVA BALLARO'",
    "cf": "05450820823",
+   "affidamenti": 2
+  },
+  {
+   "nome": "VIALE K ODV",
+   "cf": "93018890389",
    "affidamenti": 2
   },
   {
@@ -467,18 +472,13 @@
    "affidamenti": 2
   },
   {
+   "nome": "AMICI DELLA CARITAS DI FERRARA-COMACCHIO ONLUS",
+   "cf": "93080120384",
+   "affidamenti": 2
+  },
+  {
    "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
    "cf": "04967470289",
-   "affidamenti": 2
-  },
-  {
-   "nome": "IL GIGLIO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
-   "cf": "03751630231",
-   "affidamenti": 2
-  },
-  {
-   "nome": "VIVERE PER GLI ALTRI S.R.L. SOCIETA' BENEFIT",
-   "cf": "04502700281",
    "affidamenti": 2
   }
  ],
@@ -750,7 +750,7 @@
    "data": "2024-10-09",
    "oggetto": "ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
-   "ente": "ECCOCI - SOCIETA' COOPERATIVA",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -758,7 +758,25 @@
    "aggiudicato": 11230320.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ECCOCI - SOCIETA' COOPERATIVA",
+     "cf": "01993980380",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VIALE K ODV",
+     "cf": "93018890389",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B35D35522A",
@@ -795,7 +813,7 @@
    "data": "2024-09-09",
    "oggetto": "REALIZZAZIONE DEL PROGETTO TERRITORIALE DEL COMUNE DI ARGENTA ADERENTE A SAI - CATEGORIA ORDINARI 2025-2026",
    "amministrazione": "COMUNE DI ARGENTA",
-   "ente": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -803,7 +821,20 @@
    "aggiudicato": 1575761.68,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "01673120380",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2DBCEA20C",
@@ -885,7 +916,7 @@
    "data": "2024-06-19",
    "oggetto": "ACCOGLIENZA RICHIEDENTI ASILO IN SINGOLE UNIT� ABITATIVE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
-   "ente": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -893,7 +924,25 @@
    "aggiudicato": 10572225.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "01673120380",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AMICI DELLA CARITAS DI FERRARA-COMACCHIO ONLUS",
+     "cf": "93080120384",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B20C6201B2",
@@ -1200,7 +1249,7 @@
    "data": "2023-01-09",
    "oggetto": "RINNOVO DELL'AFFIDAMENTO DELLA PROSECUZIONE DEI SERVIZI DI ACCOGLIENZA ED INTEGRAZIONE (SAI), CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI PERIODO 1 GENNAIO 2023-31 DICEMBRE 2025",
    "amministrazione": "COMUNE DI FERRARA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1208,7 +1257,20 @@
    "aggiudicato": 2468730.57,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9362283058",
@@ -1358,7 +1420,20 @@
    "aggiudicato": 1572779.78,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8527140289",
@@ -1395,7 +1470,7 @@
    "data": "2018-03-07",
    "oggetto": "FE 9997/9 - LAVORI DI MANUTENZIONE STRAORDINARIA DA REALIZZARSI SU IMMOBILI DEMANIALI SITI NELLA PROVINCIA DI FERRARA DA DESTINARSI AD ALLOGGIAMENTO DI PROFUGHI RICHIEDENTI ASILO.",
    "amministrazione": "MINISTERO INFRASTRUTTURE E TRASPORTI - PROVVEDITORATO INTERREGIONALE PER LE OO.PP. LOMBARDIA - EMILIA ROMAGNA",
-   "ente": "CALIFEL - S.R.L.",
+   "ente": "IMPRESA EDILE GEOM. SANTILLO LUCIANO & C. - S.N.C. DI SANTILLO LUIGI",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -1403,14 +1478,27 @@
    "aggiudicato": 420410.816,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IMPRESA EDILE GEOM. SANTILLO LUCIANO & C. - S.N.C. DI SANTILLO LUIGI",
+     "cf": "00798950705",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CALIFEL - S.R.L.",
+     "cf": "00789280708",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7348250FB7",
    "data": "2018-01-11",
    "oggetto": "PERCORSI DI FORMAZIONE E INCLUSIONE LAVORATIVA",
    "amministrazione": "ASP CENTRO SERVIZI ALLA PERSONA",
-   "ente": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "WINNER MESTIERI EMILIA ROMAGNA SOCIETA' COOPERATIVA SOCIALE O IN FORMA ABBREVIATA WINNER MESTIERI EMILIA ROMAGNA S.C.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1418,7 +1506,25 @@
    "aggiudicato": 67950.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "WINNER MESTIERI EMILIA ROMAGNA SOCIETA' COOPERATIVA SOCIALE O IN FORMA ABBREVIATA WINNER MESTIERI EMILIA ROMAGNA S.C.S.",
+     "cf": "03479051207",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO STUDI OPERA DON CALABRIA",
+     "cf": "93072510238",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "72766880E7",
@@ -1478,7 +1584,20 @@
    "aggiudicato": 110267.37,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SERVIZI OSPEDALIERI S.P.A.",
+     "cf": "00615530672",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MIELE SRL",
+     "cf": "02032781201",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6909353278",
@@ -1530,7 +1649,7 @@
    "data": "2016-12-23",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI FERRARA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1538,7 +1657,20 @@
    "aggiudicato": 1650891.08,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "637184332F",

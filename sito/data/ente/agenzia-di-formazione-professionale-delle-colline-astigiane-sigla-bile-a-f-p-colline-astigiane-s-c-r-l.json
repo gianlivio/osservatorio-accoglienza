@@ -1,12 +1,12 @@
 {
  "nome": "AGENZIA DI FORMAZIONE PROFESSIONALE DELLE COLLINE ASTIGIANE SIGLA BILE A.F.P. COLLINE ASTIGIANE S.C.R.L.",
  "cf": "01215610054",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2020": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -14,16 +14,72 @@
  "province": [
   {
    "provincia": "TORINO",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "8258035A0E",
+   "data": "2020-03-30",
+   "oggetto": "SERVIZIO PER L'EROGAZIONE DI PERCORSI DI FORMAZIONE CIVICA DEI RICHIEDENTI ASILO E RIFUGIATI OSPITI NEI CAS DELLA REGIONE PIEMONTE BENEFICIARI DEL PROGETTO FORWORK",
+   "amministrazione": "AGENZIA PIEMONTE LAVORO",
+   "ente": "INFOR ELEA",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 105000.0,
+   "aggiudicato": 102900.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INFOR ELEA",
+     "cf": "06713430012",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO VERCELLESE PER LA FORMAZIONE PROFESSIONALE GEOM F. BORGOGNA (CO.VER.FO.P. GEOM F. BORGOGNA) SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "01972210023",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SISTEMA EDILE PER LA FORMAZIONE E LA SICUREZZA DELLA PROVINCIA DI ALESSANDRIA",
+     "cf": "80005000064",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "AGENZIA DI FORMAZIONE PROFESSIONALE DELLE COLLINE ASTIGIANE SIGLA BILE A.F.P. COLLINE ASTIGIANE S.C.R.L.",
+     "cf": "01215610054",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOFORM SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "01494350034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SCUOLE TECNICHE SAN CARLO",
+     "cf": "07585390011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "F.S.C. (FORMAZIONE SICUREZZA COSTRUZIONI) TORINO - ENTE BILATERALE DEL SETTORE E",
+     "cf": "80083010019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 6
+  },
   {
    "cig": "81799460FC",
    "data": "2020-02-03",
    "oggetto": "SERVIZIO PER L'EROGAZIONE DI LABORATORI TEMATICI PROFESSIONALIZZANTI CON RINFORZO DELLE COMPETENZE LINGUISTICHE SPECIFICHE RIVOLTI A RICHIEDENTI ASILO E RIFUGIATI OSPITI NEI CAS DE",
    "amministrazione": "AGENZIA PIEMONTE LAVORO",
-   "ente": "AGENZIA DI FORMAZIONE PROFESSIONALE DELLE COLLINE ASTIGIANE SIGLA BILE A.F.P. COLLINE ASTIGIANE S.C.R.L.",
+   "ente": "INFOR ELEA",
    "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
    "diretto": false,
    "modalita": "negoziata",
@@ -32,7 +88,43 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INFOR ELEA",
+     "cf": "06713430012",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AGENZIA DI FORMAZIONE PROFESSIONALE DELLE COLLINE ASTIGIANE SIGLA BILE A.F.P. COLLINE ASTIGIANE S.C.R.L.",
+     "cf": "01215610054",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "F.S.C. FORMAZIONE SICUREZZA COSTRUZIONI TORINO",
+     "cf": "07225360010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SCUOLE TECNICHE SAN CARLO",
+     "cf": "07585390011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SISTEDIL",
+     "cf": "02474800063",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO VERCELLESE PER LA FORMAZIONE PROFESSIONALE GEOM F. BORGOGNA (CO.VER.FO.P. GEOM F. BORGOGNA) SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "01972210023",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 2
 }

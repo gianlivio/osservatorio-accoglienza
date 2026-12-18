@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 5,
    "canale_ente_locale": 0,
-   "enti_gestori": 3,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -63,7 +63,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -84,7 +84,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -105,7 +105,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 1,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -126,7 +126,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 3,
    "canale_ente_locale": 3,
-   "enti_gestori": 5,
+   "enti_gestori": 6,
    "copertura_vincitore": 83.3,
    "copertura_esito": 83.3
   },
@@ -266,16 +266,16 @@
   {
    "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "cf": "07820120017",
-   "affidamenti": 4
-  },
-  {
-   "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
-   "cf": "01154710071",
-   "affidamenti": 1
+   "affidamenti": 5
   },
   {
    "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
    "cf": "00540380078",
+   "affidamenti": 2
+  },
+  {
+   "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+   "cf": "01154710071",
    "affidamenti": 1
   },
   {
@@ -286,6 +286,11 @@
   {
    "nome": "L'ESPRIT A' L'ENVERS SOCIETA'  COOPERATIVA SOCIALE SIGLABILE IN L'ESPRIT A' L'ENVERS S.C.S.",
    "cf": "00603500075",
+   "affidamenti": 1
+  },
+  {
+   "nome": "ENAIP VALLEE' D'AOSTE SOCIETA' COOPERATIVA SOCIALE ABBREVIATA ENAIP VDA S.C.S.",
+   "cf": "00587160078",
    "affidamenti": 1
   }
  ],
@@ -377,7 +382,7 @@
    "data": "2024-12-27",
    "oggetto": "AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL DECRETO LEGISLATIVO 31.3.2023, N. 36, DELLO SPORTELLO VOCE DI COLORI DEDICATO ALL'ACCOGLIENZA E ACCOMPAGNAMENTO D",
    "amministrazione": "REGIONE AUTONOMA VALLE D'AOSTA",
-   "ente": "L'ESPRIT A' L'ENVERS SOCIETA'  COOPERATIVA SOCIALE SIGLABILE IN L'ESPRIT A' L'ENVERS S.C.S.",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -385,7 +390,25 @@
    "aggiudicato": 138849.7,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ESPRIT A' L'ENVERS SOCIETA'  COOPERATIVA SOCIALE SIGLABILE IN L'ESPRIT A' L'ENVERS S.C.S.",
+     "cf": "00603500075",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENAIP VALLEE' D'AOSTE SOCIETA' COOPERATIVA SOCIALE ABBREVIATA ENAIP VDA S.C.S.",
+     "cf": "00587160078",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B41E510C12",
@@ -422,7 +445,7 @@
    "data": "2024-06-17",
    "oggetto": "RAVDA - CAS",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -430,7 +453,20 @@
    "aggiudicato": 304116.08,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B0D9184135",
@@ -467,7 +503,7 @@
    "data": "2023-06-28",
    "oggetto": "PROROGA TECNICA EX ART. 106, C. 11 DLGS 50/2016 SERVIZIO GESTIONE SPRAR/SAI DAL 01/07/2023 AL 31/12/2023",
    "amministrazione": "COMUNE DI SAINT VINCENT",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -475,14 +511,27 @@
    "aggiudicato": 266156.44,
    "durata_gg": 180.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9642990F12",
    "data": "2023-01-01",
    "oggetto": "SERVIZIO DI GESTIONE DI CENTRI DI ACCOGLIENZA DI CUI ALL'ART. 11 DEL D.LGS 142/2015, COSTITUITI DA SINGOLE UNITÀ ABITATIVE, SITUATI NEL TERRITORIO DELLA REGIONE VALLE D'AOSTA, IN F",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -490,7 +539,20 @@
    "aggiudicato": 97475.21,
    "durata_gg": 62.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9138308253",
@@ -505,14 +567,27 @@
    "aggiudicato": 199618.0,
    "durata_gg": 485.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "85493857AF",
    "data": "2021-01-04",
    "oggetto": "PROGETTO PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI RICHIEDENTI/TOTOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DEL SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI ",
    "amministrazione": "COMUNE DI SAINT VINCENT",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -520,7 +595,20 @@
    "aggiudicato": 646835.89,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6738517025",
@@ -550,7 +638,20 @@
    "aggiudicato": 272550.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6556509A61",
@@ -565,7 +666,40 @@
    "aggiudicato": 600600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6556430930",
@@ -580,7 +714,40 @@
    "aggiudicato": 552552.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6556402217",
@@ -595,7 +762,40 @@
    "aggiudicato": 229320.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "61270498C7",

@@ -32,14 +32,16 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2F21BA57F",
    "data": "2024-09-09",
    "oggetto": "REALIZZAZIONE DEL PROGETTO TERRITORIALE DEL COMUNE DI ARGENTA ADERENTE A SAI - CATEGORIA ORDINARI 2025-2026",
    "amministrazione": "COMUNE DI ARGENTA",
-   "ente": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -48,14 +50,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "01673120380",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B22532318D",
    "data": "2024-06-19",
    "oggetto": "ACCOGLIENZA RICHIEDENTI ASILO IN SINGOLE UNIT� ABITATIVE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
-   "ente": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -64,7 +81,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONI - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "01673120380",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AMICI DELLA CARITAS DI FERRARA-COMACCHIO ONLUS",
+     "cf": "93080120384",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "B1801C68BA",
@@ -80,7 +117,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B17FAAEE1C",
@@ -96,7 +135,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

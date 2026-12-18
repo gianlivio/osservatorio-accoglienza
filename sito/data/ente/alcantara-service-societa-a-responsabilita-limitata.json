@@ -46,7 +46,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B82D574DA4",
@@ -62,14 +64,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARLETTA-ANDRIA-TRANI"
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B22A6B586E",
    "data": "2024-06-20",
    "oggetto": "AFFIDAMENTO, IN PROVINCIA DI FOGGIA DEI SERVIZI DI ACCOGLIENZA IN FAVORE DI CITTADINI EXTRACOMUNITARI RICHIEDENTI ASILO, IN STRUTTURE DA UN MINIMO DI 15 AD UN MASSIMO DI 50 POSTI, ",
    "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
+   "ente": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -78,7 +82,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FOGGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "04872830759",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": "singolo",
+   "altri": 2
   },
   {
    "cig": "A004C0C253",
@@ -94,7 +118,10 @@
    "durata_gg": 122.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FOGGIA"
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

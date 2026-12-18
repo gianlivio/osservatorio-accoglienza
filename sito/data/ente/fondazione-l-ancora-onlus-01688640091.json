@@ -1,7 +1,7 @@
 {
  "nome": "FONDAZIONE L'ANCORA ONLUS",
  "cf": "01688640091",
- "affidamenti": 1,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -9,15 +9,86 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2024": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
+  {
+   "provincia": "GENOVA",
+   "affidamenti": 2
+  },
   {
    "provincia": "SAVONA",
    "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B0D80DC271",
+   "data": "2024-03-15",
+   "oggetto": "AFFIDAMENTO SERVIZIO DI GESTIONE CENTRI COLLETTIVI CON CAPACITÀ RICETTIZIA FINO A 50 POSTI IN FAVORE DI PROFUGHI UCRAINI - 14",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "FONDAZIONE L'ANCORA ONLUS",
+   "procedura": "ALTRA PROCEDURA A FASE UNICA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 1336191.26,
+   "aggiudicato": 668095.63,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE L'ANCORA ONLUS",
+     "cf": "01688640091",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANCORA SERVIZI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01810700094",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "B0D665C41B",
+   "data": "2024-03-15",
+   "oggetto": "AFFIDAMENTO SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA COSTITUITI DA SINGOLE UNITÀ ABITATIVE IN FAVORE DI PROFUGHI UCRAINI - 9",
+   "amministrazione": "PREFETTURA DI GENOVA",
+   "ente": "FONDAZIONE L'ANCORA ONLUS",
+   "procedura": "ALTRA PROCEDURA A FASE UNICA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 365989.44,
+   "aggiudicato": 182994.72,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE L'ANCORA ONLUS",
+     "cf": "01688640091",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ANCORA SERVIZI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01810700094",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "7167969B22",
    "data": "2017-02-27",
@@ -32,7 +103,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SAVONA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE L'ANCORA ONLUS",
+     "cf": "01688640091",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERARCI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "00454390097",
+     "ruolo": null
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 3
 }

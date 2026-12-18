@@ -1,10 +1,15 @@
 {
  "nome": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
  "cf": "02157090909",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2021": {
    "affidamenti": 1,
    "diretti": 0,
@@ -37,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SASSARI"
+   "provincia": "SASSARI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "8993058A39",
@@ -53,7 +60,64 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
+     "cf": "02157090909",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' E SVILUPPO SOCIETA' COOPERATIVA ED IMPRESA SOCIALE",
+     "cf": "02459090466",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "7833193B58",
+   "data": "2019-03-18",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO CENTRI COLLETTIVI CON CAPIENZA FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI SASSARI",
+   "ente": "PARTECIPAZIONE E SVILUPPO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5893713.0,
+   "aggiudicato": 4572305.55,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PARTECIPAZIONE E SVILUPPO",
+     "cf": "92051300462",
+     "ruolo": null
+    },
+    {
+     "nome": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
+     "cf": "02157090909",
+     "ruolo": null
+    },
+    {
+     "nome": "PIANDELIDEI SOCIETA' COOPERATIVA SOCIALE AGRICOLA A.R.L.",
+     "cf": "02729240909",
+     "ruolo": null
+    },
+    {
+     "nome": "SDP SERVIZI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02492440900",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 2
 }

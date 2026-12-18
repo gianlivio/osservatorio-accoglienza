@@ -1,10 +1,15 @@
 {
  "nome": "QUASAR",
  "cf": "06028050729",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
    "affidamenti": 1,
    "diretti": 0,
@@ -23,7 +28,7 @@
    "data": "2020-10-02",
    "oggetto": "PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO DEL PROGETTO 'SIPROIMI' CAT. ORDINARI' 2021-2022",
    "amministrazione": "COMUNE DI PUTIGNANO",
-   "ente": "QUASAR",
+   "ente": "DALIMA COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +37,64 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DALIMA COOPERATIVA SOCIALE",
+     "cf": "93099740727",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "QUASAR",
+     "cf": "06028050729",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "7599784427",
+   "data": "2018-08-28",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO DELL'AMPLIAMENTO PROGETTO 'SPRAR CAT. ORDINARI', 2017-2019",
+   "amministrazione": "UNIONE DEI COMUNI MONTEDORO",
+   "ente": "DALIMA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1350591.25,
+   "aggiudicato": 630275.92,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DALIMA COOPERATIVA SOCIALE",
+     "cf": "93099740727",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MESTIERI PUGLIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07806650722",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "QUASAR",
+     "cf": "06028050729",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 2
 }

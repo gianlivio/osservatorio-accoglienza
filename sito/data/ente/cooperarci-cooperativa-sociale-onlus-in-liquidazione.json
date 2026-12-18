@@ -1,12 +1,12 @@
 {
  "nome": "COOPERARCI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
  "cf": "00454390097",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -14,7 +14,7 @@
  "province": [
   {
    "provincia": "SAVONA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -23,7 +23,7 @@
    "data": "2017-08-11",
    "oggetto": "PROGETTO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, TUTELA ED INTEGRAZIONE PER MINORI STRANIERI NON ACCOMPAGNATI (MSNA) NELL'AMBITO DEL PROGETTO SPRAR A VALERE SUL FONDO NAZIONA",
    "amministrazione": "COMUNE DI SAVONA",
-   "ente": "COOPERARCI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "ente": "FONDAZIONE L'ANCORA ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +32,59 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SAVONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE L'ANCORA ONLUS",
+     "cf": "92100690095",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERARCI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "00454390097",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO SOCIALE IL SESTANTE SOCIETA' COOPERATIVA",
+     "cf": "01395550096",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "7167969B22",
+   "data": "2017-02-27",
+   "oggetto": "ORGANIZZAZIONE E GESTIONE PROGRAMMA TERRITORIALE PER L'ACCOGLIENZA INTEGRATA PER I RICHIEDENTI E BENEFICIARI DI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "COMUNE DI ROCCAVIGNALE",
+   "ente": "FONDAZIONE L'ANCORA ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2702536.02,
+   "aggiudicato": 2522936.02,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE L'ANCORA ONLUS",
+     "cf": "01688640091",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERARCI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "00454390097",
+     "ruolo": null
+    }
+   ],
+   "provincia": "SAVONA",
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

@@ -46,7 +46,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BENEVENTO"
+   "provincia": "BENEVENTO",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B0B1D6ADC9",
@@ -62,7 +64,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A033036FCD",
@@ -78,14 +82,16 @@
    "durata_gg": 81.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CREMONA"
+   "provincia": "CREMONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7339372160",
    "data": "2018-01-26",
    "oggetto": "INDIZIONE GARA PER LA GESTIONE DEL PROGETTO SPRAR MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "COMUNE DI BENEVENTO",
-   "ente": "DEA - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA O.N.L.U.S ORGANIZZAZIONE NON LUCRATIVA DI UTILITA' SOCIALE",
+   "ente": "LA SOLIDARIETA'COOP.SOCIALE A RESPONSABILITA'LIMITATA",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -94,7 +100,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BENEVENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SOLIDARIETA'COOP.SOCIALE A RESPONSABILITA'LIMITATA",
+     "cf": "01061120620",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DEA - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA O.N.L.U.S ORGANIZZAZIONE NON LUCRATIVA DI UTILITA' SOCIALE",
+     "cf": "01661720621",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BENEVENTO",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

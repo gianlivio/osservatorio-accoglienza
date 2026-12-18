@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -322,12 +322,17 @@
   {
    "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
    "cf": "02634890418",
-   "affidamenti": 7
+   "affidamenti": 8
   },
   {
    "nome": "LABIRINTO COOPERATIVA SOCIALE",
    "cf": "01204530412",
    "affidamenti": 5
+  },
+  {
+   "nome": "ETS ORGANIZZAZIONE DI VOLONTARIATO SAN PATERNIANO",
+   "cf": "01446530410",
+   "affidamenti": 2
   },
   {
    "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
@@ -342,11 +347,6 @@
   {
    "nome": "INCONTRI PER LA DEMOCRAZIA",
    "cf": "02189810415",
-   "affidamenti": 1
-  },
-  {
-   "nome": "ETS ORGANIZZAZIONE DI VOLONTARIATO SAN PATERNIANO",
-   "cf": "01446530410",
    "affidamenti": 1
   },
   {
@@ -591,7 +591,25 @@
    "aggiudicato": 11443058.96,
    "durata_gg": 36.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ETS ORGANIZZAZIONE DI VOLONTARIATO SAN PATERNIANO",
+     "cf": "01446530410",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B190780488",
@@ -966,7 +984,20 @@
    "aggiudicato": 1207724.16,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "65049316DF",

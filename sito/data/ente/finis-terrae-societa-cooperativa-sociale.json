@@ -1,10 +1,15 @@
 {
  "nome": "FINIS TERRAE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02221650183",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 3,
- "quota_diretti": 100.0,
+ "quota_diretti": 75.0,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 1,
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "PAVIA",
-   "affidamenti": 3
+   "affidamenti": 4
   }
  ],
  "contratti": [
@@ -37,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PAVIA"
+   "provincia": "PAVIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B43EDA76C9",
@@ -53,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PAVIA"
+   "provincia": "PAVIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B01F64A22C",
@@ -69,7 +78,81 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PAVIA"
+   "provincia": "PAVIA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "6827413F6D",
+   "data": "2016-10-07",
+   "oggetto": "ACCOGLIENZA MIGRANTI PERIODO 21 OTTOBRE - 31 DICEMBRE 2016",
+   "amministrazione": "PREFETTURA U.T.G. DI PAVIA",
+   "ente": "FONDAZIONE CARITAS DI VIGEVANO",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 1360800.0,
+   "aggiudicato": 744000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS DI VIGEVANO",
+     "cf": "94032980180",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I COLORI DEL SORRISO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "02593150028",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGLIO S.R.L.",
+     "cf": "09197040968",
+     "ruolo": null
+    },
+    {
+     "nome": "MILANO SOLIDALE ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97707780157",
+     "ruolo": null
+    },
+    {
+     "nome": "FINIS TERRAE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02221650183",
+     "ruolo": null
+    },
+    {
+     "nome": "ALB.RIST.ALO' ALO' DI HU YERUO",
+     "cf": "HUXYRE71M05Z210X",
+     "ruolo": null
+    },
+    {
+     "nome": "IVALDI                   TERESA",
+     "cf": "VLDTRS28E42C253T",
+     "ruolo": null
+    },
+    {
+     "nome": "AMBRO SERVICE & ORGANIZATION S.R.L.",
+     "cf": "07192750961",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE COMUNITA' BETANIA O.N.L.U.S.",
+     "cf": "01840880189",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PAVIA",
+   "ruolo": null,
+   "altri": 9
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -82,7 +82,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 0,
    "canale_ente_locale": 8,
-   "enti_gestori": 5,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -166,7 +166,7 @@
    "prosecuzioni": 11,
    "canale_prefettura": 0,
    "canale_ente_locale": 35,
-   "enti_gestori": 17,
+   "enti_gestori": 18,
    "copertura_vincitore": 51.4,
    "copertura_esito": 68.6
   },
@@ -886,7 +886,7 @@
    "data": "2024-11-05",
    "oggetto": "LAVORI DI COMPLETAMENTO DEL RECUPERO E RISTRUTTURAZIONE PALAZZO MARCHIANÒ DA ADIBIRE AD ALLOGGI DESTINATI ALL' ACCOGLIENZA DI MIGRANTI E PROFUGHI IN FUGA DALLE GUERRE",
    "amministrazione": "CENTRALE UNICA DI COMMITTENZA ARBERIA",
-   "ente": "COS.IN.CAL S.R.L.",
+   "ente": "MIRABELLI CONSULTING DI MARCO MIRABELLI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -894,7 +894,20 @@
    "aggiudicato": 376889.27,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MIRABELLI CONSULTING DI MARCO MIRABELLI",
+     "cf": "MRBRMC82H19D086O",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COS.IN.CAL S.R.L.",
+     "cf": "00233400787",
+     "ruolo": "ausiliaria"
+    }
+   ]
   },
   {
    "cig": "B4085DDA78",
@@ -2064,7 +2077,20 @@
    "aggiudicato": 1183086.76,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MISSIONE FAMIGLIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03522140783",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8538766C9A",

@@ -1,25 +1,50 @@
 {
  "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
  "cf": "93044960420",
- "affidamenti": 2,
- "diretti": 1,
- "quota_diretti": 50.0,
+ "affidamenti": 8,
+ "diretti": 2,
+ "quota_diretti": 25.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2024": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2025": {
-   "affidamenti": 1,
-   "diretti": 1,
+   "affidamenti": 2,
+   "diretti": 2,
    "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "ANCONA",
-   "affidamenti": 2
+   "affidamenti": 6
   }
  ],
  "contratti": [
@@ -37,7 +62,53 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "B776963991",
+   "data": "2025-06-30",
+   "oggetto": "AFFIDAMENTO SERVIZIO MIGRANTI LOTO N. 1 - III CONTRATTO ATTUATIVO",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 402528.17,
+   "aggiudicato": 402528.17,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B4EAEDBAA5",
@@ -53,7 +124,228 @@
    "durata_gg": 48.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "ANCONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "96370476C3",
+   "data": "2023-03-30",
+   "oggetto": "AFFIDAMENTO SERVIZI ACCOGLIENZA INTEGRATA DEI MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO CAT. ORDINARI COD. 551",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1628277.5,
+   "aggiudicato": 1628277.5,
+   "durata_gg": 731.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "9461916C15",
+   "data": "2022-11-02",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO IN APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA NELL'AMBITO DEL PROGETTO SAI 'SISTEMA DI ACCOGLIENZA E INTEGRAZIONE' DENOMINATO 'ANCONA PROV",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 46536875.28,
+   "aggiudicato": 31024583.52,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "8495219C7B",
+   "data": "2020-12-18",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO - CATEGORIA ORDINARI (COD. 551) - BIENNIO 2021/2022 E OPZIONE DI RINNOVO",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3016974.24,
+   "aggiudicato": 1082908.53,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "750545730D",
+   "data": "2018-06-16",
+   "oggetto": "SERVIZI DI ACCOGLIENZA , INTEGRAZIONE E TUTELA RIVOLTI A SOGGETTI RICHIEDENTI ASILO E RIFUGIATI - CATEGORIA ORDINARI - LOTTO 1",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1724308.32,
+   "aggiudicato": 1604504.16,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCEVIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02626950428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE FREE WOMAN ONLUS",
+     "cf": "02793570421",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "capogruppo",
+   "altri": 4
+  },
+  {
+   "cig": "71628044D9",
+   "data": "2017-08-02",
+   "oggetto": "AFFIDAMENTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA DI RICHIEDENTI/TITOLARI DI PROTEZIONE E BENFICIARI DI PROTEZIONE UMANITARIA ACCOLTI NELL'AMBITO DEL PROGETTO SPRAR ANCONA PROV",
+   "amministrazione": "ASP AMBITO IX",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19622436.49,
+   "aggiudicato": 18589676.66,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 8
 }

@@ -1,25 +1,25 @@
 {
  "nome": "LAVORO PER LA SALUTE S.R.L.",
  "cf": "02943590600",
- "affidamenti": 9,
- "diretti": 8,
+ "affidamenti": 18,
+ "diretti": 16,
  "quota_diretti": 88.9,
  "per_anno": {
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 8,
-   "diretti": 8,
+   "affidamenti": 16,
+   "diretti": 16,
    "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "CASERTA",
-   "affidamenti": 9
+   "affidamenti": 18
   }
  ],
  "contratti": [
@@ -28,7 +28,7 @@
    "data": "2018-07-18",
    "oggetto": "STIPULA CONVENZIOE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP.MEGEA",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -37,30 +37,628 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
   },
   {
    "cig": "75999648B0",
    "data": "2018-07-18",
    "oggetto": "STIPULA CONVENZIOE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP.FAMILY",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
-   "base": 7327602077.0,
-   "aggiudicato": 7327602077.0,
+   "base": null,
+   "aggiudicato": null,
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "nota_importo": "ANAC pubblica 7.327.602.077,00 €: cifra non attendibile, senza riscontro nella fonte",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7599955145",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIOE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP.OLTRE",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 136900.0,
+   "aggiudicato": 136900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "75999404E3",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI COOP.LAVORO PER LA SALUTE - SOCIETÀ LAVORO PER LA SALUTE",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 357463.0,
+   "aggiudicato": 357463.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7599932E46",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP.SOCIALE INSIEME",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 106478.0,
+   "aggiudicato": 106478.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7599927A27",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP.APEIRON",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 608448.0,
+   "aggiudicato": 608448.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7599719E80",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO GARA ACCOGLIENZA MIGRANTI - COOP. GAMA S.R.L.",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1308758.0,
+   "aggiudicato": 1308758.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "7599661EA3",
+   "data": "2018-07-18",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUZDRO ACCOGLIENZA MIGRANTI COOP.LA RUGIADA",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 684504.0,
+   "aggiudicato": 684504.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "75730728B5",
+   "data": "2018-07-13",
+   "oggetto": "STIPULA CONVENZIONE IN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - SOCIETÀ FAMILY",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 718262.0,
+   "aggiudicato": 718262.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "7573059DF9",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONE IN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI FREEDOM.APEIRON",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -69,14 +667,200 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
+  },
+  {
+   "cig": "757305068E",
+   "data": "2018-07-13",
+   "oggetto": "STIPULA CONVENZIONE IN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI SAVE LIFE ONLUS - NIBIRU",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 140529.0,
+   "aggiudicato": 140529.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "7573040E4B",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONI IN ATTUAZIONAE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COO.MONDO SOLIDALE",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -85,14 +869,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "757297155D",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONE IN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI FORMLAND-PROFOOD",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -101,14 +970,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "75729346D4",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONEIN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI PROMETEO - LA VELA - XENIA",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "PROMETEO COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -117,14 +1071,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "75728934FF",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONI IN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANN. 2018 - SOCIETÀ GAMA SRL",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -133,14 +1172,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "757269626E",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONE IN ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 ATI COOP.LAVORO PER LA SALUTE-SOC.LAVORO PER LA SALUTE",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -149,14 +1273,99 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   },
   {
    "cig": "7327602077",
    "data": "2017-12-22",
    "oggetto": "SERVIZIO ACCOGLIENZA N. 540 CITTADINI STRANIERI RICHIEDENTI ASILO LOTTO N. 4",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "LAVORO PER LA SALUTE S.R.L.",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -165,7 +1374,159 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00933980948",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTRE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03197130614",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RUGIADA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185630615",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": null
+    },
+    {
+     "nome": "MEGEA SERVIZI E VIGILANZA SOCIETA' COOPERATIVA",
+     "cf": "03921500611",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "73275895BB",
+   "data": "2017-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA N. 530 CITTADINI STRANIERI RICHIEDENTI ASILO LOTTO N. 3",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4266288.0,
+   "aggiudicato": 324.79,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAVE LIFE ONLUS - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04175430612",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FREEDOM",
+     "cf": "04111510618",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DON BOSCO FORMAZIONE E LAVORO,SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02827020617",
+     "ruolo": null
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "APEIRON - COOPERATIVA SOCIALE",
+     "cf": "03478010618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LAVORO PER LA SALUTE S.R.L.",
+     "cf": "02943590600",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NIBIRU ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04185110618",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROFOOD  S.R.L.",
+     "cf": "00945740942",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": "mandante",
+   "altri": 15
   }
- ]
+ ],
+ "condivisi": 18
 }

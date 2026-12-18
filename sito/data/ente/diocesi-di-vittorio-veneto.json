@@ -1,34 +1,90 @@
 {
  "nome": "DIOCESI DI VITTORIO VENETO",
  "cf": "93001750269",
- "affidamenti": 9,
- "diretti": 9,
- "quota_diretti": 100.0,
+ "affidamenti": 13,
+ "diretti": 12,
+ "quota_diretti": 92.3,
  "per_anno": {
   "2015": {
-   "affidamenti": 7,
-   "diretti": 7,
+   "affidamenti": 8,
+   "diretti": 8,
    "quota_diretti": 100.0
   },
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2017": {
-   "affidamenti": 2,
-   "diretti": 2,
+   "affidamenti": 3,
+   "diretti": 3,
+   "quota_diretti": 100.0
+  },
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 1,
    "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "TREVISO",
-   "affidamenti": 9
+   "affidamenti": 13
   }
  ],
  "contratti": [
+  {
+   "cig": "7439369980",
+   "data": "2018-04-09",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 404919.6,
+   "aggiudicato": 404919.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
   {
    "cig": "705684223E",
    "data": "2017-05-02",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - 397 POSTI",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI VITTORIO VENETO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -37,14 +93,39 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "7009328871",
    "data": "2017-03-16",
    "oggetto": "SERVIZIO ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DIOCESI DI VITTORIO VENETO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -53,14 +134,156 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6938179E6C",
+   "data": "2017-01-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE GEN-FEB 2017",
+   "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 817928.8,
+   "aggiudicato": 817928.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "68711414ED",
+   "data": "2016-11-18",
+   "oggetto": "2017 - BANDO DI GARA ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE DALLA DATA DI ATTIVAZIONE AL 31.12.2017",
+   "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
+   "ente": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 32365659.6,
+   "aggiudicato": 6030267.48,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELLE-EMME S.N.C. DI GASPARETTO LUIGI E C.",
+     "cf": "04770900266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "HILAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03445510260",
+     "ruolo": null
+    },
+    {
+     "nome": "GASPARETTO ANTICHITA' DI GASPARETTO LUIGI",
+     "cf": "GSPLGU56H27L407S",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO RESTITUIRE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03435430263",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALTERNATIVA AMBIENTE COOPERATIVA SOCIALE",
+     "cf": "02507670269",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA RELIGIOSA DOMUS NOSTRA SUORE DI NOSTRA SIGNORA DELLA CARITA' DEL BUON PASTORE",
+     "cf": "00594320269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 10
   },
   {
    "cig": "6529772A4F",
    "data": "2015-12-31",
    "oggetto": "PROROGA AFFIDAMENTO SERVIZIO DI ACCOGLIENZA E ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
-   "ente": "DIOCESI DI VITTORIO VENETO",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -69,7 +292,58 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "6527799E22",
+   "data": "2015-12-31",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PROROGA - 81 POSTI - LOTTO 2",
+   "amministrazione": "MINISTERO DELL INTERNO-DIPARTIMENTO PER GLI AFFARI INTERNI E TERRITORIALI",
+   "ente": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 167135.4,
+   "aggiudicato": 167135.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA ESSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02157480266",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI TREVISO",
+     "cf": "80009810260",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DIOCESI DI VITTORIO VENETO",
+     "cf": "93001750269",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TREVISO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "6537259CC6",
@@ -85,7 +359,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "provincia": "TREVISO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6428869686",
@@ -101,7 +377,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "provincia": "TREVISO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6402156A41",
@@ -117,7 +395,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "provincia": "TREVISO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6402062CAE",
@@ -133,7 +413,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "provincia": "TREVISO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6362319FB7",
@@ -149,7 +431,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "provincia": "TREVISO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6294817750",
@@ -165,7 +449,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TREVISO"
+   "provincia": "TREVISO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 7
 }

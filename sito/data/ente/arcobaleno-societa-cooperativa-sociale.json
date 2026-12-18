@@ -1,9 +1,9 @@
 {
  "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01227430228",
- "affidamenti": 11,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 12,
+ "diretti": 1,
+ "quota_diretti": 8.3,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
@@ -11,9 +11,9 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 4,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 5,
+   "diretti": 1,
+   "quota_diretti": 20.0
   },
   "2018": {
    "affidamenti": 4,
@@ -29,7 +29,7 @@
  "province": [
   {
    "provincia": "TRENTO",
-   "affidamenti": 9
+   "affidamenti": 10
   }
  ],
  "contratti": [
@@ -47,14 +47,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "78041257AD",
    "data": "2019-02-22",
    "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO A",
    "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
-   "ente": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -63,7 +65,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "7436773B36",
@@ -79,7 +101,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7372757F88",
@@ -95,7 +132,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7372576A2C",
@@ -111,7 +150,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "737240905F",
@@ -127,14 +168,47 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "provincia": "TRENTO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7177513F16",
+   "data": "2017-08-11",
+   "oggetto": "PROROGA DELL'AFFIDAMENTO A ATI SAMUELE CON FILI E ARCOBALENO APPROVATO CON DETERMINAZIONE N. 184 DEL29 LUGLIO 2016 AVENTE AD OGGETTO IL SERVIZIO DI INSEGNAMENTO DELLA LINGUA E CULT",
+   "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
+   "ente": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 509304.25,
+   "aggiudicato": 509304.25,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAMUELE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01615870225",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7355191F9C",
    "data": "2017-04-27",
    "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
    "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
-   "ente": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -143,14 +217,34 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "7352315A44",
    "data": "2017-04-27",
    "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
    "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
-   "ente": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -159,14 +253,34 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "7352162C01",
    "data": "2017-04-27",
    "oggetto": "L.P. 2 MAGGIO 1990 N. 13. SERVIZIO DI ACCOGLIENZA STRAORDINARIA INTEGRATA PER I MIGRANTI RICHIEDENTI/TITOLARI I PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO",
    "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
-   "ente": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -175,7 +289,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.T.A.S.ONLUS ASSOCIAZIONE TRENTINA ACCOGLIENZA STRANIERI",
+     "cf": "01280230226",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "70308676FD",
@@ -191,14 +325,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PUNTO D'APPRODO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01447890227",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6760955490",
    "data": "2016-07-29",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI INSEGNAMENTO DELLA LINGUA E CULTURA ITALIANA RIVOLTO ALLE PERSONE RICHIEDENTI PROTEZIONE INTERNAZIONALE CHE IL MINISTERO DELL'INTERNO HA DESTINATO AL TR",
    "amministrazione": "PROVINCIA AUTONOMA DI TRENTO",
-   "ente": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SAMUELE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -207,7 +356,28 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRENTO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAMUELE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01615870225",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01227430228",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "F.I.L.I. - FACILITAZIONE E INTERCULTURA",
+     "cf": "96093020228",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRENTO",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 8
 }

@@ -1,22 +1,27 @@
 {
  "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
  "cf": "94044890542",
- "affidamenti": 22,
- "diretti": 6,
- "quota_diretti": 27.3,
+ "affidamenti": 30,
+ "diretti": 9,
+ "quota_diretti": 30.0,
  "per_anno": {
-  "2017": {
-   "affidamenti": 6,
-   "diretti": 2,
-   "quota_diretti": 33.3
-  },
-  "2018": {
+  "2016": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2017": {
+   "affidamenti": 9,
+   "diretti": 5,
+   "quota_diretti": 55.6
+  },
+  "2018": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2019": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,6 +29,16 @@
    "affidamenti": 2,
    "diretti": 1,
    "quota_diretti": 50.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2024": {
    "affidamenti": 6,
@@ -39,7 +54,7 @@
  "province": [
   {
    "provincia": "PERUGIA",
-   "affidamenti": 17
+   "affidamenti": 21
   }
  ],
  "contratti": [
@@ -57,7 +72,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7E6809A2A",
@@ -73,7 +90,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7E6808957",
@@ -89,7 +108,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 0
   },
   {
    "cig": "B6DBC120F5",
@@ -105,7 +126,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B34A509B8E",
@@ -121,7 +144,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B56C3C08ED",
@@ -137,7 +162,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4F6CC31D9",
@@ -153,7 +180,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B471313E7F",
@@ -169,7 +198,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2A648F234",
@@ -185,7 +216,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B28F5C74C5",
@@ -201,7 +247,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1F08911EE",
@@ -217,7 +265,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B172E394F6",
@@ -233,14 +283,93 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9421221D81",
+   "data": "2022-10-13",
+   "oggetto": "SISTEMA PER L'ACCOGLIENZA, LA TUTELA E L'INTEGRAZIONE A FAVORE DI RICHIEDENTI ASILO E RIFUGIATI (SIPROIMI EX SPRAR) DEL COMUNE DI GUBBIO",
+   "amministrazione": "COMUNE DI GUBBIO",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2188685.0,
+   "aggiudicato": 2188685.0,
+   "durata_gg": 1309.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02567670548",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "8584610447",
+   "data": "2021-02-17",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER I TITOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DEL SISTEMA SIPROIMI - CATEGORIA ORDINARI - 1.5.2021-31.12.2022",
+   "amministrazione": "COMUNE DI FOLIGNO",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2585987.7,
+   "aggiudicato": 1034394.95,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CIDIS ONLUS",
+     "cf": "94015970547",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "8558869A20",
    "data": "2020-12-22",
    "oggetto": "PROCEDURA NEGOZIATA DELL'ART. 63 COMMA 5 DEL D.LGS. 50/2016- AFFIDAMENTO SPRAR-SIPROIMI",
    "amministrazione": "COMUNE DI PERUGIA",
-   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "ente": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -249,7 +378,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8536304CE5",
@@ -265,7 +409,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 0
   },
   {
    "cig": "78026896A7",
@@ -281,7 +427,86 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "78026831B5",
+   "data": "2019-02-26",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI ASILO IN CENTRI COLLETTIVI CON CAPACITA' RICETTIVA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2619428.0,
+   "aggiudicato": 1518114.28,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MAFALDA SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE IN SCIOGLI MENTO IN LIQUIDAZIONE",
+     "cf": "03138380617",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "746854022E",
+   "data": "2018-05-24",
+   "oggetto": "SERVIZI DI CO-PROGETTAZIONE ED ACCOGLIENZA, INTEGRAZIONE E TUTELA, RIVOLTI AI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E UMANITARIA NELL'AMBITO DEL PROGETTO TERRITORIALE",
+   "amministrazione": "COMUNE DI GUBBIO",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1776503.5,
+   "aggiudicato": 1776503.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02567670548",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "736568645F",
@@ -297,7 +522,111 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7362359AD6",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI A.T.S. - ARCISOLIDARIETA'",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 23938448.0,
+   "aggiudicato": 23938448.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
+  {
+   "cig": "7351792AAC",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI DIOCESI DI ORVIETO - TODI",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 145500.0,
+   "aggiudicato": 145500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "7351770885",
@@ -313,7 +642,93 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
+  {
+   "cig": "735174758B",
+   "data": "2017-11-21",
+   "oggetto": "CONVENZIONE SERVIZIO ACCOGLIENZA CITTADINI STRANIERI ASSOCIAZIONE AVE",
+   "amministrazione": "PREFETTURA DI PERUGIA",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 291000.0,
+   "aggiudicato": 291000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "73506647D2",
@@ -329,7 +744,42 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "7064811278",
@@ -345,7 +795,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": null
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "7065657C99",
@@ -361,7 +826,42 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO ECCLESIALE - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "90009490542",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI PERUGIA CITTA' DELLA PIEVE",
+     "cf": "94010850546",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI DI ORVIETO TODI",
+     "cf": "90002140557",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ARCA DEL MEDITERRANEO ONLUS",
+     "cf": "91046680541",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "706612814B",
@@ -377,14 +877,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6907118E13",
    "data": "2017-02-02",
    "oggetto": "INDIVIDUAZIONE DI N SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA NELL'AMBITO DEL PROGETTO SPRAR",
    "amministrazione": "COMUNE DI FOLIGNO",
-   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "ente": "CONFRATERNITA DI MARIA SS ED ANNA DEL SUFFRAGIO",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -393,7 +895,64 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONFRATERNITA DI MARIA SS ED ANNA DEL SUFFRAGIO",
+     "cf": "91016110545",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "6776967216",
+   "data": "2016-08-05",
+   "oggetto": "COOPROGETTAZIONE, GESTIONE ED EROGAZIONE SERVIZI SPRAR",
+   "amministrazione": "COMUNE DI GUBBIO",
+   "ente": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 740000.0,
+   "aggiudicato": 740000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCISOLIDARIETA' ORA D'ARIA ONLUS",
+     "cf": "94044890542",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FRONTIERA LAVORO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02567670548",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERUSIA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02053460545",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 15
 }

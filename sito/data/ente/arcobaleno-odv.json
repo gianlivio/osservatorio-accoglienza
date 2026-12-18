@@ -1,11 +1,16 @@
 {
  "nome": "ARCOBALENO ODV",
  "cf": "92025640399",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -14,10 +19,51 @@
  "province": [
   {
    "provincia": "RAVENNA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "95449451CB",
+   "data": "2022-12-23",
+   "oggetto": "N.69 MINORI STRANIERI NON ACCOMPAGNATI DI CUI 5 NEOMAGGIORENNI",
+   "amministrazione": "COMUNE DI RAVENNA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 13218763.32,
+   "aggiudicato": 5099378.04,
+   "durata_gg": 1006.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVO VILLAGGIO DEL FANCIULLO CELSO ED ANNA FRASCALI",
+     "cf": "92017960391",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SOL.CO - CONSORZIO DI SOLIDARIETA' E COOPERA ZIONE RAVENNA - SOCIETA' COOPERATIVA O PIU' BREVEMENTE CONSORZIO SOL.CO COOPER ATIVA SOCIALE O ANCORA COME CONSORZIO SOLCO RAVENNA COOPERATIVA SOCIALE",
+     "cf": "01088170392",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOBALENO ODV",
+     "cf": "92025640399",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RAVENNA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
   {
    "cig": "90131384C5",
    "data": "2021-12-07",
@@ -32,7 +78,10 @@
    "durata_gg": 361.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -17,7 +17,7 @@
    "prosecuzioni": 11,
    "canale_prefettura": 4,
    "canale_ente_locale": 28,
-   "enti_gestori": 12,
+   "enti_gestori": 15,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 35,
-   "enti_gestori": 9,
+   "enti_gestori": 18,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 22,
    "canale_prefettura": 38,
    "canale_ente_locale": 19,
-   "enti_gestori": 6,
+   "enti_gestori": 19,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 37,
    "canale_prefettura": 37,
    "canale_ente_locale": 0,
-   "enti_gestori": 15,
+   "enti_gestori": 18,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -2369,7 +2369,25 @@
    "aggiudicato": 42801444.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "82973673DB",
@@ -2564,7 +2582,25 @@
    "aggiudicato": 6756864.97,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "852623360D",
@@ -2624,7 +2660,100 @@
    "aggiudicato": 257485.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7980526A62",
@@ -2909,7 +3038,100 @@
    "aggiudicato": 1253904.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "78319097C2",
@@ -2939,7 +3161,100 @@
    "aggiudicato": 1886624.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "78319487F1",
@@ -2984,7 +3299,100 @@
    "aggiudicato": 728047.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "79802327C5",
@@ -3134,7 +3542,100 @@
    "aggiudicato": 28875000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ITACA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03597230139",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE PROGETTO ARCA ONLUS",
+     "cf": "11183570156",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DELL'INSUBRIA A.P.S.",
+     "cf": "03384550129",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "HOSTELSTELVIO DI BETTINI ALFREDINO",
+     "cf": "02275350128",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "EQUIPE SOCIETA' COOPERATIVA SOCIALE A R.L. - ONLUS",
+     "cf": "02179070020",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO LOCALE MEDIOVERBANO APS",
+     "cf": "03384880120",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7366608D38",
@@ -3989,7 +4490,40 @@
    "aggiudicato": 158652.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "68825224D3",
@@ -4004,7 +4538,40 @@
    "aggiudicato": 41740.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "687448192D",
@@ -4019,7 +4586,40 @@
    "aggiudicato": 93353.32,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6968196140",
@@ -4034,7 +4634,40 @@
    "aggiudicato": 45804.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6967555048",
@@ -4049,7 +4682,40 @@
    "aggiudicato": 121765.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6968265A2E",
@@ -4064,7 +4730,40 @@
    "aggiudicato": 244080.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6967959DA8",
@@ -4079,7 +4778,40 @@
    "aggiudicato": 54444.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6793163771",
@@ -4229,7 +4961,40 @@
    "aggiudicato": 1159200.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBERGO MONTE MARZIO",
+     "cf": "02462740123",
+     "ruolo": null
+    },
+    {
+     "nome": "COMBINAZIONE",
+     "cf": "90035090126",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN LUIGI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03093210122",
+     "ruolo": null
+    },
+    {
+     "nome": "UBUNTU SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03666600139",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA - COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03372050124",
+     "ruolo": null
+    },
+    {
+     "nome": "SEGECA MANAGEMENT S.R.L., IN LIQUIDAZIONE",
+     "cf": "03515050122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6762718370",
@@ -4259,7 +5024,65 @@
    "aggiudicato": 419880.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6958030BFD",
@@ -4274,7 +5097,65 @@
    "aggiudicato": 1512000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "670969142C",
@@ -4289,14 +5170,72 @@
    "aggiudicato": 850850.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6963492761",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4304,14 +5243,72 @@
    "aggiudicato": 957600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6960180A3A",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "I COLORI DEL MONDO ONLUS",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4319,7 +5316,65 @@
    "aggiudicato": 100512.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "669195257C",
@@ -4334,7 +5389,60 @@
    "aggiudicato": 633600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "672727314D",
@@ -4349,14 +5457,72 @@
    "aggiudicato": 962225.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6964436266",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4364,7 +5530,65 @@
    "aggiudicato": 125280.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "66918186E7",
@@ -4379,14 +5603,72 @@
    "aggiudicato": 230340.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6720233FB1",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4394,14 +5676,72 @@
    "aggiudicato": 277530.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "66919324FB",
    "data": "2016-04-18",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4409,7 +5749,65 @@
    "aggiudicato": 287100.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6709739BC6",
@@ -4424,14 +5822,72 @@
    "aggiudicato": 194500.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6709779CC8",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SIMPLY REAL ESTATE S.R.L.",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4439,14 +5895,72 @@
    "aggiudicato": 3465000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "696437935C",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4454,14 +5968,72 @@
    "aggiudicato": 121104.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6959418569",
    "data": "2016-04-18",
    "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -4469,7 +6041,65 @@
    "aggiudicato": 276480.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "695984234F",
@@ -4484,7 +6114,65 @@
    "aggiudicato": 550620.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69649591FE",
@@ -4499,7 +6187,65 @@
    "aggiudicato": 371280.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6687397694",
@@ -4514,7 +6260,65 @@
    "aggiudicato": 1261837.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6792010FF2",
@@ -4566,7 +6370,7 @@
    "data": "2015-12-17",
    "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/1/2016 - 31/12/2016.",
    "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-   "ente": "I COLORI DEL MONDO ONLUS",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4574,7 +6378,65 @@
    "aggiudicato": 17902550.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "65603013A5",
@@ -4589,7 +6451,30 @@
    "aggiudicato": 503230.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6561990573",
@@ -4604,7 +6489,30 @@
    "aggiudicato": 79170.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6561881B7E",
@@ -4619,7 +6527,30 @@
    "aggiudicato": 54129.53,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6561690DDF",
@@ -4634,7 +6565,30 @@
    "aggiudicato": 60342.1,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "641769731A",
@@ -4724,7 +6678,30 @@
    "aggiudicato": 63681.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6489815CBF",
@@ -4739,7 +6716,30 @@
    "aggiudicato": 61005.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6490689DFE",
@@ -4754,7 +6754,30 @@
    "aggiudicato": 80040.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6490747DDB",
@@ -4769,7 +6792,30 @@
    "aggiudicato": 508760.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6490596143",
@@ -4784,7 +6830,30 @@
    "aggiudicato": 57724.36,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6561790069",
@@ -4799,7 +6868,30 @@
    "aggiudicato": 47638.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6388780C07",
@@ -4829,7 +6921,30 @@
    "aggiudicato": 966000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6388635461",
@@ -4844,7 +6959,30 @@
    "aggiudicato": 80095.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6405114348",
@@ -4859,7 +6997,30 @@
    "aggiudicato": 107069.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "63411144CF",
@@ -4904,7 +7065,30 @@
    "aggiudicato": 107100.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6560251A60",
@@ -4919,7 +7103,35 @@
    "aggiudicato": 1038310.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "UN SORRISO - ONLUS - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "06374691001",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6561435B71",
@@ -4934,7 +7146,35 @@
    "aggiudicato": 104085.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "UN SORRISO - ONLUS - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "06374691001",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6558834908",
@@ -4949,7 +7189,35 @@
    "aggiudicato": 204750.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "UN SORRISO - ONLUS - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "06374691001",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6561630C5C",
@@ -4964,7 +7232,35 @@
    "aggiudicato": 107744.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "UN SORRISO - ONLUS - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "06374691001",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "634226282A",
@@ -4994,7 +7290,30 @@
    "aggiudicato": 1338750.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "61666722B8",
@@ -5009,7 +7328,35 @@
    "aggiudicato": 4287500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "UN SORRISO - ONLUS - SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "06374691001",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6253168579",

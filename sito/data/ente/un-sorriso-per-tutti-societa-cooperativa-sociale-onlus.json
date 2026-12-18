@@ -1,12 +1,12 @@
 {
  "nome": "UN SORRISO PER TUTTI - SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "03830360719",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2022": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -37,7 +37,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "FOGGIA"
+   "provincia": "FOGGIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "95054197E6",
@@ -53,7 +55,46 @@
    "durata_gg": 1064.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9456933BFB",
+   "data": "2022-10-20",
+   "oggetto": "PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO DELL'AMPLIAMENTO DEL PROGETTO SIPROIMI/SAI PROG-625-PR-2 'CITTÀCCOGLIENZA' CAT. ORDINARI PER N. 76 POSTI AGGIUNTIVI",
+   "amministrazione": "COMUNE DI CERIGNOLA",
+   "ente": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 456352.5,
+   "aggiudicato": 479170.12,
+   "durata_gg": 180.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03487990719",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIALSERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03256320718",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "UN SORRISO PER TUTTI - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03830360719",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 1
 }

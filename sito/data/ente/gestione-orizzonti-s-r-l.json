@@ -1,18 +1,23 @@
 {
  "nome": "GESTIONE ORIZZONTI S.R.L.",
  "cf": "00908900947",
- "affidamenti": 5,
- "diretti": 3,
- "quota_diretti": 60.0,
+ "affidamenti": 52,
+ "diretti": 47,
+ "quota_diretti": 90.4,
  "per_anno": {
   "2016": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2017": {
+   "affidamenti": 34,
+   "diretti": 32,
+   "quota_diretti": 94.1
+  },
   "2018": {
-   "affidamenti": 3,
-   "diretti": 3,
+   "affidamenti": 15,
+   "diretti": 15,
    "quota_diretti": 100.0
   },
   "2024": {
@@ -23,16 +28,20 @@
  },
  "province": [
   {
+   "provincia": "VITERBO",
+   "affidamenti": 33
+  },
+  {
+   "provincia": "FERMO",
+   "affidamenti": 10
+  },
+  {
    "provincia": "ISERNIA",
-   "affidamenti": 2
+   "affidamenti": 6
   },
   {
    "provincia": "L'AQUILA",
    "affidamenti": 2
-  },
-  {
-   "provincia": "FERMO",
-   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -50,14 +59,201 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "L'AQUILA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EUREKA S.R.L. IMPRESA SOCIALE",
+     "cf": "13480991002",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NUOVO FUTURO SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02179760661",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CIVITAS SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "02297070688",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "EDIL SAM S.R.L.",
+     "cf": "01906900665",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CREATE ENTE FILANTROPICO ETS",
+     "cf": "02145250664",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "L'AQUILA",
+   "ruolo": "singolo",
+   "altri": 5
+  },
+  {
+   "cig": "75113978E3",
+   "data": "2018-06-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 809970.0,
+   "aggiudicato": 809970.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "75112618A8",
+   "data": "2018-06-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1036518.0,
+   "aggiudicato": 1036518.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
   },
   {
    "cig": "7511602211",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "GESTIONE ORIZZONTI S.R.L.",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -66,7 +262,523 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "FERMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511597DED",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 159224.56,
+   "aggiudicato": 159224.56,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "75115918FB",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 749000.0,
+   "aggiudicato": 749000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511559E91",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 231120.0,
+   "aggiudicato": 231120.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511514970",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 756490.0,
+   "aggiudicato": 756490.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511465103",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 239684.28,
+   "aggiudicato": 239684.28,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511452647",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1011150.0,
+   "aggiudicato": 1011150.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
   },
   {
    "cig": "7492903B27",
@@ -82,7 +794,223 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ISERNIA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ISERNIA",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7422077BB0",
+   "data": "2018-05-17",
+   "oggetto": "GESTIONE ORIZZONTI S.R.L. - MONTERODUNI - CONVENZIONE DEL SERVIZIO DI ACCOGLIENZA NEL TERRITORIO DELLA PROVINCIA DI ISERNIA A FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE I",
+   "amministrazione": "PREFETTURA DI ISERNIA",
+   "ente": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1600447.5,
+   "aggiudicato": 1600447.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    },
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    },
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ISERNIA",
+   "ruolo": null,
+   "altri": 18
   },
   {
    "cig": "7421985FC3",
@@ -98,7 +1026,4475 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ISERNIA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ISERNIA",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "74155701F4",
+   "data": "2018-03-13",
+   "oggetto": "HATOR S.A.S. - SEDE LEGALE IN AGNONE - CONVENZIONE DEL SERVIZIO DI ACCOGLIENZA NEL TERRITORIO DELLA PROVINCIA DI ISERNIA A FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTE",
+   "amministrazione": "PREFETTURA DI ISERNIA",
+   "ente": "GIEMME SERVICES SRL",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1005890.4,
+   "aggiudicato": 1005890.4,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    },
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ISERNIA",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "74080124E4",
+   "data": "2018-03-13",
+   "oggetto": "IL GECO - SOCIETA' COOPERATIVA SOCIALE - SEDE LEGALE ISERNIA - CONVENZIONE DEL SERVIZIO DI ACCOGLIENZA NEL TERRITORIO DELLA PROVINCIA DI ISERNIA A FAVORE DI CITTADINI STRANIERI RIC",
+   "amministrazione": "PREFETTURA DI ISERNIA",
+   "ente": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1470960.0,
+   "aggiudicato": 1470960.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ISERNIA",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7407870FB2",
+   "data": "2018-03-13",
+   "oggetto": "CONSORZIO DI LIBERE IMPRESE - SEDE LEGALE CAMPOBASSO -CONVENZIONE DEL SERVIZIO DI ACCOGLIENZA NEL TERRITORIO DELLA PROVINCIA DI ISERNIA A FAVORE DI CITTADINI STRANIERI RICHIEDENTI ",
+   "amministrazione": "PREFETTURA DI ISERNIA",
+   "ente": "GIEMME SERVICES SRL",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 3887136.0,
+   "aggiudicato": 3887136.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    },
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    }
+   ],
+   "provincia": "ISERNIA",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335076832",
+   "data": "2017-12-29",
+   "oggetto": "SOCIAL HOUSE TEAM 2018- CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 573232.5,
+   "aggiudicato": 573232.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "733507575F",
+   "data": "2017-12-29",
+   "oggetto": "GESTIONE ORIZZONTI 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1264363.65,
+   "aggiudicato": 1264363.65,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "733507468C",
+   "data": "2017-12-29",
+   "oggetto": "EURISA 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 715400.0,
+   "aggiudicato": 715400.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "73350735B9",
+   "data": "2017-12-29",
+   "oggetto": "C.R. A.S.R. - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1277500.0,
+   "aggiudicato": 1277500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335071413",
+   "data": "2017-12-29",
+   "oggetto": "ASSOCIAZIONE HOMO DIOGENE 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 822071.25,
+   "aggiudicato": 822071.25,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335070340",
+   "data": "2017-12-29",
+   "oggetto": "GEHORIS 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 755550.0,
+   "aggiudicato": 755550.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "733506926D",
+   "data": "2017-12-29",
+   "oggetto": "CONSORZIO INTERCASA GEA ONLUS 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1441786.5,
+   "aggiudicato": 1441786.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "733506819A",
+   "data": "2017-12-29",
+   "oggetto": "TRE FONTANE 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1517670.0,
+   "aggiudicato": 1517670.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "73350670C7",
+   "data": "2017-12-29",
+   "oggetto": "LA FATTORIA 2018 -",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 831105.0,
+   "aggiudicato": 831105.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335066FEF",
+   "data": "2017-12-29",
+   "oggetto": "VIRTUS 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 570768.75,
+   "aggiudicato": 570768.75,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335065F1C",
+   "data": "2017-12-29",
+   "oggetto": "OSPITA 2017 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 4850842.7,
+   "aggiudicato": 4850842.7,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335064E49",
+   "data": "2017-12-29",
+   "oggetto": "ALICENOVA 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1545775.0,
+   "aggiudicato": 1545775.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335062CA3",
+   "data": "2017-12-29",
+   "oggetto": "SPLENDID 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2095830.0,
+   "aggiudicato": 2095830.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335060AFD",
+   "data": "2017-12-29",
+   "oggetto": "ARCI 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 638750.0,
+   "aggiudicato": 638750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335059A2A",
+   "data": "2017-12-29",
+   "oggetto": "DI MARI 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1239175.0,
+   "aggiudicato": 1239175.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7335057884",
+   "data": "2017-12-29",
+   "oggetto": "SYNERGASIA 2018 - CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA MIGRANTI 2017-18",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 310250.0,
+   "aggiudicato": 310250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7253312669",
+   "data": "2017-10-27",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI EXTRACOMUNITARI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE PRESSO STRUTTURE UBICATE NELLA PROVINCIA DI FERMO INDIVIDUATE ",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10747952.0,
+   "aggiudicato": 5137392.84,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7121383F25",
+   "data": "2017-06-30",
+   "oggetto": "PROCEDURA APERTA, AI SENSI DELL'ART. 60 DEL D. LGS. N. 50/2016, PER LA CONCLUSIONE DI ACCORDO QUADRO, EX ART. 54 DEL D. LGS. N. 50/2016, CON UNO O PIU' OPERATORI ECONOMICI, PER L'A",
+   "amministrazione": "PREFETTURA DI ISERNIA",
+   "ente": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 50138600.93,
+   "aggiudicato": 50138600.93,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IMPRESA RESIDENZA PER ANZIANI BELLAVISTA",
+     "cf": "00401860945",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALDERAAN",
+     "cf": "90042510942",
+     "ruolo": null
+    },
+    {
+     "nome": "HATOR S.A.S. DI GIUSEPPE PICCOLO",
+     "cf": "00908400948",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  CABENUS  - ONLUS",
+     "cf": "94112630630",
+     "ruolo": null
+    },
+    {
+     "nome": "TRE STELLE - SOCIETA' COOPERATIVA",
+     "cf": "00383130945",
+     "ruolo": null
+    },
+    {
+     "nome": "L.C. S.R.L.",
+     "cf": "00922320940",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ITALIA S.R.L.",
+     "cf": "07729571211",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOBALENO  SOCIETA' COOPERATIVA",
+     "cf": "00917930943",
+     "ruolo": null
+    },
+    {
+     "nome": "GIEMME SERVICES SRL",
+     "cf": "00934650946",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE IL FARO",
+     "cf": "00955310941",
+     "ruolo": null
+    },
+    {
+     "nome": "BARILE-SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00934640947",
+     "ruolo": null
+    },
+    {
+     "nome": "DUELLE - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "00929670941",
+     "ruolo": null
+    },
+    {
+     "nome": "DBN - SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "00946540945",
+     "ruolo": null
+    },
+    {
+     "nome": "MGM - SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01769340702",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "IL GECO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00940470941",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY S.R.L.",
+     "cf": "04542881216",
+     "ruolo": null
+    },
+    {
+     "nome": "MARCHRI S.R.L.",
+     "cf": "00954550943",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO DI LIBERE IMPRESE SOCIETA' COOPERATIVA CONSORZIO SOCIALE ONLUS",
+     "cf": "00824290944",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041835213",
+   "data": "2017-04-10",
+   "oggetto": "CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO DI GARA IMMIGRATI 2017 SOCIAL HOUSE TEAM SOCIETA COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 323697.5,
+   "aggiudicato": 323697.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041811E41",
+   "data": "2017-04-10",
+   "oggetto": "CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO DI GARA IMMIGRATI 2017 GESTIONE ORIZZONTI SRL",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 917962.65,
+   "aggiudicato": 917962.65,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041800530",
+   "data": "2017-04-10",
+   "oggetto": "CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO DI GARA IMMIGRATI 2017 EURISA SOCIETÀ COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 371000.0,
+   "aggiudicato": 371000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041789C1A",
+   "data": "2017-04-10",
+   "oggetto": "CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO DI GARA IMMIGRATI 2017 C.R. IMMOBILIARE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 927500.0,
+   "aggiudicato": 927500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041782655",
+   "data": "2017-04-10",
+   "oggetto": "CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO DI GARA IMMIGRATI 2017 ASSOCIAZIONE HOMO DIOGENE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 615211.0,
+   "aggiudicato": 615211.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "70417679F3",
+   "data": "2017-04-10",
+   "oggetto": "CONVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO DI GARA IMMIGRATI 2017 GE.HO.RIS. SRL",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 548550.0,
+   "aggiudicato": 548550.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "70416254C6",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 826402.5,
+   "aggiudicato": 826402.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "704162117A",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 RTI TRE FONTANE SOC. COOPERATIVA",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1101870.0,
+   "aggiudicato": 1101870.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041619FCF",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 LA FATTORIA SOCIETÀ COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 402270.0,
+   "aggiudicato": 402270.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041617E29",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 VIRTUS ITALIA SOCIETÀ COOPERATIVA",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 552525.0,
+   "aggiudicato": 552525.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041614BB0",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 OSPITA SRL",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 3083900.0,
+   "aggiudicato": 3083900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041612A0A",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 ALICE SOCIETÀ COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1130000.0,
+   "aggiudicato": 1130000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041611937",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 SPLENDID SOCIETÀ COOPERATIVA SOCIALE",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1466298.0,
+   "aggiudicato": 1466298.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "7041609791",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 ARCI SOLIDARIETÀ VITERBO ONLUS",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 463750.0,
+   "aggiudicato": 463750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "70416086BE",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 DI MARI BRUNO SRL",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 539805.0,
+   "aggiudicato": 539805.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "704158756A",
+   "data": "2017-04-10",
+   "oggetto": "CONNVENZIONE DISCENDENTE DA ACCORDO QUADRO BANDO GARA IMMIGRATI 2017 SYNERGASIA SOC. COOPERATIVA",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 225250.0,
+   "aggiudicato": 225250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
+  },
+  {
+   "cig": "6920305059",
+   "data": "2016-12-23",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E GESTIONE DEI SERVIZI CONNESSI'SUL TERRITORIO DELLA PROVINCIA DI VITERBO - 01/03/2017- 31/12/2",
+   "amministrazione": "PREFETTURA DI VITERBO-UFFICIO TERRITORIALE DEL GOVERNO-",
+   "ente": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 53770500.0,
+   "aggiudicato": 0.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALICENOVA -  SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00827070566",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE VIRTUS ITALIA-CONSORZIO DI SOLIDARIETA' SOCIALE- IMP RESA SOCIALE",
+     "cf": "96237940588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GE.HO.RIS. S.R.L.",
+     "cf": "01098630575",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MARI BRUNO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01841230566",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' VITERBO SRL IMPRESA SOCIALE",
+     "cf": "90073110562",
+     "ruolo": null
+    },
+    {
+     "nome": "SPLENDID SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01689850566",
+     "ruolo": null
+    },
+    {
+     "nome": "LA FATTORIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01837450566",
+     "ruolo": null
+    },
+    {
+     "nome": "EURISA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12071681006",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO GRUPPO INTERCASA GEA ONLUS",
+     "cf": "02154780569",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "C.R. IMMOBILIARE DI ROVELLI CARLO",
+     "cf": "02121420562",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL HOUSE TEAM SOCIETA' COOPERATIVA SOCIALE  IN LIQUIDAZIONE",
+     "cf": "02239240563",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "I.SO.LA. SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "05398421007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA  SOC. COOP. ONLUS",
+     "cf": "01582190565",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VITERBO",
+   "ruolo": null,
+   "altri": 18
   },
   {
    "cig": "6631184226",
@@ -114,7 +5510,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "L'AQUILA"
+   "provincia": "L'AQUILA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 51
 }

@@ -28,7 +28,7 @@
    "data": "2022-12-27",
    "oggetto": "PROCEDURA DI GARA APERTA TELEMATICA FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO, AI SENSI DELL'ART. 54, COMMA 4, LETTERA A, DEL D.LGS. 50/2016, PER L'AFFIDAMENTO DEL SERVIZIO",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "PROGRAMMA INTEGRA SOCIETA' COOPERATIVA SOCIALE ARL",
+   "ente": "EUROPE CONSULTING SOCIETA' COOPERATIVA SOCIALE - (ONLUS)",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -37,7 +37,22 @@
    "durata_gg": 1277.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "EUROPE CONSULTING SOCIETA' COOPERATIVA SOCIALE - (ONLUS)",
+     "cf": "05245181002",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROGRAMMA INTEGRA SOCIETA' COOPERATIVA SOCIALE ARL",
+     "cf": "08605861007",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9428336CFD",
@@ -53,7 +68,9 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "69622896A2",
@@ -69,7 +86,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "provincia": "ROMA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

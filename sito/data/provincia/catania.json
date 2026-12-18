@@ -18,7 +18,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 7,
-   "enti_gestori": 5,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -39,7 +39,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 10,
-   "enti_gestori": 5,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -81,7 +81,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -102,7 +102,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 6,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -145,7 +145,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 3,
    "canale_ente_locale": 14,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 35.3,
    "copertura_esito": 35.3
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 1,
    "canale_ente_locale": 10,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 36.4,
    "copertura_esito": 72.7
   }
@@ -384,6 +384,11 @@
    "affidamenti": 1
   },
   {
+   "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+   "cf": "04609070877",
+   "affidamenti": 1
+  },
+  {
    "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
    "cf": "04772220879",
    "affidamenti": 1
@@ -471,7 +476,7 @@
    "data": "2025-10-09",
    "oggetto": "INDIVIDUAZIONE DI ENTI ATTUATORI PER LA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA INTEGRATA INSERITO NEL SISTEMA DI ACCOGLIENZA INTEGRATA (SAI) PER N. 73 MINORI STRANIER",
    "amministrazione": "COMUNE DI SCORDIA",
-   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -479,7 +484,20 @@
    "aggiudicato": 5481513.49,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B87AE7CF46",
@@ -779,14 +797,27 @@
    "aggiudicato": 2068633.93,
    "durata_gg": 821.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9535072E52",
    "data": "2023-02-15",
    "oggetto": "MINORI STRANIERI NON ACCOMPAGNATI (MSNA)",
    "amministrazione": "COMUNE DI VIZZINI",
-   "ente": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+   "ente": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -794,7 +825,20 @@
    "aggiudicato": 1285035.0,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9535765A35",
@@ -824,7 +868,30 @@
    "aggiudicato": 14508057.9,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9577697598",
@@ -1056,7 +1123,7 @@
    "data": "2020-10-09",
    "oggetto": "ACCOGLIENZA DI CARATTERE ORDINARIO - SOGGETTI INSERITI NELLE RESTANTI CATEGORIE DI BENEFICIARI",
    "amministrazione": "COMUNE DI VIZZINI",
-   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1064,7 +1131,30 @@
    "aggiudicato": 9607343.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8461153C54",
@@ -1094,7 +1184,20 @@
    "aggiudicato": 856690.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8438444846",
@@ -1116,7 +1219,7 @@
    "data": "2019-12-30",
    "oggetto": "PROROGA PER MESI 6 PROGETTO S.P.R.A.R. MSNA",
    "amministrazione": "COMUNE DI CATANIA",
-   "ente": "COOPERATIVA PROSPETTIVA SOC. COOP. SOCIALE",
+   "ente": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -1124,7 +1227,25 @@
    "aggiudicato": 761983.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL NODO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE- IN SIGLA CONSORZIO IL NODO COOPERATIVA SOCIALE",
+     "cf": "03713700874",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA PROSPETTIVA SOC. COOP. SOCIALE",
+     "cf": "00856400874",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MARIANELLA GARCIA COOPERATIVA SOCIALE",
+     "cf": "02291910871",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8203826B5F",
@@ -1251,7 +1372,7 @@
    "data": "2017-01-04",
    "oggetto": "SOGGETTI INSERITI NELLE RESTANTI CATEGORIE DI BENEFICIARI",
    "amministrazione": "COMUNE DI VIZZINI",
-   "ente": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1259,14 +1380,32 @@
    "aggiudicato": 13472880.39,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "I GIRASOLI SOCIETA' COOPERATIVA SOCIALE E DI SOLIDARIETA'",
+     "cf": "04609070877",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6932322D13",
    "data": "2017-01-04",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI VIZZINI",
-   "ente": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1274,7 +1413,20 @@
    "aggiudicato": 1164411.96,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAN FRANCESCO SOCIETA' COOPERATIVA SOCIALE IN SIGLA SAN FRANCESCO S.C.S.",
+     "cf": "04772220879",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OPERA PROSSIMA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05403810871",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6934492BD1",
@@ -1379,7 +1531,20 @@
    "aggiudicato": 965148.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LUIGI STURZO ONLUS IN LIQUIDAZIONE",
+     "cf": "01110520879",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6597467200",

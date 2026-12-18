@@ -1,10 +1,15 @@
 {
  "nome": "AGH RESORT S.R.L.",
  "cf": "02377120742",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 0,
@@ -12,6 +17,10 @@
   }
  },
  "province": [
+  {
+   "provincia": "BRINDISI",
+   "affidamenti": 1
+  },
   {
    "provincia": "FOGGIA",
    "affidamenti": 1
@@ -32,7 +41,61 @@
    "durata_gg": 210.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FOGGIA"
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7028044D5E",
+   "data": "2017-03-30",
+   "oggetto": "GARA PROCEDURA APERRTA SERVIZIO ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "PREFETTURA",
+   "ente": "IL MELOGRANO - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 29893500.0,
+   "aggiudicato": 14057600.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL MELOGRANO - COOPERATIVA SOCIALE",
+     "cf": "02142100748",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TAKE CARE  S.R.L.",
+     "cf": "02316980743",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE INTEGRA ONLUS",
+     "cf": "04521900755",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "AGH RESORT S.R.L.",
+     "cf": "02377120742",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BRINDISI",
+   "ruolo": "mandante",
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 1
 }

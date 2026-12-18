@@ -1,16 +1,36 @@
 {
  "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
  "cf": "00584510077",
- "affidamenti": 2,
- "diretti": 2,
- "quota_diretti": 100.0,
+ "affidamenti": 17,
+ "diretti": 12,
+ "quota_diretti": 70.6,
  "per_anno": {
+  "2015": {
+   "affidamenti": 3,
+   "diretti": 1,
+   "quota_diretti": 33.3
+  },
+  "2016": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2018": {
+   "affidamenti": 9,
+   "diretti": 9,
+   "quota_diretti": 100.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
   },
-  "2022": {
+  "2023": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
@@ -19,10 +39,41 @@
  "province": [
   {
    "provincia": "AOSTA",
-   "affidamenti": 1
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "9932449435",
+   "data": "2023-06-28",
+   "oggetto": "PROROGA TECNICA EX ART. 106, C. 11 DLGS 50/2016 SERVIZIO GESTIONE SPRAR/SAI DAL 01/07/2023 AL 31/12/2023",
+   "amministrazione": "COMUNE DI SAINT VINCENT",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 303492.53,
+   "aggiudicato": 266156.44,
+   "durata_gg": 180.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "9138308253",
    "data": "2022-03-10",
@@ -37,14 +88,153 @@
    "durata_gg": 485.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AOSTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "85493857AF",
+   "data": "2021-01-04",
+   "oggetto": "PROGETTO PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI RICHIEDENTI/TOTOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DEL SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI ",
+   "amministrazione": "COMUNE DI SAINT VINCENT",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1291893.9,
+   "aggiudicato": 646835.89,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8789514867",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI 1/07/2021 - 31/12/2021 - SORGENTE",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 70000.0,
+   "aggiudicato": 70000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "85848298FF",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI 01/01/2021 - 30/06/2021 - SORGENTE TRAIT D'UNION",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 81900.0,
+   "aggiudicato": 81900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "843266032C",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI 16/09/2020 - 31/11/2020 (EVENTUALMENTE FINO AL 31/12/2020 - LA SORGENTE TRAIT D'UNION",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 79852.5,
+   "aggiudicato": 79852.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8324824616",
    "data": "2018-01-01",
    "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI - 1/06/2020-15/09/2020 - ATI LA SORGENTE TRAIT D'UNION",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -53,7 +243,423 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "81935245E6",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI - 16/01/2020-31/05/2020 - ATI LA SORGENTE TRAIT D'UNION",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 142480.0,
+   "aggiudicato": 142480.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "8123207A78",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI - 01/12/2019-15/012020 - ATI LA SORGENTE TRAIT D'UNION",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 41860.0,
+   "aggiudicato": 41860.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "7990652E9E",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI - 01/07-30/112019 - ATI LA SORGENTE E TRAIT D'UNION",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 527085.0,
+   "aggiudicato": 527085.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "7748134A70",
+   "data": "2018-01-01",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI - PRIMO SEMESTRE 2019 - SORGENTE",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 686895.0,
+   "aggiudicato": 686895.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "73380942BC",
+   "data": "2018-01-01",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI 2018 (LA SORGENTE - TRAIT D'UNION)",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1385175.0,
+   "aggiudicato": 1385175.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "683648805F",
+   "data": "2016-10-22",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19194770.0,
+   "aggiudicato": 13027846.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LE SOLEIL SOCIETA' COOPERATIVA SOCIALE SIGLABILE LE SOLEIL SOC. COOP. SOCIALE",
+     "cf": "01069810073",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 8
+  },
+  {
+   "cig": "6765770A05",
+   "data": "2016-06-15",
+   "oggetto": "AFFIDAMENTO SERVIZIO ACCOGLIENZA MIGRANTI - ASSEGNAZIONE POSTI RIMASTI VACANTI IN ESITO ALLA GARA DI CUI ALL'AVVISO PUBBLICO DEL 06.10.2015",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 280000.0,
+   "aggiudicato": 272550.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "6732418715",
+   "data": "2015-10-06",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - SECONDO SEMESTRE 2016",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2756320.0,
+   "aggiudicato": 2756320.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 7
+  },
+  {
+   "cig": "63346541DA",
+   "data": "2015-07-16",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - DAL 16.07.2015 AL 31.12.2015",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 260820.0,
+   "aggiudicato": 260820.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "6277733527",
+   "data": "2015-06-04",
+   "oggetto": "RICERCA DI OPERATORI ECONOMICI PER LA PARTECIPAZIONE AD UNA PROCEDURA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIO",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 834015.0,
+   "aggiudicato": 612178.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 6
   }
- ]
+ ],
+ "condivisi": 17
 }

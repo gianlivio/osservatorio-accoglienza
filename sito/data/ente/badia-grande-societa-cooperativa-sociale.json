@@ -61,7 +61,9 @@
    "durata_gg": 914.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "861076975D",
@@ -77,7 +79,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "850163397C",
@@ -93,7 +97,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "735202394D",
@@ -109,14 +115,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "69118059EA",
    "data": "2016-12-22",
    "oggetto": "SPRAR CATEGORIA ORDINARI",
    "amministrazione": "COMUNE DI PALERMO",
-   "ente": "BADIA GRANDE SOCIETA COOPERATIVA SOCIALE",
+   "ente": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -125,7 +133,32 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PALERMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SOL.CO. -  RETE DI IMPRESE SOCIALI SICILIANE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03126080872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BADIA GRANDE SOCIETA COOPERATIVA SOCIALE",
+     "cf": "02265520813",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESM - CENTRO DI RICERCHE ECONOMICHE E SOCIALI PER IL MERIDIONE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00713310829",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO ASTALLI PALERMO",
+     "cf": "97226110829",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PALERMO",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "6840848E57",
@@ -141,7 +174,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6423819F1F",
@@ -157,7 +192,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

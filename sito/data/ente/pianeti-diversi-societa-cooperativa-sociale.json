@@ -1,12 +1,17 @@
 {
  "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
  "cf": "04745431215",
- "affidamenti": 6,
+ "affidamenti": 10,
  "diretti": 1,
- "quota_diretti": 16.7,
+ "quota_diretti": 10.0,
  "per_anno": {
-  "2017": {
+  "2016": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -21,7 +26,7 @@
    "quota_diretti": 100.0
   },
   "2024": {
-   "affidamenti": 2,
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -34,7 +39,7 @@
  "province": [
   {
    "provincia": "AVELLINO",
-   "affidamenti": 2
+   "affidamenti": 5
   },
   {
    "provincia": "CHIETI",
@@ -47,7 +52,7 @@
    "data": "2025-06-16",
    "oggetto": "PROCEDURA APERTA, AI SENSI DEGLI ARTT. 14, 71 E 108 DEL D.LGS. N.36/2023, TRAMITE PIATTAFORMA TELEMATICA PER L'AFFIDAMENTO DEL <<SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRE L",
    "amministrazione": "COMUNE DI TORRE LE NOCELLE",
-   "ente": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -56,7 +61,58 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B4BFD98EAB",
+   "data": "2024-12-12",
+   "oggetto": "REALIZZAZIONE DI PROGETTO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRIONI IN SENO AL SIPROIMI IN FAVORE DI BENEFICIARI SINGOLI - CATEGORIA ORDINARI -- TRIENNIO 2024-2026 A VALERE SU FI",
+   "amministrazione": "COMUNE DI TORRIONI",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 817371.3,
+   "aggiudicato": 571280.43,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "consorziata",
+   "altri": 2
   },
   {
    "cig": "B47B471898",
@@ -72,14 +128,34 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EXPERIA - COOPERATIVA SOCIALE",
+     "cf": "02778840690",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "05622000650",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CHIETI",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "B219BF4691",
    "data": "2024-06-17",
    "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI TORRE LE NOCELLE IN SENO AL SAI - SIPROIMI (EX SPRAR) A FAVORE DI RICHIEDE",
    "amministrazione": "COMUNE DI TORRE LE NOCELLE",
-   "ente": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -88,14 +164,65 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B02B286829",
+   "data": "2024-01-31",
+   "oggetto": "IL SERVIZIO OGGETTO DI APPALTO, MEGLIO DESCRITTO NEGLI ELABORATI PROGETTUALI ALLEGATI AL PRESENTE, IN PARTICOLARE NEL CAPITOLATO SPECIALE DI APPALTO, NELLE LINEE GUIDA PER IL FUNZI",
+   "amministrazione": "COMUNE DI MERCOGLIANO",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 3371931.85,
+   "aggiudicato": 1840997.28,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "consorziata",
+   "altri": 2
   },
   {
    "cig": "A01433ACF8",
    "data": "2023-09-22",
    "oggetto": "GESTIONE NUOVA STRUTTURA PER MIGRANTI VIA BRIGATA RE 60",
    "amministrazione": "PREFETTURA DI UDINE",
-   "ente": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -104,7 +231,22 @@
    "durata_gg": 61.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "88827136A7",
@@ -120,7 +262,45 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "72257941D8",
+   "data": "2017-10-27",
+   "oggetto": "GESTIONE E ORGANIZZAZIONE SERVIZI ACCOGLIENZA SPRAR",
+   "amministrazione": "COMUNE DI S.ANGELO A SCALA",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1938996.0,
+   "aggiudicato": 1835751.33,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": null
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "6989337759",
@@ -136,7 +316,151 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6767498C02",
+   "data": "2016-07-30",
+   "oggetto": "ACCORDO QUADRO SERVIZI DI ACCOGLIENZA E CONNESSI CITTADINI STRANIERI RICHIEDENTI ASILO",
+   "amministrazione": "PREFETTURA DI FROSINONE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 28791000.0,
+   "aggiudicato": 22074559.65,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FORMLAND",
+     "cf": "95067150631",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CRISALIDE COOPERATIVA SOCIALE",
+     "cf": "02937070601",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBORADA SOCIETA' COOPERATIVA SOCIALE A MUTUALITA' PREVALENTE",
+     "cf": "02939630600",
+     "ruolo": null
+    },
+    {
+     "nome": "SINERGY SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "12276061004",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA 2013 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02790790600",
+     "ruolo": null
+    },
+    {
+     "nome": "GINESTRA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03812040610",
+     "ruolo": null
+    },
+    {
+     "nome": "LAVORO E SVILUPPO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02747200604",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA LAVORO PER LA SALUTE - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE -",
+     "cf": "03705390619",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE XENIA DI PRODUZIONE E LAVORO",
+     "cf": "02851720603",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO FREEDOM",
+     "cf": "91026510601",
+     "ruolo": null
+    },
+    {
+     "nome": "DIACONIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02338800606",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SPERANZA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02498030606",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ANTEA DI PRODUZIONE E LAVORO",
+     "cf": "02668410604",
+     "ruolo": null
+    },
+    {
+     "nome": "CHRIMAR",
+     "cf": "00891470940",
+     "ruolo": null
+    },
+    {
+     "nome": "EUREKA S.R.L. IMPRESA SOCIALE",
+     "cf": "13480991002",
+     "ruolo": null
+    },
+    {
+     "nome": "MOLISE VACANZE S.R.L.",
+     "cf": "00928540947",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "INSIEME SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02797470602",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI CURA VILLA STEFANO RESIDENZA PER ANZIANI SOCIETA' A RESPONSABILITA' LIMITATA UNIPERSONALE IN SIGLA: CASA DI CURA VILLA STEFANO RESIDENZA PER",
+     "cf": "02754200604",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI TOM - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE",
+     "cf": "02341170609",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NO LIMES",
+     "cf": "95233910637",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "L'IMPRONTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05958071218",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 23
   }
- ]
+ ],
+ "condivisi": 8
 }

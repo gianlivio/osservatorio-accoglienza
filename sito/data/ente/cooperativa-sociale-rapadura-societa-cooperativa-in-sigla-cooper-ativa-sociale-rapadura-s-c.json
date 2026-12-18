@@ -32,7 +32,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B5574BB16B",
@@ -48,7 +50,23 @@
    "durata_gg": 36.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE RAPADURA SOCIETA' COOPERATIVA IN SIGLA COOPER ATIVA SOCIALE RAPADURA S.C.",
+     "cf": "01630170437",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PACE IN TERRA ONLUS",
+     "cf": "90022510425",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

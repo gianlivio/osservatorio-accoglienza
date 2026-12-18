@@ -1,24 +1,24 @@
 {
  "nome": "COMUNITA' PAPA GIOVANNI XXIII",
  "cf": "00310810221",
- "affidamenti": 25,
- "diretti": 17,
- "quota_diretti": 68.0,
+ "affidamenti": 53,
+ "diretti": 41,
+ "quota_diretti": 77.4,
  "per_anno": {
   "2015": {
-   "affidamenti": 2,
-   "diretti": 2,
-   "quota_diretti": 100.0
+   "affidamenti": 10,
+   "diretti": 8,
+   "quota_diretti": 80.0
   },
   "2016": {
-   "affidamenti": 7,
-   "diretti": 7,
-   "quota_diretti": 100.0
+   "affidamenti": 25,
+   "diretti": 24,
+   "quota_diretti": 96.0
   },
   "2017": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
   },
   "2018": {
    "affidamenti": 1,
@@ -32,6 +32,11 @@
   },
   "2020": {
    "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -54,7 +59,11 @@
  "province": [
   {
    "provincia": "RIMINI",
-   "affidamenti": 5
+   "affidamenti": 7
+  },
+  {
+   "provincia": "CUNEO",
+   "affidamenti": 6
   },
   {
    "provincia": "FERMO",
@@ -71,10 +80,6 @@
   {
    "provincia": "VICENZA",
    "affidamenti": 2
-  },
-  {
-   "provincia": "CUNEO",
-   "affidamenti": 1
   },
   {
    "provincia": "FERRARA",
@@ -96,7 +101,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+     "cf": "03694380407",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B9384FE9F2",
@@ -112,7 +132,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B24A8FABEB",
@@ -128,7 +150,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B14759C7E9",
@@ -144,7 +168,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1135C6404",
@@ -160,7 +186,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0293FF705",
@@ -176,7 +204,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MACERATA"
+   "provincia": "MACERATA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A000249394",
@@ -192,7 +222,9 @@
    "durata_gg": 90.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9622763B3A",
@@ -208,7 +240,47 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "04111370401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "96039630FD",
@@ -224,7 +296,40 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9516723841",
+   "data": "2022-12-27",
+   "oggetto": "RINNOVO PROGETTO ATTUATIVO E GESTIONE DI SERVIZI DIACCOGLIENZA INTEGRATA IN FAVORE DI MINORI STRANIERI NONACCOMPAGNATI (QUALI I CITTADINI DI STATI NON APPARTENENTI ALL'UNIONEEUROPE",
+   "amministrazione": "COMUNE DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 1888145.02,
+   "aggiudicato": 1888145.02,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+     "cf": "03694380407",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "84642052EE",
@@ -240,7 +345,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "83813740A1",
@@ -256,7 +363,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "81490329EF",
@@ -272,7 +381,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIMINI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MOSAICO COOPERATIVA SOCIALE",
+     "cf": "03694380407",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "8599204F9D",
@@ -288,7 +412,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8204193A3B",
@@ -304,7 +430,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7589002291",
@@ -320,14 +448,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7118103C68",
    "data": "2017-06-23",
    "oggetto": "AFFIDAMENTO DELLE ATTIVITA' DI CO-PROGETTAZIONE ED EVENTUALE SUCCESSIVA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI BENEFICIARI DEL PROGETTO TERRITORIALE ",
    "amministrazione": "CONSORZIO PER I SERVIZI SOCIO-ASSISTENZIALI DEL MONREGALESE",
-   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "ente": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -336,7 +466,218 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CUNEO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALFIERI SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "03682650043",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PIETRA ALTA SERVIZI SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE P.A.S. S.C.S. ONLUS",
+     "cf": "08183670010",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CUNEO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6387828A6A",
+   "data": "2017-01-27",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 317331.0,
+   "aggiudicato": 317331.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "6986457EB0",
@@ -352,7 +693,1538 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RAVENNA"
+   "provincia": "RAVENNA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6388649FEB",
+   "data": "2016-09-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 634662.0,
+   "aggiudicato": 634662.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "678856985A",
+   "data": "2016-09-05",
+   "oggetto": "SERVIZIO ACCOGLIENZA STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - IMMEDIA SRL PAESANA",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 154305.9,
+   "aggiudicato": 154305.9,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6668093C68",
+   "data": "2016-04-15",
+   "oggetto": "SERVIZIO DI TEMPORANEA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NEL TERRITORIO DELLA PROVINCIA DI RIMINI ANNO 2016",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4000000.0,
+   "aggiudicato": 4000000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARDEA",
+     "cf": "91130800401",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE EDITH STEIN SOC. COOP. A R.L.",
+     "cf": "02165830403",
+     "ruolo": null
+    },
+    {
+     "nome": "CAD SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN SIGLA CAD SOC. COOP. SOCIALE O.N.L.U.S.",
+     "cf": "00699780409",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI DI ONFERNO - GEMMANO - SOCIETA' COOPERATIVA",
+     "cf": "03653440408",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "APG23 - SRL",
+     "cf": "03977310402",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "mandante",
+   "altri": 11
+  },
+  {
+   "cig": "6388789377",
+   "data": "2016-04-14",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 894250.0,
+   "aggiudicato": 894250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6388750348",
+   "data": "2016-03-09",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 447125.0,
+   "aggiudicato": 447125.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "63876328AC",
+   "data": "2016-03-04",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 195840.0,
+   "aggiudicato": 195840.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387852E37",
+   "data": "2016-02-23",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 894250.0,
+   "aggiudicato": 894250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387742374",
+   "data": "2016-02-21",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 705180.0,
+   "aggiudicato": 705180.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "638877798E",
+   "data": "2016-02-19",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 608090.0,
+   "aggiudicato": 608090.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "6388768223",
@@ -368,7 +2240,172 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "63887134BF",
@@ -384,7 +2421,172 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "6388702BA9",
@@ -400,7 +2602,715 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6388691298",
+   "data": "2016-02-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 445208.75,
+   "aggiudicato": 445208.75,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6388630042",
+   "data": "2016-02-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 211554.0,
+   "aggiudicato": 211554.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "638768004B",
+   "data": "2016-02-12",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1427989.5,
+   "aggiudicato": 1427989.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "638795533A",
@@ -416,7 +3326,534 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387906AC8",
+   "data": "2016-02-05",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 202356.0,
+   "aggiudicato": 202356.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387867A99",
+   "data": "2016-02-05",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 447125.0,
+   "aggiudicato": 447125.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "63877813A3",
@@ -432,7 +3869,715 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387873F8B",
+   "data": "2016-02-04",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 143080.0,
+   "aggiudicato": 143080.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "638761282B",
+   "data": "2016-02-04",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 277984.0,
+   "aggiudicato": 277984.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "63875851E5",
+   "data": "2016-02-04",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1859018.0,
+   "aggiudicato": 1859018.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "638873788C",
@@ -448,7 +4593,715 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387558B9A",
+   "data": "2016-01-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 183960.0,
+   "aggiudicato": 183960.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387650787",
+   "data": "2015-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 138992.0,
+   "aggiudicato": 138992.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "63875737FC",
+   "data": "2015-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 61320.0,
+   "aggiudicato": 61320.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "6388667EC6",
@@ -464,7 +5317,172 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
   },
   {
    "cig": "63878940E4",
@@ -480,7 +5498,779 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "6387812D35",
+   "data": "2015-09-09",
+   "oggetto": "SERVIZIO ACCOGLIENZA PROFUGHI ADESIONE ACCORDO QUADRO GARA DEL 27 APRILE 2015",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 264442.5,
+   "aggiudicato": 264442.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "619835110F",
+   "data": "2015-08-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 82810.0,
+   "aggiudicato": 82810.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CUNEO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "61983808FB",
+   "data": "2015-07-31",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "CASA DI RIPOSO PARROCCHIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 114660.0,
+   "aggiudicato": 114660.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CUNEO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "61984502C1",
+   "data": "2015-07-23",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "IMMEDIA SRL",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 79625.0,
+   "aggiudicato": 79625.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CUNEO",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "6234155B71",
+   "data": "2015-05-11",
+   "oggetto": "ACCORDO QUADRO PER SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19250000.0,
+   "aggiudicato": 19250000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CUNEO",
+   "ruolo": "capogruppo",
+   "altri": 31
+  },
+  {
+   "cig": "61130475F7",
+   "data": "2015-02-02",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI CUNEO",
+   "ente": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 1281000.0,
+   "aggiudicato": 1281000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    }
+   ],
+   "provincia": "CUNEO",
+   "ruolo": null,
+   "altri": 7
   }
- ]
+ ],
+ "condivisi": 40
 }

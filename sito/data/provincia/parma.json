@@ -40,7 +40,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 2,
-   "enti_gestori": 6,
+   "enti_gestori": 26,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -166,7 +166,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 3,
    "canale_ente_locale": 13,
-   "enti_gestori": 10,
+   "enti_gestori": 11,
    "copertura_vincitore": 75.0,
    "copertura_esito": 81.2
   },
@@ -387,6 +387,21 @@
    "affidamenti": 4
   },
   {
+   "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "cf": "03228620369",
+   "affidamenti": 2
+  },
+  {
+   "nome": "FONDAZIONE CEIS ONLUS",
+   "cf": "94004500362",
+   "affidamenti": 2
+  },
+  {
+   "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+   "cf": "01753850369",
+   "affidamenti": 2
+  },
+  {
    "nome": "MONTENERO S.R.L.",
    "cf": "07078690489",
    "affidamenti": 2
@@ -407,16 +422,6 @@
    "affidamenti": 1
   },
   {
-   "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
-   "cf": "03228620369",
-   "affidamenti": 1
-  },
-  {
-   "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
-   "cf": "01753850369",
-   "affidamenti": 1
-  },
-  {
    "nome": "CENTRO DI SOLIDARIETA' DI REGGIO EMILIA - ONLUS",
    "cf": "01134820354",
    "affidamenti": 1
@@ -424,11 +429,6 @@
   {
    "nome": "ASSOCIAZIONE SAN CRISTOFORO- UN PEZZO DI STRADA INSIEME",
    "cf": "92121210345",
-   "affidamenti": 1
-  },
-  {
-   "nome": "DALL'ARGINE              ANDREA",
-   "cf": "DLLNDR66A28G337F",
    "affidamenti": 1
   }
  ],
@@ -640,7 +640,7 @@
    "data": "2024-10-15",
    "oggetto": "INSERIMENTO MSNA ID 300752561 DAL 21/10/2024 AL 05/09/2025 - GARA UTDA",
    "amministrazione": "UNIONE DELLE TERRE D ARGINE",
-   "ente": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -648,7 +648,25 @@
    "aggiudicato": 47414.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B362E6255B",
@@ -753,7 +771,25 @@
    "aggiudicato": 9100.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ONLUS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B1265F15E5",
@@ -993,7 +1029,50 @@
    "aggiudicato": 3021290.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO IMMIGRAZ. ASILO E COOP. INTERNAZIONALE (CIAC) - ONLUS",
+     "cf": "92109830346",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DEL BUON PASTORE ONLUS",
+     "cf": "80003870344",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE FESTIVAL OF PRAISE &AMP; CARE APS",
+     "cf": "92165500346",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO DI AIUTO ALLA VITA",
+     "cf": "80100780347",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE E DI CULTO CARITAS S.ILARIO",
+     "cf": "92128110340",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' DI SERVIZIO E ACCOGLIENZA BETANIA",
+     "cf": "92015970343",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE VOLONTARIATO POZZO DI SICAR ODV",
+     "cf": "92053800345",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DI MANO IN MANO ODV",
+     "cf": "92129390347",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8144079299",
@@ -1075,7 +1154,7 @@
    "data": "2018-09-21",
    "oggetto": "AFFIDAMENTO AMPLIAMENTO POSTI SPRAR UNA CITTÀ PER L'ASILO",
    "amministrazione": "COMUNE DI PARMA",
-   "ente": "ISTITUTO DEL BUON PASTORE ONLUS",
+   "ente": "CENTRO IMMIGRAZ. ASILO E COOP. INTERNAZIONALE (CIAC) - ONLUS",
    "procedura": "PROCEDURA NEGOZIATA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -1083,7 +1162,50 @@
    "aggiudicato": 941280.22,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO IMMIGRAZ. ASILO E COOP. INTERNAZIONALE (CIAC) - ONLUS",
+     "cf": "92109830346",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DEL BUON PASTORE ONLUS",
+     "cf": "80003870344",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE VOLONTARIATO POZZO DI SICAR ODV",
+     "cf": "92053800345",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DI MANO IN MANO ODV",
+     "cf": "92129390347",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN GIUSEPPE",
+     "cf": "92023410340",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' DI SERVIZIO E ACCOGLIENZA BETANIA",
+     "cf": "92015970343",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CENTRO DI AIUTO ALLA VITA",
+     "cf": "80100780347",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE E DI CULTO CARITAS S.ILARIO",
+     "cf": "92128110340",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7562890642",
@@ -1143,7 +1265,120 @@
    "aggiudicato": 12764608.59,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' DI SERVIZIO E ACCOGLIENZA BETANIA",
+     "cf": "92015970343",
+     "ruolo": null
+    },
+    {
+     "nome": "VILLA BIANCA DI FINOCCHI CORRADO & C.S.A.S.",
+     "cf": "00265830349",
+     "ruolo": null
+    },
+    {
+     "nome": "EIDE' SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01986090346",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE GRUPPO AMICI ONLUS",
+     "cf": "91002510344",
+     "ruolo": null
+    },
+    {
+     "nome": "CO' D'ENZA SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "02589980354",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA COOPERATIVA SOCIALE",
+     "cf": "02851980348",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA D'ACCOGLIENZA E CONDIVISIONE TALITA KUM O.D.V.",
+     "cf": "01961390349",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO FANTASIA - O.N.L.U.S",
+     "cf": "02602340347",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A'PEIRON - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02785040342",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVE STRADE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02816030346",
+     "ruolo": null
+    },
+    {
+     "nome": "DI MANO IN MANO ODV",
+     "cf": "92129390347",
+     "ruolo": null
+    },
+    {
+     "nome": "SCARABOCCHI DI PACE",
+     "cf": "02769570348",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SVOLTARE",
+     "cf": "92183950341",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCADIA ONLUS",
+     "cf": "91044400348",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN GIUSEPPE",
+     "cf": "92023410340",
+     "ruolo": null
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": null
+    },
+    {
+     "nome": "LUNARIA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02030610345",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI AIUTO ALLA VITA",
+     "cf": "80100780347",
+     "ruolo": null
+    },
+    {
+     "nome": "DIVINO SNC DI LIONETTI MILENA & C.",
+     "cf": "02729300349",
+     "ruolo": null
+    },
+    {
+     "nome": "ASD POLISPORTIVA IL CERVO A.P.S.",
+     "cf": "80011700343",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7024979C0D",

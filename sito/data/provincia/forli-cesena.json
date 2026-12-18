@@ -39,7 +39,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 6,
    "canale_ente_locale": 4,
-   "enti_gestori": 8,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -167,7 +167,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 7,
    "canale_ente_locale": 24,
-   "enti_gestori": 13,
+   "enti_gestori": 14,
    "copertura_vincitore": 96.8,
    "copertura_esito": 96.8
   }
@@ -761,7 +761,20 @@
    "aggiudicato": 1825584.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B6913E506D",
@@ -1466,7 +1479,20 @@
    "aggiudicato": 102486.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7314734573",
@@ -1616,7 +1642,20 @@
    "aggiudicato": 120950.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6871264A6C",

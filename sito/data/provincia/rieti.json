@@ -18,7 +18,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -39,7 +39,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 12,
    "canale_ente_locale": 2,
-   "enti_gestori": 5,
+   "enti_gestori": 13,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 8,
    "canale_ente_locale": 0,
-   "enti_gestori": 2,
+   "enti_gestori": 11,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -147,7 +147,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 11,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   }
@@ -258,6 +258,36 @@
    "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
    "cf": "01154710071",
    "affidamenti": 1
+  },
+  {
+   "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "01193370077",
+   "affidamenti": 1
+  },
+  {
+   "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "02272010345",
+   "affidamenti": 1
+  },
+  {
+   "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "01144620570",
+   "affidamenti": 1
+  },
+  {
+   "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+   "cf": "01141050573",
+   "affidamenti": 1
+  },
+  {
+   "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "01152940571",
+   "affidamenti": 1
+  },
+  {
+   "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "01125700573",
+   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [
@@ -301,7 +331,55 @@
    "aggiudicato": 4012179.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B5643BA2F9",
@@ -496,7 +574,65 @@
    "aggiudicato": 132019.37,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7654524906",
@@ -511,7 +647,65 @@
    "aggiudicato": 125814.47,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7676267FE8",
@@ -526,7 +720,65 @@
    "aggiudicato": 158191.08,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7676166C90",
@@ -541,7 +793,65 @@
    "aggiudicato": 88329.96,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7676305F44",
@@ -556,7 +866,65 @@
    "aggiudicato": 156137.11,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7654601891",
@@ -571,7 +939,65 @@
    "aggiudicato": 759219.03,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7676243C1B",
@@ -586,7 +1012,65 @@
    "aggiudicato": 70003.78,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "76564774B2",
@@ -601,7 +1085,65 @@
    "aggiudicato": 344056.98,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7313275173",
@@ -631,7 +1173,65 @@
    "aggiudicato": 558600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7295757921",
@@ -646,7 +1246,65 @@
    "aggiudicato": 473760.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "72957947AA",
@@ -661,7 +1319,65 @@
    "aggiudicato": 598260.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "72955427B5",
@@ -676,7 +1392,65 @@
    "aggiudicato": 1172760.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7295725EB7",
@@ -691,7 +1465,65 @@
    "aggiudicato": 236160.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "72956912AC",
@@ -706,7 +1538,65 @@
    "aggiudicato": 297975.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "72957378A0",
@@ -721,7 +1611,65 @@
    "aggiudicato": 488160.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "729571025A",
@@ -736,7 +1684,65 @@
    "aggiudicato": 306000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7295701AEA",
@@ -751,7 +1757,65 @@
    "aggiudicato": 241500.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7295680996",
@@ -766,7 +1830,65 @@
    "aggiudicato": 1122240.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7295780C1B",
@@ -781,7 +1903,65 @@
    "aggiudicato": 479400.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6896084C88",
@@ -811,14 +1991,72 @@
    "aggiudicato": 7937199.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": null
+    },
+    {
+     "nome": "MONTASOLA 93 - 2  MILLENNIO SOCIETA' COOPERATIVA SOCIALE A.R.L.",
+     "cf": "00805980570",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "AGORA' SOCIETA' COOPERATIVA SOCIALE RIETI",
+     "cf": "01150600573",
+     "ruolo": null
+    },
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": null
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": null
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6625782845",
    "data": "2016-03-17",
    "oggetto": "PROCEDURA APERTA VOLTA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON PIU' SOGGETTI ECONOMICI, PER IL PERIODO 01/05/2016-31/12/2016, PER ASSICURARE I SERVIZI DI ACCOGLIENZA, E DEI SERVI",
    "amministrazione": "PREFETTURA RIETI",
-   "ente": "STAND UP SOCIETA' COOPERATIVA SOCIALE E.T.S.",
+   "ente": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -826,7 +2064,45 @@
    "aggiudicato": 2082438.75,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ERMES COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "09111831005",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": null
+    },
+    {
+     "nome": "PEGASO S.I.T. CONSORZIO SOCIALE - CONSORZIO DI SOCIETA' COOPERA TIVE A R.L.",
+     "cf": "00824750574",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN MICHELE ARCANGELO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00999340573",
+     "ruolo": null
+    },
+    {
+     "nome": "STAND UP SOCIETA' COOPERATIVA SOCIALE E.T.S.",
+     "cf": "09374461003",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

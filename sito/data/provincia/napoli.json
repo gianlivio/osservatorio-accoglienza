@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -103,7 +103,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -124,7 +124,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 1,
    "canale_ente_locale": 9,
-   "enti_gestori": 3,
+   "enti_gestori": 7,
    "copertura_vincitore": 40.0,
    "copertura_esito": 40.0
   },
@@ -145,7 +145,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 9,
    "canale_ente_locale": 8,
-   "enti_gestori": 2,
+   "enti_gestori": 4,
    "copertura_vincitore": 23.5,
    "copertura_esito": 23.5
   },
@@ -166,7 +166,7 @@
    "prosecuzioni": 6,
    "canale_prefettura": 23,
    "canale_ente_locale": 41,
-   "enti_gestori": 24,
+   "enti_gestori": 33,
    "copertura_vincitore": 75.0,
    "copertura_esito": 84.4
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 9,
    "canale_prefettura": 26,
    "canale_ente_locale": 44,
-   "enti_gestori": 34,
+   "enti_gestori": 36,
    "copertura_vincitore": 84.3,
    "copertura_esito": 88.6
   }
@@ -500,19 +500,24 @@
    "affidamenti": 8
   },
   {
+   "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "08435881217",
+   "affidamenti": 6
+  },
+  {
    "nome": "SERVIZI ALRAIAN S.R.L.",
    "cf": "04276740612",
+   "affidamenti": 6
+  },
+  {
+   "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "cf": "04846201210",
    "affidamenti": 6
   },
   {
    "nome": "ARCIPELAGO DELLA SOLIDARIETA' ODV",
    "cf": "95068820638",
    "affidamenti": 6
-  },
-  {
-   "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "08435881217",
-   "affidamenti": 5
   },
   {
    "nome": "LA MANO SOCIETA' COOPERATIVA SOCIALE ONLUS",
@@ -525,18 +530,13 @@
    "affidamenti": 5
   },
   {
+   "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "cf": "95077750636",
+   "affidamenti": 4
+  },
+  {
    "nome": "IL SOLE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
    "cf": "06804681218",
-   "affidamenti": 4
-  },
-  {
-   "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
-   "cf": "04846201210",
-   "affidamenti": 4
-  },
-  {
-   "nome": "CRESCERE INSIEME SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "02847631211",
    "affidamenti": 4
   }
  ],
@@ -716,7 +716,20 @@
    "aggiudicato": 10875000.0,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B99127A5BB",
@@ -746,7 +759,20 @@
    "aggiudicato": 1062768.42,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B995061B15",
@@ -986,7 +1012,20 @@
    "aggiudicato": 2439258.75,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ELIOS COOPERATIVA SOCIALE",
+     "cf": "07699280637",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B7FA5D0723",
@@ -1098,7 +1137,7 @@
    "data": "2025-06-27",
    "oggetto": "PROCEDURA DI GARA APERTA, AI SENSI DELL'ART. 71 DEL D.LGS. N. 36 2023, FINALIZZATA ALLA SELEZIONE DI PIU' OPERATORI ECONOMICI, CON CUI CONCLUDERE UN ACCORDO QUADRO TRIENNALE PER L'",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "SAN TOMMASO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1106,7 +1145,25 @@
    "aggiudicato": 2294167.35,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA FENICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08435881217",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRO-VITA COOPERATIVA A  RESPONSABILITA' LIMITATA",
+     "cf": "00885950626",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SAN TOMMASO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10650201212",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B76D874F32",
@@ -1841,7 +1898,45 @@
    "aggiudicato": 2373172.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B35537E2FD",
@@ -1856,7 +1951,20 @@
    "aggiudicato": 1015181.36,
    "durata_gg": 25.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "ausiliaria"
+    }
+   ]
   },
   {
    "cig": "B359C52C7E",
@@ -2036,7 +2144,25 @@
    "aggiudicato": 7281390.03,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIET?? COOPERATIVA A.R.L. CRESCERE INSIEME",
+     "cf": "07462780631",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SENZA FRONTIERE S.R.L.",
+     "cf": "08399761215",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B27F327832",
@@ -2051,14 +2177,37 @@
    "aggiudicato": 2770304.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AGAPE S.R.L. IMPRESA SOCIALE",
+     "cf": "07677081213",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CENTRO REGIONALE DI ACCOGLIENZA E FORMAZIONE S.R.L.",
+     "cf": "08582151216",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SENZA FRONTIERE S.R.L.",
+     "cf": "08399761215",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B27F32675F",
    "data": "2024-07-19",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL?ART. 11 DEL D.LGS. 142/2015 NEL TERRITO",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "ente": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2066,7 +2215,35 @@
    "aggiudicato": 2290842.7,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
+     "cf": "06317480637",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIET?? COOPERATIVA A.R.L. CRESCERE INSIEME",
+     "cf": "07462780631",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B26F34816B",
@@ -2186,7 +2363,20 @@
    "aggiudicato": 523147.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "RADICI - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02598210694",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETÀ COOPERATIVA SOCIALE AURORA",
+     "cf": "03163240645",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B1BC516C15",
@@ -2681,7 +2871,20 @@
    "aggiudicato": 784720.8,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "RADICI - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02598210694",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETÀ COOPERATIVA SOCIALE AURORA",
+     "cf": "03163240645",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9878500C13",
@@ -2696,7 +2899,20 @@
    "aggiudicato": 784720.8,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "RADICI - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02598210694",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETÀ COOPERATIVA SOCIALE AURORA",
+     "cf": "03163240645",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "98785071DD",
@@ -2711,14 +2927,27 @@
    "aggiudicato": 917756.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "RADICI - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02598210694",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETÀ COOPERATIVA SOCIALE AURORA",
+     "cf": "03163240645",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9850498819",
    "data": "2023-06-27",
    "oggetto": "PROCEDURA TELEMATICA APERTA PER L?AFFIDAMENTO, AI SENSI DEGLI ARTT. 60 E 95 DEL D. LGS. N. 50/2016, DELLA GESTIONE DI AZIONI DI SISTEMA PER L?ACCOGLIENZA, LA TUTELA E L?INTEGRAZION",
    "amministrazione": "COMUNE DI CASORIA",
-   "ente": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2726,7 +2955,20 @@
    "aggiudicato": 4520901.34,
    "durata_gg": 891.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9861802874",
@@ -2853,7 +3095,7 @@
    "data": "2022-12-23",
    "oggetto": "PROCEDURA APERTA AI SENSI DELL' ART. 60 E 95 DEL D.LGS50/2016 PER L'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE PER LA GESTIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, LA TUTELA E",
    "amministrazione": "COMUNE DI CASORIA",
-   "ente": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2861,7 +3103,20 @@
    "aggiudicato": 745153.69,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9585580ED7",
@@ -2883,7 +3138,7 @@
    "data": "2022-12-22",
    "oggetto": "PROROGA TECNICA PER L'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE PER LA GESTIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, LA TUTELA E L'INTEGRAZIONE A FAVORE DI TITOLARI DI PROTEZ",
    "amministrazione": "COMUNE DI CASORIA",
-   "ente": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2891,7 +3146,20 @@
    "aggiudicato": 303200.41,
    "durata_gg": 59.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "95525559C1",
@@ -2951,14 +3219,27 @@
    "aggiudicato": 901185.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9110070B94",
    "data": "2022-05-12",
    "oggetto": "ACCOGLIENZA RIFUGIATI E RICHIEDENTI ASILO",
    "amministrazione": "COMUNE DI NAPOLI",
-   "ente": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2966,7 +3247,40 @@
    "aggiudicato": 8603805.91,
    "durata_gg": 911.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9169709B3D",
@@ -3048,7 +3362,7 @@
    "data": "2021-07-20",
    "oggetto": "LOTTO 1 ONE STOP SHOP E UNITÀ MOBILE DI STRADA MUN. 1 E MUN.2",
    "amministrazione": "COMUNE DI NAPOLI",
-   "ente": "IL CAMPER SOCIETA' COOPERATIVA SOCIALE ONLUS - ENTE DEL TERZO SET TORE",
+   "ente": "D'ANGELO",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3056,7 +3370,20 @@
    "aggiudicato": 477855.85,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "D'ANGELO",
+     "cf": "DNGSRG56P01F839H",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL CAMPER SOCIETA' COOPERATIVA SOCIALE ONLUS - ENTE DEL TERZO SET TORE",
+     "cf": "07791530632",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "94964541C1",
@@ -3078,7 +3405,7 @@
    "data": "2020-11-20",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI SAN GIORGIO A CREMANO",
-   "ente": "ASSOCIAZIONE DI PROMOZIONE SOCIALE EVENTI SOCIALI",
+   "ente": "ARCI NAPOLI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3086,7 +3413,20 @@
    "aggiudicato": 3282500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI NAPOLI",
+     "cf": "07839331217",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE EVENTI SOCIALI",
+     "cf": "06886281218",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75172349BB",
@@ -3101,7 +3441,20 @@
    "aggiudicato": 2299500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MY WAY S.R.L. IMPRESA SOCIALE",
+     "cf": "08187911212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MONDO SOLIDALE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03229710615",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "72751782CF",
@@ -3116,7 +3469,25 @@
    "aggiudicato": 470995.13,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI NAPOLI",
+     "cf": "07839331217",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "AICS C.P. NAPOLI",
+     "cf": "94028240631",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7156336B47",

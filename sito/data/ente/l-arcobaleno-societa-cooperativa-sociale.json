@@ -1,11 +1,21 @@
 {
  "nome": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01964660755",
- "affidamenti": 2,
+ "affidamenti": 5,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 20.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -28,7 +38,7 @@
    "data": "2025-11-03",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL PROGETTO SAI PER L'ACCOGLIENZA, IL SOCCORSO E L'ASSISTENZA ALLA POPOLAZIONE IN CONSEGUENZA DEGLI ACCADIMENTI IN ATTO NEL TERRITORIO DELL'UC",
    "amministrazione": "COMUNE DI ALESSANO",
-   "ente": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TERZO MILLENNIO - LABORATORIO DI UMANA SOLIDARIETA' - APS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -37,14 +47,60 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TERZO MILLENNIO - LABORATORIO DI UMANA SOLIDARIETA' - APS",
+     "cf": "93121940758",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01964660755",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "99236062BC",
+   "data": "2023-06-30",
+   "oggetto": "PROGETTO DI ACCOGLIENZA SAI - SISTEMA ACCOGLIENZA E INTEGRAZIONE",
+   "amministrazione": "TERRE DI ACAYA E DI ROCA",
+   "ente": "TERZO MILLENNIO - LABORATORIO DI UMANA SOLIDARIETA' - APS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4929073.0,
+   "aggiudicato": 4929073.0,
+   "durata_gg": 850.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TERZO MILLENNIO - LABORATORIO DI UMANA SOLIDARIETA' - APS",
+     "cf": "93121940758",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01964660755",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "857224043B",
    "data": "2020-12-28",
    "oggetto": "PROGETTO DI ACCOGLIENZA SIPROIMI. AFFIDAMENTO DEI SERVIZI",
    "amministrazione": "TERRE DI ACAYA E DI ROCA",
-   "ente": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TERZO MILLENNIO - LABORATORIO DI UMANA SOLIDARIETA' - APS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -53,7 +109,85 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TERZO MILLENNIO - LABORATORIO DI UMANA SOLIDARIETA' - APS",
+     "cf": "93121940758",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01964660755",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "7291705950",
+   "data": "2017-12-21",
+   "oggetto": "GESTIONE DEL PROGETTO SPRAR “IL SALENTO ACCOGLIE”.",
+   "amministrazione": "TERRE DI ACAYA E DI ROCA",
+   "ente": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4474050.0,
+   "aggiudicato": 4474050.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01964660755",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "70701410ED",
+   "data": "2017-05-23",
+   "oggetto": "SPORTELLO PER L'INTEGRAZIONE SOCIO SANITARIA CULTURALE DEGLI IMMIGRATI",
+   "amministrazione": "COMUNE DI MANDURIA",
+   "ente": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 123200.0,
+   "aggiudicato": 98560.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "L'ARCOBALENO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01964660755",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO ITALIA COOPERATIVA SOCIALE",
+     "cf": "06936861217",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 5
 }

@@ -1,12 +1,12 @@
 {
  "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
  "cf": "03600330793",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 1,
- "quota_diretti": 33.3,
+ "quota_diretti": 25.0,
  "per_anno": {
   "2018": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -18,12 +18,12 @@
  },
  "province": [
   {
-   "provincia": "VIBO VALENTIA",
+   "provincia": "CATANZARO",
    "affidamenti": 2
   },
   {
-   "provincia": "CATANZARO",
-   "affidamenti": 1
+   "provincia": "VIBO VALENTIA",
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +32,7 @@
    "data": "2024-10-30",
    "oggetto": "L'APPALTO CONSISTE NEI SERVIZI RIGUARDANTI IL PROGETTO SOCIALE DI ACCOGLIENZA INTEGRATA PER RIFUGIATI E/O RICHIEDENTI ASILO, PROPONENDOSI DI ATTIVARE SERVIZI DI ACCOGLIENZA, INTEGR",
    "amministrazione": "COMUNE DI FILADELFIA",
-   "ente": "COOPERATIVA SOCIALE PROGETTO ENEA",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -41,7 +41,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B40656C4F9",
@@ -57,14 +72,47 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 0
+  },
+  {
+   "cig": "7321992AEF",
+   "data": "2018-02-21",
+   "oggetto": "SERVIZIO GESTIONE SPRAR",
+   "amministrazione": "COMUNE DI FALERNA",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 510887.5,
+   "aggiudicato": 510887.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "736134346A",
    "data": "2018-01-24",
    "oggetto": "PER L'INDIVIDUAZIONE DI UN SOGGETTO DEL TERZO SETTORE PER LA COPROGETTAZIONE E SUCCESSIVA GESTIONE DI AZIONI DI SISTEMA DEL PROGETTO SPRAR",
    "amministrazione": "COMUNE DI FILADELFIA",
-   "ente": "COOPERATIVA SOCIALE PROGETTO ENEA",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -73,7 +121,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "03284630617",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 3
 }

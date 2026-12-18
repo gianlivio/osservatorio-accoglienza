@@ -18,7 +18,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 0,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 0,
-   "enti_gestori": 2,
+   "enti_gestori": 10,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -103,7 +103,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -1137,14 +1137,27 @@
    "aggiudicato": 2443400.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKENE COOPERATIVA SOCIALE ONLUS",
+     "cf": "05034930288",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "8891947AC9",
    "data": "2021-10-06",
    "oggetto": "ACCORDO QUADRO BIENNALE PER L'AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA PER CITTADINISTRANIERI RICHIEDENTI LA PROT. INT.LE COSTITUITI DA SINGOLE UNITA' ABITATIVE",
    "amministrazione": "PREFETTURA DI ROVIGO",
-   "ente": "EKENE COOPERATIVA SOCIALE ONLUS",
+   "ente": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1152,7 +1165,25 @@
    "aggiudicato": 2509162.46,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "EKENE COOPERATIVA SOCIALE ONLUS",
+     "cf": "05034930288",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8302114135",
@@ -1197,7 +1228,60 @@
    "aggiudicato": 314960.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "751063433F",
@@ -1212,7 +1296,60 @@
    "aggiudicato": 157329.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ORME COOPERATIVA SOCIALE ONLUS",
+     "cf": "05024230285",
+     "ruolo": null
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": null
+    },
+    {
+     "nome": "SIAMO SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04965380282",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN SALVATORE",
+     "cf": "01209290293",
+     "ruolo": null
+    },
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7228805698",
@@ -1339,7 +1476,7 @@
    "data": "2016-02-05",
    "oggetto": "SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI ROVIGO",
-   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "ente": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1347,7 +1484,35 @@
    "aggiudicato": 908490.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PORTO ALEGRE - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01196490294",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' MISSIONARIA DI VILLAREGIA",
+     "cf": "90001380295",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA'",
+     "cf": "93019510291",
+     "ruolo": null
+    },
+    {
+     "nome": "DI TUTTI I COLORI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91007370298",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

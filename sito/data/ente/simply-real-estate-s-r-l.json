@@ -1,18 +1,18 @@
 {
  "nome": "SIMPLY REAL ESTATE S.R.L.",
  "cf": "03470150123",
- "affidamenti": 9,
- "diretti": 4,
- "quota_diretti": 44.4,
+ "affidamenti": 34,
+ "diretti": 27,
+ "quota_diretti": 79.4,
  "per_anno": {
   "2015": {
-   "affidamenti": 3,
-   "diretti": 1,
-   "quota_diretti": 33.3
+   "affidamenti": 13,
+   "diretti": 9,
+   "quota_diretti": 69.2
   },
   "2016": {
-   "affidamenti": 3,
-   "diretti": 3,
+   "affidamenti": 18,
+   "diretti": 18,
    "quota_diretti": 100.0
   },
   "2017": {
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "VARESE",
-   "affidamenti": 9
+   "affidamenti": 34
   }
  ],
  "contratti": [
@@ -42,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7163373A65",
@@ -58,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7163140A1E",
@@ -74,7 +78,85 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "69649591FE",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 371280.0,
+   "aggiudicato": 371280.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
   },
   {
    "cig": "6964796B78",
@@ -90,7 +172,523 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6964436266",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 125280.0,
+   "aggiudicato": 125280.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "696437935C",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 121104.0,
+   "aggiudicato": 121104.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6963492761",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 957600.0,
+   "aggiudicato": 957600.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6960180A3A",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 100512.0,
+   "aggiudicato": 100512.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "695984234F",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 550620.0,
+   "aggiudicato": 550620.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6959418569",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI 'PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE E LA GESTIONE DEI SERVIZI CONNESSI'. PERIODO 01/01/2017 -30/04/2017.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 276480.0,
+   "aggiudicato": 276480.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
   },
   {
    "cig": "6958030BFD",
@@ -106,7 +704,670 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "672727314D",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 962225.0,
+   "aggiudicato": 962225.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6720233FB1",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 277530.0,
+   "aggiudicato": 277530.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6709779CC8",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "SIMPLY REAL ESTATE S.R.L.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 3465000.0,
+   "aggiudicato": 3465000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "6709739BC6",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 194500.0,
+   "aggiudicato": 194500.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "670969142C",
+   "data": "2016-04-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/4/2016 - 31/12/2016.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 850850.0,
+   "aggiudicato": 850850.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "669195257C",
+   "data": "2016-04-18",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 633600.0,
+   "aggiudicato": 633600.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 9
+  },
+  {
+   "cig": "66919324FB",
+   "data": "2016-04-18",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 287100.0,
+   "aggiudicato": 287100.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "66918186E7",
+   "data": "2016-04-18",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 230340.0,
+   "aggiudicato": 230340.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
   },
   {
    "cig": "6687397694",
@@ -122,7 +1383,307 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "65217015EA",
+   "data": "2015-12-17",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/1/2016 - 31/12/2016.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 17902550.0,
+   "aggiudicato": 17902550.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA LOTTA CONTRO LEMARGINAZIONE ONLUS",
+     "cf": "00989320965",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "4 EXODUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03152030122",
+     "ruolo": null
+    },
+    {
+     "nome": "BALLAFON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02913790123",
+     "ruolo": null
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO MILANO",
+     "cf": "01182010122",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA",
+     "cf": "04826300156",
+     "ruolo": null
+    },
+    {
+     "nome": "AGRISOL SERVIZI SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE - IN LIQUIDAZIONE COATTA AMMINISTRATIVA",
+     "cf": "03474410127",
+     "ruolo": null
+    },
+    {
+     "nome": "I COLORI DEL MONDO ONLUS",
+     "cf": "95038780128",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BALANSINO KATIUSHA",
+     "cf": "BLNKSH74S42F839U",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": "capogruppo",
+   "altri": 10
+  },
+  {
+   "cig": "65603013A5",
+   "data": "2015-12-02",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 503230.0,
+   "aggiudicato": 503230.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561990573",
+   "data": "2015-11-27",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 79170.0,
+   "aggiudicato": 79170.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561881B7E",
+   "data": "2015-11-27",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 54129.53,
+   "aggiudicato": 54129.53,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6561690DDF",
+   "data": "2015-11-26",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PROROGA.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 60342.1,
+   "aggiudicato": 60342.1,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "641769731A",
@@ -138,7 +1699,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6409737A4B",
@@ -154,7 +1717,214 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6490747DDB",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 508760.0,
+   "aggiudicato": 508760.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6490689DFE",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 80040.0,
+   "aggiudicato": 80040.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6490596143",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 57724.36,
+   "aggiudicato": 57724.36,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6489815CBF",
+   "data": "2015-09-11",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI VARESE E PROVINCIA. DELLA GESTIONE DEI SERVIZI CONNESSI E LA MES",
+   "amministrazione": "PREFETTURA",
+   "ente": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 61005.2,
+   "aggiudicato": 61005.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
+  },
+  {
+   "cig": "6371031519",
+   "data": "2015-08-18",
+   "oggetto": "SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1/10/2015 - 31/12/2015.",
+   "amministrazione": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
+   "ente": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 966000.0,
+   "aggiudicato": 966000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOP. LOTTA CONTRO L'EMARGINAZIONE COOP. SOCIALE - ONLUS",
+     "cf": "94502230157",
+     "ruolo": null
+    },
+    {
+     "nome": "SIMPLY REAL ESTATE S.R.L.",
+     "cf": "03470150123",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ASILO MARIUCCIA ONLUS",
+     "cf": "80102590157",
+     "ruolo": null
+    },
+    {
+     "nome": "INTRECCI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03988900969",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "634226282A",
@@ -170,7 +1940,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VARESE"
+   "provincia": "VARESE",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 28
 }

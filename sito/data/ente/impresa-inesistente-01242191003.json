@@ -1,12 +1,12 @@
 {
  "nome": "IMPRESA INESISTENTE",
  "cf": "01242191003",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2021": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -19,7 +19,7 @@
  "province": [
   {
    "provincia": "ROMA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -28,7 +28,7 @@
    "data": "2022-07-26",
    "oggetto": "PROSECUZIONE TECNICA DELL'AFFIDAMENTO AI SENSI ART. 36, C. 2, LETT. A) DEL D.LGS. 50/2016 50/2016, COSÌ COME MODIFICATO DALL'ART. 51, C. 1, LETT. A), PUNTO 2.1. DEL D.L. N. 77/2021",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IMPRESA INESISTENTE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -37,14 +37,29 @@
    "durata_gg": 153.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9138484390",
    "data": "2022-03-09",
    "oggetto": "AFFIDAMENTO AI SENSI ART. 36, C. 2, LETT. A) DEL D.LGS 50/2016 E ORDINANZA PROTEZIONE CIVILE N. 872 DEL 04/03/2022 ALL'ORGANISMO RTI ARCI SOLIDARIETÀ ONLUS - COOPERATIVA SOCIALE PR",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IMPRESA INESISTENTE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -53,14 +68,29 @@
    "durata_gg": 139.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "8971601F57",
    "data": "2021-11-08",
    "oggetto": "PROGETTO DI ACCOGLIENZA INTEGRATA IN FAVORE DI ADULTI, FAMIGLIE E FAMIGLIE-MONOPARENTALI TITOLARI DI ACCOGLIENZA 'SIPROIMI' IN ACCOGLIENZA DIFFUSA, IN STRUTTURE CON CAPIENZA MASSIM",
    "amministrazione": "ROMA CAPITALE",
-   "ente": "IMPRESA INESISTENTE",
+   "ente": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -69,7 +99,54 @@
    "durata_gg": 426.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "ROMA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIETA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "97117730586",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "8956988453",
+   "data": "2021-10-27",
+   "oggetto": "ACCORDO QUADRO PER LA REALIZZAZIONE DI PROGETTI DI ACCOGLIENZA IN FAVORE DI ADULTI SINGOLI E FAMIGLIE TITOLARI DI ACCOGLIENZA SAI - SISTEMA DI ACCOGLIENZA INTEGRATA (EX- SIPROIMI) ",
+   "amministrazione": "ROMA CAPITALE",
+   "ente": "ARCI SOLIDARIET?? ONLUS",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 306720.0,
+   "aggiudicato": 306720.0,
+   "durata_gg": 426.0,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI SOLIDARIET?? ONLUS",
+     "cf": "05155721003",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01242191003",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ROMA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 4
 }

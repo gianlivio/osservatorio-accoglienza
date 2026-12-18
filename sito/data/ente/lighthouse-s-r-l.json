@@ -1,10 +1,15 @@
 {
  "nome": "LIGHTHOUSE S.R.L.",
  "cf": "03425440835",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 1,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "MESSINA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,46 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9537228186",
+   "data": "2022-12-19",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ASSISTENZA E ACCOGLIENZA DI MINORI STRANIERI NON ACCOMPAGNATI (MSNA)NELLA PROVINCIA DI MESSINA - ANNO 2023",
+   "amministrazione": "MINISTERO DELL'INTERNO -PREFETTURA MESSINA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4161000.0,
+   "aggiudicato": 3476632.3,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+     "cf": "03274830839",
+     "ruolo": null
+    },
+    {
+     "nome": "LIGHTHOUSE S.R.L.",
+     "cf": "03425440835",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01051501003",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -1,23 +1,59 @@
 {
  "nome": "K-PAX -SOCIETA' COOP SOC ONLUS",
  "cf": "03018010987",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "BRESCIA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "841655266D",
+   "data": "2020-09-14",
+   "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DI UN OPERATORE ECONOMICO ATTUATORE DEL PROGETTO TRIENNALE SIPROIMI",
+   "amministrazione": "COMUNE DI BRESCIA",
+   "ente": "ASSOCIAZIONE AMBASCIATA DEMOCRATICA LOCALE A ZAVIDOVICI E.T.S. IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5330060.0,
+   "aggiudicato": 1806800.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE AMBASCIATA DEMOCRATICA LOCALE A ZAVIDOVICI E.T.S. IMPRESA SOCIALE",
+     "cf": "98071100170",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "K-PAX -SOCIETA' COOP SOC ONLUS",
+     "cf": "03018010987",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BRESCIA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "7057894660",
    "data": "2017-05-02",
@@ -32,7 +68,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BRESCIA"
+   "provincia": "BRESCIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

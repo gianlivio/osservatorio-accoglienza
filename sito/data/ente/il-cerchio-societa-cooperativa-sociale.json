@@ -1,11 +1,16 @@
 {
  "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01517980544",
- "affidamenti": 5,
+ "affidamenti": 6,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -34,7 +39,7 @@
  "province": [
   {
    "provincia": "PERUGIA",
-   "affidamenti": 4
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -52,7 +57,9 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8577915F60",
@@ -68,7 +75,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "provincia": "PERUGIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8465518E70",
@@ -84,7 +93,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "749954979C",
@@ -100,7 +111,73 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "6960396C79",
+   "data": "2017-02-03",
+   "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DEL SOGGETTO ATTUATORE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE E UMAN",
+   "amministrazione": "COMUNE DI SPOLETO",
+   "ente": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1238301.37,
+   "aggiudicato": 1238301.37,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN MARTINO IMPRESA SOCIALE",
+     "cf": "91002260551",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 4
   },
   {
    "cig": "6563936B55",
@@ -116,7 +193,38 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PERUGIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL CERCHIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01517980544",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' TERNI ODV ETS",
+     "cf": "91061260559",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABORATORIO I.D.E.A. (INTEGRAZIONE - DONNA - EMARGINAZIONE - ACCOGLIENZA) IMPRESA SOCIALE IN BREVE LABORATORIO I.D.E.A. IMPRESA SOCIALE",
+     "cf": "91042900554",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI ASSOCIAZIONE DI PROMOZIONE SOCIALE COMITATO PROVINCIALE DI TERNI",
+     "cf": "91019000552",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE SAN MARTINO IMPRESA SOCIALE",
+     "cf": "91002260551",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PERUGIA",
+   "ruolo": "capogruppo",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 3
 }

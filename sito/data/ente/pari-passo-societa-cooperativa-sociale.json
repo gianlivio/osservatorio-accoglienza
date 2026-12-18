@@ -1,19 +1,34 @@
 {
  "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "04096290244",
- "affidamenti": 4,
+ "affidamenti": 8,
  "diretti": 3,
- "quota_diretti": 75.0,
+ "quota_diretti": 37.5,
  "per_anno": {
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
    "affidamenti": 2,
    "diretti": 1,
    "quota_diretti": 50.0
   },
-  "2024": {
+  "2023": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2024": {
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2025": {
    "affidamenti": 1,
@@ -24,7 +39,7 @@
  "province": [
   {
    "provincia": "VICENZA",
-   "affidamenti": 3
+   "affidamenti": 7
   }
  ],
  "contratti": [
@@ -42,7 +57,105 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B2C803AB4E",
+   "data": "2024-08-14",
+   "oggetto": "APPALTO MIGRANTI UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI VICENZA -U.T.G.-",
+   "ente": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "procedura": "ALTRA PROCEDURA A FASE UNICA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 183577363.0,
+   "aggiudicato": 3187107.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAMARCANDA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "03031900248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "TANGRAM APS",
+     "cf": "03333740284",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA A COLORI",
+     "cf": "91007300246",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SERVIZIO DI SAN VINCENZO DE' PAOLI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04796210237",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "NOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03168960247",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CENTRO ASTALLI VICENZA",
+     "cf": "95111650248",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CON TE COOPERATIVA SOCIALE",
+     "cf": "02528180249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA SERVIZI S.R.L.",
+     "cf": "03232390249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' SERVIZI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02075970240",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDITERRANEO",
+     "cf": "95124100249",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COSMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02650100247",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 14
   },
   {
    "cig": "B165BF50B2",
@@ -58,14 +171,62 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "A03E014126",
+   "data": "2023-12-15",
+   "oggetto": "RINNOVO AFFIDAMENTO SERVIZI RELATIVI AL PROGETTO SAI (SISTEMA ACCOGLIENZA INTEGRAZIONE) PER IL TRIENNIO 2024-2026",
+   "amministrazione": "COMUNE DI VICENZA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3458469.58,
+   "aggiudicato": 2535067.63,
+   "durata_gg": 1247.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GEA - SOCIETA' COOPERATIVA SOCIALE IN SIGLA GEA - COOP. SOCIALE",
+     "cf": "03654940281",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "9362502510",
    "data": "2022-10-17",
    "oggetto": "SERVIZIO DI CONSULENZA E ACCOMPAGNAMENTO PER RICHIEDENTI ASILO E RIFUGIATI - EX ART. 1 COMMA 2 LETT. A DELLA L. N. 120/2020",
    "amministrazione": "COMUNE DI VICENZA",
-   "ente": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -74,7 +235,22 @@
    "durata_gg": 153.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9352864389",
@@ -90,7 +266,97 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8520533643",
+   "data": "2020-12-11",
+   "oggetto": "PROGETTO SIPROIMI 2021-2023 - SERVIZI DI ACCOGLIENZA INTEGRATA A FAVORE DI 50 BENEFICIARI",
+   "amministrazione": "COMUNE DI VICENZA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4429122.92,
+   "aggiudicato": 2062879.17,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GEA - SOCIETA' COOPERATIVA SOCIALE IN SIGLA GEA - COOP. SOCIALE",
+     "cf": "03654940281",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "752168961E",
+   "data": "2018-07-26",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA A FAVORE DI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE, NONCHÈ DI PERMESSO UMANITARIO, NELL'AMBITO DEL PROGETTO SPRAR 2018-2020",
+   "amministrazione": "COMUNE DI VICENZA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3341235.0,
+   "aggiudicato": 1325991.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MANINPASTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03604410245",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PARI PASSO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04096290244",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 5
 }

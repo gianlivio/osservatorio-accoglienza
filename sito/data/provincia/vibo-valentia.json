@@ -40,7 +40,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -62,7 +62,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -264,13 +264,13 @@
  },
  "top_enti": [
   {
-   "nome": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "03525720797",
-   "affidamenti": 3
-  },
-  {
    "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
    "cf": "04229280872",
+   "affidamenti": 4
+  },
+  {
+   "nome": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "03525720797",
    "affidamenti": 3
   },
   {
@@ -402,7 +402,7 @@
    "data": "2024-10-30",
    "oggetto": "L'APPALTO CONSISTE NEI SERVIZI RIGUARDANTI IL PROGETTO SOCIALE DI ACCOGLIENZA INTEGRATA PER RIFUGIATI E/O RICHIEDENTI ASILO, PROPONENDOSI DI ATTIVARE SERVIZI DI ACCOGLIENZA, INTEGR",
    "amministrazione": "COMUNE DI FILADELFIA",
-   "ente": "COOPERATIVA SOCIALE PROGETTO ENEA",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -410,7 +410,20 @@
    "aggiudicato": 4068907.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04229280872",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B27C7942CE",
@@ -597,7 +610,7 @@
    "data": "2020-12-23",
    "oggetto": "SPRAR SIPROIMI PROG-207-PR-2 MILETO - ORD - TRIENNIO 01 GENNAIO 2021 31 DICEMBRE 2023 - D.M. INTERNO 7 AGOSTO 2015 - D.M. INTERNO 10 AGOSTO 2016 - FNPSA DM 18 NOVEMBRE 2019 - PROSE",
    "amministrazione": "COMUNE DI MILETO",
-   "ente": "ASSOCIAZIONE CULTURALE COMETA ETS",
+   "ente": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -605,7 +618,20 @@
    "aggiudicato": 911917.14,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE COMETA ETS",
+     "cf": "02407710843",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75656170A8",
@@ -627,7 +653,7 @@
    "data": "2018-01-24",
    "oggetto": "PER L'INDIVIDUAZIONE DI UN SOGGETTO DEL TERZO SETTORE PER LA COPROGETTAZIONE E SUCCESSIVA GESTIONE DI AZIONI DI SISTEMA DEL PROGETTO SPRAR",
    "amministrazione": "COMUNE DI FILADELFIA",
-   "ente": "COOPERATIVA SOCIALE PROGETTO ENEA",
+   "ente": "IRIDE SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -635,7 +661,20 @@
    "aggiudicato": 1182000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IRIDE SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "03284630617",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PROGETTO ENEA",
+     "cf": "03600330793",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6975115EF9",

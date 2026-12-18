@@ -1,9 +1,9 @@
 {
  "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
  "cf": "04252620721",
- "affidamenti": 6,
- "diretti": 3,
- "quota_diretti": 50.0,
+ "affidamenti": 9,
+ "diretti": 4,
+ "quota_diretti": 44.4,
  "per_anno": {
   "2018": {
    "affidamenti": 1,
@@ -16,23 +16,79 @@
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2024": {
-   "affidamenti": 3,
-   "diretti": 3,
+   "affidamenti": 4,
+   "diretti": 4,
    "quota_diretti": 100.0
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "BARI",
-   "affidamenti": 5
+   "affidamenti": 8
   }
  ],
  "contratti": [
+  {
+   "cig": "B9CE8D60E6",
+   "data": "2025-12-30",
+   "oggetto": "LOTTO DI GARA N. 2: CATEGORIA MSNA",
+   "amministrazione": "COMUNE DI BARI",
+   "ente": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 15212938.0,
+   "aggiudicato": 12677448.36,
+   "durata_gg": 36.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
   {
    "cig": "B4A88B35C5",
    "data": "2024-12-05",
@@ -47,7 +103,40 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B4A602A267",
+   "data": "2024-12-05",
+   "oggetto": "SAI MSNA ATS CAPS ABUSUAN CONTRATTO ORDINATIVO ATTUATIVO PROG-598-PR-3 RELATIVO ALLA PROCEDURA APERTA PER L'AFFIDAMENTO DELLA GESTIONE TRIENNALE DEL SERVIZIO DENOMINATO SAI - SISTE",
+   "amministrazione": "COMUNE DI BARI",
+   "ente": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1436401.36,
+   "aggiudicato": 1436401.36,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B12B487FC8",
@@ -63,7 +152,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B12AF6EADE",
@@ -79,7 +183,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "A05550C9BA",
@@ -95,7 +214,73 @@
    "durata_gg": 152.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "95091617E5",
+   "data": "2022-12-09",
+   "oggetto": "- SAI - CATEGORIA MSNA PER IL TRIENNIO 2023-2025 - ACCORDO QUADRO -",
+   "amministrazione": "COMUNE DI BARI",
+   "ente": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8436000.54,
+   "aggiudicato": 65.847,
+   "durata_gg": 1096.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "84842955B8",
@@ -111,7 +296,42 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 5
   },
   {
    "cig": "7448869926",
@@ -127,7 +347,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 7
 }

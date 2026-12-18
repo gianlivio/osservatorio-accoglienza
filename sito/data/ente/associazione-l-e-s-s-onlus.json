@@ -46,7 +46,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9489411DAC",
@@ -62,7 +64,22 @@
    "durata_gg": 45.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE L.E.S.S. ONLUS",
+     "cf": "05478121212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7156336B47",
@@ -78,7 +95,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

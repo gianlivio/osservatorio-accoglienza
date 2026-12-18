@@ -1,9 +1,9 @@
 {
  "nome": "LIBERAZIONE E SPERANZA SOCIETA' COOPERATIVA SOCIALE IN BREVE: LIBERAZIONE E SPERANZA S.C.S. O LES S.C.S.",
  "cf": "94037360032",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
@@ -14,6 +14,11 @@
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2025": {
    "affidamenti": 1,
@@ -42,7 +47,45 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NOVARA"
+   "provincia": "NOVARA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "8774289457",
+   "data": "2021-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI - STRUTTURE COLLETTIVE FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 15784176.66,
+   "aggiudicato": 13927360.31,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11121580010",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERAZIONE E SPERANZA SOCIETA' COOPERATIVA SOCIALE IN BREVE: LIBERAZIONE E SPERANZA S.C.S. O LES S.C.S.",
+     "cf": "94037360032",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "7179334DD3",
@@ -58,7 +101,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6716567E6A",
@@ -74,7 +119,33 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "LIBERAZIONE E SPERANZA SOCIETA' COOPERATIVA SOCIALE IN BREVE: LIBERAZIONE E SPERANZA S.C.S. O LES S.C.S.",
+     "cf": "94037360032",
+     "ruolo": null
+    },
+    {
+     "nome": "FRUTTETO A SOCIETA' COOPERATIVA SOCIALE ED IMPRESA SOCIALE ONLUS",
+     "cf": "01633300031",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE LISANZA S.R.L. IN LIQUIDAZIONE",
+     "cf": "03467260158",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 2
 }

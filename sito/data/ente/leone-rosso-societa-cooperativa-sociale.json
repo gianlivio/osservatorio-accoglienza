@@ -1,19 +1,24 @@
 {
  "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
  "cf": "01154710071",
- "affidamenti": 17,
- "diretti": 12,
- "quota_diretti": 70.6,
+ "affidamenti": 48,
+ "diretti": 36,
+ "quota_diretti": 75.0,
  "per_anno": {
   "2015": {
-   "affidamenti": 2,
+   "affidamenti": 5,
    "diretti": 1,
-   "quota_diretti": 50.0
+   "quota_diretti": 20.0
   },
   "2016": {
-   "affidamenti": 2,
-   "diretti": 1,
-   "quota_diretti": 50.0
+   "affidamenti": 9,
+   "diretti": 5,
+   "quota_diretti": 55.6
+  },
+  "2017": {
+   "affidamenti": 21,
+   "diretti": 20,
+   "quota_diretti": 95.2
   },
   "2018": {
    "affidamenti": 9,
@@ -43,7 +48,15 @@
  },
  "province": [
   {
+   "provincia": "LODI",
+   "affidamenti": 21
+  },
+  {
    "provincia": "AOSTA",
+   "affidamenti": 6
+  },
+  {
+   "provincia": "TORINO",
    "affidamenti": 3
   },
   {
@@ -66,7 +79,57 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "RIETI"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "CODEAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01193370077",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "IL VOLO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01144620570",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE INTEGRATA",
+     "cf": "01141050573",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152940571",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'ALBERO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01125700573",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CLARISSA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01152590574",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COMUNITA' TERAPEUTICA L'ANGOLO COOPERATIVA SOCIALE A R.L.",
+     "cf": "02020970360",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "RIETI",
+   "ruolo": "consorzio",
+   "altri": 8
   },
   {
    "cig": "A04A1C3654",
@@ -82,7 +145,9 @@
    "durata_gg": 366.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "AOSTA"
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9900110538",
@@ -98,7 +163,9 @@
    "durata_gg": 731.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "87769063F5",
@@ -114,7 +181,9 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8789473692",
@@ -130,7 +199,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "85847729F5",
@@ -146,7 +217,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "843262671C",
@@ -162,7 +235,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8324776E77",
@@ -178,7 +253,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8193499146",
@@ -194,7 +271,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "81231879F7",
@@ -210,7 +289,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7990612D9C",
@@ -226,7 +307,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "774810200B",
@@ -242,7 +325,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7338103A27",
@@ -258,7 +343,2931 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7142866F7A",
+   "data": "2017-07-12",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 712008.0,
+   "aggiudicato": 712008.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "71415945CD",
+   "data": "2017-07-12",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 127050.0,
+   "aggiudicato": 127050.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "713584800F",
+   "data": "2017-07-07",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 825825.0,
+   "aggiudicato": 825825.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "711869227A",
+   "data": "2017-06-22",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 649687.5,
+   "aggiudicato": 649687.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7101491FBF",
+   "data": "2017-06-09",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 493281.0,
+   "aggiudicato": 493281.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7101485ACD",
+   "data": "2017-06-08",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 191950.0,
+   "aggiudicato": 191950.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "71014795DB",
+   "data": "2017-06-06",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 818125.0,
+   "aggiudicato": 818125.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7100075F3A",
+   "data": "2017-06-05",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1491875.0,
+   "aggiudicato": 1491875.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "71000613B0",
+   "data": "2017-06-05",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 675881.0,
+   "aggiudicato": 675881.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7100047821",
+   "data": "2017-06-05",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 782032.0,
+   "aggiudicato": 782032.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "71000445A8",
+   "data": "2017-06-05",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1395226.0,
+   "aggiudicato": 1395226.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7100036F0B",
+   "data": "2017-06-05",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 288750.0,
+   "aggiudicato": 288750.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7097533D81",
+   "data": "2017-05-31",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 568391.0,
+   "aggiudicato": 568391.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "70975256E9",
+   "data": "2017-05-31",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 336880.0,
+   "aggiudicato": 336880.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7097514DD3",
+   "data": "2017-05-31",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 391360.0,
+   "aggiudicato": 391360.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7097494D52",
+   "data": "2017-05-31",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 481113.0,
+   "aggiudicato": 481113.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7096104245",
+   "data": "2017-05-30",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 284625.0,
+   "aggiudicato": 284625.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7096095AD5",
+   "data": "2017-05-30",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 119969.0,
+   "aggiudicato": 119969.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "70960830F1",
+   "data": "2017-05-30",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 240625.0,
+   "aggiudicato": 240625.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "7096071708",
+   "data": "2017-05-30",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 96250.0,
+   "aggiudicato": 96250.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "69495684EF",
+   "data": "2017-02-02",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI MIGRANTI",
+   "amministrazione": "PREFETTURA DI LODI",
+   "ente": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11619300.0,
+   "aggiudicato": 11585604.03,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTERAZIONI - SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE SIGLABILE: INTERAZIONI S.C.S. - IMPRESA SOCIALE  O  INTERAZIONI S.C.S.",
+     "cf": "11510340018",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE PROGETTO INSIEME",
+     "cf": "92512140150",
+     "ruolo": null
+    },
+    {
+     "nome": "M.T.G. SOCIETA' COOPERATIVA",
+     "cf": "03964900165",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IL GABBIANO ASSOCIAZIONE",
+     "cf": "07124640157",
+     "ruolo": null
+    },
+    {
+     "nome": "PARADISO ACCOGLIENZA ED INTEGRAZIONE SRL",
+     "cf": "03180080966",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MOVIMENTO LOTTA FAME NEL MONDO",
+     "cf": "09429130967",
+     "ruolo": null
+    },
+    {
+     "nome": "DL SERVIZI SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "05252550966",
+     "ruolo": null
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' ALFAOMEGA",
+     "cf": "07255010154",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE EMMAUS ONLUS",
+     "cf": "92538170157",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L. IN LIQUIDAZIONE",
+     "cf": "02652620184",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA FRANCESCA CABRINI SRL SOCIETA' BENEFIT IN BREVE SFC SRL SOC IETA' BENEFIT",
+     "cf": "09608450962",
+     "ruolo": null
+    },
+    {
+     "nome": "IL MELOGRANO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "12874300150",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A.R.L.",
+     "cf": "03501840825",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPA S.R.L.",
+     "cf": "04877530156",
+     "ruolo": null
+    },
+    {
+     "nome": "LO SCUDO CENTRO EVANGELICO DI VOLONTARIATO",
+     "cf": "97510800150",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMOBILIARE SANMAURIZIO S.R.L.",
+     "cf": "02282880034",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE BIRICC@ - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02272010345",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": "capogruppo",
+   "altri": 22
+  },
+  {
+   "cig": "683648805F",
+   "data": "2016-10-22",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19194770.0,
+   "aggiudicato": 13027846.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LE SOLEIL SOCIETA' COOPERATIVA SOCIALE SIGLABILE LE SOLEIL SOC. COOP. SOCIALE",
+     "cf": "01069810073",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 8
   },
   {
    "cig": "6791345B2D",
@@ -274,7 +3283,65 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6788758453",
+   "data": "2016-08-22",
+   "oggetto": "GESTIONE CENTRO DI ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI TORINO",
+   "ente": "NUVOLA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 235900.0,
+   "aggiudicato": 235900.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUVOLA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02391940026",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTISERVICE SOCIETA' COOPERATIVA IN LIQUIDAZIONE SIGLABILE MULTISERVICE S.C. IN LIQUIDAZIONE",
+     "cf": "01202320071",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "MARYPOPPINS - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "07919480017",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ARGONAUTI SOCIETA' COOPERATIVA SOCIALE ONLUS SIGLABILE GLI ARGONAUTI S.C.S. ONLUS",
+     "cf": "07781380014",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "6738517025",
@@ -290,7 +3357,391 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AOSTA"
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6586501890",
+   "data": "2016-02-10",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE A RIVAROLO CANAVESE E DINTORNI",
+   "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI TORINO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2397500.0,
+   "aggiudicato": 1324482.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "G.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.T. - S.C.S.",
+     "cf": "09113370010",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MASTROPIETRO & C. ONLUS",
+     "cf": "92502860015",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "65864996EA",
+   "data": "2016-02-10",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE A IVREA E DINTORNI",
+   "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI TORINO",
+   "ente": "NUVOLA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2397500.0,
+   "aggiudicato": 2300754.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUVOLA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02391940026",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTISERVICE SOCIETA' COOPERATIVA IN LIQUIDAZIONE SIGLABILE MULTISERVICE S.C. IN LIQUIDAZIONE",
+     "cf": "01202320071",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "MARYPOPPINS - SOCIETA' COOPERATIVA SOCIALE ETS",
+     "cf": "07919480017",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ARGONAUTI SOCIETA' COOPERATIVA SOCIALE ONLUS SIGLABILE GLI ARGONAUTI S.C.S. ONLUS",
+     "cf": "07781380014",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "6556509A61",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - LEONE ROSSO",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 600600.0,
+   "aggiudicato": 600600.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6556430930",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - LA SORGENTE",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 552552.0,
+   "aggiudicato": 552552.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6556402217",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - CARITAS",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 229320.0,
+   "aggiudicato": 229320.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6732418715",
+   "data": "2015-10-06",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - SECONDO SEMESTRE 2016",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2756320.0,
+   "aggiudicato": 2756320.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "6416199EE6",
+   "data": "2015-10-06",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PRIMO SEMESTRE 2016",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5482680.0,
+   "aggiudicato": 1654161.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "633450353D",
@@ -306,7 +3757,65 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6277733527",
+   "data": "2015-06-04",
+   "oggetto": "RICERCA DI OPERATORI ECONOMICI PER LA PARTECIPAZIONE AD UNA PROCEDURA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIO",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 834015.0,
+   "aggiudicato": 612178.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "61269918EA",
@@ -322,7 +3831,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AOSTA"
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 32
 }

@@ -1,10 +1,15 @@
 {
  "nome": "COOPERATIVA SOCIALE CESDI ONLUS",
  "cf": "01836810497",
- "affidamenti": 1,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 3,
+ "diretti": 1,
+ "quota_diretti": 33.3,
  "per_anno": {
+  "2017": {
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 0,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "LIVORNO",
-   "affidamenti": 1
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -32,7 +37,232 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6792511D63",
+   "data": "2017-09-08",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI LIVORNO",
+   "ente": "COOPERATIVA SOCIALE CESDI ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 394541.75,
+   "aggiudicato": 394541.75,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE CESDI ONLUS",
+     "cf": "01836810497",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DI SAN VINCENZO",
+     "cf": "01774990491",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": null
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS LIVORNO ONLUS",
+     "cf": "92089340498",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' ONLUS",
+     "cf": "80004680494",
+     "ruolo": null
+    },
+    {
+     "nome": "CG - SRL",
+     "cf": "01835630490",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO LOCALE DI PIOMBINO",
+     "cf": "01775180498",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOCO CITTA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01237470495",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "CESDI - CENTRO SERVIZI PER DONNE IMMIGRATE",
+     "cf": "92056620492",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LIVORNO",
+   "ruolo": "capogruppo",
+   "altri": 14
+  },
+  {
+   "cig": "7001147944",
+   "data": "2017-03-03",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI LIVORNO",
+   "ente": "COOPERATIVA SOCIALE CESDI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 34619410.5,
+   "aggiudicato": 34619410.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE CESDI ONLUS",
+     "cf": "01836810497",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "XENIA OSPITALITA'",
+     "cf": "92084910535",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCISOLIDARIETA' BASSA VAL DI CECINA APS",
+     "cf": "92056500496",
+     "ruolo": null
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI LIVORNO",
+     "cf": "00100460492",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO LOCALE DI PIOMBINO",
+     "cf": "01775180498",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE HOMODIOGENE",
+     "cf": "92084020533",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOCO CITTA' SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01237470495",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA COMITATO DI SAN VINCENZO",
+     "cf": "01774990491",
+     "ruolo": null
+    },
+    {
+     "nome": "CG - SRL",
+     "cf": "01835630490",
+     "ruolo": null
+    },
+    {
+     "nome": "OLTREILMARE SRL",
+     "cf": "01819990498",
+     "ruolo": null
+    },
+    {
+     "nome": "SAN BENEDETTO COOPERATIVA  SOCIALE ONLUS",
+     "cf": "01253470494",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ARTICOLO 2",
+     "cf": "90036980499",
+     "ruolo": null
+    },
+    {
+     "nome": "PUNTO DI PARTENZA",
+     "cf": "91025700484",
+     "ruolo": null
+    },
+    {
+     "nome": "ODISSEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02095140469",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE OPERA TRINITARIA S.R.L.",
+     "cf": "01092340312",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI SOLIDARIETA' ONLUS",
+     "cf": "80004680494",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS LIVORNO ONLUS",
+     "cf": "92089340498",
+     "ruolo": null
+    },
+    {
+     "nome": "MC MULTICONS CONSORZIO MULTISERVIZI CONSORZIO STABILE SOCIETA' CONSORTILE A RESPONSABILITA' LIMITATA",
+     "cf": "05654570489",
+     "ruolo": null
+    },
+    {
+     "nome": "CESDI - CENTRO SERVIZI PER DONNE IMMIGRATE",
+     "cf": "92056620492",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LIVORNO",
+   "ruolo": "capogruppo",
+   "altri": 20
   }
- ]
+ ],
+ "condivisi": 2
 }

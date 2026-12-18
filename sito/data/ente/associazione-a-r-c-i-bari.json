@@ -1,10 +1,15 @@
 {
  "nome": "ASSOCIAZIONE A.R.C.I. BARI",
  "cf": "80013920725",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
    "affidamenti": 1,
    "diretti": 0,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "BARI",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,54 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE A.R.C.I. BARI",
+     "cf": "80013920725",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "7010217612",
+   "data": "2017-03-15",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL PROGETTO SPRAR - SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI, PER IL PERIODO 2017/2019 DA REALIZZARSI A FAVORE DI 15 OSPITI SUL",
+   "amministrazione": "COMUNE DI GIOVINAZZO",
+   "ente": "ASSOCIAZIONE A.R.C.I. BARI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 439948.0,
+   "aggiudicato": 439948.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE A.R.C.I. BARI",
+     "cf": "80013920725",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

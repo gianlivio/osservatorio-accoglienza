@@ -1,29 +1,126 @@
 {
  "nome": "MAGO MERLINO ONLUS",
  "cf": "92007880799",
- "affidamenti": 1,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2017": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "CATANZARO",
-   "affidamenti": 1
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "70548473EA",
+   "data": "2017-04-28",
+   "oggetto": "PROGETTO SPRAR TERRE SORELLE 2017-2019",
+   "amministrazione": "CUC COMUNE MARCELLINARA-COMUNE MIGLIERINA",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1092758.92,
+   "aggiudicato": 1092758.92,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS",
+     "cf": "92001590790",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGO MERLINO ONLUS",
+     "cf": "92007880799",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "696763631F",
+   "data": "2017-04-13",
+   "oggetto": "PROGETTO SPRAR ANNUALITÀ 2017 - 2019, CATEGORIA 'ORDINARI'",
+   "amministrazione": "CENTRALE UNICA DI COMMITTENZA LAMEZIA TERME - SOVERIA MANNELLI",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1639562.5,
+   "aggiudicato": 1355077.96,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS -",
+     "cf": "02243290794",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGO MERLINO ONLUS",
+     "cf": "92007880799",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 4
+  },
   {
    "cig": "7330903488",
    "data": "2016-12-22",
    "oggetto": "PROROGA TECNICA PROGETTO SPRAR TERRE SORELLE (1.1.2017 - 31.7.2017)",
    "amministrazione": "CUC COMUNE MARCELLINARA-COMUNE MIGLIERINA",
-   "ente": "MAGO MERLINO ONLUS",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -32,7 +129,38 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MAGO MERLINO ONLUS",
+     "cf": "92007880799",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS -",
+     "cf": "02243290794",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 3
 }

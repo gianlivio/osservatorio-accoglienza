@@ -1,22 +1,22 @@
 {
  "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
  "cf": "91082420117",
- "affidamenti": 11,
- "diretti": 1,
- "quota_diretti": 9.1,
+ "affidamenti": 23,
+ "diretti": 4,
+ "quota_diretti": 17.4,
  "per_anno": {
   "2015": {
-   "affidamenti": 3,
+   "affidamenti": 6,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2016": {
-   "affidamenti": 3,
-   "diretti": 1,
-   "quota_diretti": 33.3
+   "affidamenti": 9,
+   "diretti": 4,
+   "quota_diretti": 44.4
   },
   "2017": {
-   "affidamenti": 5,
+   "affidamenti": 8,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "LA SPEZIA",
-   "affidamenti": 11
+   "affidamenti": 23
   }
  ],
  "contratti": [
@@ -42,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "715892649F",
@@ -58,14 +60,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7158917D2F",
    "data": "2017-07-20",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 AGOSTO -31 DICEMBRE 2017",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -74,7 +78,135 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "7156890476",
+   "data": "2017-07-20",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 AGOSTO -31 DICEMBRE 2017",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 85655.52,
+   "aggiudicato": 85655.52,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "7156863E2B",
+   "data": "2017-07-20",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 AGOSTO -31 DICEMBRE 2017",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 53534.7,
+   "aggiudicato": 53534.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "7029800679",
+   "data": "2017-03-27",
+   "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PERIODO 1 APRILE - 31 AGOSTO 2017",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 278380.44,
+   "aggiudicato": 221976.56,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7029245C77",
@@ -90,7 +222,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7029167C19",
@@ -106,7 +240,91 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7065036C22",
+   "data": "2016-12-27",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 4496800.0,
+   "aggiudicato": 4496800.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "6843257253",
+   "data": "2016-10-20",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRIODO 1 NOVEMBRE 2016 - 31 MARZO 2017",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 274741.48,
+   "aggiudicato": 274741.48,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "684320790E",
@@ -122,14 +340,139 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6678062F15",
+   "data": "2016-07-27",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2693040.0,
+   "aggiudicato": 2693040.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6691523377",
+   "data": "2016-05-19",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 80127.0,
+   "aggiudicato": 80127.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "6644517CE0",
+   "data": "2016-03-23",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1 APRILE - 16 MAGGIO 2016",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 69230.0,
+   "aggiudicato": 69320.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "6644498D32",
    "data": "2016-03-23",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1 APRILE - 16 MAGGIO 2016 ATI",
    "amministrazione": "PREFETTURA DI LA SPEZIA",
-   "ente": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -138,7 +481,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "664427987A",
@@ -154,7 +512,55 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "65629952CE",
+   "data": "2016-01-25",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5775000.0,
+   "aggiudicato": 2773167.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MA.RIS. COOPERATIVA SOCIALE",
+     "cf": "00973310113",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 4
   },
   {
    "cig": "65072153B1",
@@ -170,7 +576,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6495375902",
+   "data": "2015-11-30",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PERIODO 1 DICEMBRE 2015 -31 MARZO 2016",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 183610.0,
+   "aggiudicato": 183610.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "6495361D73",
@@ -186,7 +625,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6412709EDC",
+   "data": "2015-09-08",
+   "oggetto": "SERVIZIO DI ACCOGLIENZQA MIGRANTI",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 152100.0,
+   "aggiudicato": 152100.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "6412702917",
@@ -202,7 +674,51 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "LA SPEZIA"
+   "provincia": "LA SPEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6125154CF8",
+   "data": "2015-02-18",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI LA SPEZIA",
+   "ente": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2261875.0,
+   "aggiudicato": 2041760.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE MONDO NUOVO CARITAS",
+     "cf": "91070270110",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE MONDO APERTO",
+     "cf": "01165410117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DELLA SPEZIA-ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "91082420117",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA PICCOLA MATITA - COOPERATIVA SOCIALE",
+     "cf": "01376850119",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LA SPEZIA",
+   "ruolo": "mandante",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 14
 }

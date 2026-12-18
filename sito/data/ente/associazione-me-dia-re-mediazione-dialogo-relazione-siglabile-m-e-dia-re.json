@@ -1,24 +1,34 @@
 {
  "nome": "ASSOCIAZIONE ME.DIA.RE.  MEDIAZIONE DIALOGO RELAZIONE SIGLABILE M E.DIA.RE.",
  "cf": "08273720014",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "TORINO",
+   "affidamenti": 1
+  }
+ ],
  "contratti": [
   {
    "cig": "84703111C3",
    "data": "2020-10-25",
    "oggetto": "PROCEDURA NEGOZIATA AI SENSI ART. 63 COMMA 5 DEL D.LGS. 50/2016 PER IL SERVIZIO DI ACCOGLIENZA RESIDENZIALE RICHIEDENTI ASILO E TITOLARI DI PROTEZIONE INTERNAZIONALE O UMANITARIA C",
    "amministrazione": "COMUNE DI TORINO",
-   "ente": "ASSOCIAZIONE ME.DIA.RE.  MEDIAZIONE DIALOGO RELAZIONE SIGLABILE M E.DIA.RE.",
+   "ente": "ESSERCI COOPERATIVA",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -27,7 +37,64 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ME.DIA.RE.  MEDIAZIONE DIALOGO RELAZIONE SIGLABILE M E.DIA.RE.",
+     "cf": "08273720014",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE FRANTZ FANON ETS",
+     "cf": "97576350017",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "7144043AC6",
+   "data": "2017-07-28",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER RIFUGIATI E/O RICHIEDENTI PROTEZIONE INTERNAZIONALE O UMANITARIA CON DISAGIO MENTALE",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 790500.0,
+   "aggiudicato": 775661.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE FRANTZ FANON ETS",
+     "cf": "97576350017",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ME.DIA.RE.  MEDIAZIONE DIALOGO RELAZIONE SIGLABILE M E.DIA.RE.",
+     "cf": "08273720014",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 2
 }

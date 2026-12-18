@@ -1,23 +1,59 @@
 {
  "nome": "VIALE K ODV",
  "cf": "93018890389",
- "affidamenti": 1,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 2,
+ "diretti": 1,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2024": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "FERRARA",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "B35CB6A96C",
+   "data": "2024-10-09",
+   "oggetto": "ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 11230320.0,
+   "aggiudicato": 11230320.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ECCOCI - SOCIETA' COOPERATIVA",
+     "cf": "01993980380",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VIALE K ODV",
+     "cf": "93018890389",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
   {
    "cig": "B19DE27787",
    "data": "2024-05-13",
@@ -32,7 +68,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

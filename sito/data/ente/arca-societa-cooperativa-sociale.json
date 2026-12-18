@@ -1,20 +1,25 @@
 {
  "nome": "ARCA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02597940606",
- "affidamenti": 2,
- "diretti": 2,
- "quota_diretti": 100.0,
+ "affidamenti": 5,
+ "diretti": 4,
+ "quota_diretti": 80.0,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2018": {
-   "affidamenti": 2,
-   "diretti": 2,
+   "affidamenti": 4,
+   "diretti": 4,
    "quota_diretti": 100.0
   }
  },
  "province": [
   {
    "provincia": "CASERTA",
-   "affidamenti": 2
+   "affidamenti": 5
   }
  ],
  "contratti": [
@@ -23,7 +28,7 @@
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - COOP. SOC. ARCA",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -32,14 +37,166 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02597940606",
+     "ruolo": null
+    },
+    {
+     "nome": "ESCULAPIO COOPERATIVA SOCIALE",
+     "cf": "07062211219",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ALI COOPERATIVA SOCIALE",
+     "cf": "08295761210",
+     "ruolo": null
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7573080F4D",
+   "data": "2018-07-13",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - SERVIZI AL RAIAN",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 280195.0,
+   "aggiudicato": 280195.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "ESCULAPIO COOPERATIVA SOCIALE",
+     "cf": "07062211219",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ALI COOPERATIVA SOCIALE",
+     "cf": "08295761210",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02597940606",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7573058D26",
+   "data": "2018-07-13",
+   "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI LE ALI - PANDORA",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 194880.0,
+   "aggiudicato": 194880.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESCULAPIO COOPERATIVA SOCIALE",
+     "cf": "07062211219",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ALI COOPERATIVA SOCIALE",
+     "cf": "08295761210",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02597940606",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "7573018C24",
    "data": "2018-07-13",
    "oggetto": "STIPULA CONVENZIONE ATTUAZIONE ACCORDO QUADRO ACCOGLIENZA MIGRANTI ANNO 2018 - ATI LA VELA -PROMETEO-XENIA",
    "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
-   "ente": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -48,7 +205,104 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CASERTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02597940606",
+     "ruolo": null
+    },
+    {
+     "nome": "ESCULAPIO COOPERATIVA SOCIALE",
+     "cf": "07062211219",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ALI COOPERATIVA SOCIALE",
+     "cf": "08295761210",
+     "ruolo": null
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "732760963C",
+   "data": "2017-12-22",
+   "oggetto": "SERVIZIO ACCOGLIENZA N. 530 CITTADINI STRANIERI RICHIEDENTI ASILO LOTTO N. 5",
+   "amministrazione": "MINISTERO INTERNO PREFETTURA CASERTA",
+   "ente": "LA VELA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4266288.0,
+   "aggiudicato": 32.48,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA VELA COOPERATIVA SOCIALE",
+     "cf": "05663991213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESCULAPIO COOPERATIVA SOCIALE",
+     "cf": "07062211219",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI ALRAIAN S.R.L.",
+     "cf": "04276740612",
+     "ruolo": null
+    },
+    {
+     "nome": "LE ALI COOPERATIVA SOCIALE",
+     "cf": "08295761210",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02597940606",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04092840612",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PROMETEO COOPERATIVA SOCIALE",
+     "cf": "04148020615",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CASERTA",
+   "ruolo": null,
+   "altri": 6
   }
- ]
+ ],
+ "condivisi": 5
 }

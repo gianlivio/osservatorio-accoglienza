@@ -52,7 +52,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B923DB21E9",
@@ -68,7 +70,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B865372C8A",
@@ -84,7 +88,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B359388BBC",
@@ -100,7 +106,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI PISA - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "93081060506",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PISA",
+   "ruolo": "singolo",
+   "altri": 1
   },
   {
    "cig": "9495679234",
@@ -116,7 +137,9 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "892369306D",
@@ -132,7 +155,9 @@
    "durata_gg": 92.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PISA"
+   "provincia": "PISA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8704076EBA",
@@ -148,7 +173,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8704074D14",
@@ -164,7 +191,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "87040709C8",
@@ -180,7 +209,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "861650440A",
@@ -196,7 +227,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "689456248C",
@@ -212,7 +245,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -1,12 +1,12 @@
 {
  "nome": "RIVER EQUIPE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02228230211",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2021": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -14,10 +14,46 @@
  "province": [
   {
    "provincia": "BOLZANO",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "8896485BA9",
+   "data": "2021-10-21",
+   "oggetto": "SERVIZIO SOCIALE MULTIZONALE PER PROFUGHI - ASSISTENZA UMANITARIA AL BRENNERO",
+   "amministrazione": "BEZIRSGEMEINSCHAFT WIPPTAL",
+   "ente": "ASSOCIAZIONE  VOLONTARIUS",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 600040.5,
+   "aggiudicato": 395560.5,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE  VOLONTARIUS",
+     "cf": "94067470214",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CARITAS DIOCESI BOLZANO-BRESSANONE",
+     "cf": "80003290212",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIVER EQUIPE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02228230211",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLZANO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
   {
    "cig": "8822552839",
    "data": "2021-07-09",
@@ -32,7 +68,10 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLZANO"
+   "provincia": "BOLZANO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

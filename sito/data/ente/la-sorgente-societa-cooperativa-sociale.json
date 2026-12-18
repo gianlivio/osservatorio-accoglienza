@@ -1,23 +1,28 @@
 {
  "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "00540380078",
- "affidamenti": 18,
- "diretti": 13,
- "quota_diretti": 72.2,
+ "affidamenti": 36,
+ "diretti": 27,
+ "quota_diretti": 75.0,
  "per_anno": {
   "2015": {
-   "affidamenti": 3,
+   "affidamenti": 5,
    "diretti": 1,
-   "quota_diretti": 33.3
+   "quota_diretti": 20.0
   },
   "2016": {
-   "affidamenti": 2,
-   "diretti": 1,
-   "quota_diretti": 50.0
+   "affidamenti": 5,
+   "diretti": 3,
+   "quota_diretti": 60.0
+  },
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 8,
-   "diretti": 8,
+   "affidamenti": 18,
+   "diretti": 18,
    "quota_diretti": 100.0
   },
   "2021": {
@@ -25,30 +30,75 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2023": {
    "affidamenti": 3,
    "diretti": 3,
    "quota_diretti": 100.0
   },
   "2024": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "AOSTA",
-   "affidamenti": 7
+   "affidamenti": 11
+  },
+  {
+   "provincia": "FERMO",
+   "affidamenti": 10
   }
  ],
  "contratti": [
+  {
+   "cig": "B501A9A6E1",
+   "data": "2024-12-27",
+   "oggetto": "AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL DECRETO LEGISLATIVO 31.3.2023, N. 36, DELLO SPORTELLO VOCE DI COLORI DEDICATO ALL'ACCOGLIENZA E ACCOMPAGNAMENTO D",
+   "amministrazione": "REGIONE AUTONOMA VALLE D'AOSTA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 138849.7,
+   "aggiudicato": 138849.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ESPRIT A' L'ENVERS SOCIETA'  COOPERATIVA SOCIALE SIGLABILE IN L'ESPRIT A' L'ENVERS S.C.S.",
+     "cf": "00603500075",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENAIP VALLEE' D'AOSTE SOCIETA' COOPERATIVA SOCIALE ABBREVIATA ENAIP VDA S.C.S.",
+     "cf": "00587160078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
   {
    "cig": "B21B4F69A9",
    "data": "2024-06-17",
    "oggetto": "RAVDA - CAS",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -57,14 +107,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AOSTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9932449435",
    "data": "2023-06-28",
    "oggetto": "PROROGA TECNICA EX ART. 106, C. 11 DLGS 50/2016 SERVIZIO GESTIONE SPRAR/SAI DAL 01/07/2023 AL 31/12/2023",
    "amministrazione": "COMUNE DI SAINT VINCENT",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -73,14 +138,29 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AOSTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9703009853",
    "data": "2023-03-02",
    "oggetto": "SERVIZIO DI GESTIONE DI CENTRI DI ACCOGLIENZACOSTITUITI DA SINGOLE UNITÀ ABITATIVE, SITUATI NEL TERRITORIO DELLA REGIONE VALLE D'AOSTA, IN FAVORE DI N. 46 PROFUGHI UCRAINI IN FUGA ",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -89,14 +169,29 @@
    "durata_gg": 303.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9642990F12",
    "data": "2023-01-01",
    "oggetto": "SERVIZIO DI GESTIONE DI CENTRI DI ACCOGLIENZA DI CUI ALL'ART. 11 DEL D.LGS 142/2015, COSTITUITI DA SINGOLE UNITÀ ABITATIVE, SITUATI NEL TERRITORIO DELLA REGIONE VALLE D'AOSTA, IN F",
    "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -105,14 +200,60 @@
    "durata_gg": 62.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AOSTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "9138308253",
+   "data": "2022-03-10",
+   "oggetto": "INTEGRAZIONE EX ART. 106, C. 12 DLGS 50/2016 SERVIZIO GESTIONE SPRAR/SAI PROFUGLI AFGHANI",
+   "amministrazione": "COMUNE DI SAINT VINCENT",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 199618.0,
+   "aggiudicato": 199618.0,
+   "durata_gg": 485.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "85493857AF",
    "data": "2021-01-04",
    "oggetto": "PROGETTO PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DI RICHIEDENTI/TOTOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DEL SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI ",
    "amministrazione": "COMUNE DI SAINT VINCENT",
-   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -121,7 +262,706 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AOSTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "75113978E3",
+   "data": "2018-06-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 809970.0,
+   "aggiudicato": 809970.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "75112618A8",
+   "data": "2018-06-12",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1036518.0,
+   "aggiudicato": 1036518.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511602211",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 144236.0,
+   "aggiudicato": 144236.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511597DED",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 159224.56,
+   "aggiudicato": 159224.56,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "75115918FB",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 749000.0,
+   "aggiudicato": 749000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511559E91",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 231120.0,
+   "aggiudicato": 231120.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511514970",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 756490.0,
+   "aggiudicato": 756490.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511465103",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 239684.28,
+   "aggiudicato": 239684.28,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "7511452647",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1011150.0,
+   "aggiudicato": 1011150.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
   },
   {
    "cig": "8789514867",
@@ -137,7 +977,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "85848298FF",
@@ -153,7 +1008,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "843266032C",
@@ -169,7 +1039,53 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8324824616",
+   "data": "2018-01-01",
+   "oggetto": "PROROGA GESTIONE SERVIZI ACCOGLIENZA CITTADINI STRANIERI - 1/06/2020-15/09/2020 - ATI LA SORGENTE TRAIT D'UNION",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 76505.0,
+   "aggiudicato": 76505.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "81935245E6",
@@ -185,7 +1101,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "8123207A78",
@@ -201,7 +1132,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "7990652E9E",
@@ -217,7 +1163,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7748134A70",
@@ -233,7 +1194,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "73380942BC",
@@ -249,7 +1225,164 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "7253312669",
+   "data": "2017-10-27",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI EXTRACOMUNITARI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE PRESSO STRUTTURE UBICATE NELLA PROVINCIA DI FERMO INDIVIDUATE ",
+   "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 10747952.0,
+   "aggiudicato": 5137392.84,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "683648805F",
+   "data": "2016-10-22",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE 2017",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19194770.0,
+   "aggiudicato": 13027846.6,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LE SOLEIL SOCIETA' COOPERATIVA SOCIALE SIGLABILE LE SOLEIL SOC. COOP. SOCIALE",
+     "cf": "01069810073",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 8
   },
   {
    "cig": "6765770A05",
@@ -265,7 +1398,124 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AOSTA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6556509A61",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - LEONE ROSSO",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 600600.0,
+   "aggiudicato": 600600.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6556430930",
+   "data": "2016-02-05",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI - PRIMO SEMESTRE 2016 - LA SORGENTE",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 552552.0,
+   "aggiudicato": 552552.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "6556402217",
@@ -281,7 +1531,103 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "AOSTA"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "6732418715",
+   "data": "2015-10-06",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - SECONDO SEMESTRE 2016",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2756320.0,
+   "aggiudicato": 2756320.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 7
   },
   {
    "cig": "6416199EE6",
@@ -297,7 +1643,47 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "63346541DA",
@@ -313,7 +1699,78 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "6277733527",
+   "data": "2015-06-04",
+   "oggetto": "RICERCA DI OPERATORI ECONOMICI PER LA PARTECIPAZIONE AD UNA PROCEDURA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DI CITTADINI STRANIERI RICHIEDENTI PROTEZIO",
+   "amministrazione": "REGIONE AUTONOMA DELLA VALLE D AOSTA SERVIZI PREFETTURA",
+   "ente": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA RISTRETTA DERIVANTE DA AVVISI CON CUI SI INDICE LA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 834015.0,
+   "aggiudicato": 612178.7,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE OPERE CARITAS ONLUS",
+     "cf": "91026220078",
+     "ruolo": null
+    },
+    {
+     "nome": "LEONE ROSSO SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "01154710071",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CO.SER.CO ONLUS",
+     "cf": "02655780100",
+     "ruolo": null
+    },
+    {
+     "nome": "ARC-EN-CIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01068540077",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "TRAIT D'UNION SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00584510077",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 6
   },
   {
    "cig": "6127068875",
@@ -329,7 +1786,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AOSTA"
+   "provincia": "AOSTA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 35
 }

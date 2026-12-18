@@ -1,9 +1,9 @@
 {
  "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
  "cf": "04846201210",
- "affidamenti": 5,
+ "affidamenti": 7,
  "diretti": 4,
- "quota_diretti": 80.0,
+ "quota_diretti": 57.1,
  "per_anno": {
   "2022": {
    "affidamenti": 1,
@@ -11,7 +11,7 @@
    "quota_diretti": 100.0
   },
   "2024": {
-   "affidamenti": 1,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "NAPOLI",
-   "affidamenti": 5
+   "affidamenti": 7
   }
  ],
  "contratti": [
@@ -42,7 +42,22 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "B7AE04F2D0",
@@ -58,7 +73,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7385C3BEF",
@@ -74,14 +91,103 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B376F593B6",
+   "data": "2024-10-17",
+   "oggetto": "ACCORDO QUADRO PER L'AFFIDAMENTO DELLE ATTIVITÀ DI ACCOGLIENZA INTEGRATA, SIA ORDINARIA SIA RELATIVO AMPLIAMENTO, NELL'AMBITO DELLA RETE SAI (SISTEMA ACCOGLIENZA INTEGRAZIONE) - 20",
+   "amministrazione": "COMUNE DI NAPOLI",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3256420.5,
+   "aggiudicato": 2373172.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EVENTI SOCIALI SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "95077750636",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO.RE.(COOPERAZIONE E RECIPROCITA')- CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07721970635",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "mandante",
+   "altri": 6
+  },
+  {
+   "cig": "B35537E2FD",
+   "data": "2024-10-09",
+   "oggetto": "GARA EUROPEA A PROCEDURA TELEMATICA APERTA PER LA SELEZIONE DEL SOGGETTO ATTUATORE AI FINI DELL’AFFIDAMENTO, PER LA PROSECUZIONE, DEI SERVIZI DI ACCOGLIENZA, TUTELA, INTEGRAZIONE D",
+   "amministrazione": "COMUNE DI PROCIDA",
+   "ente": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1103458.13,
+   "aggiudicato": 1015181.36,
+   "durata_gg": 25.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DAFNE - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETT ORE IN FORMA ABBREVIATA DAFNE SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "04495081210",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "ausiliaria"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "ausiliaria",
+   "altri": 1
   },
   {
    "cig": "B27F32675F",
    "data": "2024-07-19",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL?ART. 11 DEL D.LGS. 142/2015 NEL TERRITO",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO",
-   "ente": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+   "ente": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -90,7 +196,37 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "GESCO CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA COOPERATIVA SOCIAL E",
+     "cf": "06317480637",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIET?? COOPERATIVA A.R.L. CRESCERE INSIEME",
+     "cf": "07462780631",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "GAMA S.R.L.",
+     "cf": "04048690616",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "singolo",
+   "altri": 4
   },
   {
    "cig": "A06D66D012",
@@ -106,7 +242,23 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "NAPOLI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DEMETRA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "04846201210",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
+     "cf": "94195150639",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "NAPOLI",
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 5
 }

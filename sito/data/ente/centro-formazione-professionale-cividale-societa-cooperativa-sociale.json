@@ -1,24 +1,34 @@
 {
  "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01905060305",
- "affidamenti": 8,
+ "affidamenti": 11,
  "diretti": 4,
- "quota_diretti": 50.0,
+ "quota_diretti": 36.4,
  "per_anno": {
   "2015": {
    "affidamenti": 4,
    "diretti": 2,
    "quota_diretti": 50.0
   },
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2019": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2022": {
+  "2021": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2024": {
    "affidamenti": 1,
@@ -34,7 +44,7 @@
  "province": [
   {
    "provincia": "UDINE",
-   "affidamenti": 3
+   "affidamenti": 5
   },
   {
    "provincia": "PORDENONE",
@@ -64,7 +74,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B13A975F1C",
@@ -80,7 +92,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRIESTE"
+   "provincia": "TRIESTE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9229071651",
@@ -96,7 +110,111 @@
    "durata_gg": 869.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "91449993E9",
+   "data": "2022-03-25",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8300000.0,
+   "aggiudicato": 7989063.0,
+   "durata_gg": 975.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    },
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01905060305",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+     "cf": "80002170308",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HANNA HOUSE",
+     "cf": "02874500305",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO CARITAS DELL'ARCIDIOCESI DI UDINE ONLUS",
+     "cf": "94015330304",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "88075414C2",
+   "data": "2021-07-07",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 17538740.0,
+   "aggiudicato": 13860070.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AEDIS SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02870950306",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+     "cf": "80002170308",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    },
+    {
+     "nome": "ISTITUTO SALESIANO G. BEARZI",
+     "cf": "00467590303",
+     "ruolo": null
+    },
+    {
+     "nome": "O.I.K.O.S.-ORGANIZATION FOR INTERNATIONAL KOOPERATION AND SOLIDARITY-ONLUS",
+     "cf": "94092400301",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01905060305",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "80465406DD",
@@ -112,7 +230,55 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7445431407",
+   "data": "2018-04-12",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI UDINE",
+   "ente": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11179200.0,
+   "aggiudicato": 11179200.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CASA DELL'IMMACOLATA DI DON EMILIO DE ROJA",
+     "cf": "80002170308",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA ANGELA MERICI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02085870307",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA VIARTE ONLUS",
+     "cf": "90002710300",
+     "ruolo": null
+    },
+    {
+     "nome": "ISTITUTO SALESIANO G. BEARZI",
+     "cf": "00467590303",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO FORMAZIONE PROFESSIONALE CIVIDALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01905060305",
+     "ruolo": null
+    }
+   ],
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 4
   },
   {
    "cig": "656997962E",
@@ -128,7 +294,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "UDINE"
+   "provincia": "UDINE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8099714F6D",
@@ -144,7 +312,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6563044B3B",
@@ -160,7 +330,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PORDENONE"
+   "provincia": "PORDENONE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6487597667",
@@ -176,7 +348,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "GORIZIA"
+   "provincia": "GORIZIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

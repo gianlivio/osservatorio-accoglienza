@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 10,
    "canale_ente_locale": 1,
-   "enti_gestori": 9,
+   "enti_gestori": 34,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -39,7 +39,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 1,
    "canale_ente_locale": 2,
-   "enti_gestori": 3,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -126,7 +126,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 5,
    "canale_ente_locale": 5,
-   "enti_gestori": 6,
+   "enti_gestori": 12,
    "copertura_vincitore": 80.0,
    "copertura_esito": 100.0
   },
@@ -305,9 +305,19 @@
    "affidamenti": 2
   },
   {
+   "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+   "cf": "03747970014",
+   "affidamenti": 2
+  },
+  {
    "nome": "INTEGRA COOPERATIVA SOCIALE",
    "cf": "00929870251",
    "affidamenti": 2
+  },
+  {
+   "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "02510020049",
+   "affidamenti": 1
   },
   {
    "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
@@ -315,28 +325,28 @@
    "affidamenti": 1
   },
   {
+   "nome": "INSIEME A VOI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "cf": "02321580041",
+   "affidamenti": 1
+  },
+  {
+   "nome": "MOMO - SOC. COOP. SOCIALE",
+   "cf": "02892580040",
+   "affidamenti": 1
+  },
+  {
+   "nome": "COOPERATIVA SOCIALE ALICE - ONLUS - SOCIETA' COOPERATIVA A RESPONSABILITA' LIMITATA",
+   "cf": "00973250046",
+   "affidamenti": 1
+  },
+  {
+   "nome": "IL GINEPRO - SOCIETA' COOPERATIVA SOCIALE - ONLUS SIGLABILE IL GINEPRO S.C.S. - ONLUS",
+   "cf": "02126970041",
+   "affidamenti": 1
+  },
+  {
    "nome": "DUMIA SOCIETA' COOPERATIVA SOCIALE  O.N.L.U.S.",
    "cf": "00725940258",
-   "affidamenti": 1
-  },
-  {
-   "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
-   "cf": "02616260283",
-   "affidamenti": 1
-  },
-  {
-   "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
-   "cf": "01178130256",
-   "affidamenti": 1
-  },
-  {
-   "nome": "LAB.IN.S. SOCIETA' COOPERATIVA IMPRESA SOCIALE",
-   "cf": "10850930016",
-   "affidamenti": 1
-  },
-  {
-   "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
-   "cf": "03747970014",
    "affidamenti": 1
   }
  ],
@@ -482,7 +492,7 @@
    "data": "2024-10-16",
    "oggetto": "COSTITUISCE OGGETTO DELLA PRESENTE PROCEDURA DI GARA, L’AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI CITTADINI STRANIERI, PRESENTI SUL TERRITORIO DEL PROGETTO SAI CUNEO, ATTRAVERSO LA",
    "amministrazione": "COMUNE DI CUNEO",
-   "ente": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+   "ente": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -490,7 +500,45 @@
    "aggiudicato": 8752282.7,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INSIEME A VOI SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "02321580041",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ALICE - ONLUS - SOCIETA' COOPERATIVA A RESPONSABILITA' LIMITATA",
+     "cf": "00973250046",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "IL GINEPRO - SOCIETA' COOPERATIVA SOCIALE - ONLUS SIGLABILE IL GINEPRO S.C.S. - ONLUS",
+     "cf": "02126970041",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B22DCFE49A",
@@ -722,7 +770,7 @@
    "data": "2017-06-23",
    "oggetto": "AFFIDAMENTO DELLE ATTIVITA' DI CO-PROGETTAZIONE ED EVENTUALE SUCCESSIVA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI BENEFICIARI DEL PROGETTO TERRITORIALE ",
    "amministrazione": "CONSORZIO PER I SERVIZI SOCIO-ASSISTENZIALI DEL MONREGALESE",
-   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "ente": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -730,7 +778,35 @@
    "aggiudicato": 6750701.9,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALFIERI SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "03682650043",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PIETRA ALTA SERVIZI SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE P.A.S. S.C.S. ONLUS",
+     "cf": "08183670010",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "697578363C",
@@ -790,7 +866,50 @@
    "aggiudicato": 82810.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "61983808FB",
@@ -805,7 +924,50 @@
    "aggiudicato": 114660.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "61984502C1",
@@ -820,7 +982,50 @@
    "aggiudicato": 79625.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6374496083",
@@ -887,7 +1092,7 @@
    "data": "2015-05-11",
    "oggetto": "ACCORDO QUADRO PER SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "PREFETTURA DI CUNEO",
-   "ente": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -895,7 +1100,170 @@
    "aggiudicato": 19250000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DIMORA CASTELLO DEI CONTI DI CAMPRA SONIA",
+     "cf": "03418020040",
+     "ruolo": null
+    },
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO DELLA VITA",
+     "cf": "92045200059",
+     "ruolo": null
+    },
+    {
+     "nome": "ISOLAGRICOLA SOCIETA' SEMPLICE AGRICOLA DI ANSELMO MIRCO & C.",
+     "cf": "03318230046",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPIMARE S.R.L.",
+     "cf": "02521720041",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA E AGRITURISTICA LUNGASERRA",
+     "cf": "02841390046",
+     "ruolo": null
+    },
+    {
+     "nome": "MOMO - SOC. COOP. SOCIALE",
+     "cf": "02892580040",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "LA STRADA GIUSTA - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01329550451",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO DI SOLIDARIETA' L'ANCORA - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00835040080",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FIORDALISO SOC. COOP. - ONLUS",
+     "cf": "01980590044",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE ORIZZONTE SPERANZA - ONLUS",
+     "cf": "96058710045",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NIGELLA",
+     "cf": "93054210047",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA GASTALDI MASSIMILIANO",
+     "cf": "02814910044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOTTO S.A.S. DI GIARDINO VALENTINA & C.",
+     "cf": "02505450045",
+     "ruolo": null
+    },
+    {
+     "nome": "CENTRO PRIMA ACCOGLIENZA ALBESE ONLUS",
+     "cf": "90036150044",
+     "ruolo": null
+    },
+    {
+     "nome": "ALPI DEL MARE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03447600044",
+     "ruolo": null
+    },
+    {
+     "nome": "GIOVE SRL",
+     "cf": "03469220275",
+     "ruolo": null
+    },
+    {
+     "nome": "LA BUSSOLA S.A.S. DI XU YUNJIE",
+     "cf": "03370080040",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIENDA AGRICOLA IL RICCIO VERDE DI CORRENTE DANIELA",
+     "cf": "03342240045",
+     "ruolo": null
+    },
+    {
+     "nome": "LOCANDA DL'ANGEL DI FLORIANO MORRE",
+     "cf": "03049470044",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLLICINO COOPERATIVA SOCIALE SIGLABILE POLLICINO S.C.",
+     "cf": "05351850010",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "61130475F7",
@@ -910,7 +1278,50 @@
    "aggiudicato": 1281000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COMPAGNIA DI INIZIATIVE SOCIALI - CONSORZIO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02510020049",
+     "ruolo": null
+    },
+    {
+     "nome": "MORRE FLORIANO",
+     "cf": "MRRFRN70A07D205V",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA AGRICOLA GIOVANILE COMUNITA' DI GORRA  - SOCIETA' AGRICOLA COOPERATIVA",
+     "cf": "01764980049",
+     "ruolo": null
+    },
+    {
+     "nome": "PANTA REI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PANTA REI - S.C.S.",
+     "cf": "08518590016",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA DI RIPOSO PARROCCHIALE",
+     "cf": "84001090046",
+     "ruolo": null
+    },
+    {
+     "nome": "GATTINARA RESIDENCE SRL",
+     "cf": "03075120042",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    }
+   ]
   }
  ]
 }

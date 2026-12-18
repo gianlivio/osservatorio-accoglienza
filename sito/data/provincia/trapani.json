@@ -122,7 +122,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -185,7 +185,7 @@
    "prosecuzioni": 4,
    "canale_prefettura": 0,
    "canale_ente_locale": 17,
-   "enti_gestori": 3,
+   "enti_gestori": 5,
    "copertura_vincitore": 17.6,
    "copertura_esito": 17.6
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 2,
    "canale_ente_locale": 5,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 71.4,
    "copertura_esito": 85.7
   },
@@ -533,6 +533,11 @@
    "affidamenti": 1
   },
   {
+   "nome": "I LOCANDIERI - SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "02194770810",
+   "affidamenti": 1
+  },
+  {
    "nome": "E3 GREEN S.R.L. SOCIETA' DI INGEGNERIA",
    "cf": "02868620812",
    "affidamenti": 1
@@ -613,7 +618,20 @@
    "aggiudicato": 739577.52,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VIVERE CON COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "cf": "01867770818",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "I LOCANDIERI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02194770810",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B164C08C3C",
@@ -905,7 +923,7 @@
    "data": "2023-05-12",
    "oggetto": "AFFIDAMENTO PROSECUZIONE, PER IL PERIODO DAL 1^ LUGLIO 2023 AL 31 DICEMBRE 2025, DEL PROGETTO DI ACCOGLIENZA INTEGRATA E TUTELA NELL'AMBITO DEL SISTEMA SAI - MSNA, FINANZIATA CON D",
    "amministrazione": "COMUNE DI MARSALA",
-   "ente": "L'ARCA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -913,7 +931,25 @@
    "aggiudicato": 7590510.47,
    "durata_gg": 914.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02390670814",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LIBERI D'INTRECCIARE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02708080813",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9702940F60",
@@ -1168,7 +1204,20 @@
    "aggiudicato": 3714858.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SANITARIA DELFINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01706750849",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02390670814",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7795448F2E",

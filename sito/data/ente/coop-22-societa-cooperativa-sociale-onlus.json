@@ -1,9 +1,9 @@
 {
  "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
  "cf": "02121700971",
- "affidamenti": 13,
- "diretti": 5,
- "quota_diretti": 38.5,
+ "affidamenti": 15,
+ "diretti": 6,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2015": {
    "affidamenti": 3,
@@ -16,9 +16,9 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 3,
-   "diretti": 2,
-   "quota_diretti": 66.7
+   "affidamenti": 5,
+   "diretti": 3,
+   "quota_diretti": 60.0
   },
   "2018": {
    "affidamenti": 1,
@@ -39,7 +39,7 @@
  "province": [
   {
    "provincia": "PRATO",
-   "affidamenti": 12
+   "affidamenti": 14
   }
  ],
  "contratti": [
@@ -57,7 +57,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "provincia": "PRATO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B30EA2AF81",
@@ -73,7 +75,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "provincia": "PRATO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1A5B30631",
@@ -89,7 +93,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "provincia": "PRATO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B1A5B2F55E",
@@ -105,7 +111,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "provincia": "PRATO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "928095672C",
@@ -121,14 +129,16 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7373639764",
    "data": "2018-01-01",
    "oggetto": "CONTRATTO ATTUATIVO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI R.A.R.U. (RICHIEDENTI ASILO, RIFUGIATI E UMANITARI) NELL'AMBITO DEL PROGETTO TERR",
    "amministrazione": "COMUNE DI PRATO",
-   "ente": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -137,7 +147,73 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "71534849BC",
+   "data": "2017-08-02",
+   "oggetto": "GARA N. 590 - PROCEDURA APERTA PER L'INDIVIDUAZIONE DI ENTE ATTUATORE CON CUI CONCLUDERE ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI ",
+   "amministrazione": "COMUNE DI PRATO",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11881695.0,
+   "aggiudicato": 11881695.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "7005628B1A",
@@ -153,7 +229,113 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 7
+  },
+  {
+   "cig": "6991442075",
+   "data": "2017-02-28",
+   "oggetto": "SERVIZIO ACCOGLIENZA RICHIEDENTI ASILO",
+   "amministrazione": "PREFETTURA DI PRATO",
+   "ente": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 354180.64,
+   "aggiudicato": 354180.64,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 7
   },
   {
    "cig": "69913314DA",
@@ -169,7 +351,52 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 7
   },
   {
    "cig": "6990409BFC",
@@ -185,7 +412,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "provincia": "PRATO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "689346399E",
@@ -201,7 +430,52 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 7
   },
   {
    "cig": "652901599D",
@@ -217,7 +491,32 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "6260351D10",
@@ -233,7 +532,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6127808B1F",
@@ -249,7 +563,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PRATO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PRATO",
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 9
 }

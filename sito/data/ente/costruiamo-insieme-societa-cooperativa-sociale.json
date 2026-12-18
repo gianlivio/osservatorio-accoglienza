@@ -1,7 +1,7 @@
 {
  "nome": "COSTRUIAMO INSIEME - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02963230731",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -16,7 +16,7 @@
    "quota_diretti": 0.0
   },
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "BARI",
-   "affidamenti": 3
+   "affidamenti": 4
   }
  ],
  "contratti": [
@@ -42,7 +42,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6955004ADB",
+   "data": "2017-01-31",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA TEMPORANEA IN FAVORE DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE BITONTO PALO DEL COLLE",
+   "amministrazione": "PREFETTURA DI BARI",
+   "ente": "COOPERATIVA DI ACCOGLIENZA SAN SEBASTIANO SOCIETA' COOPERATIVA SO CIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2463300.0,
+   "aggiudicato": 30164.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI ACCOGLIENZA SAN SEBASTIANO SOCIETA' COOPERATIVA SO CIALE",
+     "cf": "03265200729",
+     "ruolo": null
+    },
+    {
+     "nome": "COSTRUIAMO INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02963230731",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "6664411DEC",
@@ -58,7 +91,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6199103D9D",
@@ -74,7 +109,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

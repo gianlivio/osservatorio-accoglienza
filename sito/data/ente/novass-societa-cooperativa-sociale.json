@@ -1,23 +1,63 @@
 {
  "nome": "NOVASS SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01142200771",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 1,
- "quota_diretti": 33.3,
+ "quota_diretti": 25.0,
  "per_anno": {
   "2021": {
    "affidamenti": 3,
    "diretti": 1,
    "quota_diretti": 33.3
+  },
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "MATERA",
    "affidamenti": 3
+  },
+  {
+   "provincia": "POTENZA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "9706785462",
+   "data": "2023-03-10",
+   "oggetto": "PROCEDURA SELETTIVA PER L'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE PER LA GESTIONE DEI SERVIZI DI ACCOGLIENZA ED INTEGRAZIONE A FAVORE DI TITOLARI E RICHIEDENTI DI PROTEZIONE I",
+   "amministrazione": "PROVINCIA DI POTENZA",
+   "ente": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 649667.03,
+   "aggiudicato": 649667.07,
+   "durata_gg": 900.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LILLIPUT SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05459301213",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NOVASS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01142200771",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "A05E7DC109",
    "data": "2021-03-16",
@@ -32,7 +72,9 @@
    "durata_gg": 240.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MATERA"
+   "provincia": "MATERA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "88822020F8",
@@ -48,7 +90,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MATERA"
+   "provincia": "MATERA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A05E828FBC",
@@ -64,7 +108,10 @@
    "durata_gg": 151.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MATERA"
+   "provincia": "MATERA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

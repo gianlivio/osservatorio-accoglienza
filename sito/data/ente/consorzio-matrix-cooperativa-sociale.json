@@ -1,14 +1,19 @@
 {
  "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
  "cf": "06390101217",
- "affidamenti": 17,
- "diretti": 1,
- "quota_diretti": 5.9,
+ "affidamenti": 32,
+ "diretti": 10,
+ "quota_diretti": 31.2,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2017": {
-   "affidamenti": 2,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 12,
+   "diretti": 8,
+   "quota_diretti": 66.7
   },
   "2018": {
    "affidamenti": 3,
@@ -26,31 +31,43 @@
    "quota_diretti": 0.0
   },
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2024": {
-   "affidamenti": 5,
+   "affidamenti": 8,
    "diretti": 1,
-   "quota_diretti": 20.0
+   "quota_diretti": 12.5
   }
  },
  "province": [
   {
+   "provincia": "FOGGIA",
+   "affidamenti": 10
+  },
+  {
    "provincia": "AVELLINO",
-   "affidamenti": 5
+   "affidamenti": 7
   },
   {
    "provincia": "CHIETI",
    "affidamenti": 4
   },
   {
+   "provincia": "CAMPOBASSO",
+   "affidamenti": 2
+  },
+  {
    "provincia": "LECCE",
    "affidamenti": 2
   },
   {
-   "provincia": "CAMPOBASSO",
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "FERMO",
    "affidamenti": 1
   },
   {
@@ -73,7 +90,27 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "consorzio",
+   "altri": 2
   },
   {
    "cig": "B48BFF5B60",
@@ -89,7 +126,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B325D2FC4F",
@@ -105,7 +144,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B22A6B586E",
+   "data": "2024-06-20",
+   "oggetto": "AFFIDAMENTO, IN PROVINCIA DI FOGGIA DEI SERVIZI DI ACCOGLIENZA IN FAVORE DI CITTADINI EXTRACOMUNITARI RICHIEDENTI ASILO, IN STRUTTURE DA UN MINIMO DI 15 AD UN MASSIMO DI 50 POSTI, ",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 56146125.0,
+   "aggiudicato": 2239822.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "04872830759",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": "consorzio",
+   "altri": 2
   },
   {
    "cig": "B14B089872",
@@ -121,7 +198,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "consorzio",
+   "altri": 0
   },
   {
    "cig": "B11B7A0C2C",
@@ -137,7 +216,81 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B0C5868E5E",
+   "data": "2024-03-13",
+   "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E GESTIONE DEI SERVIZI CONNESSI A FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "COMUNE DI SEPINO",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1080000.0,
+   "aggiudicato": 1080000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CANER                    SIMONE",
+     "cf": "CNRSMN74R24C129K",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MONDO NUOVO ASSOCIAZIONE DI PROMOZIONE",
+     "cf": "DLGNRC79M15E716V",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CAMPOBASSO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "B02B286829",
+   "data": "2024-01-31",
+   "oggetto": "IL SERVIZIO OGGETTO DI APPALTO, MEGLIO DESCRITTO NEGLI ELABORATI PROGETTUALI ALLEGATI AL PRESENTE, IN PARTICOLARE NEL CAPITOLATO SPECIALE DI APPALTO, NELLE LINEE GUIDA PER IL FUNZI",
+   "amministrazione": "COMUNE DI MERCOGLIANO",
+   "ente": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 3371931.85,
+   "aggiudicato": 1840997.28,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "consorzio",
+   "altri": 2
   },
   {
    "cig": "A036E531BD",
@@ -153,7 +306,40 @@
    "durata_gg": 942.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9738765B1B",
+   "data": "2023-04-03",
+   "oggetto": "38SERV02/2023 SUA PC COMUNE DI SERVIGLIANO: PROCEDURA APERTA PER AFFIDAMENTO DELLA GESTIONE DEL PROGETTO SAI 'VEDO TERRA' - TRIENNIO 2023-2025",
+   "amministrazione": "COMUNE DI SERVIGLIANO",
+   "ente": "I TALENTI - SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 961533.48,
+   "aggiudicato": 961533.48,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "I TALENTI - SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "07526431213",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "89493640CE",
@@ -169,7 +355,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "A058CEB4F1",
@@ -185,7 +373,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "SALERNO"
+   "provincia": "SALERNO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "859413588D",
@@ -201,7 +391,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8583391653",
@@ -217,7 +409,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8546130992",
@@ -233,7 +427,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "85322993E0",
@@ -249,7 +445,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7621471CD2",
@@ -265,7 +463,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "74304823B9",
@@ -281,7 +494,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7374087917",
@@ -297,7 +512,497 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "733770628C",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA. FASANO POTENZA",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 267804.0,
+   "aggiudicato": 267804.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7337680D14",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA. A.S.C.S.",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 247970.25,
+   "aggiudicato": 247970.25,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "73376536CE",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA. SINISCALCO CECI EMMAUS",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 976573.0,
+   "aggiudicato": 976573.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7337637999",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA. CONSORZIO ARANEA",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "FONDAZIONE FASANO-POTENZA ONLUS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 255484.5,
+   "aggiudicato": 255484.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7337626088",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA. CONSORZIO ARETE'",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1125525.0,
+   "aggiudicato": 1125525.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "73376070DA",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA. SVILUPPO SOCIALE",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 144050.0,
+   "aggiudicato": 144050.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "733755451C",
+   "data": "2017-12-28",
+   "oggetto": "ACCOGLIENZA IMMIGRATI 2018 FOGGIA.",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 375820.0,
+   "aggiudicato": 375820.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "7337489F75",
+   "data": "2017-12-28",
+   "oggetto": "ACCORDO QUADRO ACCOGLIENZA IMMIGRATI FOGGIA 2018- CONSORZIO MATRIX.",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 637249.25,
+   "aggiudicato": 637249.25,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "7277389362",
@@ -313,7 +1018,106 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "72257941D8",
+   "data": "2017-10-27",
+   "oggetto": "GESTIONE E ORGANIZZAZIONE SERVIZI ACCOGLIENZA SPRAR",
+   "amministrazione": "COMUNE DI S.ANGELO A SCALA",
+   "ente": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1938996.0,
+   "aggiudicato": 1835751.33,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI SOLIDARIETA' SOCIALE MARINELLA - ONLUS",
+     "cf": "04842311211",
+     "ruolo": null
+    },
+    {
+     "nome": "PIANETI DIVERSI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04745431215",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "704548889E",
+   "data": "2017-04-13",
+   "oggetto": "SERVIZIO PRIMA ACCOGLIENZA CITTAD. EXTRACOM. RICHIEDENTI ASILO PRESSO PROVINCIA FOGGIA. ANNO 2017 E EVENTUALE OPZIONE PROROGA",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 24360000.0,
+   "aggiudicato": 24360000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DOMENICO ED ANTONIA SINISCALCO-CECI -ENTE MORALE-",
+     "cf": "00167090711",
+     "ruolo": null
+    },
+    {
+     "nome": "ARANEA - CONSORZIO COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "03058520713",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO SOCIALE S.R.L. IMPRESA SOCIALE",
+     "cf": "09542980967",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE FASANO-POTENZA ONLUS",
+     "cf": "94051900713",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ARETE' SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "02194760811",
+     "ruolo": null
+    },
+    {
+     "nome": "AGENZIA SCALABRINIANA PER LA COOPERAZIONE ALLO SVILUPPO",
+     "cf": "03133600241",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": null,
+   "altri": 7
   },
   {
    "cig": "70085874F4",
@@ -329,7 +1133,56 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CAMPOBASSO"
+   "provincia": "CAMPOBASSO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "67246046C4",
+   "data": "2016-06-15",
+   "oggetto": "SERVIZIO ACCOGLIENZA CITTADINI STRANIERI",
+   "amministrazione": "PREFETTO INCARICATO COMPLETAMENTO INTERVENTI PER ISTITUZIONE PROVINCIA BARLETTA ANDRIA TRANI",
+   "ente": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 673750.0,
+   "aggiudicato": 673750.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO OPERE DI MISERICORDIA O, BREVEMENTE, CON L'ACRONIMO CON SORZIO ODM",
+     "cf": "06515510482",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA DI ACCOGLIENZA SAN SEBASTIANO SOCIETA' COOPERATIVA SO CIALE",
+     "cf": "03265200729",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE MICHELE, GIUSEPPE E CLELIA LAMACCHIA ONLUS",
+     "cf": "90054370722",
+     "ruolo": null
+    },
+    {
+     "nome": "MIGRANTESLIBERI COOPERATIVA SOCIALE E DI SOLIDARIETA' IMPRESA SOCIALE",
+     "cf": "90073740723",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ],
+   "provincia": "BARLETTA-ANDRIA-TRANI",
+   "ruolo": null,
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 17
 }

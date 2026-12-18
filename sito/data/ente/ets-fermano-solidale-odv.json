@@ -1,9 +1,9 @@
 {
  "nome": "ETS FERMANO SOLIDALE ODV",
  "cf": "02495220440",
- "affidamenti": 5,
+ "affidamenti": 6,
  "diretti": 5,
- "quota_diretti": 100.0,
+ "quota_diretti": 83.3,
  "per_anno": {
   "2024": {
    "affidamenti": 1,
@@ -11,15 +11,15 @@
    "quota_diretti": 100.0
   },
   "2025": {
-   "affidamenti": 4,
+   "affidamenti": 5,
    "diretti": 4,
-   "quota_diretti": 100.0
+   "quota_diretti": 80.0
   }
  },
  "province": [
   {
    "provincia": "FERMO",
-   "affidamenti": 5
+   "affidamenti": 6
   }
  ],
  "contratti": [
@@ -37,7 +37,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B97B1024AC",
@@ -53,7 +55,50 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B762AEDC2E",
+   "data": "2025-06-25",
+   "oggetto": "SUA P/C DELLA PREFETTURA DI FERMO: AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA ED ASSISTENZA IN SINGOLE UNITÀ ABITATIVE DEI RICHIEDENTI LA PROTEZIONE INTERNAZIONAL",
+   "amministrazione": "PROVINCIA DI FERMO",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 37615987.5,
+   "aggiudicato": 10030857.533,
+   "durata_gg": 36.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ETS FERMANO SOLIDALE ODV",
+     "cf": "02495220440",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "BET SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "90048320445",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 3
   },
   {
    "cig": "B6F7C43CE9",
@@ -69,7 +114,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B58E0F13E2",
@@ -85,7 +132,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B418FEA7CC",
@@ -101,7 +150,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

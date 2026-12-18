@@ -1,9 +1,9 @@
 {
  "nome": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03525720797",
- "affidamenti": 10,
+ "affidamenti": 11,
  "diretti": 2,
- "quota_diretti": 20.0,
+ "quota_diretti": 18.2,
  "per_anno": {
   "2020": {
    "affidamenti": 1,
@@ -21,7 +21,7 @@
    "quota_diretti": 50.0
   },
   "2025": {
-   "affidamenti": 3,
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -38,9 +38,54 @@
   {
    "provincia": "REGGIO CALABRIA",
    "affidamenti": 2
+  },
+  {
+   "provincia": "CROTONE",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B7283CCAD4",
+   "data": "2025-06-10",
+   "oggetto": "ACCORDO QUADRO AI SENSI DELL’ART. 59 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA E GESTIONE DEI SERVIZI CONNESSI IN FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "PREFETTURA DI CROTONE",
+   "ente": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 4169979.0,
+   "aggiudicato": 1249797.74,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CALABRIA FUTURA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03525720797",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SABIR SRL SOCIALE",
+     "cf": "91057010794",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AZZURRA - SOCIETA' SEMPLIFICATA A RESPONSABILITA' LIMITATA",
+     "cf": "01890890765",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "UN MONDO A COLORI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03630980799",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CROTONE",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
   {
    "cig": "B6B4C4CFE2",
    "data": "2025-05-07",
@@ -55,7 +100,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6B4C4BF0F",
@@ -71,7 +118,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B525795D83",
@@ -87,7 +136,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4DFC39111",
@@ -103,7 +154,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B4DA0BF3EB",
@@ -119,7 +172,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2CD2384CF",
@@ -135,7 +190,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B0CFAA93CC",
@@ -151,7 +208,9 @@
    "durata_gg": 50.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VIBO VALENTIA"
+   "provincia": "VIBO VALENTIA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9877573F16",
@@ -167,7 +226,9 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9852495813",
@@ -183,7 +244,9 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8566843E79",
@@ -199,7 +262,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "provincia": "CATANZARO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

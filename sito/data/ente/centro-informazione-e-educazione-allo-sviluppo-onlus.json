@@ -1,17 +1,17 @@
 {
  "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
  "cf": "97027130588",
- "affidamenti": 19,
+ "affidamenti": 23,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2017": {
-   "affidamenti": 7,
+   "affidamenti": 8,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2018": {
-   "affidamenti": 6,
+   "affidamenti": 9,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -44,6 +44,10 @@
    "affidamenti": 1
   },
   {
+   "provincia": "CAGLIARI",
+   "affidamenti": 1
+  },
+  {
    "provincia": "CAMPOBASSO",
    "affidamenti": 1
   },
@@ -70,6 +74,14 @@
   {
    "provincia": "TORINO",
    "affidamenti": 1
+  },
+  {
+   "provincia": "TRIESTE",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "VERONA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -87,7 +99,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8657642032",
@@ -103,7 +117,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "814527096F",
@@ -119,7 +135,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "81091255A4",
@@ -135,7 +153,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7756258A93",
@@ -151,7 +171,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LATINA"
+   "provincia": "LATINA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "77638736AD",
@@ -167,7 +189,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CROTONE"
+   "provincia": "CROTONE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7751957D46",
@@ -183,7 +207,71 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "75062712C9",
+   "data": "2018-06-01",
+   "oggetto": "SERVIZIO DI INTERPRETARIATO PER LE NECESSITA' DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI VERONA",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 115500.0,
+   "aggiudicato": 17.88,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "7498220EE0",
+   "data": "2018-05-22",
+   "oggetto": "SERRVIZIO DI INTERPRETARIATO IN CONSECUTIVA E TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI TRIESTE PER IL PERIODO 1",
+   "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 147584.0,
+   "aggiudicato": 63350.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TRIESTE",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "746546047B",
@@ -199,7 +287,53 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "GENOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "GENOVA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "743899440C",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO DI INTERPRETARIATO IN CONSECUTIVA E TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI CAGLIARI",
+   "amministrazione": "PREFETTURA DI CAGLIARI UTG",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 157657.5,
+   "aggiudicato": 125558.43,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CAGLIARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7438013A7E",
@@ -215,7 +349,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FORLÌ-CESENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "742380802B",
@@ -231,7 +380,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "742899154F",
@@ -247,7 +411,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7750173D12",
@@ -263,7 +442,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LIVORNO"
+   "provincia": "LIVORNO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7002896C95",
@@ -279,7 +460,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "697370101F",
@@ -295,7 +491,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6966485D46",
@@ -311,7 +522,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CAMPOBASSO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CAMPOBASSO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6959299336",
@@ -327,7 +553,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FORLÌ-CESENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6949246B34",
@@ -343,7 +584,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "72951070BE",
@@ -359,7 +615,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6949235223",
@@ -375,7 +646,41 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "694915501F",
+   "data": "2017-01-18",
+   "oggetto": "SERVIZIO DI INTERPRETARIATO IN CONSECUTIVA E DI TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI NOVARA",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 137500.0,
+   "aggiudicato": 102500.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 14
 }

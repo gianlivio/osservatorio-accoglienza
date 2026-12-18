@@ -1,10 +1,15 @@
 {
  "nome": "COOPERATIVA SOCIALE PRESENZA E REALTA' NEL TERRITORIO ONLUS",
  "cf": "00850530767",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
    "affidamenti": 1,
    "diretti": 1,
@@ -32,7 +37,61 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "87624266AE",
+   "data": "2021-07-12",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI ACCORDO QUADRO BIENNALE SERVIZI ACCOGLIENZA MIGRANTI UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18544560.8,
+   "aggiudicato": 13313534.8,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRESENZA E REALTA' NEL TERRITORIO ONLUS",
+     "cf": "00850530767",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMAN FLOWERS - IMPRESA SOCIALE",
+     "cf": "96081780767",
+     "ruolo": null
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -1,17 +1,22 @@
 {
  "nome": "IL FARRO DI N. S.R.L.",
  "cf": "02588040390",
- "affidamenti": 5,
+ "affidamenti": 8,
  "diretti": 1,
- "quota_diretti": 20.0,
+ "quota_diretti": 12.5,
  "per_anno": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -19,23 +24,59 @@
    "affidamenti": 2,
    "diretti": 1,
    "quota_diretti": 50.0
+  },
+  "2025": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
-   "provincia": "FERRARA",
-   "affidamenti": 1
-  },
-  {
    "provincia": "FORLÌ-CESENA",
-   "affidamenti": 1
+   "affidamenti": 2
   },
   {
    "provincia": "REGGIO CALABRIA",
+   "affidamenti": 2
+  },
+  {
+   "provincia": "FERRARA",
    "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B6D4125FE6",
+   "data": "2025-05-13",
+   "oggetto": "SERVIZI DI ACCOGLIENZA CENTRI COLLETTIVI",
+   "amministrazione": "MINISTERO INTERNO-PREFETTURA",
+   "ente": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 12106101.0,
+   "aggiudicato": 1825584.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": "singolo",
+   "altri": 1
+  },
   {
    "cig": "B4F963557E",
    "data": "2024-12-24",
@@ -50,7 +91,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FORLÌ-CESENA"
+   "provincia": "FORLÌ-CESENA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B098EF6D6C",
@@ -66,7 +109,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9484448E13",
@@ -82,7 +127,45 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9172162387",
+   "data": "2022-04-06",
+   "oggetto": "GARA EUROPEA A PROCEDURA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO BIENNALE PER L'AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI COLLETTIVI CON CAPACITÀ RICETTIVA FINO AD UN MA",
+   "amministrazione": "PREFETTURA DI REGGIO CALABRIA",
+   "ente": "F&N S.R.L.S. - SOCIETA' A RESPONSABILITA' LIMITATA UNIPERSONALE SEMPLIFICATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19649620.0,
+   "aggiudicato": 5173866.0,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "F&N S.R.L.S. - SOCIETA' A RESPONSABILITA' LIMITATA UNIPERSONALE SEMPLIFICATA",
+     "cf": "02998350801",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERI DI FARE - S.R.L.",
+     "cf": "02923310805",
+     "ruolo": null
+    },
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": null
+    }
+   ],
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 2
   },
   {
    "cig": "917212442B",
@@ -98,7 +181,22 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "REGGIO CALABRIA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": null
+    },
+    {
+     "nome": "WE4YOU  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03011770801",
+     "ruolo": null
+    }
+   ],
+   "provincia": "REGGIO CALABRIA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "8525833BF4",
@@ -114,7 +212,89 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": null
+    },
+    {
+     "nome": "WE4YOU  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03011770801",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "72738001A6",
+   "data": "2017-11-15",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZINE INTERNAZINALE",
+   "amministrazione": "PREFETTURA DI REGGIO CALABRIA",
+   "ente": "F&N S.R.L.S. - SOCIETA' A RESPONSABILITA' LIMITATA UNIPERSONALE SEMPLIFICATA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9581250.0,
+   "aggiudicato": 31.85,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "F&N S.R.L.S. - SOCIETA' A RESPONSABILITA' LIMITATA UNIPERSONALE SEMPLIFICATA",
+     "cf": "02998350801",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE RELIGIOSA CHIESA CRISTIANA",
+     "cf": "92017720803",
+     "ruolo": null
+    },
+    {
+     "nome": "BROTHERHOOD SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02974240802",
+     "ruolo": null
+    },
+    {
+     "nome": "AZIONE SOCIALE COOPERATIVA SOCIALE A R.L-ONLUS",
+     "cf": "96002340824",
+     "ruolo": null
+    },
+    {
+     "nome": "BART S.R.L.",
+     "cf": "02722380801",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERI DI FARE - S.R.L.",
+     "cf": "02923310805",
+     "ruolo": null
+    },
+    {
+     "nome": "WE4YOU  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03011770801",
+     "ruolo": null
+    },
+    {
+     "nome": "EXODUS CALABRIA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02007230804",
+     "ruolo": null
+    },
+    {
+     "nome": "IL FARRO DI N. S.R.L.",
+     "cf": "02588040390",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 8
   }
- ]
+ ],
+ "condivisi": 5
 }

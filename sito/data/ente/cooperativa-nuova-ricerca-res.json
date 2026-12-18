@@ -1,9 +1,9 @@
 {
  "nome": "COOPERATIVA NUOVA RICERCA RES",
  "cf": "01316910445",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
@@ -14,9 +14,18 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
+  {
+   "provincia": "ANCONA",
+   "affidamenti": 1
+  },
   {
    "provincia": "FERMO",
    "affidamenti": 1
@@ -24,11 +33,47 @@
  ],
  "contratti": [
   {
+   "cig": "9631450BF7",
+   "data": "2023-02-09",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI MINORI STRANIERI NON ACCOMPAGNATI E/O RICHIEDENTI /TITOLARI PROTEZIONE INTERNAZIONAL",
+   "amministrazione": "UNIONE DEI COMUNI LE TERRE DELLA MARCA SENONE",
+   "ente": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5763148.24,
+   "aggiudicato": 2255144.96,
+   "durata_gg": 1186.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA NUOVA RICERCA RES",
+     "cf": "01316910445",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
    "cig": "918033299E",
    "data": "2022-04-13",
    "oggetto": "PROCEDURA APERTA PER L'APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, PROTEZIONE E TUTELA DEI MINORI STRANIERI NON ACCOMPAGNATI PROGETTO SAI 'JESI PER I MINORI' PERIODO 01.07.2",
    "amministrazione": "ASP AMBITO IX",
-   "ente": "COOPERATIVA NUOVA RICERCA RES",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -37,7 +82,42 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA NUOVA RICERCA RES",
+     "cf": "01316910445",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OIKO ODV",
+     "cf": "01318330428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 5
   },
   {
    "cig": "732046707A",
@@ -53,7 +133,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERMO"
+   "provincia": "FERMO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

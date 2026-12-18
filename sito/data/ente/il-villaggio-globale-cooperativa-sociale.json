@@ -1,16 +1,21 @@
 {
  "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
  "cf": "03228160275",
- "affidamenti": 14,
+ "affidamenti": 23,
  "diretti": 6,
- "quota_diretti": 42.9,
+ "quota_diretti": 26.1,
  "per_anno": {
   "2015": {
-   "affidamenti": 9,
+   "affidamenti": 13,
    "diretti": 6,
-   "quota_diretti": 66.7
+   "quota_diretti": 46.2
   },
   "2017": {
+   "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2019": {
    "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -21,7 +26,7 @@
    "quota_diretti": 0.0
   },
   "2021": {
-   "affidamenti": 1,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -29,11 +34,11 @@
  "province": [
   {
    "provincia": "VENEZIA",
-   "affidamenti": 12
+   "affidamenti": 18
   },
   {
    "provincia": "PADOVA",
-   "affidamenti": 1
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -51,7 +56,156 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8789601035",
+   "data": "2021-06-30",
+   "oggetto": "AFFIDAMENTO SERVIZIO ACCOGLIENZA MIGRANTI TERRITORIO VENEZIA - UNITÀ ABITATIVE FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI VENEZIA",
+   "ente": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14686770.0,
+   "aggiudicato": 6794373.61,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "EKENE COOPERATIVA SOCIALE ONLUS",
+     "cf": "05034930288",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 7
+  },
+  {
+   "cig": "8774746D75",
+   "data": "2021-06-14",
+   "oggetto": "GARA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA MIGRANTI IN CENTRI COSTITUITI DA SINGOLE UNITA' ABITATIVE",
+   "amministrazione": "PREFETTURA DI PADOVA",
+   "ente": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 32101083.0,
+   "aggiudicato": 17119011.83,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "IL SESTANTE COOPERATIVA SOCIALE CON SIGLA COOP. SOC. IL SESTANTE - ONLUS",
+     "cf": "02589230289",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE  POPOLI INSIEME",
+     "cf": "92049690289",
+     "ruolo": null
+    },
+    {
+     "nome": "LA MIA BADANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04857780284",
+     "ruolo": null
+    },
+    {
+     "nome": "VENETO INSIEME - SOCIETA' COOPERATIVA SOCIALE CONSORTILE",
+     "cf": "01364040285",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDALIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04828390288",
+     "ruolo": null
+    },
+    {
+     "nome": "UN MONDO DI GIOIA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04967470289",
+     "ruolo": null
+    },
+    {
+     "nome": "LEVANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05356380286",
+     "ruolo": null
+    },
+    {
+     "nome": "ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03837490287",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PERCORSO ALTRO",
+     "cf": "05291700283",
+     "ruolo": null
+    },
+    {
+     "nome": "COSEP - SOCIETA' COOPERATIVA SOCIALE IN SIGLA COOPERATIVA SOCIALE - COSEP",
+     "cf": "01900860287",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "TUENDELEE COOPERATIVA SOCIALE",
+     "cf": "05236770284",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 12
   },
   {
    "cig": "8533185F03",
@@ -67,7 +221,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "82816780E3",
@@ -83,7 +239,96 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "80931105A5",
+   "data": "2019-11-14",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA IN FAVORE DEI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI UN PROGETTO TERRITORIALE ADERENTE AL SISTEMA DI PROTEZIONE SIPROIM",
+   "amministrazione": "COMUNE DI ESTE",
+   "ente": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 457041.81,
+   "aggiudicato": 457041.81,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "78333225CE",
+   "data": "2019-03-27",
+   "oggetto": "PROCEDURA APERTA ACCOGLIENZA MIGRANTI TERRITORIO VENEZIA - UNITÀ ABITATIVE FINO A 50 POSTI",
+   "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
+   "ente": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14044950.0,
+   "aggiudicato": 5250293.59,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "NUOVO MONDO COOPERATIVA SOCIALE",
+     "cf": "04440570275",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "ELEISON SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05028740289",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 6
   },
   {
    "cig": "7337234D07",
@@ -99,7 +344,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "733226694F",
+   "data": "2017-12-21",
+   "oggetto": "SERVIZIO DI PROGETTAZIONE ORGANIZZAZIONE E GESTIONE PER INTEGRAZIONE - PROGETTO SPRAR. RIPETIZIONE APPALTO",
+   "amministrazione": "COMUNE DI ESTE",
+   "ente": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 793695.0,
+   "aggiudicato": 793693.74,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "7001628634",
@@ -115,7 +393,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6536943802",
@@ -131,7 +411,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6536927ACD",
@@ -147,7 +429,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "65368868F8",
@@ -163,14 +447,107 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "65353483C7",
+   "data": "2015-12-24",
+   "oggetto": "SERVIZO ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE ANNO 2016",
+   "amministrazione": "PREFETTURA DI VENEZIA",
+   "ente": "GESTOUR S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18273360.0,
+   "aggiudicato": 4077850.3,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GESTOUR S.R.L.",
+     "cf": "03451780278",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PER VOI COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "04585530282",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "DIOCESI PATRIARCATO DI VENEZIA",
+     "cf": "80013430279",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02578370278",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI ASSOCIATI C.S.S.A. SOC. COOP. A R. L.",
+     "cf": "01898930274",
+     "ruolo": null
+    },
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GROGGIA",
+     "cf": "02917270270",
+     "ruolo": null
+    },
+    {
+     "nome": "IL LIEVITO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02976710273",
+     "ruolo": null
+    },
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "S.AR.HA. - SOCIETA' COOPERATIVA SOCIALE DI SERVIZI NELL'AREA DELL 'HANDICAP - ONLUS IN SIGLA S.AR.HA. SOC. COOP.",
+     "cf": "02393990276",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 13
   },
   {
    "cig": "65211764AC",
    "data": "2015-12-22",
    "oggetto": "INDIVIDUAZIONE DI UN SOGGETTO COLLABORATORE PER LA PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE SERVIZI DI ACCOGLIENZA, RICHIEDENTI ASILO E RIFUGIATI",
    "amministrazione": "COMUNE DI ESTE",
-   "ente": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+   "ente": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -179,7 +556,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PADOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO.GE.S. DON LORENZO MILANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02793590270",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PADOVA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "64718725B9",
@@ -195,7 +587,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6385581C21",
@@ -211,7 +605,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "63689217DE",
@@ -227,7 +623,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6327048D2B",
+   "data": "2015-07-08",
+   "oggetto": "AFFIDAMENTO SERVIZIO DI ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - PERIODO 15/9 - 31/12/2015 -",
+   "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
+   "ente": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3780000.0,
+   "aggiudicato": 479685.24,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GIUSEPPE OLIVOTTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01514790276",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "6244965425",
@@ -243,7 +672,76 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "61630727E6",
+   "data": "2015-03-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - TERRITORIO DI COMPETENZA ULSS 13 MIRANO",
+   "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
+   "ente": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2126600.0,
+   "aggiudicato": 657506.44,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CAV. GUIDO GINI ONLUS",
+     "cf": "93189110237",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA'  COOPERATIVA SOCIALE CITTA' SO.LA.RE.",
+     "cf": "02616260283",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "6163041E4F",
+   "data": "2015-03-06",
+   "oggetto": "SERVIZIO ACCOGLIENZA ED ASSISTENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - TERRITORIO DI COMPETENZA ULSS 12 VENEZIANA",
+   "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
+   "ente": "COOPERATIVA SOCIALE GEA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2358125.0,
+   "aggiudicato": 523345.56,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE GEA",
+     "cf": "02681690273",
+     "ruolo": null
+    },
+    {
+     "nome": "IL VILLAGGIO GLOBALE COOPERATIVA SOCIALE",
+     "cf": "03228160275",
+     "ruolo": null
+    }
+   ],
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "6114539534",
@@ -259,7 +757,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VENEZIA"
+   "provincia": "VENEZIA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 10
 }

@@ -39,7 +39,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 1,
    "canale_ente_locale": 8,
-   "enti_gestori": 5,
+   "enti_gestori": 15,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 9,
    "canale_ente_locale": 2,
-   "enti_gestori": 6,
+   "enti_gestori": 12,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 6,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -125,7 +125,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -167,7 +167,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 16,
    "canale_ente_locale": 9,
-   "enti_gestori": 7,
+   "enti_gestori": 8,
    "copertura_vincitore": 96.0,
    "copertura_esito": 100.0
   }
@@ -391,19 +391,19 @@
    "affidamenti": 12
   },
   {
+   "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+   "cf": "02137700445",
+   "affidamenti": 7
+  },
+  {
    "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "cf": "00474850419",
    "affidamenti": 6
   },
   {
-   "nome": "SANTA MARTA COOPERATIVA SOCIALE",
-   "cf": "02137700445",
-   "affidamenti": 6
-  },
-  {
    "nome": "ETS FERMANO SOLIDALE ODV",
    "cf": "02495220440",
-   "affidamenti": 5
+   "affidamenti": 6
   },
   {
    "nome": "COMUNITA' PAPA GIOVANNI XXIII",
@@ -418,6 +418,11 @@
   {
    "nome": "COOPERATIVA SOCIALE LELLA 2001",
    "cf": "01706910443",
+   "affidamenti": 2
+  },
+  {
+   "nome": "BET SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "90048320445",
    "affidamenti": 2
   },
   {
@@ -502,7 +507,20 @@
    "aggiudicato": 3918906.96,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BET SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "90048320445",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B9DA639A53",
@@ -637,7 +655,30 @@
    "aggiudicato": 10030857.533,
    "durata_gg": 36.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ETS FERMANO SOLIDALE ODV",
+     "cf": "02495220440",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "BET SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "90048320445",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B740917C09",
@@ -1057,7 +1098,20 @@
    "aggiudicato": 961533.48,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "I TALENTI - SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "07526431213",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9672065887",
@@ -1222,14 +1276,27 @@
    "aggiudicato": 1035745.24,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ON THE ROAD SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91009900670",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75113978E3",
    "data": "2018-06-12",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "ASSOCIAZIONE LA SPERANZA ONLUS",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1237,14 +1304,72 @@
    "aggiudicato": 809970.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75112618A8",
    "data": "2018-06-12",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1252,14 +1377,72 @@
    "aggiudicato": 1036518.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7511514970",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1267,14 +1450,72 @@
    "aggiudicato": 756490.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "75115918FB",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "ASSOCIAZIONE LA SPERANZA ONLUS",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1282,14 +1523,72 @@
    "aggiudicato": 749000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7511597DED",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1297,14 +1596,72 @@
    "aggiudicato": 159224.56,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7511559E91",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1312,14 +1669,72 @@
    "aggiudicato": 231120.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7511452647",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1327,14 +1742,72 @@
    "aggiudicato": 1011150.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7511602211",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "GESTIONE ORIZZONTI S.R.L.",
+   "ente": "FONDAZIONE CARITAS IN VERITATE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1342,14 +1815,72 @@
    "aggiudicato": 144236.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7511465103",
    "data": "2018-06-01",
    "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1357,7 +1888,65 @@
    "aggiudicato": 239684.28,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "743407371B",
@@ -1454,7 +2043,7 @@
    "data": "2017-11-06",
    "oggetto": "PC COMUNE DI PORTO SAN GIORGIO: INDIVIDUAZIONE PARTNER DEL COMUNE DI PORTO S. GIORGIO PER LA GESTIONE E LA COPROGETTAZIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, TUTELA E INTEGRAZ",
    "amministrazione": "PROVINCIA DI FERMO",
-   "ente": "C.V.M. - COMUNITA' VOLONTARI PER IL MONDO",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1462,14 +2051,27 @@
    "aggiudicato": 814500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.V.M. - COMUNITA' VOLONTARI PER IL MONDO",
+     "cf": "00316140433",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7253312669",
    "data": "2017-10-27",
    "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA DI CITTADINI STRANIERI EXTRACOMUNITARI RICHIEDENTI LA PROTEZIONE INTERNAZIONALE PRESSO STRUTTURE UBICATE NELLA PROVINCIA DI FERMO INDIVIDUATE ",
    "amministrazione": "UFFICIO TERRITORIALE GOVERNO-PREFETTURA FERMO",
-   "ente": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1477,7 +2079,65 @@
    "aggiudicato": 5137392.84,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CARITAS IN VERITATE",
+     "cf": "90050700443",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LA SPERANZA ONLUS",
+     "cf": "90008870447",
+     "ruolo": null
+    },
+    {
+     "nome": "LA SORGENTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00540380078",
+     "ruolo": null
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": null
+    },
+    {
+     "nome": "SANTA MARTA COOPERATIVA SOCIALE",
+     "cf": "02137700445",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONE ORIZZONTI S.R.L.",
+     "cf": "00908900947",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PERIGEO - IPC",
+     "cf": "92014950437",
+     "ruolo": null
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SAGRINI ONLUS",
+     "cf": "81000270447",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "727086077A",
@@ -1514,7 +2174,7 @@
    "data": "2017-03-17",
    "oggetto": "SUA P/C COMUNE DI PORTO SANT'ELPIDIO: GESTIONE PROGETTO SPRAR NUOVI INIZI - ACCOGLIENZA, TUTELA E INTEGRAZIONE A FAVORE DEI RICHIEDENTI ASILO E RIFUGIATI - 34SERV01/17",
    "amministrazione": "PROVINCIA DI FERMO",
-   "ente": "ON THE ROAD SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1522,7 +2182,20 @@
    "aggiudicato": 1333111.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ON THE ROAD SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91009900670",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6747568D40",

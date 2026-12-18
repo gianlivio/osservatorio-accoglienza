@@ -47,7 +47,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "provincia": "MESSINA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "99279313D6",
@@ -63,7 +65,22 @@
    "durata_gg": 912.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "AZIONE SOCIALE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01297770834",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+     "cf": "03274830839",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9577280D77",
@@ -79,7 +96,9 @@
    "durata_gg": 1005.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "854796972A",
@@ -95,7 +114,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8445917F2E",
@@ -111,7 +132,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -1,17 +1,27 @@
 {
  "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "05663940483",
- "affidamenti": 5,
+ "affidamenti": 8,
  "diretti": 1,
- "quota_diretti": 20.0,
+ "quota_diretti": 12.5,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2020": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -29,7 +39,7 @@
  "province": [
   {
    "provincia": "FIRENZE",
-   "affidamenti": 4
+   "affidamenti": 6
   }
  ],
  "contratti": [
@@ -47,14 +57,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9673404981",
    "data": "2023-03-13",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA INTEGRATA NELL'AMBITO DELLA RETE SAI (SISTEMA ACCOGLIENZA E INTEGRAZIONE) IN FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -63,14 +75,39 @@
    "durata_gg": 915.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "8573260DF3",
    "data": "2020-12-29",
    "oggetto": "SERVIZI ACCOGLIENZA SIPROIMI MSNA - POSTI AGGIUNTIVI (AFFIDAMENTO TEMPORANEO)",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -79,14 +116,75 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "854946273A",
+   "data": "2020-11-27",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 396900.0,
+   "aggiudicato": 396900.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "8465735187",
    "data": "2020-11-06",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -95,14 +193,111 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "6993256968",
+   "data": "2017-03-10",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA TUTELA E INTEGRAZIONE DI MSNA RICHIEDENTI ASILO E NON DI ETÀ COMPRESA FRA 16 E 18 ANNI NELL'AMBITO DELLA RETE SPRAR PER 75 POSTI",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9145845.0,
+   "aggiudicato": 3824785.71,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "6862401872",
+   "data": "2016-12-01",
+   "oggetto": "POSTI AGGIUNTIVI AL PROGETTO DI ACCOGLIENZA,TUTELA ED INTEGRAZIONE DI MINORI STRANIERI NON ACCOMPAGNATI RICHIEDENTI ASILO E NON, NELL'AMBITO DELLA RETE SPRAR PER L'ANNO 2016",
+   "amministrazione": "COMUNE DI FIRENZE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 107505.0,
+   "aggiudicato": 107505.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "65175872F0",
    "data": "2015-12-11",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -111,7 +306,33 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 7
 }

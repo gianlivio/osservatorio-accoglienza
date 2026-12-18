@@ -1,14 +1,19 @@
 {
  "nome": "STRADE BLU - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "00781270335",
- "affidamenti": 6,
+ "affidamenti": 8,
  "diretti": 3,
- "quota_diretti": 50.0,
+ "quota_diretti": 37.5,
  "per_anno": {
-  "2022": {
+  "2021": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2025": {
    "affidamenti": 5,
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "PIACENZA",
-   "affidamenti": 6
+   "affidamenti": 8
   }
  ],
  "contratti": [
@@ -37,7 +42,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B2315217EC",
@@ -53,7 +60,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B22FBDCD87",
@@ -69,7 +78,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B79DD221E3",
@@ -85,7 +96,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B639425A21",
@@ -101,7 +114,50 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9336719841",
+   "data": "2022-07-27",
+   "oggetto": "ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI PIACENZA - UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "STELLA POLARE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 20961000.0,
+   "aggiudicato": 1518308.0,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "STELLA POLARE",
+     "cf": "93062790196",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "STRADE BLU - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00781270335",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    }
+   ],
+   "provincia": "PIACENZA",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "9294562334",
@@ -117,7 +173,51 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "PIACENZA"
+   "provincia": "PIACENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8801442BB2",
+   "data": "2021-07-05",
+   "oggetto": "SERVIZI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE - GARA D.M. 29.01.2021",
+   "amministrazione": "PREFETTURA DI PIACENZA - UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "O.L.B. STYLE S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 24967509.0,
+   "aggiudicato": 1310496.0,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "STRADE BLU - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00781270335",
+     "ruolo": null
+    }
+   ],
+   "provincia": "PIACENZA",
+   "ruolo": null,
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 2
 }

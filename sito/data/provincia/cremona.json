@@ -39,7 +39,7 @@
    "prosecuzioni": 20,
    "canale_prefettura": 41,
    "canale_ente_locale": 2,
-   "enti_gestori": 20,
+   "enti_gestori": 25,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -60,7 +60,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 22,
    "canale_ente_locale": 1,
-   "enti_gestori": 6,
+   "enti_gestori": 22,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -81,7 +81,7 @@
    "prosecuzioni": 17,
    "canale_prefettura": 37,
    "canale_ente_locale": 1,
-   "enti_gestori": 22,
+   "enti_gestori": 24,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -123,7 +123,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 9,
    "canale_ente_locale": 5,
-   "enti_gestori": 10,
+   "enti_gestori": 11,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -165,7 +165,7 @@
    "prosecuzioni": 6,
    "canale_prefettura": 11,
    "canale_ente_locale": 43,
-   "enti_gestori": 24,
+   "enti_gestori": 25,
    "copertura_vincitore": 83.3,
    "copertura_esito": 88.9
   },
@@ -186,7 +186,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 54,
-   "enti_gestori": 30,
+   "enti_gestori": 33,
    "copertura_vincitore": 87.9,
    "copertura_esito": 100.0
   },
@@ -1074,7 +1074,30 @@
    "aggiudicato": 4329325.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B1A6132B62",
@@ -2416,7 +2439,7 @@
    "data": "2023-01-18",
    "oggetto": "SERVIZIO DI PRESA IN CARICO DI BENEFICIARI DEL PROGETTO RETE SAI ADULTI CATEGORIA ORDINARIA - PERIODO: 01/04/2023 - 31/12/2025.",
    "amministrazione": "COMUNE DI CREMONA",
-   "ente": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2424,14 +2447,37 @@
    "aggiudicato": 3085713.98,
    "durata_gg": 1005.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9533617D9E",
    "data": "2023-01-13",
    "oggetto": "SERVIZIO DI PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI E NEO MAGGIORENNI DEL PROGETTO RETE SAI - PERIODO: 01/04/2023 - 31/12/2025.",
    "amministrazione": "COMUNE DI CREMONA",
-   "ente": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -2439,7 +2485,30 @@
    "aggiudicato": 7714284.94,
    "durata_gg": 1005.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "95825992DB",
@@ -2949,7 +3018,30 @@
    "aggiudicato": 2598571.42,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8965934ACA",
@@ -2964,7 +3056,30 @@
    "aggiudicato": 495238.1,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8930898A2B",
@@ -3444,7 +3559,60 @@
    "aggiudicato": 264945.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7901735DFD",
@@ -3459,7 +3627,60 @@
    "aggiudicato": 155850.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "79016220C1",
@@ -3474,7 +3695,60 @@
    "aggiudicato": 389625.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7901492578",
@@ -3489,7 +3763,60 @@
    "aggiudicato": 856372.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "79017770AA",
@@ -3504,7 +3831,60 @@
    "aggiudicato": 233775.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7901712B03",
@@ -3519,7 +3899,60 @@
    "aggiudicato": 311700.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7901659F45",
@@ -3534,7 +3967,60 @@
    "aggiudicato": 233775.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "790182369E",
@@ -3549,7 +4035,60 @@
    "aggiudicato": 303907.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7901689809",
@@ -3564,7 +4103,60 @@
    "aggiudicato": 366247.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7901883821",
@@ -3594,7 +4186,60 @@
    "aggiudicato": 389442.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7846583521",
@@ -3669,7 +4314,60 @@
    "aggiudicato": 7011279.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZ. DI RELIG.E DI CULTO DON A.MADEO ONLUS",
+     "cf": "91028510195",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7757518A5C",
@@ -3924,7 +4622,110 @@
    "aggiudicato": 547232.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7436531384",
@@ -3939,7 +4740,110 @@
    "aggiudicato": 514080.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "74362679A6",
@@ -3954,7 +4858,110 @@
    "aggiudicato": 171360.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "743606856F",
@@ -3969,7 +4976,110 @@
    "aggiudicato": 524790.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7436521B41",
@@ -3984,7 +5094,110 @@
    "aggiudicato": 74755.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7436017B57",
@@ -3999,7 +5212,110 @@
    "aggiudicato": 257040.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7436408E00",
@@ -4014,7 +5330,110 @@
    "aggiudicato": 2811283.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7434684F4F",
@@ -4029,7 +5448,110 @@
    "aggiudicato": 192504.6,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "74363405E5",
@@ -4044,7 +5566,110 @@
    "aggiudicato": 1281528.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "743519228A",
@@ -4059,7 +5684,110 @@
    "aggiudicato": 299880.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7435397BB3",
@@ -4074,7 +5802,110 @@
    "aggiudicato": 983606.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7436550332",
@@ -4089,7 +5920,110 @@
    "aggiudicato": 158355.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "743479179E",
@@ -4104,7 +6038,110 @@
    "aggiudicato": 535500.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7435768DDB",
@@ -4119,7 +6156,110 @@
    "aggiudicato": 374850.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7435971563",
@@ -4134,7 +6274,110 @@
    "aggiudicato": 289170.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7435864D14",
@@ -4149,7 +6392,110 @@
    "aggiudicato": 299880.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "743630482F",
@@ -4164,7 +6510,110 @@
    "aggiudicato": 1606500.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "743637639B",
@@ -4179,7 +6628,110 @@
    "aggiudicato": 212976.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "743643002C",
@@ -4194,7 +6746,110 @@
    "aggiudicato": 182070.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "744313092D",
@@ -4224,7 +6879,110 @@
    "aggiudicato": 514080.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7403529168",
@@ -4254,7 +7012,110 @@
    "aggiudicato": 36949500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "A BRACCIA LARGHE",
+     "cf": "91036800190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ADOMICILIO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S - IN LIQUIDAZIO NE",
+     "cf": "06374500962",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE GELSO ONLUS",
+     "cf": "01670170198",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "732016359A",
@@ -4569,7 +7430,110 @@
    "aggiudicato": 184250.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044212BA0",
@@ -4584,7 +7548,110 @@
    "aggiudicato": 1291950.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7128782900",
@@ -4599,7 +7666,110 @@
    "aggiudicato": 97231.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044959414",
@@ -4614,7 +7784,110 @@
    "aggiudicato": 142312.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "70450585C6",
@@ -4629,7 +7902,110 @@
    "aggiudicato": 67182.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7045279C24",
@@ -4644,7 +8020,110 @@
    "aggiudicato": 77000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7045072155",
@@ -4659,7 +8138,110 @@
    "aggiudicato": 893750.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7045316AAD",
@@ -4674,7 +8256,110 @@
    "aggiudicato": 250250.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "704525692A",
@@ -4689,7 +8374,110 @@
    "aggiudicato": 616000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044987B2D",
@@ -4704,7 +8492,110 @@
    "aggiudicato": 154000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "704529160D",
@@ -4719,7 +8610,110 @@
    "aggiudicato": 1058750.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "704534529E",
@@ -4734,7 +8728,110 @@
    "aggiudicato": 385000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7045371811",
@@ -4749,7 +8846,110 @@
    "aggiudicato": 134750.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044909ACF",
@@ -4764,7 +8964,110 @@
    "aggiudicato": 2406250.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "704492365E",
@@ -4779,7 +9082,110 @@
    "aggiudicato": 1443750.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044928A7D",
@@ -4794,7 +9200,110 @@
    "aggiudicato": 298375.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044975149",
@@ -4809,7 +9318,110 @@
    "aggiudicato": 510125.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "71288755C0",
@@ -4839,7 +9451,110 @@
    "aggiudicato": 220110.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7044915FC1",
@@ -4854,7 +9569,110 @@
    "aggiudicato": 490875.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6965368382",
@@ -4884,7 +9702,110 @@
    "aggiudicato": 10000000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7045096522",
@@ -4899,7 +9820,110 @@
    "aggiudicato": 57750.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE HOPE",
+     "cf": "09007390967",
+     "ruolo": null
+    },
+    {
+     "nome": "DHARMA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01523280194",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE NAZARETH IMPRESA SOCIALE",
+     "cf": "01252700198",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FREEDOM",
+     "cf": "01656120191",
+     "ruolo": null
+    },
+    {
+     "nome": "MINERVA S.R.L.",
+     "cf": "04107780167",
+     "ruolo": null
+    },
+    {
+     "nome": "SENTIERO SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "00773140199",
+     "ruolo": null
+    },
+    {
+     "nome": "FORTY-FIVE ENSEMBLE SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
+     "cf": "01583560196",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI PER L'ACCOGLIENZA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00911390193",
+     "ruolo": null
+    },
+    {
+     "nome": "TECNOPROGET SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "01612920197",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CASA DI ALE ONLUS",
+     "cf": "91036480191",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SEME SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01221270190",
+     "ruolo": null
+    },
+    {
+     "nome": "BENTABIB NAJAT",
+     "cf": "BNTNJT78C46Z330J",
+     "ruolo": null
+    },
+    {
+     "nome": "CAPITANI DI RIVOLTELLA DI PAOLO GINELLI",
+     "cf": "GNLPLA70D01D142J",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE CASA FAMIGLIA S.OMOBONO ONLUS",
+     "cf": "93034510193",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE RINNOVAMENTO - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01548440161",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA SOCIALE CONSORZIO FRA COOPERATIVE SOCIALI SOCIETA' COOPER",
+     "cf": "03258170277",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE EMERGENCY TRANSPORT POBIC ONLUS",
+     "cf": "03433990987",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALBERTO MARVELLI - RIPALTA ARPINA - APS",
+     "cf": "91036290194",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FIORE ONLUS",
+     "cf": "91013180202",
+     "ruolo": null
+    },
+    {
+     "nome": "KOALA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01258790193",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6475393F55",

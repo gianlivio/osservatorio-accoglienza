@@ -1,9 +1,9 @@
 {
  "nome": "ETS ORGANIZZAZIONE DI VOLONTARIATO SAN PATERNIANO",
  "cf": "01446530410",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 3,
- "quota_diretti": 100.0,
+ "quota_diretti": 75.0,
  "per_anno": {
   "2022": {
    "affidamenti": 2,
@@ -11,18 +11,54 @@
    "quota_diretti": 100.0
   },
   "2024": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "PESARO E URBINO",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "B1F36DC5AE",
+   "data": "2024-06-04",
+   "oggetto": "GARA EUROPEA PER LA CONCLUSIONE DI UN ACCORDO QUADRO TRIENNALE AI SENSI ART. 59 COMMA 4, LETTERA A), ARTICOLO 71 E 128 DEL D.LGS 36/2023 PER L'AFFIDAMENTO NEL TERRITORIO DELLA PROV",
+   "amministrazione": "PREFETTURA UTG PESARO E URBINO",
+   "ente": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 56146125.0,
+   "aggiudicato": 11443058.96,
+   "durata_gg": 36.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EUROLEX SERVIZI S.R.L. IMPRESA SOCIALE",
+     "cf": "92018500410",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ETS ORGANIZZAZIONE DI VOLONTARIATO SAN PATERNIANO",
+     "cf": "01446530410",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 2
+  },
   {
    "cig": "B190780488",
    "data": "2024-05-08",
@@ -37,7 +73,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9628354114",
@@ -53,7 +91,9 @@
    "durata_gg": 32.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9227531F75",
@@ -69,7 +109,10 @@
    "durata_gg": 245.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PESARO E URBINO"
+   "provincia": "PESARO E URBINO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

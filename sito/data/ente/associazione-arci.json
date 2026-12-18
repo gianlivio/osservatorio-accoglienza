@@ -1,14 +1,14 @@
 {
  "nome": "ASSOCIAZIONE ARCI",
  "cf": "92010170527",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2018": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2020": {
    "affidamenti": 1,
@@ -19,7 +19,7 @@
  "province": [
   {
    "provincia": "SIENA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -28,7 +28,7 @@
    "data": "2020-12-22",
    "oggetto": "PROGETTO SIPROIMI/SAI",
    "amministrazione": "SOCIETA' DELLA SALUTE DELLA ZONA ALTA VAL D'ELSA",
-   "ente": "ASSOCIAZIONE ARCI",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -37,7 +37,22 @@
    "durata_gg": 579.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "SIENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI",
+     "cf": "92010170527",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SIENA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "7942799D13",
@@ -53,7 +68,41 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "SIENA"
+   "provincia": "SIENA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "74127212E2",
+   "data": "2018-05-08",
+   "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DI ENTE ATTUATORE CON CUI CONCLUDERE ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI R.A.R.U. (R",
+   "amministrazione": "AMMINISTRAZIONE PROVINCIALE DI SIENA",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 6476815.2,
+   "aggiudicato": 337334.39,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI",
+     "cf": "92010170527",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "SIENA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

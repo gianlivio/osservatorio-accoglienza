@@ -60,7 +60,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 23,
    "canale_ente_locale": 0,
-   "enti_gestori": 11,
+   "enti_gestori": 21,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -103,7 +103,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 0,
-   "enti_gestori": 1,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -124,7 +124,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 11,
    "canale_ente_locale": 2,
-   "enti_gestori": 5,
+   "enti_gestori": 7,
    "copertura_vincitore": 46.2,
    "copertura_esito": 46.2
   },
@@ -1098,7 +1098,30 @@
    "aggiudicato": 1518308.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "STELLA POLARE",
+     "cf": "93062790196",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "STRADE BLU - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00781270335",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "940790941B",
@@ -1278,7 +1301,30 @@
    "aggiudicato": 1310496.0,
    "durata_gg": 730.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "STRADE BLU - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "00781270335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "8464832857",
@@ -1308,7 +1354,115 @@
    "aggiudicato": 201600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696881322",
@@ -1323,7 +1477,115 @@
    "aggiudicato": 790398.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696852B31",
@@ -1338,7 +1600,115 @@
    "aggiudicato": 86940.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696910B0E",
@@ -1353,7 +1723,115 @@
    "aggiudicato": 173880.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "76969571DA",
@@ -1368,7 +1846,115 @@
    "aggiudicato": 185640.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "769618873F",
@@ -1383,7 +1969,115 @@
    "aggiudicato": 941850.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "76969457F1",
@@ -1398,7 +2092,115 @@
    "aggiudicato": 289800.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "76968601CE",
@@ -1413,7 +2215,115 @@
    "aggiudicato": 882000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "779743139E",
@@ -1428,7 +2338,115 @@
    "aggiudicato": 119280.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696935FAE",
@@ -1443,7 +2461,115 @@
    "aggiudicato": 161700.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696949B3D",
@@ -1458,7 +2584,115 @@
    "aggiudicato": 294000.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696819FF4",
@@ -1473,7 +2707,115 @@
    "aggiudicato": 579600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696804397",
@@ -1488,7 +2830,115 @@
    "aggiudicato": 705600.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696870A0C",
@@ -1503,7 +2953,115 @@
    "aggiudicato": 585480.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "76968991FD",
@@ -1518,7 +3076,115 @@
    "aggiudicato": 249900.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696783243",
@@ -1533,7 +3199,115 @@
    "aggiudicato": 684432.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "769683907A",
@@ -1548,7 +3322,115 @@
    "aggiudicato": 464100.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7605745B51",
@@ -1608,7 +3490,115 @@
    "aggiudicato": 10136796.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONFINI AZZURRI SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE CONFINI AZZURRI S.R.L.",
+     "cf": "01720790334",
+     "ruolo": null
+    },
+    {
+     "nome": "CEFAL EMILIA ROMAGNA (SOCIETA' COOPERATIVA EUROPEA FORMAZIONE AGGIORNAMENTO LAVORATORI) ABBREVIABILE IN CEFAL EMILIA ROMAGNA SOCIETA' COOPERAT",
+     "cf": "04164640379",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "IL QUADRIFOGLIO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE IL QUADRIFOGLIO SOC. COOP. SOCIALE",
+     "cf": "01685130336",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE AUTONOMA CARITAS  DIOCESANA PIACENZA BOBBIO",
+     "cf": "91064360331",
+     "ruolo": null
+    },
+    {
+     "nome": "EKOPRA COOPERATIVA SOCIALE",
+     "cf": "03141100986",
+     "ruolo": null
+    },
+    {
+     "nome": "MONDI APERTI  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01551890336",
+     "ruolo": null
+    },
+    {
+     "nome": "ACCOGLIENZA TRE NOCI",
+     "cf": "91117260330",
+     "ruolo": null
+    },
+    {
+     "nome": "PROGETTO ACCOGLIENZA & INTEGRAZIONE - SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03827520986",
+     "ruolo": null
+    },
+    {
+     "nome": "CIESSE & B. S.R.L.",
+     "cf": "01586690339",
+     "ruolo": null
+    },
+    {
+     "nome": "LA RICERCA ASSOCIAZIONE",
+     "cf": "00861180339",
+     "ruolo": null
+    },
+    {
+     "nome": "MULTIETHNIC DESTINATION INTERNATIONAL S.R.L.",
+     "cf": "09402290960",
+     "ruolo": null
+    },
+    {
+     "nome": "ROSY S.N.C. DI ROSSI FRANCESCO & ROSANNA",
+     "cf": "01118000338",
+     "ruolo": null
+    },
+    {
+     "nome": "L'IPPOGRIFO SOCIETA' COOPERATIVA SOCIALE ENUNCIABILE ANCHE L'IPPO GRIFO SOC. COOP. SOCIALE",
+     "cf": "01361720335",
+     "ruolo": null
+    },
+    {
+     "nome": "REST S.R.L.",
+     "cf": "01599760335",
+     "ruolo": null
+    },
+    {
+     "nome": "ORCHIDEA SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "02569910025",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CATTOLICA INTERNAZIONALE AL SERVIZIO DELLA GIOVANE",
+     "cf": "00287820336",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA BURGAZZI COOPERATIVA SOCIALE ORGANIZZAZIONE NON LUCRATIVA DI UTILITA SOCIALE IN LIQUIDAZIONE",
+     "cf": "01717780330",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    },
+    {
+     "nome": "O.L.B. STYLE S.R.L.",
+     "cf": "00999130339",
+     "ruolo": null
+    },
+    {
+     "nome": "CONTINENTAL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01670810330",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "7696301480",

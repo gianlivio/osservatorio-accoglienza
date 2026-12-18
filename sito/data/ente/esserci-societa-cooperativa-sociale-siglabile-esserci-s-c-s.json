@@ -1,9 +1,9 @@
 {
  "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
  "cf": "97519050013",
- "affidamenti": 4,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 8,
+ "diretti": 1,
+ "quota_diretti": 12.5,
  "per_anno": {
   "2015": {
    "affidamenti": 1,
@@ -11,11 +11,21 @@
    "quota_diretti": 0.0
   },
   "2017": {
+   "affidamenti": 3,
+   "diretti": 1,
+   "quota_diretti": 33.3
+  },
+  "2018": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2018": {
+  "2019": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -29,7 +39,7 @@
  "province": [
   {
    "provincia": "TORINO",
-   "affidamenti": 4
+   "affidamenti": 8
   }
  ],
  "contratti": [
@@ -47,14 +57,173 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 0
+  },
+  {
+   "cig": "8990953122",
+   "data": "2022-01-28",
+   "oggetto": "ACCOGLIENZA TEMPORANEA E ACCOMPAGNAMENTO SOCIALE PER 350 PERSONE",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "GIULIANO ACCOMAZZI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.ACCOMAZZI - S.C.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19681200.0,
+   "aggiudicato": 11160104.18,
+   "durata_gg": 1461.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GIULIANO ACCOMAZZI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.ACCOMAZZI - S.C.S.",
+     "cf": "05787230019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
+     "cf": "11782750019",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "EDUCARE SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE IN LIQUIDAZIONE SIGLABILE EDUCARE SCS IS. IN LIQUIDAZIONE",
+     "cf": "10617050017",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE P.G. FRASSATI SOCIETA' COOPERATIVA SOCIALE - ONLUS SIGLABILE COOPERATIVA SOCIALE P.G. FRASSATI S.C.S. - ONLUS",
+     "cf": "02165980018",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDIATORI CULTURALI (A.M.M.V.I.)",
+     "cf": "11351850018",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": null
+    },
+    {
+     "nome": "CO - ABITARE S.R.L. - IMPRESA SOCIALE",
+     "cf": "10516160016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7860354950",
+   "data": "2019-04-19",
+   "oggetto": "ACCOGLIENZA ED ACCOMPAGNAMENTO ALL'INCLUSIONE SOCIALE PER N. 321 PERSONE, SINGOLE O NUCLEI FAMIL, PRESSO STRUTTURE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI (SIPROIMI)",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 12835345.0,
+   "aggiudicato": 12501192.99,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+     "cf": "06800370014",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IMPEGNO SERVIZIO VOLONTARIATO ETS",
+     "cf": "80101280016",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOC. CENTRO COME NOI - S.PERTINI ORG.NE SERMIG DI VOL.TO",
+     "cf": "97555980016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 10
   },
   {
    "cig": "766316971B",
    "data": "2018-10-22",
    "oggetto": "ACCOGLIENZA RESIDENZIALE RIFUGIATI",
    "amministrazione": "COMUNE DI TORINO",
-   "ente": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": false,
    "modalita": "gara",
@@ -63,7 +232,27 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "7144043AC6",
@@ -79,14 +268,366 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE FRANTZ FANON ETS",
+     "cf": "97576350017",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ME.DIA.RE.  MEDIAZIONE DIALOGO RELAZIONE SIGLABILE M E.DIA.RE.",
+     "cf": "08273720014",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "71264325B9",
+   "data": "2017-06-29",
+   "oggetto": "GESTIONE CENTRO DI ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI TORINO",
+   "ente": "ASS. MULTIETNICA DEI MEDIATORI INTERCULTURALI -ETS",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 444360.0,
+   "aggiudicato": 444360.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASS. MULTIETNICA DEI MEDIATORI INTERCULTURALI -ETS",
+     "cf": "97670650015",
+     "ruolo": null
+    },
+    {
+     "nome": "NUVOLA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02391940026",
+     "ruolo": null
+    },
+    {
+     "nome": "G.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.T. - S.C.S.",
+     "cf": "09113370010",
+     "ruolo": null
+    },
+    {
+     "nome": "TRA ME",
+     "cf": "09502600019",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMACOLATA 1892 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10040590019",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE INTERCULTURALE KARMADONNE",
+     "cf": "94070160018",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "SOC.COOPERATIVA SOCIALE MARY POPPINS A.R.L.",
+     "cf": "02277900409",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNTO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08266100018",
+     "ruolo": null
+    },
+    {
+     "nome": "IDEADONNA ONLUS",
+     "cf": "97605830013",
+     "ruolo": null
+    },
+    {
+     "nome": "NEMO - SOCIETA' COOPERATIVA SOCIALE - ONLUS IN LIQUIDAZIONE",
+     "cf": "09291310010",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE EUROPEAN RESEARCH INSTITUTE ETS",
+     "cf": "97750340016",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CONTRADA",
+     "cf": "11297250018",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ARGONAUTI SOCIETA' COOPERATIVA SOCIALE ONLUS SIGLABILE GLI ARGONAUTI S.C.S. ONLUS",
+     "cf": "07781380014",
+     "ruolo": null
+    },
+    {
+     "nome": "STRANAIDEA - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE SIGLABILE STRANAIDEA - S.C.S. IMPRESA SOCIALE",
+     "cf": "05188910011",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ATYPICA - SOCIETA' COOPERATIVA",
+     "cf": "06078850010",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE - MADRE DELL'ACCOGLIENZA - COOPERATIVA SOCIALE",
+     "cf": "01287950057",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA DI PRODUZIONE E LAVORO FACEWORK - SOCIETA' COOPERATIVA A RESPONSABILITA' LIMITATA",
+     "cf": "11231480010",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": null
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 28
+  },
+  {
+   "cig": "69555036A6",
+   "data": "2017-01-26",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO MEDIANTE ACCORDO QUADRO - CONVENZIONE CON PIÙ SOGGETTI ECONOMICI PER L'AFFIDAMENTO IN PARTE DEL TERRITORIO DELLA PROVINCIA DI TORINO DEL SERVIZIO",
+   "amministrazione": "PREFETTURA-UFFICIO TERRITORIALE DEL GOVERNO DI TORINO",
+   "ente": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 96513760.0,
+   "aggiudicato": 16923146.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "ASS. MULTIETNICA DEI MEDIATORI INTERCULTURALI -ETS",
+     "cf": "97670650015",
+     "ruolo": null
+    },
+    {
+     "nome": "NUVOLA SOCIETA' COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "02391940026",
+     "ruolo": null
+    },
+    {
+     "nome": "G.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.T. - S.C.S.",
+     "cf": "09113370010",
+     "ruolo": null
+    },
+    {
+     "nome": "PRO.GE.S.T. - SOCIETA' COOPERATIVA SOCIALE SIGLABILE PRO.GE.S.T. S.C.S.",
+     "cf": "03056830015",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE INTERCULTURALE KARMADONNE",
+     "cf": "94070160018",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ATYPICA - SOCIETA' COOPERATIVA",
+     "cf": "06078850010",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMACOLATA 1892 SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10040590019",
+     "ruolo": null
+    },
+    {
+     "nome": "TRA ME",
+     "cf": "09502600019",
+     "ruolo": null
+    },
+    {
+     "nome": "GLI ARGONAUTI SOCIETA' COOPERATIVA SOCIALE ONLUS SIGLABILE GLI ARGONAUTI S.C.S. ONLUS",
+     "cf": "07781380014",
+     "ruolo": null
+    },
+    {
+     "nome": "STRANAIDEA - SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE SIGLABILE STRANAIDEA - S.C.S. IMPRESA SOCIALE",
+     "cf": "05188910011",
+     "ruolo": null
+    },
+    {
+     "nome": "NEMO - SOCIETA' COOPERATIVA SOCIALE - ONLUS IN LIQUIDAZIONE",
+     "cf": "09291310010",
+     "ruolo": null
+    },
+    {
+     "nome": "SOC.COOPERATIVA SOCIALE MARY POPPINS A.R.L.",
+     "cf": "02277900409",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNTO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08266100018",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CONTRADA",
+     "cf": "11297250018",
+     "ruolo": null
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": null
+    },
+    {
+     "nome": "IDEADONNA ONLUS",
+     "cf": "97605830013",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE CULTURALE ACUARINTO ETS",
+     "cf": "02041250842",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA DI PRODUZIONE E LAVORO FACEWORK - SOCIETA' COOPERATIVA A RESPONSABILITA' LIMITATA",
+     "cf": "11231480010",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE EUROPEAN RESEARCH INSTITUTE ETS",
+     "cf": "97750340016",
+     "ruolo": null
+    },
+    {
+     "nome": "AGAPE - MADRE DELL'ACCOGLIENZA - COOPERATIVA SOCIALE",
+     "cf": "01287950057",
+     "ruolo": null
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 28
   },
   {
    "cig": "6372879A1C",
    "data": "2015-11-18",
    "oggetto": "SERVIZIO DI ACCOGLIENZA PER RIFUGIATI",
    "amministrazione": "COMUNE DI TORINO",
-   "ente": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -95,7 +636,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 7
 }

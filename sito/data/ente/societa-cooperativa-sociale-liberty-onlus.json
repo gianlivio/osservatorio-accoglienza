@@ -1,9 +1,9 @@
 {
  "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
  "cf": "03274830839",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2022": {
    "affidamenti": 1,
@@ -11,18 +11,49 @@
    "quota_diretti": 0.0
   },
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   }
  },
  "province": [
   {
    "provincia": "MESSINA",
-   "affidamenti": 2
+   "affidamenti": 3
   }
  ],
  "contratti": [
+  {
+   "cig": "99279313D6",
+   "data": "2023-06-30",
+   "oggetto": "PROCEDURAAPERTA SOPRA SOGLIA TRAMITE PIATTAFORMA TELEMATICA- PROGETTO SAI/SIPROIMI- CATEG. ORDINARI - PERIODO 01/07/2023- 31/12/2025",
+   "amministrazione": "COMUNE DI MESSINA",
+   "ente": "AZIONE SOCIALE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1071385.11,
+   "aggiudicato": 1020366.77,
+   "durata_gg": 912.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "AZIONE SOCIALE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01297770834",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+     "cf": "03274830839",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "98086512DE",
    "data": "2023-04-26",
@@ -37,7 +68,9 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9537228186",
@@ -53,7 +86,28 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MESSINA"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE LIBERTY ONLUS",
+     "cf": "03274830839",
+     "ruolo": null
+    },
+    {
+     "nome": "LIGHTHOUSE S.R.L.",
+     "cf": "03425440835",
+     "ruolo": null
+    },
+    {
+     "nome": "IMPRESA INESISTENTE",
+     "cf": "01051501003",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MESSINA",
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 2
 }

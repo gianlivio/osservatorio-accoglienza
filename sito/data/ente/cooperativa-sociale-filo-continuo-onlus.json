@@ -1,11 +1,16 @@
 {
  "nome": "COOPERATIVA SOCIALE FILO CONTINUO ONLUS",
  "cf": "02177910235",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -19,11 +24,42 @@
  ],
  "contratti": [
   {
+   "cig": "85734033F8",
+   "data": "2020-12-30",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI FUMANE",
+   "ente": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 598971.76,
+   "aggiudicato": 509126.25,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FILO CONTINUO ONLUS",
+     "cf": "02177910235",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
    "cig": "7354125FEB",
    "data": "2018-02-19",
    "oggetto": "GESTIONE SERVIZIO ACCOGLIENZA INTEGRATA PER I RICHIEDENTI E BENEFICIARI PER MOTIVI UMANITARI DA INSERIRIE NELL'AMBITO DEL SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI",
    "amministrazione": "CUC PESCHIERA DEL GARDA FUMANE",
-   "ente": "COOPERATIVA SOCIALE FILO CONTINUO ONLUS",
+   "ente": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -32,7 +68,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE FILO CONTINUO ONLUS",
+     "cf": "02177910235",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

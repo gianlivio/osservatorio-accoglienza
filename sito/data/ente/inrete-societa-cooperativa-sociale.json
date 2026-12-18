@@ -1,23 +1,249 @@
 {
  "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02361540798",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 9,
+ "diretti": 3,
+ "quota_diretti": 33.3,
  "per_anno": {
-  "2017": {
+  "2016": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2017": {
+   "affidamenti": 5,
+   "diretti": 2,
+   "quota_diretti": 40.0
+  },
+  "2021": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "CATANZARO",
-   "affidamenti": 1
+   "affidamenti": 9
   }
  ],
  "contratti": [
+  {
+   "cig": "9424168D72",
+   "data": "2022-10-03",
+   "oggetto": "SERVIZI DI ACCOGLIENZA PER TITOLARI DI PROTEZIONE INTERNAZIONALE NELL'AMBITO DI UN PROGETTO TERRITORIALE ADERENTE AL 'SISTEMA DI PROTEZIONE PER TITOLARI DI PROTEZIONE INTERNAZIONAL",
+   "amministrazione": "COMUNE DI LAMEZIA TERME",
+   "ente": "COMUNITA' PROGETTO SUD - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 78836.63,
+   "aggiudicato": 78836.63,
+   "durata_gg": 92.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS",
+     "cf": "92001590790",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "8587099A42",
+   "data": "2021-01-21",
+   "oggetto": "SPRAR CAT. MSNA",
+   "amministrazione": "CITTA' METROPOLITANA DI REGGIO CALABRIA",
+   "ente": "COMUNITA' PROGETTO SUD - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1105049.98,
+   "aggiudicato": 473019.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS",
+     "cf": "92001590790",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "8587045DB1",
+   "data": "2021-01-21",
+   "oggetto": "SPRAR CAT. ORDINARI",
+   "amministrazione": "CITTA' METROPOLITANA DI REGGIO CALABRIA",
+   "ente": "COMUNITA' PROGETTO SUD - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1579550.0,
+   "aggiudicato": 676130.89,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS",
+     "cf": "92001590790",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "728034069F",
+   "data": "2017-11-16",
+   "oggetto": "PROGETTO SPRAR",
+   "amministrazione": "UNIONE DEI COMUNI DI MONTE CONTESSA",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 277000.0,
+   "aggiudicato": 277400.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS -",
+     "cf": "02243290794",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "71078932DC",
+   "data": "2017-07-20",
+   "oggetto": "PROGETTO SPRAR CATEG. MSNA TRIENNIO 2017 - 2019",
+   "amministrazione": "CENTRALE UNICA DI COMMITTENZA LAMEZIA TERME - SOVERIA MANNELLI",
+   "ente": "COMUNITA' PROGETTO SUD - ONLUS -",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 929328.75,
+   "aggiudicato": 832224.37,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS -",
+     "cf": "02243290794",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "70548473EA",
+   "data": "2017-04-28",
+   "oggetto": "PROGETTO SPRAR TERRE SORELLE 2017-2019",
+   "amministrazione": "CUC COMUNE MARCELLINARA-COMUNE MIGLIERINA",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1092758.92,
+   "aggiudicato": 1092758.92,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS",
+     "cf": "92001590790",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGO MERLINO ONLUS",
+     "cf": "92007880799",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 4
+  },
   {
    "cig": "7054517397",
    "data": "2017-04-27",
@@ -32,7 +258,115 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CATANZARO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "696763631F",
+   "data": "2017-04-13",
+   "oggetto": "PROGETTO SPRAR ANNUALITÀ 2017 - 2019, CATEGORIA 'ORDINARI'",
+   "amministrazione": "CENTRALE UNICA DI COMMITTENZA LAMEZIA TERME - SOVERIA MANNELLI",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1639562.5,
+   "aggiudicato": 1355077.96,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS -",
+     "cf": "02243290794",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MAGO MERLINO ONLUS",
+     "cf": "92007880799",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 4
+  },
+  {
+   "cig": "7330903488",
+   "data": "2016-12-22",
+   "oggetto": "PROROGA TECNICA PROGETTO SPRAR TERRE SORELLE (1.1.2017 - 31.7.2017)",
+   "amministrazione": "CUC COMUNE MARCELLINARA-COMUNE MIGLIERINA",
+   "ente": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 273088.08,
+   "aggiudicato": 273088.08,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INRETE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02361540798",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MAGO MERLINO ONLUS",
+     "cf": "92007880799",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI LAMEZIA TERME/ VIBO VALENTIA",
+     "cf": "92007660795",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL DELTA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02323200796",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' PROGETTO SUD - ONLUS -",
+     "cf": "02243290794",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CATANZARO",
+   "ruolo": "capogruppo",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 9
 }

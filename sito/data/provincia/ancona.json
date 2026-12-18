@@ -80,7 +80,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 3,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -101,7 +101,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 2,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -122,7 +122,7 @@
    "prosecuzioni": 5,
    "canale_prefettura": 0,
    "canale_ente_locale": 5,
-   "enti_gestori": 2,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -165,7 +165,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 0,
    "canale_ente_locale": 11,
-   "enti_gestori": 8,
+   "enti_gestori": 13,
    "copertura_vincitore": 81.8,
    "copertura_esito": 81.8
   },
@@ -186,7 +186,7 @@
    "prosecuzioni": 14,
    "canale_prefettura": 8,
    "canale_ente_locale": 29,
-   "enti_gestori": 24,
+   "enti_gestori": 27,
    "copertura_vincitore": 94.6,
    "copertura_esito": 94.6
   },
@@ -207,7 +207,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 6,
    "canale_ente_locale": 17,
-   "enti_gestori": 13,
+   "enti_gestori": 17,
    "copertura_vincitore": 82.6,
    "copertura_esito": 82.6
   }
@@ -444,9 +444,29 @@
  },
  "top_enti": [
   {
+   "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "cf": "00474850419",
+   "affidamenti": 8
+  },
+  {
+   "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "cf": "02581800428",
+   "affidamenti": 6
+  },
+  {
+   "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+   "cf": "00991590423",
+   "affidamenti": 5
+  },
+  {
    "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "cf": "00358530434",
-   "affidamenti": 4
+   "affidamenti": 5
+  },
+  {
+   "nome": "COOPERATIVA SOCIALE LELLA 2001",
+   "cf": "01706910443",
+   "affidamenti": 5
   },
   {
    "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
@@ -472,29 +492,14 @@
    "nome": "L'ISOLA CHE NON C'E' - SOCIETA' COOPERATIVA SOCIALE",
    "cf": "02062450446",
    "affidamenti": 3
-  },
-  {
-   "nome": "LA.TO. P.UBBLICO S.R.L.",
-   "cf": "02543680413",
-   "affidamenti": 3
-  },
-  {
-   "nome": "H MUTA COOPERATIVA SOCIALE SOCIETA' COOPERATIVA PER AZIONI",
-   "cf": "00770810422",
-   "affidamenti": 3
-  },
-  {
-   "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
-   "cf": "02581800428",
-   "affidamenti": 2
-  },
-  {
-   "nome": "SOCIETA' COOPERATIVA SOCIALE LIBELLULA",
-   "cf": "03632620757",
-   "affidamenti": 2
   }
  ],
  "rapporti_ricorrenti": [
+  {
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "affidamenti_diretti": 5
+  },
   {
    "amministrazione": "COMUNE DI FALCONARA MARITTIMA",
    "ente": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
@@ -516,8 +521,18 @@
    "affidamenti_diretti": 3
   },
   {
-   "amministrazione": "UNIONE DEI COMUNI LE TERRE DELLA MARCA SENONE",
-   "ente": "H MUTA COOPERATIVA SOCIALE SOCIETA' COOPERATIVA PER AZIONI",
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "affidamenti_diretti": 3
+  },
+  {
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "affidamenti_diretti": 3
+  },
+  {
+   "amministrazione": "COMUNE DI ANCONA",
+   "ente": "COOPERATIVA SOCIALE LELLA 2001",
    "affidamenti_diretti": 3
   }
  ],
@@ -535,7 +550,20 @@
    "aggiudicato": 860651.88,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B9CCC27542",
@@ -550,7 +578,35 @@
    "aggiudicato": 5102134.29,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B9AC8068F4",
@@ -632,7 +688,7 @@
    "data": "2025-07-18",
    "oggetto": "U.O. IMMIGRAZIONE - GARA EUROPEA A PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO IN APPALTO DELLA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA DEI MINORI STRANIERI NO",
    "amministrazione": "ASP AMBITO IX",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -640,14 +696,47 @@
    "aggiudicato": 5253481.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE OIKOS ENTE DEL TERZO SETTORE",
+     "cf": "91004970421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B776963991",
    "data": "2025-06-30",
    "oggetto": "AFFIDAMENTO SERVIZIO MIGRANTI LOTO N. 1 - III CONTRATTO ATTUATIVO",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -655,14 +744,27 @@
    "aggiudicato": 402528.17,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B7768E0D75",
    "data": "2025-06-30",
    "oggetto": "SECONDO CONTRATTO APPLICATIVO LOTTO 2 PROGETTO SAIA MIGRANTI",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -670,7 +772,35 @@
    "aggiudicato": 697838.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B771CE7BA3",
@@ -737,7 +867,7 @@
    "data": "2025-04-30",
    "oggetto": "AFFIDAMENTO PRIMO CONTRATTO ATTUATIVO - ADESIONE ACCORDO QUADRO LOTTO 2 ACCOGLIENZA INTEGRATA PER MIGRANTI CATEGORIA MINORI (COD. 552)CUP E31424000110001CUI S00351040423202400025",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -745,7 +875,35 @@
    "aggiudicato": 167348.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B66E03442B",
@@ -902,7 +1060,7 @@
    "data": "2024-12-20",
    "oggetto": "LOTTO 2: ACCOGLIENZA INTEGRATA PER MIGRANTI - CATEGORIA MINORI (COD. 552)CUP E31424000110001CUI S00351040423202400025",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -910,7 +1068,35 @@
    "aggiudicato": 6591957.52,
    "durata_gg": 48.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B4EAEDBAA5",
@@ -925,7 +1111,20 @@
    "aggiudicato": 3220225.36,
    "durata_gg": 48.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B4EB502E5F",
@@ -1345,7 +1544,20 @@
    "aggiudicato": null,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "INTERPRETI TRADUTTORI MEDIATORI S.R.L.",
+     "cf": "16505751004",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "LANGUAGE ACADEMY - SOCIETA' COOPERATIVA",
+     "cf": "11565681001",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B090CB5046",
@@ -1472,7 +1684,7 @@
    "data": "2023-03-30",
    "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO CATEGORIA MINORI COD.552",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "LABIRINTO COOPERATIVA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1480,14 +1692,47 @@
    "aggiudicato": 2767688.0,
    "durata_gg": 731.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "96370476C3",
    "data": "2023-03-30",
    "oggetto": "AFFIDAMENTO SERVIZI ACCOGLIENZA INTEGRATA DEI MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO CAT. ORDINARI COD. 551",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1495,7 +1740,25 @@
    "aggiudicato": 1628277.5,
    "durata_gg": 731.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9778754315",
@@ -1525,7 +1788,25 @@
    "aggiudicato": 2255144.96,
    "durata_gg": 1186.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA NUOVA RICERCA RES",
+     "cf": "01316910445",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9622368545",
@@ -1637,7 +1918,7 @@
    "data": "2020-12-18",
    "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO - CATEGORIA MINORI (COD. 552) - BIENNIO 2021/2022 E OPZIONE DI RINNOVO P",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1645,14 +1926,47 @@
    "aggiudicato": 1784031.43,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8495219C7B",
    "data": "2020-12-18",
    "oggetto": "AFFIDAMENTO DEI SERVIZI PER L'ACCOGLIENZA INTEGRATA PER MIGRANTI AFFERENTI AL PROGETTO ANCONA CITTÀ D'ASILO - CATEGORIA ORDINARI (COD. 551) - BIENNIO 2021/2022 E OPZIONE DI RINNOVO",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1660,7 +1974,25 @@
    "aggiudicato": 1082908.53,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOSS MARCHE ONLUS SOC. COOP. P.A",
+     "cf": "00459560421",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8542682C30",
@@ -1712,7 +2044,7 @@
    "data": "2019-10-07",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI MINORI STRANIERI NON ACCOMPAGNATI E/O RICHIEDENTI PROTEZIONE INTERNAZIONALE (MSNA) NELL'AMBITO DEL PROGETTO",
    "amministrazione": "UNIONE DEI COMUNI LE TERRE DELLA MARCA SENONE",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1720,7 +2052,35 @@
    "aggiudicato": 2078123.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7912613ECC",
@@ -1742,7 +2102,7 @@
    "data": "2019-03-15",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1750,7 +2110,40 @@
    "aggiudicato": 1062149.07,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LABIRINTO COOPERATIVA SOCIALE",
+     "cf": "01204530412",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LELLA 2001",
+     "cf": "01706910443",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "77998629BC",
@@ -1802,7 +2195,7 @@
    "data": "2018-06-16",
    "oggetto": "SERVIZI DI ACCOGLIENZA , INTEGRAZIONE E TUTELA RIVOLTI A SOGGETTI RICHIEDENTI ASILO E RIFUGIATI - CATEGORIA ORDINARI - LOTTO 1",
    "amministrazione": "COMUNE DI ANCONA",
-   "ente": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+   "ente": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1810,7 +2203,35 @@
    "aggiudicato": 1604504.16,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "Cooperativa Sociale LA GEMMA - Società Cooperativa Onlus",
+     "cf": "01429080425",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCEVIA SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02626950428",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE FREE WOMAN ONLUS",
+     "cf": "02793570421",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7378310606",

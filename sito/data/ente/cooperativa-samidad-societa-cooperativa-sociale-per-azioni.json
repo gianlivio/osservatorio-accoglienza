@@ -1,10 +1,15 @@
 {
  "nome": "COOPERATIVA SAMIDAD SOCIETA' COOPERATIVA SOCIALE PER AZIONI",
  "cf": "01687900694",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2025": {
    "affidamenti": 1,
    "diretti": 1,
@@ -14,7 +19,7 @@
  "province": [
   {
    "provincia": "CHIETI",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -32,7 +37,41 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "CHIETI"
+   "provincia": "CHIETI",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "73847139F1",
+   "data": "2018-03-01",
+   "oggetto": "INDIVIDUAZIONE DEL SOGGETTO CO-PROGETTATORE ED ATTUATORE DEL PROGETTO SPRAR",
+   "amministrazione": "CUC.COMUNE DI LANCIANO-COMUNE DI ORTONA",
+   "ente": "ARCI COMITATO PROVINCIALE DI PESCARA",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 737416.8,
+   "aggiudicato": 737416.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI COMITATO PROVINCIALE DI PESCARA",
+     "cf": "91017810689",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SAMIDAD SOCIETA' COOPERATIVA SOCIALE PER AZIONI",
+     "cf": "01687900694",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "CHIETI",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

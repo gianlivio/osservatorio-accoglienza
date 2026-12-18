@@ -1,12 +1,17 @@
 {
  "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "04332900408",
- "affidamenti": 2,
+ "affidamenti": 4,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
-  "2023": {
+  "2018": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "RIMINI",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -37,7 +42,37 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "RIMINI"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": "singolo",
+   "altri": 4
   },
   {
    "cig": "9622907212",
@@ -53,7 +88,170 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SORRISO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02634890418",
+     "ruolo": null
+    },
+    {
+     "nome": "IMMEDIA SRL",
+     "cf": "08488260012",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "9622763B3A",
+   "data": "2023-01-30",
+   "oggetto": "ACCORDO QUADRO SERVIZIO ACCOGLIENZA MIGRANTI UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "COMUNITA' PAPA GIOVANNI XXIII",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 11623665.0,
+   "aggiudicato": 10909850.37,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII",
+     "cf": "00310810221",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA EUCRANTE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03874970407",
+     "ruolo": null
+    },
+    {
+     "nome": "ACQUACHETA SOCIETA'  COOPERATIVA SOCIALE",
+     "cf": "04111370401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 6
+  },
+  {
+   "cig": "7358273EF5",
+   "data": "2018-01-19",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE IN PROVINCIA DI RIMINI ANNI 2018.2020 AMBITO 1",
+   "amministrazione": "PREFETTURA DI RIMINI",
+   "ente": "ASSOCIAZIONE DI VOLONTARIATO CROCE D'ORO CESENA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 48380385.0,
+   "aggiudicato": 13910566.1,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO CROCE D'ORO CESENA",
+     "cf": "90070680401",
+     "ruolo": null
+    },
+    {
+     "nome": "TERRE SOLIDALI SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04332900408",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMANITAS",
+     "cf": "91162080401",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' PAPA GIOVANNI XXIII - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01970680409",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE EDITH STEIN SOC. COOP. A R.L.",
+     "cf": "02165830403",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE DI RELIGIONE SAN PAOLO",
+     "cf": "92043910410",
+     "ruolo": null
+    },
+    {
+     "nome": "CAD SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. IN SIGLA CAD SOC. COOP. SOCIALE O.N.L.U.S.",
+     "cf": "00699780409",
+     "ruolo": null
+    },
+    {
+     "nome": "ARDEA",
+     "cf": "91130800401",
+     "ruolo": null
+    },
+    {
+     "nome": "MADONNA DELLA CARITA' - COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA",
+     "cf": "01710610401",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE METIS SOCIETA' COOPERATIVA",
+     "cf": "03393260405",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE CENTO FIORI A R.L.",
+     "cf": "01297440404",
+     "ruolo": null
+    }
+   ],
+   "provincia": "RIMINI",
+   "ruolo": null,
+   "altri": 10
   }
- ]
+ ],
+ "condivisi": 4
 }

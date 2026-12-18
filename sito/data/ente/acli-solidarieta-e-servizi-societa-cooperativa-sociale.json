@@ -32,7 +32,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "COMO"
+   "provincia": "COMO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B6765D497F",
@@ -48,7 +50,33 @@
    "durata_gg": 36.0,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "COMO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ACLI SOLIDARIETA' E SERVIZI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01372740132",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02931280131",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SYMPLOKE' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03569770138",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LAVORO E SOLIDARIETA' - SOCIETA' COOPERATIVA",
+     "cf": "02081060135",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "COMO",
+   "ruolo": "capogruppo",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 1
 }

@@ -42,14 +42,16 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLZANO"
+   "provincia": "BOLZANO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "8896485BA9",
    "data": "2021-10-21",
    "oggetto": "SERVIZIO SOCIALE MULTIZONALE PER PROFUGHI - ASSISTENZA UMANITARIA AL BRENNERO",
    "amministrazione": "BEZIRSGEMEINSCHAFT WIPPTAL",
-   "ente": "CARITAS DIOCESI BOLZANO-BRESSANONE",
+   "ente": "ASSOCIAZIONE  VOLONTARIUS",
    "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
    "diretto": false,
    "modalita": "negoziata",
@@ -58,7 +60,27 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BOLZANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE  VOLONTARIUS",
+     "cf": "94067470214",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CARITAS DIOCESI BOLZANO-BRESSANONE",
+     "cf": "80003290212",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIVER EQUIPE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02228230211",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BOLZANO",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "871674665A",
@@ -74,7 +96,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8470212011",
@@ -90,7 +114,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "BOLZANO"
+   "provincia": "BOLZANO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

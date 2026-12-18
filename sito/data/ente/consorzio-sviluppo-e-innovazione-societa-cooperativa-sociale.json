@@ -1,23 +1,156 @@
 {
  "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
  "cf": "01148330259",
- "affidamenti": 11,
- "diretti": 2,
- "quota_diretti": 18.2,
+ "affidamenti": 19,
+ "diretti": 4,
+ "quota_diretti": 21.1,
  "per_anno": {
   "2015": {
-   "affidamenti": 9,
+   "affidamenti": 11,
    "diretti": 2,
-   "quota_diretti": 22.2
+   "quota_diretti": 18.2
   },
   "2016": {
+   "affidamenti": 5,
+   "diretti": 2,
+   "quota_diretti": 40.0
+  },
+  "2017": {
    "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
+   "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "BELLUNO",
+   "affidamenti": 1
+  }
+ ],
  "contratti": [
+  {
+   "cig": "73594992B3",
+   "data": "2018-01-25",
+   "oggetto": "ACCOGLIENZA ED ASSISTENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "INTEGRA COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19551000.0,
+   "aggiudicato": 9571260.51,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 2
+  },
+  {
+   "cig": "69473541E3",
+   "data": "2017-01-17",
+   "oggetto": "GARA D'APPALTO PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA PER I RICHIEDENTI E I BENEFICIARI DI PROTEZI",
+   "amministrazione": "COMUNE DI BELLUNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 747270.0,
+   "aggiudicato": 745303.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "UNA CASA PER L'UOMO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02375650260",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BELLUNO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "692843449B",
+   "data": "2017-01-03",
+   "oggetto": "ACCOGLIENZA ED ASSISTENZA AI CITTADINI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9607500.0,
+   "aggiudicato": 4962525.53,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "BLHYSTER SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "01198120253",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": null
+    },
+    {
+     "nome": "CISA DI BONA GIANANTONIO",
+     "cf": "00998330252",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
   {
    "cig": "6793875302",
    "data": "2016-08-18",
@@ -32,7 +165,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6773190534",
@@ -48,7 +183,132 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6749723F9C",
+   "data": "2016-06-16",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 2882220.0,
+   "aggiudicato": 2882220.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "674957557D",
+   "data": "2016-06-16",
+   "oggetto": "ACCOGLIENZA PROFUGHI",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 551548.0,
+   "aggiudicato": 551548.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "66639999EF",
+   "data": "2016-04-15",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA ED ASSISTENZA AI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3252372.0,
+   "aggiudicato": 3193310.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SVILUPPO & LAVORO SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01178130256",
+     "ruolo": null
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "TEMPUS SOCIETA' COOPERATIVA SOCIALE ONLUS - IN LIQUIDAZIONE",
+     "cf": "01174800258",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "65419961E2",
@@ -64,7 +324,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "65419804AD",
@@ -80,7 +342,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6541943624",
+   "data": "2015-12-14",
+   "oggetto": "SERVIZIO DI OSPITALITA' E PRIMA ACCOGLIENZA MIGRANTI - PERIODO 1/1/2016 - 30/4/2016 -ACCORDO QUADRO",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 447796.8,
+   "aggiudicato": 30.84,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DUMIA SOCIETA' COOPERATIVA SOCIALE  O.N.L.U.S.",
+     "cf": "00725940258",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENERGIA SOCIALE SOCIETA' COOPERATIVA SOCIALE ORGANIZZAZIONE NON L UCRATIVA DI UTILITA' SOCIALE",
+     "cf": "00589290253",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "6445594070",
@@ -96,7 +396,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6391299AC6",
@@ -112,7 +414,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6303046E17",
@@ -128,7 +432,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6281486E37",
@@ -144,7 +450,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "62377008DF",
@@ -160,7 +468,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "61903652CD",
@@ -176,7 +486,50 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "61727602B2",
+   "data": "2015-03-13",
+   "oggetto": "SERVIZIO DI OSPITALITA' E PRIMA ACCOGLIENZA MIGRANTI - PERIODO 1^/5/2015 - 31/12/2015",
+   "amministrazione": "PREFETTURA DI BELLUNO UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1329125.0,
+   "aggiudicato": 30.84,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO SVILUPPO E INNOVAZIONE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01148330259",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTEGRA COOPERATIVA SOCIALE",
+     "cf": "00929870251",
+     "ruolo": null
+    },
+    {
+     "nome": "DUMIA SOCIETA' COOPERATIVA SOCIALE  O.N.L.U.S.",
+     "cf": "00725940258",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENERGIA SOCIALE SOCIETA' COOPERATIVA SOCIALE ORGANIZZAZIONE NON L UCRATIVA DI UTILITA' SOCIALE",
+     "cf": "00589290253",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 3
   },
   {
    "cig": "61130600B3",
@@ -192,7 +545,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 8
 }

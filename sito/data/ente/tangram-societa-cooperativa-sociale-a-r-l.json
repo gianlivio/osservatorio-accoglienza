@@ -37,7 +37,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "8204156BB2",
@@ -53,14 +55,16 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "provincia": "VICENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7031021613",
    "data": "2017-04-26",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI VICENZA",
-   "ente": "TANGRAM SOCIETA' COOPERATIVA SOCIALE A R.L.",
+   "ente": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -69,7 +73,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VICENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "VILLAGGIO SOS DI VICENZA - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "00584370241",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TANGRAM SOCIETA' COOPERATIVA SOCIALE A R.L.",
+     "cf": "02627400241",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VICENZA",
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

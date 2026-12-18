@@ -37,7 +37,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "716490282B",
@@ -53,7 +55,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MANTOVA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MANTOVA",
+     "cf": "93009440202",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALCE NERO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00624460200",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MANTOVA",
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

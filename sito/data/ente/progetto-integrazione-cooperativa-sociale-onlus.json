@@ -1,11 +1,16 @@
 {
  "nome": "PROGETTO INTEGRAZIONE COOPERATIVA SOCIALE - ONLUS",
  "cf": "04063970372",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2019": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -14,16 +19,47 @@
  "province": [
   {
    "provincia": "MILANO",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
+  {
+   "cig": "8009437C7E",
+   "data": "2019-08-28",
+   "oggetto": "APPALTO 46/2019 AFFIDAMENTO DEI SERVIZI PER L'INTEGRAZIONE DEI CITTADINI STRANIERI RESIDENTI A MILANO NELL'AMBITO DEI PROGRAMMI DEL FAMI CON CAPOFILA REGIONE LOMBARDIA - INFORMAZIO",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "PROGETTO INTEGRAZIONE COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 167326.18,
+   "aggiudicato": 152250.09,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PROGETTO INTEGRAZIONE COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04063970372",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TEMPO PER L'INFANZIA COOPERATIVA SOCIALE A R .L.",
+     "cf": "10989730154",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "6792275AA3",
    "data": "2016-09-01",
    "oggetto": "ACCOGLIENZA PRESSO STRTTURE DELL'ENTE FINO A 50 CITTADINI STRANIERI TEMPORANEAMENTE PRESENTI SUL TERRITORIO (FAMIGLIE E UOMINI)",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "PROGETTO INTEGRAZIONE COOPERATIVA SOCIALE - ONLUS",
+   "ente": "FUORILUOGHI SCS ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -32,7 +68,38 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "MILANO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PROGETTO INTEGRAZIONE COOPERATIVA SOCIALE - ONLUS",
+     "cf": "04063970372",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EQUA COOPERATIVA SOCIALE",
+     "cf": "12481880156",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 4
   }
- ]
+ ],
+ "condivisi": 2
 }

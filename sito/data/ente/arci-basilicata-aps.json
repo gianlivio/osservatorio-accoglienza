@@ -1,19 +1,24 @@
 {
  "nome": "ARCI BASILICATA APS",
  "cf": "01279910762",
- "affidamenti": 9,
- "diretti": 7,
- "quota_diretti": 77.8,
+ "affidamenti": 15,
+ "diretti": 10,
+ "quota_diretti": 66.7,
  "per_anno": {
+  "2015": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2016": {
    "affidamenti": 2,
    "diretti": 2,
    "quota_diretti": 100.0
   },
   "2017": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2019": {
    "affidamenti": 2,
@@ -25,24 +30,91 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2022": {
    "affidamenti": 2,
    "diretti": 2,
    "quota_diretti": 100.0
   },
   "2023": {
-   "affidamenti": 1,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 4,
+   "diretti": 3,
+   "quota_diretti": 75.0
   }
  },
  "province": [
   {
    "provincia": "POTENZA",
-   "affidamenti": 9
+   "affidamenti": 14
   }
  ],
  "contratti": [
+  {
+   "cig": "A02D833EA2",
+   "data": "2023-11-21",
+   "oggetto": "CO-PROGETTAZIONE E SUCCESSIVA GESTIONE DI UN PROGRAMMA TERRITORIALE DI ACCOGLIENZA, INCLUSIONE E ACCOMPAGNAMENTO ALL'AUTONOMIA DEI MINORI STRANIERI NON ACCOMPAGNATI (MSNA) NELLA RE",
+   "amministrazione": "COMUNE DI RIPACANDIDA",
+   "ente": "ARCI BASILICATA APS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 64260.45,
+   "aggiudicato": 64260.45,
+   "durata_gg": 61.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+     "cf": "01995210760",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "A02CD4D045",
+   "data": "2023-11-16",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA) FINO AL 31/12/2023",
+   "amministrazione": "COMUNE DI RIVELLO",
+   "ente": "ARCI BASILICATA APS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 51465.0,
+   "aggiudicato": 51460.0,
+   "durata_gg": 61.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
   {
    "cig": "A044F3DC98",
    "data": "2023-10-06",
@@ -57,14 +129,60 @@
    "durata_gg": 669.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VIDA - SOCIETA' COOPERATIVA SOCIALE - ONLUS - IMPRESA SOCIALE",
+     "cf": "01995210760",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "99939146BA",
+   "data": "2023-07-29",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA) FINO AL 31/10/2023",
+   "amministrazione": "COMUNE DI RIVELLO",
+   "ente": "ARCI BASILICATA APS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 77976.0,
+   "aggiudicato": 77980.0,
+   "durata_gg": 95.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9576734AE5",
    "data": "2022-12-28",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA DI TITOLARI DI PROTEZIONE INTERNAZIONALE (MSNA)",
    "amministrazione": "COMUNE DI RIVELLO",
-   "ente": "ARCI BASILICATA APS",
+   "ente": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -73,7 +191,22 @@
    "durata_gg": 166.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE CITTA'DELLA PACE PER I BAMBINI BASILICATA",
+     "cf": "96059940765",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9214599FA2",
@@ -89,7 +222,60 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "87624266AE",
+   "data": "2021-07-12",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI ACCORDO QUADRO BIENNALE SERVIZI ACCOGLIENZA MIGRANTI UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 18544560.8,
+   "aggiudicato": 13313534.8,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE PRESENZA E REALTA' NEL TERRITORIO ONLUS",
+     "cf": "00850530767",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "HUMAN FLOWERS - IMPRESA SOCIALE",
+     "cf": "96081780767",
+     "ruolo": null
+    },
+    {
+     "nome": "FILEF BASILICATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "96070180763",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "8494251DA9",
@@ -105,7 +291,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "80364998C4",
@@ -121,7 +309,9 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7857335DF3",
@@ -137,7 +327,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7068369A9D",
@@ -153,7 +345,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7045879B47",
+   "data": "2017-04-12",
+   "oggetto": "PROGETTO SECONDA ACCOGLIENZA TUTELA ED INTEGRAZIONE MSNA RICHIEDENTI ASILO E NON",
+   "amministrazione": "COMUNE DI RIONERO IN VULTURE",
+   "ente": "ARCI BASILICATA APS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1388920.01,
+   "aggiudicato": 1388920.01,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE TOLBA' MEDICI VOLONTARI PER LAVORATORI STRANIERI",
+     "cf": "93009070777",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6888968C39",
@@ -169,7 +394,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6776200921",
@@ -185,7 +412,76 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "652955573D",
+   "data": "2015-12-21",
+   "oggetto": "PROCEDURA APERTA VOLTA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON PIU' SOGGETTI ECONOMICI PER ASSICURARE I SERVIZI DI ACCOGLIENZA, E LA GESTIONE DEI SERVIZI CONNESSI, AI CITTADINI S",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8851968.0,
+   "aggiudicato": 5743769.76,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LE ROSE DI ATACAMA",
+     "cf": "01897300768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE S.S.I. - IN LIQUIDAZIONE",
+     "cf": "01934300763",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 8
   }
- ]
+ ],
+ "condivisi": 8
 }

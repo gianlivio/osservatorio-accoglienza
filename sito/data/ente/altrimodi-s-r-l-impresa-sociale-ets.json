@@ -1,12 +1,17 @@
 {
  "nome": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
  "cf": "11782750019",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2018": {
    "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2019": {
+   "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "TORINO",
-   "affidamenti": 3
+   "affidamenti": 4
   }
  ],
  "contratti": [
@@ -28,7 +33,7 @@
    "data": "2022-01-28",
    "oggetto": "ACCOGLIENZA TEMPORANEA E ACCOMPAGNAMENTO SOCIALE PER 350 PERSONE",
    "amministrazione": "COMUNE DI TORINO",
-   "ente": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
+   "ente": "GIULIANO ACCOMAZZI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.ACCOMAZZI - S.C.S.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -37,7 +42,123 @@
    "durata_gg": 1461.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GIULIANO ACCOMAZZI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.ACCOMAZZI - S.C.S.",
+     "cf": "05787230019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
+     "cf": "11782750019",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "EDUCARE SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE IN LIQUIDAZIONE SIGLABILE EDUCARE SCS IS. IN LIQUIDAZIONE",
+     "cf": "10617050017",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE P.G. FRASSATI SOCIETA' COOPERATIVA SOCIALE - ONLUS SIGLABILE COOPERATIVA SOCIALE P.G. FRASSATI S.C.S. - ONLUS",
+     "cf": "02165980018",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDIATORI CULTURALI (A.M.M.V.I.)",
+     "cf": "11351850018",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": null
+    },
+    {
+     "nome": "CO - ABITARE S.R.L. - IMPRESA SOCIALE",
+     "cf": "10516160016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "7860430808",
+   "data": "2019-04-19",
+   "oggetto": "ACCOGLIENZA ED ACCOMPAGNAMENTO ALL'INCLUSIONE SOCIALE PER N. 20 PERSONE, SINGOLE PRESSO STRUTTURE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI (SIPROIMI DS/DM))",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2068740.0,
+   "aggiudicato": 866611.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
+     "cf": "11782750019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FRANTZ FANON ETS",
+     "cf": "97576350017",
+     "ruolo": null
+    },
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "7560680682",
@@ -53,7 +174,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "7352047D1A",
@@ -69,7 +192,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 2
 }

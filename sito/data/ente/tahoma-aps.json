@@ -1,19 +1,39 @@
 {
  "nome": "TAHOMA APS",
  "cf": "92084350518",
- "affidamenti": 4,
- "diretti": 2,
- "quota_diretti": 50.0,
+ "affidamenti": 10,
+ "diretti": 4,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2016": {
+   "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2017": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2023": {
-   "affidamenti": 2,
+  "2018": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
    "diretti": 1,
-   "quota_diretti": 50.0
+   "quota_diretti": 100.0
+  },
+  "2023": {
+   "affidamenti": 3,
+   "diretti": 2,
+   "quota_diretti": 66.7
   },
   "2025": {
    "affidamenti": 1,
@@ -24,7 +44,7 @@
  "province": [
   {
    "provincia": "AREZZO",
-   "affidamenti": 4
+   "affidamenti": 10
   }
  ],
  "contratti": [
@@ -42,7 +62,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "A0209F083A",
@@ -58,7 +80,53 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "A006540EAB",
+   "data": "2023-08-24",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA INTEGRATA MINORI STRANIERI NON ACCOMPAGNATI",
+   "amministrazione": "COMUNE DI BIBBIENA",
+   "ente": "TAHOMA APS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 116964.0,
+   "aggiudicato": 116964.0,
+   "durata_gg": 95.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9925884A97",
@@ -74,7 +142,463 @@
    "durata_gg": 43.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "9576505DEA",
+   "data": "2022-12-29",
+   "oggetto": "APPALTO SERVIZIO DI ACCOGLIENZA INTEGRATA PER MINORI STRANIERI NON ACCOMPAGNATI (MSNA)",
+   "amministrazione": "COMUNE DI BIBBIENA",
+   "ente": "TAHOMA APS",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 321343.2,
+   "aggiudicato": 204379.2,
+   "durata_gg": 166.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8274052BB3",
+   "data": "2020-04-29",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA E ASSISTENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO I CENTRI DI CUI ALL'ART. 11 DEL D.LG . 142/2015 UBICATI NELLA PROVINCIA DI ",
+   "amministrazione": "PREFETTURA DI AREZZO",
+   "ente": "CONSORZIO ISOLA CHE NON C'E' COOPERATIVA SOCIALE A R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 14486813.5,
+   "aggiudicato": 7889062.55,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO ISOLA CHE NON C'E' COOPERATIVA SOCIALE A R.L.",
+     "cf": "01608850515",
+     "ruolo": null
+    },
+    {
+     "nome": "SICHEM CROCEVIA DEI POPOLI ONLUS",
+     "cf": "92033410512",
+     "ruolo": null
+    },
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CITTA' DEL SOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02249830510",
+     "ruolo": null
+    },
+    {
+     "nome": "BETADUE COOPERATIVA SOCIALE DI TIPO B",
+     "cf": "01587640515",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ALBERO E LA RUA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01688150513",
+     "ruolo": null
+    },
+    {
+     "nome": "KOINE' COOPERATIVA SOCIALE DI TIPO A SOCIETA' COOPERATIVA A RESPONSABILITA' LIMITATA ONLUS",
+     "cf": "01421910512",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA ETRUSCA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02246460519",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE BIANCA RIGUTINO - - ODV",
+     "cf": "01373210515",
+     "ruolo": null
+    },
+    {
+     "nome": "DESY SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04516280650",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GIOVANNI PAOLO II - PER IL DIALOGO, LA COOPERAZIONE E LO SVILUPPO - ENTE DEL TERZO SETTORE O IN FORMA ABBREVIATA GIOVANNI PAOLO II - PER IL DIALOGO, LA COOPERAZIONE E LO SVILUPPO - E.T.S.",
+     "cf": "94145440486",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LIBERA MENTE APS",
+     "cf": "92039130510",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SAN LORENZO SOCIETA' COOPERATIVA",
+     "cf": "01559000516",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 12
+  },
+  {
+   "cig": "7372931F1F",
+   "data": "2018-03-08",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI ACCORDO QUADRO CON PIU' OPERATORI SUL QUALE BASARE GLI AFFIDAMENTI SPECIFICI PER LO SVOLGIMENTO DEL SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "PREFETTURA DI AREZZO",
+   "ente": "CONSORZIO ISOLA CHE NON C'E' COOPERATIVA SOCIALE A R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 44006200.0,
+   "aggiudicato": 26082339.58,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO ISOLA CHE NON C'E' COOPERATIVA SOCIALE A R.L.",
+     "cf": "01608850515",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COLIBRI - SOCIETA' COOPERATIVA A R.L. IN LIQUIDAZIONE",
+     "cf": "01642270514",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO IL CANTO DEL FUOCO",
+     "cf": "02179140518",
+     "ruolo": null
+    },
+    {
+     "nome": "SICHEM CROCEVIA DEI POPOLI ONLUS",
+     "cf": "92033410512",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE I CARE ONLUS",
+     "cf": "01588580512",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE VALMARECCHIA - SOCIETA' COOPERATIVA IN LIQUID AZIONE",
+     "cf": "02229930512",
+     "ruolo": null
+    },
+    {
+     "nome": "ZURLI LAMBERTO E LUCIANO S.N.C.",
+     "cf": "00065500514",
+     "ruolo": null
+    },
+    {
+     "nome": "RAINO' ANDREA",
+     "cf": "RNANDR82S06L074F",
+     "ruolo": null
+    },
+    {
+     "nome": "ACB SOCIAL INCLUSION APS",
+     "cf": "92052260517",
+     "ruolo": null
+    },
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CITTA' DEL SOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02249830510",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "L'AURORA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03525680546",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  DANIELE MANCINI",
+     "cf": "92076070512",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LIBERA MENTE APS",
+     "cf": "92039130510",
+     "ruolo": null
+    },
+    {
+     "nome": "PARROCCHIA DI SAN LORENZO A MONTEVARCHI",
+     "cf": "90002890516",
+     "ruolo": null
+    },
+    {
+     "nome": "DESY SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04516280650",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GIOVANNI PAOLO II - PER IL DIALOGO, LA COOPERAZIONE E LO SVILUPPO - ENTE DEL TERZO SETTORE O IN FORMA ABBREVIATA GIOVANNI PAOLO II - PER IL DIALOGO, LA COOPERAZIONE E LO SVILUPPO - E.T.S.",
+     "cf": "94145440486",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE BIANCA RIGUTINO - - ODV",
+     "cf": "01373210515",
+     "ruolo": null
+    },
+    {
+     "nome": "RESIDENZE SOCIALI E SANITARIE SOCIETA' COOPERATIVA SOCIALE CONSORTILE ONLUS",
+     "cf": "02291080519",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA ETRUSCA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02246460519",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOCIALE COMARS SOCIETA' COOPERATIVA",
+     "cf": "01439050517",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOB - CONSORZIO DI COOPERATIVE SOCIALI PER L'INCLUSIONE LAVORATIVA, SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01807810518",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SAN LORENZO SOCIETA' COOPERATIVA",
+     "cf": "01559000516",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI AREZZO",
+     "cf": "01482960513",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 25
+  },
+  {
+   "cig": "6950471E1A",
+   "data": "2017-01-31",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI ACCORDO QUADRO CON PIU' OPERATORI SUL QUALE BASARE GLI AFFIDAMENTI SPECIFICI PER LO SVOLGIMENTO DEL SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "PREFETTURA DI AREZZO",
+   "ente": "CROCE ROSSA ITALIANA- COMITATO DI AREZZO- ORGANIZZAZIONE DI VOLONTARIATO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 22139075.0,
+   "aggiudicato": 21007943.65,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DI AREZZO- ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "92079070519",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO ISOLA CHE NON C'E' COOPERATIVA SOCIALE A R.L.",
+     "cf": "01608850515",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "L'AGORA' D'ITALIA SOCIETA' COOPERATIVA SOCIALE CONSORTILE ONLUS",
+     "cf": "02095680514",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CITTA' DEL SOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02249830510",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NAZIONALE OLTRE LE FRONTIERE - A.N.O.L.F. AREZZO",
+     "cf": "92039150518",
+     "ruolo": null
+    },
+    {
+     "nome": "FRATERNITA DEI LAICI DI AREZZO",
+     "cf": "00182360511",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA ETRUSCA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02246460519",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE BIANCA RIGUTINO - - ODV",
+     "cf": "01373210515",
+     "ruolo": null
+    },
+    {
+     "nome": "RAINO' ANDREA",
+     "cf": "RNANDR82S06L074F",
+     "ruolo": null
+    },
+    {
+     "nome": "ZURLI LAMBERTO E LUCIANO S.N.C.",
+     "cf": "00065500514",
+     "ruolo": null
+    },
+    {
+     "nome": "SICHEM CROCEVIA DEI POPOLI ONLUS",
+     "cf": "92033410512",
+     "ruolo": null
+    },
+    {
+     "nome": "ACB SOCIAL INCLUSION APS",
+     "cf": "92052260517",
+     "ruolo": null
+    },
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE I CARE ONLUS",
+     "cf": "01588580512",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO IL CANTO DEL FUOCO",
+     "cf": "02179140518",
+     "ruolo": null
+    },
+    {
+     "nome": "COLIBRI - SOCIETA' COOPERATIVA A R.L. IN LIQUIDAZIONE",
+     "cf": "01642270514",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE VALMARECCHIA - SOCIETA' COOPERATIVA IN LIQUID AZIONE",
+     "cf": "02229930512",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO  DANIELE MANCINI",
+     "cf": "92076070512",
+     "ruolo": null
+    },
+    {
+     "nome": "L'AURORA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03525680546",
+     "ruolo": null
+    },
+    {
+     "nome": "RESIDENZE PER ANZIANI SOCIETA' COOPERATIVA SOCIALE ONLUS IN LIQUIDAZIONE",
+     "cf": "02094420516",
+     "ruolo": null
+    },
+    {
+     "nome": "PARROCCHIA DI SAN LORENZO A MONTEVARCHI",
+     "cf": "90002890516",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE I GIRASOLI ONLUS",
+     "cf": "02118690516",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GIOVANNI PAOLO II - PER IL DIALOGO, LA COOPERAZIONE E LO SVILUPPO - ENTE DEL TERZO SETTORE O IN FORMA ABBREVIATA GIOVANNI PAOLO II - PER IL DIALOGO, LA COOPERAZIONE E LO SVILUPPO - E.T.S.",
+     "cf": "94145440486",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LIBERA MENTE APS",
+     "cf": "92039130510",
+     "ruolo": null
+    },
+    {
+     "nome": "COOB - CONSORZIO DI COOPERATIVE SOCIALI PER L'INCLUSIONE LAVORATIVA, SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "01807810518",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCI AREZZO",
+     "cf": "01482960513",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE PRONTO DONNA ONLUS",
+     "cf": "92006000514",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONSORZIO SOCIALE COMARS SOCIETA' COOPERATIVA",
+     "cf": "01439050517",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA - COMITATO DI FOIANO DELLA CHIANA - ORAGNIZZAZIONE DI VOLONTARIATO - ASSOCIAZIONE RICONOSCIUTA.",
+     "cf": "92079100514",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "EFFE 4 S.N.C. DI FELICI RENATO E C.",
+     "cf": "01388930511",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SAN LORENZO SOCIETA' COOPERATIVA",
+     "cf": "01559000516",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 32
   },
   {
    "cig": "695179203E",
@@ -90,7 +614,166 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "AREZZO"
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6615070075",
+   "data": "2016-03-04",
+   "oggetto": "PROCEDURA APERTA PER LA CONCLUSIONE DI ACCORDO QUADRO CON PIU' OPERATORI SUL QUALE BASARE GLI AFFIDAMENTI SPECIFICI PER LO SVOLGIMENTO DEL SERVIZIO DI PRIMA ACCOGLIENZA DI CITTADIN",
+   "amministrazione": "PREFETTURA DI AREZZO",
+   "ente": "RAINO' ANDREA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 12775000.0,
+   "aggiudicato": 10417827.42,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "RAINO' ANDREA",
+     "cf": "RNANDR82S06L074F",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO ISOLA CHE NON C'E' COOPERATIVA SOCIALE A R.L.",
+     "cf": "01608850515",
+     "ruolo": null
+    },
+    {
+     "nome": "ZURLI LAMBERTO E LUCIANO S.N.C.",
+     "cf": "00065500514",
+     "ruolo": null
+    },
+    {
+     "nome": "SICHEM CROCEVIA DEI POPOLI ONLUS",
+     "cf": "92033410512",
+     "ruolo": null
+    },
+    {
+     "nome": "ACB SOCIAL INCLUSION APS",
+     "cf": "92052260517",
+     "ruolo": null
+    },
+    {
+     "nome": "TAHOMA APS",
+     "cf": "92084350518",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE I CARE ONLUS",
+     "cf": "01588580512",
+     "ruolo": null
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": null
+    },
+    {
+     "nome": "LA CITTA' DEL SOLE SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02249830510",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE PRONTO DONNA ONLUS",
+     "cf": "92006000514",
+     "ruolo": null
+    },
+    {
+     "nome": "FUTURA IMPRESA SOCIALE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01174390516",
+     "ruolo": null
+    },
+    {
+     "nome": "PARROCCHIA DI SAN LORENZO A MONTEVARCHI",
+     "cf": "90002890516",
+     "ruolo": null
+    },
+    {
+     "nome": "ALBERGO IL CANTO DEL FUOCO",
+     "cf": "02179140518",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE NAZIONALE OLTRE LE FRONTIERE - A.N.O.L.F. AREZZO",
+     "cf": "92039150518",
+     "ruolo": null
+    },
+    {
+     "nome": "EFFE 4 S.N.C. DI FELICI RENATO E C.",
+     "cf": "01388930511",
+     "ruolo": null
+    },
+    {
+     "nome": "CONSORZIO SOCIALE COMARS SOCIETA' COOPERATIVA",
+     "cf": "01439050517",
+     "ruolo": null
+    },
+    {
+     "nome": "PREFETTURA DI AREZZO",
+     "cf": "80010180513",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE VALMARECCHIA - SOCIETA' COOPERATIVA IN LIQUID AZIONE",
+     "cf": "02229930512",
+     "ruolo": null
+    },
+    {
+     "nome": "I CONTINENTI INSIEME O.N.L.U.S.",
+     "cf": "02224600516",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE LA TAPPA IN LIQUIDAZIONE",
+     "cf": "01012190516",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE I GIRASOLI ONLUS",
+     "cf": "02118690516",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE LIBERA MENTE APS",
+     "cf": "92039130510",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE BIANCA RIGUTINO - - ODV",
+     "cf": "01373210515",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA- COMITATO DI AREZZO- ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "92079070519",
+     "ruolo": null
+    },
+    {
+     "nome": "FRATERNITA DEI LAICI DI AREZZO",
+     "cf": "00182360511",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCA ETRUSCA SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02246460519",
+     "ruolo": null
+    }
+   ],
+   "provincia": "AREZZO",
+   "ruolo": null,
+   "altri": 26
   }
- ]
+ ],
+ "condivisi": 7
 }

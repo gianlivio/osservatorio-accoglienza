@@ -1,14 +1,14 @@
 {
  "nome": "FONDAZIONE SAN FILIPPO NERI",
  "cf": "80017130362",
- "affidamenti": 3,
+ "affidamenti": 5,
  "diretti": 2,
- "quota_diretti": 66.7,
+ "quota_diretti": 40.0,
  "per_anno": {
   "2021": {
-   "affidamenti": 2,
+   "affidamenti": 4,
    "diretti": 2,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2025": {
    "affidamenti": 1,
@@ -19,7 +19,7 @@
  "province": [
   {
    "provincia": "MODENA",
-   "affidamenti": 1
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -28,7 +28,7 @@
    "data": "2025-10-22",
    "oggetto": "SERVIZIO DI ACCOGLIENZA RESIDENZIALE PER MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "COMUNE DI MODENA",
-   "ente": "FONDAZIONE SAN FILIPPO NERI",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -37,7 +37,32 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MODENA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEIS A.R.T.E. COOPERATIVA SOCIALE ONLUS",
+     "cf": "01753850369",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "FONDAZIONE CEIS ETS",
+     "cf": "94004500362",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": "mandante",
+   "altri": 3
   },
   {
    "cig": "899326443A",
@@ -53,7 +78,9 @@
    "durata_gg": 1460.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "89932264DE",
@@ -69,7 +96,77 @@
    "durata_gg": 1460.0,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "887449374B",
+   "data": "2021-08-27",
+   "oggetto": "LOTTO 3 SERVIZIO DI ACCOGLIENZA RESIDENZIALE IN REGIME DI GRUPPO APPARTAMENTO IN STRUTTURE UBICATE NEL COMUNE DI MODENA' DAL 01/11/2021 AL 31/10/2025",
+   "amministrazione": "COMUNE DI MODENA",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 862312.5,
+   "aggiudicato": 765682.4,
+   "durata_gg": 1460.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 1
+  },
+  {
+   "cig": "8874480C8F",
+   "data": "2021-08-27",
+   "oggetto": "LOTTO 2 SERVIZIO DI ACCOGLIENZA RESIDENZIALE IN REGIME DI ALTA AUTONOMIA IN STRUTTURE UBICATE NEL COMUNE DI MODENA DAL 01/11/2021 AL 31/10/2025",
+   "amministrazione": "COMUNE DI MODENA",
+   "ente": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 6200437.5,
+   "aggiudicato": 5506769.6,
+   "durata_gg": 1460.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO GRUPPO CEIS COOPERATIVA SOCIALE",
+     "cf": "03228620369",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE SAN FILIPPO NERI",
+     "cf": "80017130362",
+     "ruolo": null
+    },
+    {
+     "nome": "CALEIDOS COOPERATIVA SOCIALE ONLUS",
+     "cf": "01663020368",
+     "ruolo": null
+    }
+   ],
+   "provincia": "MODENA",
+   "ruolo": null,
+   "altri": 2
   }
- ]
+ ],
+ "condivisi": 3
 }

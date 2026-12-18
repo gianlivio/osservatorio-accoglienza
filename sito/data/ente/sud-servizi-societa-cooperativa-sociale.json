@@ -1,24 +1,65 @@
 {
  "nome": "SUD SERVIZI SOCIETA' COOPERATIVA SOCIALE",
  "cf": "05862420824",
- "affidamenti": 1,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 2,
+ "diretti": 1,
+ "quota_diretti": 50.0,
  "per_anno": {
   "2023": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2024": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "PALERMO",
+   "affidamenti": 1
+  }
+ ],
  "contratti": [
+  {
+   "cig": "B25C76CDBF",
+   "data": "2024-07-05",
+   "oggetto": "AFFIDAMENTO DEI SERVIZI DI GESTIONE DI CENTRI DI ACCOGLIENZA PER CITTADINI STRANIERI RICHIEDENTI ASILO COSTITUITI DA SINGOLE UNITÀ ABITATIVE CON CAPACITÀ RICETTIVA SINO A 50 POSTI ",
+   "amministrazione": "PREFETTURA DI PALERMO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1077451.2,
+   "aggiudicato": 1077451.2,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SUD SERVIZI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05862420824",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PALERMO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "A0217A03D3",
    "data": "2023-10-30",
    "oggetto": "FORNITURA DI BENI ED EROGAZIONE DEI SERVIZI DI ACCOGLIENZA PER COMPLESSIVI 100 POSTI PRESSO I CENTRI, SITI NEI COMUNI DELLA PROVINCIA DI PALERMO (COMPRESO IL CAPOLUOGO), COSTITUITI",
    "amministrazione": "PREFETTURA DI PALERMO",
-   "ente": "SUD SERVIZI SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -27,7 +68,23 @@
    "durata_gg": 730.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SUD SERVIZI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05862420824",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

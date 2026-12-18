@@ -1,11 +1,16 @@
 {
  "nome": "CIES ONLUS CENTRO INFORMAZIONE EDUCAZIONE ALLO SVILUPPO",
  "cf": "04028791004",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
   "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -19,7 +24,7 @@
  "province": [
   {
    "provincia": "BARI",
-   "affidamenti": 1
+   "affidamenti": 2
   }
  ],
  "contratti": [
@@ -37,7 +42,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BARI"
+   "provincia": "BARI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "7364881C0E",
+   "data": "2018-02-02",
+   "oggetto": "SERVIZIO DI INTERPRETARIATO IN CONSECUTIVA E DI TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSIMENTO DELLA PROTEZIONE INTERNAZIONALE DI BARI",
+   "amministrazione": "PREFETTURA DI BARI",
+   "ente": "CIES ONLUS CENTRO INFORMAZIONE EDUCAZIONE ALLO SVILUPPO",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 220055.0,
+   "aggiudicato": 153246.3,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIES ONLUS CENTRO INFORMAZIONE EDUCAZIONE ALLO SVILUPPO",
+     "cf": "04028791004",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "BARI",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "7298370573",
@@ -53,7 +91,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIES ONLUS CENTRO INFORMAZIONE EDUCAZIONE ALLO SVILUPPO",
+     "cf": "04028791004",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 2
 }

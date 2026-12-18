@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 0,
-   "enti_gestori": 4,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -82,7 +82,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 1,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -166,7 +166,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 3,
-   "enti_gestori": 4,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 11,
    "canale_ente_locale": 3,
-   "enti_gestori": 10,
+   "enti_gestori": 12,
    "copertura_vincitore": 92.9,
    "copertura_esito": 92.9
   }
@@ -370,23 +370,33 @@
  },
  "top_enti": [
   {
+   "nome": "COOPERATIVA SOCIALE SANTA CATERINA",
+   "cf": "01461840520",
+   "affidamenti": 5
+  },
+  {
    "nome": "CORI S.R.L.",
    "cf": "06852790481",
    "affidamenti": 3
   },
   {
-   "nome": "COOPERATIVA SOCIALE SANTA CATERINA",
-   "cf": "01461840520",
-   "affidamenti": 3
-  },
-  {
    "nome": "CONFRATERNITA DI S. MARIA DELLA MISERICORDIA",
    "cf": "81001270529",
-   "affidamenti": 2
+   "affidamenti": 3
   },
   {
    "nome": "PROVINCIA DELLA CONGREGAZIONE DELLE FIGLIE DELLA CARITA' DI SAN VINCENZO DE' PAOLI",
    "cf": "00127690527",
+   "affidamenti": 2
+  },
+  {
+   "nome": "CHIARO DI LUNA SNC DI SERIACOPI G. E. C.",
+   "cf": "01039080526",
+   "affidamenti": 2
+  },
+  {
+   "nome": "ORS ITALIA S.R.L.",
+   "cf": "14875441009",
    "affidamenti": 2
   },
   {
@@ -400,11 +410,6 @@
    "affidamenti": 1
   },
   {
-   "nome": "CHIARO DI LUNA SNC DI SERIACOPI G. E. C.",
-   "cf": "01039080526",
-   "affidamenti": 1
-  },
-  {
    "nome": "VERDE OASI S.R.L.",
    "cf": "01593920521",
    "affidamenti": 1
@@ -412,11 +417,6 @@
   {
    "nome": "STELLA D'ORO S.R.L.",
    "cf": "00655750529",
-   "affidamenti": 1
-  },
-  {
-   "nome": "ORS ITALIA S.R.L.",
-   "cf": "14875441009",
    "affidamenti": 1
   }
  ],
@@ -501,14 +501,27 @@
    "aggiudicato": 4182900.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CHIARO DI LUNA SNC DI SERIACOPI G. E. C.",
+     "cf": "01039080526",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B82340123C",
    "data": "2025-09-08",
    "oggetto": "CENTRI COLLETTIVI CON UNA CAPIENZA MASSIMA DI 50 POSTI",
    "amministrazione": "PREFETTURA DI SIENA",
-   "ente": "OSPITA S.R.L.",
+   "ente": "DIFFERENZE CULTURALI - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -516,7 +529,40 @@
    "aggiudicato": 2291835.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DIFFERENZE CULTURALI - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "06716450488",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OSPITA S.R.L.",
+     "cf": "01592480535",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CONFRATERNITA DI S. MARIA DELLA MISERICORDIA",
+     "cf": "81001270529",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SANTA CATERINA",
+     "cf": "01461840520",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "THABAYA S.R.L.",
+     "cf": "06987230486",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B821D32FB9",
@@ -696,7 +742,20 @@
    "aggiudicato": 2368178.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "CONFRATERNITA DI S. MARIA DELLA MISERICORDIA",
+     "cf": "81001270529",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SANTA CATERINA",
+     "cf": "01461840520",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B0EA2D0951",
@@ -1168,7 +1227,7 @@
    "data": "2020-12-22",
    "oggetto": "PROGETTO SIPROIMI/SAI",
    "amministrazione": "SOCIETA' DELLA SALUTE DELLA ZONA ALTA VAL D'ELSA",
-   "ente": "ASSOCIAZIONE ARCI",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1176,7 +1235,20 @@
    "aggiudicato": 512719.41,
    "durata_gg": 579.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI",
+     "cf": "92010170527",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "84552916DC",
@@ -1266,7 +1338,20 @@
    "aggiudicato": 337334.39,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI",
+     "cf": "92010170527",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7621862F7B",
@@ -1341,7 +1426,25 @@
    "aggiudicato": 828000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ENTE DIOCESI DI MONTEPULCIANO - CHIUSI - PIENZA",
+     "cf": "90003090520",
+     "ruolo": null
+    },
+    {
+     "nome": "CONFRATERNITA DI S. MARIA DELLA MISERICORDIA",
+     "cf": "81001270529",
+     "ruolo": null
+    },
+    {
+     "nome": "FIN.BO - S.R.L. IN LIQUIDAZIONE",
+     "cf": "01102030366",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6135931A6F",

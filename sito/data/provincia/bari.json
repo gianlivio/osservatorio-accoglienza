@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 10,
    "canale_ente_locale": 4,
-   "enti_gestori": 10,
+   "enti_gestori": 12,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 3,
    "canale_ente_locale": 2,
-   "enti_gestori": 5,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -122,7 +122,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 7,
-   "enti_gestori": 7,
+   "enti_gestori": 14,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 3,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 2,
    "canale_prefettura": 4,
    "canale_ente_locale": 6,
-   "enti_gestori": 7,
+   "enti_gestori": 13,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 0,
    "canale_ente_locale": 15,
-   "enti_gestori": 9,
+   "enti_gestori": 11,
    "copertura_vincitore": 86.7,
    "copertura_esito": 86.7
   },
@@ -227,7 +227,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 6,
-   "enti_gestori": 5,
+   "enti_gestori": 9,
    "copertura_vincitore": 66.7,
    "copertura_esito": 66.7
   }
@@ -506,24 +506,34 @@
  },
  "top_enti": [
   {
-   "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
-   "cf": "04252620721",
-   "affidamenti": 3
-  },
-  {
    "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
    "cf": "92031330720",
-   "affidamenti": 3
+   "affidamenti": 6
+  },
+  {
+   "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+   "cf": "04252620721",
+   "affidamenti": 5
   },
   {
    "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
    "cf": "03529540712",
-   "affidamenti": 2
+   "affidamenti": 5
   },
   {
    "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
    "cf": "03118850720",
-   "affidamenti": 2
+   "affidamenti": 5
+  },
+  {
+   "nome": "ABUSUAN",
+   "cf": "05165170720",
+   "affidamenti": 4
+  },
+  {
+   "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+   "cf": "93259410723",
+   "affidamenti": 4
   },
   {
    "nome": "SOCIETA' COOPERATIVA SOCIALE COMUNITA' OASI 2 SAN FRANCESCO",
@@ -544,27 +554,32 @@
    "nome": "MA.CO. GROUP S.R.L.",
    "cf": "07328710723",
    "affidamenti": 1
-  },
-  {
-   "nome": "ROSIGNOLI MASSIMILIANO",
-   "cf": "00655650554",
-   "affidamenti": 1
-  },
-  {
-   "nome": "ABUSUAN",
-   "cf": "05165170720",
-   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [
   {
    "amministrazione": "COMUNE DI BARI",
    "ente": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
-   "affidamenti_diretti": 3
+   "affidamenti_diretti": 4
+  },
+  {
+   "amministrazione": "COMUNE DI BARI",
+   "ente": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+   "affidamenti_diretti": 4
   },
   {
    "amministrazione": "COMUNE DI BARI",
    "ente": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+   "affidamenti_diretti": 4
+  },
+  {
+   "amministrazione": "COMUNE DI BARI",
+   "ente": "ABUSUAN",
+   "affidamenti_diretti": 3
+  },
+  {
+   "amministrazione": "COMUNE DI BARI",
+   "ente": "GRUPPO LAVORO RIFUGIATI ONLUS",
    "affidamenti_diretti": 3
   }
  ],
@@ -582,7 +597,40 @@
    "aggiudicato": 12677448.36,
    "durata_gg": 36.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B9762D6240",
@@ -687,7 +735,20 @@
    "aggiudicato": 102403.17,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B7D0E3359A",
@@ -732,7 +793,20 @@
    "aggiudicato": 1002837.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B4A88B35C5",
@@ -754,7 +828,7 @@
    "data": "2024-12-05",
    "oggetto": "SAI MSNA ATS CAPS ABUSUAN CONTRATTO ORDINATIVO ATTUATIVO PROG-598-PR-3 RELATIVO ALLA PROCEDURA APERTA PER L'AFFIDAMENTO DELLA GESTIONE TRIENNALE DEL SERVIZIO DENOMINATO SAI - SISTE",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "ABUSUAN",
+   "ente": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -762,14 +836,27 @@
    "aggiudicato": 1436401.36,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B4A8552BF1",
    "data": "2024-12-05",
    "oggetto": "SAI MSNA ATS CAPS ABUSUAN CONTRATTO ORDINATIVO ATTUATIVO PROG-598-PR-3 RELATIVO ALLA PROCEDURA APERTA PER L'AFFIDAMENTO DELLA GESTIONE TRIENNALE DEL SERVIZIO DENOMINATO SAI - SISTE",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+   "ente": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -777,7 +864,30 @@
    "aggiudicato": 1815720.37,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B42074FED3",
@@ -867,7 +977,20 @@
    "aggiudicato": 1436401.36,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B12AF6EADE",
@@ -882,14 +1005,27 @@
    "aggiudicato": 585950.43,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B1284DEB34",
    "data": "2024-04-09",
    "oggetto": "SAI MSNA FINANZIAMENTO 2023-2025 CONTRATTO ORDINATIVO ATTUATIVO 2023 ATS SOGNO DI DON BOSCO",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+   "ente": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -897,7 +1033,25 @@
    "aggiudicato": 785173.57,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B1297C7621",
@@ -912,7 +1066,30 @@
    "aggiudicato": 1815720.37,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B05D7BC353",
@@ -1144,7 +1321,7 @@
    "data": "2022-12-29",
    "oggetto": "GESTIONE DEL CENTRO POLIFUNZIONALE CASA DELLE CULTURE, COMPRENSIVO DEL SERVIZIO DI ACCOGLIENZA, DELLO SPORTELLO PER L'INTEGRAZIONE SOCIOSANITARIA E CULTURALE DEGLI IMMIGRATI E DEL ",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+   "ente": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1152,7 +1329,20 @@
    "aggiudicato": 1293500.04,
    "durata_gg": 365.0,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03487990719",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+     "cf": "02244320715",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9548777C0C",
@@ -1204,7 +1394,7 @@
    "data": "2022-12-09",
    "oggetto": "- SAI - CATEGORIA MSNA PER IL TRIENNIO 2023-2025 - ACCORDO QUADRO -",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+   "ente": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1212,7 +1402,40 @@
    "aggiudicato": 65.847,
    "durata_gg": 1096.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A0183EAEB6",
@@ -1294,7 +1517,7 @@
    "data": "2021-07-22",
    "oggetto": "GESTIONE DEL CENTRO POLIFUNZIONALE CASA DELLE CULTURE, COMPRENSIVO DEL SERVIZIO DI ACCOGLIENZA, DELLO SPORTELLO PER L'INTEGRAZIONE SOCIOSANITARIA E CULTURALE DEGLI IMMIGRATI E DEL ",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+   "ente": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1302,14 +1525,27 @@
    "aggiudicato": 682500.04,
    "durata_gg": 182.0,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03487990719",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+     "cf": "02244320715",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8983403AAA",
    "data": "2021-07-22",
    "oggetto": "GESTIONE DEL CENTRO POLIFUNZIONALE CASA DELLE CULTURE, COMPRENSIVO DEL SERVIZIO DI ACCOGLIENZA, DELLO SPORTELLO PER L'INTEGRAZIONE SOCIOSANITARIA E CULTURALE DEGLI IMMIGRATI E DEL ",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+   "ente": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1317,7 +1553,20 @@
    "aggiudicato": 862333.36,
    "durata_gg": 245.0,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03487990719",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+     "cf": "02244320715",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8811684FA8",
@@ -1377,7 +1626,20 @@
    "aggiudicato": 1071500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE A.R.C.I. BARI",
+     "cf": "80013920725",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "84842955B8",
@@ -1392,7 +1654,40 @@
    "aggiudicato": 4684970.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.A.P.S. - CENTRO DI AIUTO PSICOSOCIALE - SOCIETA' COOPERATIVA SO CIALE (ONLUS)",
+     "cf": "04252620721",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL SOGNO DI DON BOSCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03529540712",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GRUPPO LAVORO RIFUGIATI ONLUS",
+     "cf": "93259410723",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE C.S.I.S.E.- COOPERATIVA STUDI ED INTERVENTI S OCIO EDUCATIVI - ONLUS IN SIGLA COOPERATIVA SOCIALE C.S.I.S.E. - ONLUS",
+     "cf": "03118850720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ABUSUAN",
+     "cf": "05165170720",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "84652701CC",
@@ -1429,7 +1724,7 @@
    "data": "2020-10-02",
    "oggetto": "PROCEDURA APERTA TELEMATICA PER L'AFFIDAMENTO DEL PROGETTO 'SIPROIMI' CAT. ORDINARI' 2021-2022",
    "amministrazione": "COMUNE DI PUTIGNANO",
-   "ente": "QUASAR",
+   "ente": "DALIMA COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1437,14 +1732,27 @@
    "aggiudicato": 1715090.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DALIMA COOPERATIVA SOCIALE",
+     "cf": "93099740727",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "QUASAR",
+     "cf": "06028050729",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8284173BD0",
    "data": "2020-04-29",
    "oggetto": "GESTIONE DEL CENTRO POLIFUNZIONALE CASA DELLE CULTURE, COMPRENSIVO DEL SERVIZIO DI ACCOGLIENZA, DELLO SPORTELLO PER L'INTEGRAZIONE SOCIOSANITARIA E CULTURALE DEGLI IMMIGRATI E DEL ",
    "amministrazione": "COMUNE DI BARI",
-   "ente": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+   "ente": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1452,7 +1760,20 @@
    "aggiudicato": 107791.67,
    "durata_gg": 1461.0,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEDTRAINING SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03487990719",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SAN GIOVANNI DI DIO - SOC.COOP.SOC.SANIT.E SERV.INTEG.",
+     "cf": "02244320715",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8111734EA5",
@@ -1534,7 +1855,7 @@
    "data": "2018-02-02",
    "oggetto": "SERVIZIO DI INTERPRETARIATO IN CONSECUTIVA E DI TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSIMENTO DELLA PROTEZIONE INTERNAZIONALE DI BARI",
    "amministrazione": "PREFETTURA DI BARI",
-   "ente": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+   "ente": "CIES ONLUS CENTRO INFORMAZIONE EDUCAZIONE ALLO SVILUPPO",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1542,14 +1863,27 @@
    "aggiudicato": 153246.3,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CIES ONLUS CENTRO INFORMAZIONE EDUCAZIONE ALLO SVILUPPO",
+     "cf": "04028791004",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7372568394",
    "data": "2018-02-02",
    "oggetto": "FORNITURA DI EFFETTI LETTERECCI, VESTIARIO, PRODOTTI PER L'IGIENE, POCKET MONEY E SCHEDE TELEFONICHE PER IL FUNZIONAMENTO DEL CENTRO DI ACCOGLIENZA PER RICHIEDENTI ASILO C.A.R.A. D",
    "amministrazione": "PREFETTURA DI BARI",
-   "ente": "MAGRO S.R.L.",
+   "ente": "GABBIANO DI CANTELLA SALVATRICE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -1557,7 +1891,20 @@
    "aggiudicato": 2622261.45,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GABBIANO DI CANTELLA SALVATRICE",
+     "cf": "CNTSVT60L51I644J",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MAGRO S.R.L.",
+     "cf": "01985500857",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7324965058",
@@ -1639,7 +1986,7 @@
    "data": "2017-03-15",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL PROGETTO SPRAR - SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E RIFUGIATI, PER IL PERIODO 2017/2019 DA REALIZZARSI A FAVORE DI 15 OSPITI SUL",
    "amministrazione": "COMUNE DI GIOVINAZZO",
-   "ente": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+   "ente": "ASSOCIAZIONE A.R.C.I. BARI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1647,7 +1994,20 @@
    "aggiudicato": 439948.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE A.R.C.I. BARI",
+     "cf": "80013920725",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ETNIE  ASSOCIAZIONE DI PROMOZIONE SOCIALE O.N.L.U.S.",
+     "cf": "92031330720",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6919647159",
@@ -1677,7 +2037,20 @@
    "aggiudicato": 30164.4,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA DI ACCOGLIENZA SAN SEBASTIANO SOCIETA' COOPERATIVA SO CIALE",
+     "cf": "03265200729",
+     "ruolo": null
+    },
+    {
+     "nome": "COSTRUIAMO INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02963230731",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69550153F1",
@@ -1692,7 +2065,25 @@
    "aggiudicato": 77579.3,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "NUOVI ORIZZONTI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04497020729",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA DI ACCOGLIENZA SAN SEBASTIANO SOCIETA' COOPERATIVA SO CIALE",
+     "cf": "03265200729",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "6955086E85",
@@ -1737,7 +2128,20 @@
    "aggiudicato": 42311.64,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "BELLACICCO NICOLO & FIGLIO S.A.S.",
+     "cf": "05043830727",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "69549996BC",
@@ -1767,7 +2171,20 @@
    "aggiudicato": 20.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6932033E95",

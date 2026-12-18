@@ -1,24 +1,39 @@
 {
  "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
  "cf": "11420250158",
- "affidamenti": 1,
- "diretti": 1,
- "quota_diretti": 100.0,
+ "affidamenti": 4,
+ "diretti": 3,
+ "quota_diretti": 75.0,
  "per_anno": {
-  "2019": {
+  "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
    "affidamenti": 1,
    "diretti": 1,
    "quota_diretti": 100.0
+  },
+  "2019": {
+   "affidamenti": 2,
+   "diretti": 2,
+   "quota_diretti": 100.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "MILANO",
+   "affidamenti": 2
+  }
+ ],
  "contratti": [
   {
    "cig": "8589588042",
    "data": "2019-12-03",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI MILANO",
-   "ente": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+   "ente": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -27,7 +42,166 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "8534104568",
+   "data": "2019-11-19",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 366861.04,
+   "aggiudicato": 366861.04,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "7711456ECA",
+   "data": "2018-10-26",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1889434.85,
+   "aggiudicato": 1889434.85,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "7285708470",
+   "data": "2017-12-13",
+   "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
+   "amministrazione": "COMUNE DI MILANO",
+   "ente": "SPAZIO APERTO SERVIZI SOCIETA' COOPERATIVA SOCIALE O ANCHE,IN FORMA BREVE,SAS COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 9447174.23,
+   "aggiudicato": 9447174.23,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SPAZIO APERTO SERVIZI SOCIETA' COOPERATIVA SOCIALE O ANCHE,IN FORMA BREVE,SAS COOPERATIVA SOCIALE",
+     "cf": "10860990158",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA CORDATA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09906020152",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FARSI PROSSIMO ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "11062930158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE CASA DELLA CARITA' ANGELO ABRIANI",
+     "cf": "08241220964",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CEAS CENTRO AMBROSIANO DI SOLIDARIETA' ONLUS",
+     "cf": "11420250158",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TUTTINSIEME",
+     "cf": "10609840151",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "MILANO",
+   "ruolo": "mandante",
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 4
 }

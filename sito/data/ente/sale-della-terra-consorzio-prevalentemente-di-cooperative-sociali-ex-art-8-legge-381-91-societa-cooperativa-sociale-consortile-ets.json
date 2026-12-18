@@ -1,9 +1,9 @@
 {
  "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
  "cf": "01662340627",
- "affidamenti": 12,
+ "affidamenti": 17,
  "diretti": 4,
- "quota_diretti": 33.3,
+ "quota_diretti": 23.5,
  "per_anno": {
   "2018": {
    "affidamenti": 1,
@@ -16,7 +16,7 @@
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -26,24 +26,24 @@
    "quota_diretti": 0.0
   },
   "2024": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 1,
-   "quota_diretti": 100.0
+   "quota_diretti": 50.0
   },
   "2025": {
-   "affidamenti": 5,
+   "affidamenti": 8,
    "diretti": 3,
-   "quota_diretti": 60.0
+   "quota_diretti": 37.5
   }
  },
  "province": [
   {
-   "provincia": "LECCE",
-   "affidamenti": 6
+   "provincia": "AVELLINO",
+   "affidamenti": 7
   },
   {
-   "provincia": "AVELLINO",
-   "affidamenti": 3
+   "provincia": "LECCE",
+   "affidamenti": 7
   },
   {
    "provincia": "BENEVENTO",
@@ -69,7 +69,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B9640A15B9",
@@ -85,7 +87,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B7FB89545A",
@@ -101,7 +105,127 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": "consorzio",
+   "altri": 0
+  },
+  {
+   "cig": "B6D891C30E",
+   "data": "2025-06-10",
+   "oggetto": "PROCEDURA TELEMATICA APERTA PER AFFIDAMENTO SERVIZIO DI AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER NUMERO 69 POSTI PRESSO I COMUNI DI AVELLINO, MONTORO, ATRIPALDA E AIELLO DEL SABATO ",
+   "amministrazione": "COMUNE DI PETRURO IRPINO",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 543662.5,
+   "aggiudicato": 543662.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "HOPE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02979590649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "IL  MELOGRANO -  SOCIETA'  COOPERATIVA  SOCIALE  PER  AZIONI  ETS",
+     "cf": "01510890625",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 4
+  },
+  {
+   "cig": "B6EFB11F61",
+   "data": "2025-05-21",
+   "oggetto": "PROCEDURA APERTA, AI SENSI DEGLI ARTT. 14, 71 E 108 DEL D.LGS. N.36/2023, TRAMITE PIATTAFORMA TELEMATICA PREDISPOSTAAFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER NUMERO 44 POSTI PRESSO I",
+   "amministrazione": "COMUNE DI PETRURO IRPINO",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2327915.0,
+   "aggiudicato": 1216075.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "ausiliaria"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "ausiliaria"
+    },
+    {
+     "nome": "IL  MELOGRANO -  SOCIETA'  COOPERATIVA  SOCIALE  PER  AZIONI  ETS",
+     "cf": "01510890625",
+     "ruolo": "ausiliaria"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 3
+  },
+  {
+   "cig": "B6158E945F",
+   "data": "2025-03-18",
+   "oggetto": "BANDO DI GARA PER L'AFFIDAMENTO MEDIANTE PROCEDURA APERTA PER L'INDIVIDUAZIONE DELL'ENTE ATTUATORE DEL PROGETTO SIPROIMI (SISTEMA DI PROTEZIONE PER TITOLARI DI PROTEZIONE INTERNAZI",
+   "amministrazione": "UNIONE DEI COMUNI TERRA DI LEUCA ",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 615320.71,
+   "aggiudicato": 615320.71,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL  MELOGRANO -  SOCIETA'  COOPERATIVA  SOCIALE  PER  AZIONI  ETS",
+     "cf": "01510890625",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B514A3A60E",
@@ -117,7 +241,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B51354C080",
@@ -133,7 +259,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IL  MELOGRANO -  SOCIETA'  COOPERATIVA  SOCIALE  PER  AZIONI  ETS",
+     "cf": "01510890625",
+     "ruolo": "consorziata"
+    }
+   ],
+   "provincia": "LECCE",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "B3570BE647",
@@ -149,7 +290,45 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "B3539702BB",
+   "data": "2024-10-07",
+   "oggetto": "AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER NUMERO 69 POSTI PRESSO I COMUNI DI AVELLINO, MONTORO, ATRIPALDA E AIELLO DEL SABATO IN SENO AL SIPROIMI (EX SPRAR) A FAVORE DI NUCLEI FAMILI",
+   "amministrazione": "COMUNE DI PETRURO IRPINO",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "procedura": "PROCEDURA NEGOZIATA CON PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 184150.8,
+   "aggiudicato": 185150.8,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "99129812B5",
@@ -165,7 +344,9 @@
    "durata_gg": 1096.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "BENEVENTO"
+   "provincia": "BENEVENTO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "9878716E52",
@@ -181,14 +362,34 @@
    "durata_gg": 180.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "95221452A3",
    "data": "2023-02-24",
    "oggetto": "AFFIDAMENTO SERVIZI DI ACCOGLIENZA E INTEGRAZIONE (SAI) - CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI (MSNA) -",
    "amministrazione": "PROVINCIA DI POTENZA",
-   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "ente": "ENTE LUCANO PER LA DIFFUSIONE DELL'AUTOMAZIONE INDUSTRIALE E FORMAZIONE PROFESSIONALE S.R.L. IMPRESA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -197,7 +398,22 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "POTENZA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ENTE LUCANO PER LA DIFFUSIONE DELL'AUTOMAZIONE INDUSTRIALE E FORMAZIONE PROFESSIONALE S.R.L. IMPRESA SOCIALE",
+     "cf": "96016970764",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9453870C50",
@@ -213,7 +429,63 @@
    "durata_gg": 120.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "9087095C02",
+   "data": "2022-02-25",
+   "oggetto": "AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER AMPLIAMENTO NUMERO DEI POSTI PRESSO I COMUNI DI AVELLINO- ATRIPLADA ED AIELLO DEL SABATO IN SENO AL SIPROIMI (EX SPRAR) A FAVORE DI NUCLEI F",
+   "amministrazione": "COMUNE DI PETRURO IRPINO",
+   "ente": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 740765.32,
+   "aggiudicato": 740765.32,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SALE DELLA TERRA - CONSORZIO PREVALENTEMENTE DI COOPERATIVE SOCIALI (EX ART.8 LEGGE 381/91) - SOCIETA' COOPERATIVA SOCIALE CONSORTILE - ETS",
+     "cf": "01662340627",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "9303789191",
@@ -229,7 +501,9 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LECCE"
+   "provincia": "LECCE",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "74896438EB",
@@ -245,7 +519,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "AVELLINO"
+   "provincia": "AVELLINO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 9
 }

@@ -1,10 +1,15 @@
 {
  "nome": "CROCE ROSSA ITALIANA SEZ PISA",
  "cf": "02123620508",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 1,
- "quota_diretti": 100.0,
+ "quota_diretti": 50.0,
  "per_anno": {
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 1,
@@ -27,7 +32,61 @@
    "durata_gg": 365.0,
    "da_accordo": true,
    "confidenza": "probabile",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "944560362D",
+   "data": "2022-10-21",
+   "oggetto": "GARA PER LA CONCLUSIONE DI UN ACCORDO QUADRO PER L' AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEI CAS PER MIGRANTI - SINGOLE UNITÀ ABITATIVE",
+   "amministrazione": "PREFETTURA DI PISA",
+   "ente": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 28530093.6,
+   "aggiudicato": 9365590.04,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "IL CAMMINO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01769310507",
+     "ruolo": null
+    },
+    {
+     "nome": "TERANGA S.R.L.S.",
+     "cf": "02353150507",
+     "ruolo": null
+    },
+    {
+     "nome": "MOVIMENTO SHALOM O.N.L.U.S",
+     "cf": "91003210506",
+     "ruolo": null
+    },
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": null
+    },
+    {
+     "nome": "CROCE ROSSA ITALIANA SEZ PISA",
+     "cf": "02123620508",
+     "ruolo": null
+    },
+    {
+     "nome": "ARNERA - SOCIETA' COOPERATIVA SOCIALE -ONLUS",
+     "cf": "02135810501",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
   }
- ]
+ ],
+ "condivisi": 1
 }

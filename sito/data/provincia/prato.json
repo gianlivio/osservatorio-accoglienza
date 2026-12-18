@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 0,
-   "enti_gestori": 2,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 0,
-   "enti_gestori": 2,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 4,
    "canale_ente_locale": 1,
-   "enti_gestori": 3,
+   "enti_gestori": 9,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 1,
    "canale_ente_locale": 2,
-   "enti_gestori": 3,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 3,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 3,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   }
@@ -345,6 +345,11 @@
    "nome": "CROCE ROSSA ITALIANA -COMITATO DI PRATO",
    "cf": "02287440974",
    "affidamenti": 1
+  },
+  {
+   "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "04876970486",
+   "affidamenti": 1
   }
  ],
  "rapporti_ricorrenti": [],
@@ -362,7 +367,20 @@
    "aggiudicato": 157854.55,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B77FF97D28",
@@ -624,7 +642,7 @@
    "data": "2018-01-01",
    "oggetto": "CONTRATTO ATTUATIVO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI R.A.R.U. (RICHIEDENTI ASILO, RIFUGIATI E UMANITARI) NELL'AMBITO DEL PROGETTO TERR",
    "amministrazione": "COMUNE DI PRATO",
-   "ente": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -632,14 +650,37 @@
    "aggiudicato": 1927677.76,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "71534849BC",
    "data": "2017-08-02",
    "oggetto": "GARA N. 590 - PROCEDURA APERTA PER L'INDIVIDUAZIONE DI ENTE ATTUATORE CON CUI CONCLUDERE ACCORDO QUADRO PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI ",
    "amministrazione": "COMUNE DI PRATO",
-   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -647,7 +688,30 @@
    "aggiudicato": 11881695.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7005628B1A",
@@ -662,7 +726,50 @@
    "aggiudicato": 452595.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69913314DA",
@@ -677,14 +784,57 @@
    "aggiudicato": 15688315.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6991442075",
    "data": "2017-02-28",
    "oggetto": "SERVIZIO ACCOGLIENZA RICHIEDENTI ASILO",
    "amministrazione": "PREFETTURA DI PRATO",
-   "ente": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "ente": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -692,7 +842,50 @@
    "aggiudicato": 354180.64,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6990409BFC",
@@ -722,7 +915,50 @@
    "aggiudicato": 19928700.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ARKE' COOPERATIVA SOCIALE",
+     "cf": "01633770472",
+     "ruolo": null
+    },
+    {
+     "nome": "GRUPPO INCONTRO -  SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01576110470",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "SERVIZI TOSCANI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "06505790482",
+     "ruolo": null
+    },
+    {
+     "nome": "ALICE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01673790489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6990953CE8",
@@ -752,7 +988,30 @@
    "aggiudicato": 4817731.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "644668331B",
@@ -782,7 +1041,20 @@
    "aggiudicato": 757354.131,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PANE&ROSE SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01776930974",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6127808B1F",
@@ -797,7 +1069,20 @@
    "aggiudicato": 2257062.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP 22 SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02121700971",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASTIR - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01676060971",
+     "ruolo": "mandante"
+    }
+   ]
   }
  ]
 }

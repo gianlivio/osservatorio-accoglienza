@@ -1,10 +1,15 @@
 {
  "nome": "SOLIDARIETA' E SVILUPPO SOCIETA' COOPERATIVA ED IMPRESA SOCIALE",
  "cf": "02459090466",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2023": {
    "affidamenti": 1,
    "diretti": 0,
@@ -32,7 +37,41 @@
    "durata_gg": 365.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LUCCA"
+   "provincia": "LUCCA",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "8993058A39",
+   "data": "2021-12-23",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA DI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE PRESSO CENTRI COLLETTIVI CON CAPIENZA FINO A 50 POSTI",
+   "amministrazione": "PREFETTURA DI SASSARI",
+   "ente": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4360969.2,
+   "aggiudicato": 1429124.7,
+   "durata_gg": 730.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
+     "cf": "02157090909",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' E SVILUPPO SOCIETA' COOPERATIVA ED IMPRESA SOCIALE",
+     "cf": "02459090466",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 1
 }

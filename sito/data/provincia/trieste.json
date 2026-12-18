@@ -38,7 +38,7 @@
    "prosecuzioni": 3,
    "canale_prefettura": 0,
    "canale_ente_locale": 8,
-   "enti_gestori": 5,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 3,
+   "enti_gestori": 5,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 1,
-   "enti_gestori": 1,
+   "enti_gestori": 2,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -122,7 +122,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 7,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -143,7 +143,7 @@
    "prosecuzioni": 22,
    "canale_prefettura": 0,
    "canale_ente_locale": 28,
-   "enti_gestori": 6,
+   "enti_gestori": 9,
    "copertura_vincitore": 46.4,
    "copertura_esito": 46.4
   },
@@ -164,7 +164,7 @@
    "prosecuzioni": 21,
    "canale_prefettura": 1,
    "canale_ente_locale": 38,
-   "enti_gestori": 3,
+   "enti_gestori": 4,
    "copertura_vincitore": 10.3,
    "copertura_esito": 10.3
   },
@@ -206,7 +206,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 9,
    "canale_ente_locale": 42,
-   "enti_gestori": 20,
+   "enti_gestori": 22,
    "copertura_vincitore": 90.2,
    "copertura_esito": 98.0
   },
@@ -571,7 +571,7 @@
   {
    "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
    "cf": "00767240328",
-   "affidamenti": 6
+   "affidamenti": 7
   },
   {
    "nome": "INTERPRETI TRADUTTORI MEDIATORI S.R.L.",
@@ -594,13 +594,13 @@
    "affidamenti": 1
   },
   {
-   "nome": "L'ASCENSORE SOCIALE",
-   "cf": "NDRFXR80A28Z129L",
+   "nome": "ZADRUZNI CENTER ZA SOCIALNO DEJAVNOST - CENTRO COOPERATIVO DI ATTIVITA' SOCIALI - COOPERATIVA SOCIALE - SOC. COOPERATIVA A RESPONSABILITA' LIMITATA",
+   "cf": "00712520329",
    "affidamenti": 1
   },
   {
-   "nome": "FONDAZIONE OPERA SACRA FAMIGLIA - IMPRESA SOCIALE",
-   "cf": "91079660931",
+   "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+   "cf": "00746150325",
    "affidamenti": 1
   }
  ],
@@ -1622,7 +1622,7 @@
    "data": "2024-03-01",
    "oggetto": "AFFIDAMENTO SERVIZIO DI PRIMA ACCOGLIENZA DEI MINORI STRANIERI NON ACCOMPAGNATI RINTRACCIATI NEL TERRITORIO DEL COMUNE DI TRIESTE",
    "amministrazione": "COMUNE DI TRIESTE",
-   "ente": "CASA DELLO STUDENTE SLOVENO SRECKO KOSOVEL",
+   "ente": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1630,7 +1630,30 @@
    "aggiudicato": 7005080.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CASA DELLO STUDENTE SLOVENO SRECKO KOSOVEL",
+     "cf": "80014850327",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ZADRUZNI CENTER ZA SOCIALNO DEJAVNOST - CENTRO COOPERATIVO DI ATTIVITA' SOCIALI - COOPERATIVA SOCIALE - SOC. COOPERATIVA A RESPONSABILITA' LIMITATA",
+     "cf": "00712520329",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B09D2ABD11",
@@ -2140,7 +2163,20 @@
    "aggiudicato": 3756651.42,
    "durata_gg": 943.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9632397975",
@@ -3047,7 +3083,7 @@
    "data": "2021-06-14",
    "oggetto": "SERVIZI ANALOGHI AL PROGETTO SAI-SIPROIMI TRIESTE-ORDINARI ANNUALITÀ 2021-2022 PER ATTIVITÀ FORMATIVA",
    "amministrazione": "COMUNE DI TRIESTE",
-   "ente": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+   "ente": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -3055,14 +3091,27 @@
    "aggiudicato": 167525.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8822490510",
    "data": "2021-05-31",
    "oggetto": "SERVIZIO DI ACCOGLIENZA IN ISOLAMENTO FIDUCIARIO PER MSNA",
    "amministrazione": "COMUNE DI TRIESTE",
-   "ente": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+   "ente": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO PER MODIFICHE CONTRATTUALI O VARIANTI PER LE QUALI È NECESSARIA UNA NUOVA PROCEDURA DI AFFIDAMENTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3070,14 +3119,37 @@
    "aggiudicato": 605662.0,
    "durata_gg": 183.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+     "cf": "00514220326",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA QUERCIA - COOPERATIVA SOCIALE SOCIETA'COOPERATIVA A.R.L.",
+     "cf": "00730470325",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8822473708",
    "data": "2021-05-31",
    "oggetto": "SERVIZIO DI ACCOGLIENZA IN ISOLAMENTO FIDUCIARIO PER MSNA CON STRUTTURE",
    "amministrazione": "COMUNE DI TRIESTE",
-   "ente": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+   "ente": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO PER MODIFICHE CONTRATTUALI O VARIANTI PER LE QUALI È NECESSARIA UNA NUOVA PROCEDURA DI AFFIDAMENTO",
    "diretto": true,
    "modalita": "diretto",
@@ -3085,7 +3157,30 @@
    "aggiudicato": 340280.0,
    "durata_gg": 183.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+     "cf": "00514220326",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA QUERCIA - COOPERATIVA SOCIALE SOCIETA'COOPERATIVA A.R.L.",
+     "cf": "00730470325",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "86542397F1",
@@ -3130,14 +3225,27 @@
    "aggiudicato": 2101031.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8383098F4D",
    "data": "2020-08-14",
    "oggetto": "SERVIZIO DI ACCOGLIENZA IN ISOLAMENTO FIDUCIARIO PER MSNA CON STRUTTURE",
    "amministrazione": "COMUNE DI TRIESTE",
-   "ente": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+   "ente": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3145,7 +3253,30 @@
    "aggiudicato": 340280.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+     "cf": "00514220326",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA QUERCIA - COOPERATIVA SOCIALE SOCIETA'COOPERATIVA A.R.L.",
+     "cf": "00730470325",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8383136EA9",
@@ -3160,7 +3291,30 @@
    "aggiudicato": 605662.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA QUERCIA - COOPERATIVA SOCIALE SOCIETA'COOPERATIVA A.R.L.",
+     "cf": "00730470325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE CASA DELLO STUDENTE SLOVENO",
+     "cf": "00514220326",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "81367556A3",
@@ -3212,7 +3366,7 @@
    "data": "2018-05-22",
    "oggetto": "SERRVIZIO DI INTERPRETARIATO IN CONSECUTIVA E TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI TRIESTE PER IL PERIODO 1",
    "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
-   "ente": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)",
    "diretto": false,
    "modalita": "gara",
@@ -3220,7 +3374,20 @@
    "aggiudicato": 63350.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "72748861D8",
@@ -3235,14 +3402,27 @@
    "aggiudicato": 1126937.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "725765458B",
    "data": "2017-11-02",
    "oggetto": "PROCEDURA APERTA VOLTA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON PIÙ OPERATORI ECONOMICI IN BASE AL QUALE AGGIUDICARE L'APPALTO DEL SERVIZIO DI ACCOGLIENZA IN PROVINCIA DI TRIESTE ",
    "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
-   "ente": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+   "ente": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3250,14 +3430,42 @@
    "aggiudicato": 12775000.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LYBRA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01056790320",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "69235538AC",
    "data": "2017-03-11",
    "oggetto": "PROCEDURA APERTA VOLTA ALL'AFFIDAMENTO NEL COMUNE DI TRIESTE DEI SERVIZI DI ACCOGLIENZA PER I RICHIEDENTI E I BENEFICIARI DI PROTEZIONE INTERNAZIONALE, NONCHE' PER I TITOLARI DI PE",
    "amministrazione": "COMUNE DI TRIESTE",
-   "ente": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+   "ente": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3265,7 +3473,20 @@
    "aggiudicato": 2411040.6,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6963882937",
@@ -3317,7 +3538,7 @@
    "data": "2016-11-03",
    "oggetto": "SERVIZIO DI IN PROVINCIA DI TRIESTE DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1.1.2017-31.12.2017",
    "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
-   "ente": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+   "ente": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3325,14 +3546,42 @@
    "aggiudicato": 11497500.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "DUEMILAUNO AGENZIA SOCIALE SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE ONLUS",
+     "cf": "00767240328",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LA COLLINA - SOCIETA' COOPERATIVA SOCIALE ONLUS IMPRESA SOCIALE IN SIGLA LA COLLINA SOC. COOP. IMPRESA SOCIALE",
+     "cf": "00746150325",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LYBRA - SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "01056790320",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "68375382DB",
    "data": "2016-10-18",
    "oggetto": "AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE NELLA STRUTTURA RESIDENZIALE DEMANIALE SITA IN MONRUPINO, LOCALITÀ FERNETTI N.",
    "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
-   "ente": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+   "ente": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3340,7 +3589,20 @@
    "aggiudicato": 1126937.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6758307B5B",
@@ -3362,7 +3624,7 @@
    "data": "2016-04-30",
    "oggetto": "SERVIZIO DI ACCOGLIENZA DEI CITTADINI STRANIERI RICHIEDENTI PROTEZIONE INTERNAZIONALE. PERIODO 1.8.2016-31.12.2016",
    "amministrazione": "MINISTERO DELL'INTERNO - DIPARTIMENTO PER LE LIBERTA' CIVILI E L'IMMIGRAZIONE",
-   "ente": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+   "ente": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3370,7 +3632,20 @@
    "aggiudicato": 5278423.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE CONSORZIO ITALIANO SOLIDARIETA'- UFFICIO RIFUGIATI",
+     "cf": "90081370323",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE DIOCESANA CARITAS TRIESTE - ONLUS",
+     "cf": "90127730324",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6585715FED",

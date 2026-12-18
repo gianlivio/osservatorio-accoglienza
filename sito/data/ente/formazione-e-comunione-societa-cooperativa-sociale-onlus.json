@@ -1,7 +1,7 @@
 {
  "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
  "cf": "01495820886",
- "affidamenti": 2,
+ "affidamenti": 5,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -11,6 +11,11 @@
    "quota_diretti": 0.0
   },
   "2020": {
+   "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2024": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -20,9 +25,84 @@
   {
    "provincia": "TRAPANI",
    "affidamenti": 2
+  },
+  {
+   "provincia": "COSENZA",
+   "affidamenti": 1
+  },
+  {
+   "provincia": "FOGGIA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B22A6B586E",
+   "data": "2024-06-20",
+   "oggetto": "AFFIDAMENTO, IN PROVINCIA DI FOGGIA DEI SERVIZI DI ACCOGLIENZA IN FAVORE DI CITTADINI EXTRACOMUNITARI RICHIEDENTI ASILO, IN STRUTTURE DA UN MINIMO DI 15 AD UN MASSIMO DI 50 POSTI, ",
+   "amministrazione": "PREFETTURA DI FOGGIA -UFFICIO TERRITORIALE DEL GOVERNO",
+   "ente": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 56146125.0,
+   "aggiudicato": 2239822.5,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSORZIO MATRIX - COOPERATIVA SOCIALE",
+     "cf": "06390101217",
+     "ruolo": "consorzio"
+    },
+    {
+     "nome": "ALCANTARA SERVICE SOCIETA' A RESPONSABILITA' LIMITATA",
+     "cf": "04872830759",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "FOGGIA",
+   "ruolo": "capogruppo",
+   "altri": 2
+  },
+  {
+   "cig": "8548906C65",
+   "data": "2020-12-11",
+   "oggetto": "AFFIDAMENTO IN PROSECUZIONE PER IL TRIENNIO 2021/2023 DEL PROGETTO S.P.R.A.R./SIPROIMI CODICE N. PROG - 1328 - PR1 - CATEGORIA MSNA",
+   "amministrazione": "COMUNE DI ROGLIANO",
+   "ente": "MISSIONE FAMIGLIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1183068.76,
+   "aggiudicato": 1183086.76,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MISSIONE FAMIGLIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03522140783",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "COSENZA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
   {
    "cig": "8500980E9B",
    "data": "2020-11-20",
@@ -37,7 +117,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "84592233A7",
+   "data": "2020-10-09",
+   "oggetto": "SELEZIONE SOGGETTO ENTE ATTUATORE PER PROSECUZIONE PROGETTO SIPROIMI CAT. ORDINARI UOMINI ADULTI. BIENNIO 2021/2022",
+   "amministrazione": "COMUNE DI CHIARAMONTE GULFI",
+   "ente": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1437752.8,
+   "aggiudicato": 1425819.45,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FORMAZIONE E COMUNIONE SOCIETA' COOPERATIVA SOCIALE-ONLUS",
+     "cf": "01495820886",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MISSIONE FAMIGLIA SOCIETA' COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03522140783",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "71355000E1",
@@ -53,7 +166,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TRAPANI"
+   "provincia": "TRAPANI",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 3
 }

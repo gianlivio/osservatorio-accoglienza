@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 2,
    "canale_ente_locale": 4,
-   "enti_gestori": 4,
+   "enti_gestori": 26,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -80,7 +80,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 20,
    "canale_ente_locale": 3,
-   "enti_gestori": 6,
+   "enti_gestori": 27,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -102,7 +102,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 4,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -187,7 +187,7 @@
    "prosecuzioni": 1,
    "canale_prefettura": 6,
    "canale_ente_locale": 7,
-   "enti_gestori": 8,
+   "enti_gestori": 13,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   }
@@ -372,23 +372,33 @@
    "affidamenti": 1
   },
   {
+   "nome": "CASA DI NAZARETH SOCIETA' COOPERATIVA SOCIALE ONLUS",
+   "cf": "03201930926",
+   "affidamenti": 1
+  },
+  {
+   "nome": "SU PRANU R.G.R. S.R.L.",
+   "cf": "03748740929",
+   "affidamenti": 1
+  },
+  {
+   "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "03061990929",
+   "affidamenti": 1
+  },
+  {
+   "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+   "cf": "92172940923",
+   "affidamenti": 1
+  },
+  {
    "nome": "EUROWUNDER S.R.L.",
    "cf": "02976440921",
    "affidamenti": 1
   },
   {
-   "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
-   "cf": "01233720836",
-   "affidamenti": 1
-  },
-  {
-   "nome": "GAY CENTER",
-   "cf": "97461360584",
-   "affidamenti": 1
-  },
-  {
-   "nome": "AUTHENTIC ENTERPRISE SOLUTIONS S.R.L.",
-   "cf": "09342931004",
+   "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+   "cf": "92139240920",
    "affidamenti": 1
   }
  ],
@@ -533,7 +543,35 @@
    "aggiudicato": 2889978.75,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "AMAN SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03657220921",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CASA DI NAZARETH SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03201930926",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SU PRANU R.G.R. S.R.L.",
+     "cf": "03748740929",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B5A2AE9063",
@@ -548,7 +586,20 @@
    "aggiudicato": 3440216.25,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B5A2AEA136",
@@ -735,7 +786,7 @@
    "data": "2020-11-27",
    "oggetto": "SERVIZIO DI GESTIONE DEL PROGETTO SIPROIMI - SISTEMA DI PROTEZIONE PER I TITOLARI DI PROTEZIONE INTERNAZIONALE E PER I MINORI STRANIERI NON ACCOMPAGNATI, PER IL TRIENNIO 2021-2023",
    "amministrazione": "COMUNE DI CAPOTERRA",
-   "ente": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+   "ente": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -743,7 +794,25 @@
    "aggiudicato": 764060.15,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ARCI MEDITERRANEO IMPRESA SOCIALE S.R.L.",
+     "cf": "06320240630",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "846771102D",
@@ -795,7 +864,7 @@
    "data": "2018-09-19",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI CARITAS",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -803,14 +872,137 @@
    "aggiudicato": 449337.5,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622114F70",
    "data": "2018-09-19",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI GUS",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ARCOIRIS ONLUS",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -818,14 +1010,137 @@
    "aggiudicato": 127926.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622251083",
    "data": "2018-09-19",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI SILVIA",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ARCOIRIS ONLUS",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -833,14 +1148,137 @@
    "aggiudicato": 543732.88,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622244AB9",
    "data": "2018-09-19",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI RTI SERVIZI SOCIALI",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -848,14 +1286,137 @@
    "aggiudicato": 306074.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7621971970",
    "data": "2018-09-18",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI IL SICOMORO",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+   "ente": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -863,14 +1424,137 @@
    "aggiudicato": 150977.4,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7621959F87",
    "data": "2018-09-17",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI SOCIAL GROUP",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ARCOIRIS ONLUS",
+   "ente": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -878,14 +1562,137 @@
    "aggiudicato": 74753.28,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622126959",
    "data": "2018-09-17",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI NOVELARUS",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -893,14 +1700,137 @@
    "aggiudicato": 56823.04,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "76236757A0",
    "data": "2018-09-17",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI AMAL",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "AMAL SARDEGNA MAROCCO",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -908,14 +1838,137 @@
    "aggiudicato": 104425.52,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7623642C63",
    "data": "2018-09-17",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ALLE SORGENTI PROGETTO A",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ARCOIRIS ONLUS",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -923,14 +1976,137 @@
    "aggiudicato": 150112.2,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "762365464C",
    "data": "2018-09-17",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI ALKJMILLA",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -938,14 +2114,137 @@
    "aggiudicato": 122389.75,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622250FAB",
    "data": "2018-09-17",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI BI.PI.GRA.",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -953,14 +2252,137 @@
    "aggiudicato": 99440.32,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622657F89",
    "data": "2018-09-14",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI EUROWUNDER",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "AMAL SARDEGNA MAROCCO",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -968,14 +2390,137 @@
    "aggiudicato": 270066.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622050AA1",
    "data": "2018-09-14",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI DIOMIRA",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -983,14 +2528,137 @@
    "aggiudicato": 903268.8,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622441D4A",
    "data": "2018-09-14",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI GESAR",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -998,14 +2666,137 @@
    "aggiudicato": 117775.0,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622069A4F",
    "data": "2018-09-14",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI CASA EMMAUS",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1013,14 +2804,137 @@
    "aggiudicato": 135894.08,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7621875A37",
    "data": "2018-09-13",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI RTI TRE FONTANE",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1028,14 +2942,137 @@
    "aggiudicato": 437171.14,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7622001234",
    "data": "2018-09-13",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI RTI ISAR ADEST",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1043,14 +3080,137 @@
    "aggiudicato": 374793.75,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7621900ED7",
    "data": "2018-09-13",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI PUEBLOS UNIDOS",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1058,14 +3218,137 @@
    "aggiudicato": 255881.87,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "76219242A9",
    "data": "2018-09-13",
    "oggetto": "SERVIZIO ACCOGLIENZA MIGRANTI RTI KAIROS",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
    "diretto": true,
    "modalita": "diretto",
@@ -1073,7 +3356,130 @@
    "aggiudicato": 122394.9,
    "durata_gg": null,
    "da_accordo": true,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7551874392",
@@ -1095,7 +3501,7 @@
    "data": "2018-04-11",
    "oggetto": "SERVIZIO DI INTERPRETARIATO IN CONSECUTIVA E TRADUZIONE A SUPPORTO DELLA COMMISSIONE TERRITORIALE PER IL RICONOSCIMENTO DELLA PROTEZIONE INTERNAZIONALE DI CAGLIARI",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+   "ente": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
    "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
    "diretto": false,
    "modalita": "gara",
@@ -1103,7 +3509,20 @@
    "aggiudicato": 125558.43,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CENTRO INFORMAZIONE E EDUCAZIONE ALLO SVILUPPO ONLUS",
+     "cf": "97027130588",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SYNERGASIA - COOPERATIVA SOCIALE ONLUS",
+     "cf": "11025751006",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7311621C83",
@@ -1140,7 +3559,7 @@
    "data": "2017-06-29",
    "oggetto": "SERVIZIO DI ACCOGLIENZA STRAORDINARIA E TEMPORANEA DEI MIGRANTI RICHIEDENTI ASILO ART.11 D.LGS. 142/20015-BIENNIO 2017-2019",
    "amministrazione": "PREFETTURA DI CAGLIARI UTG",
-   "ente": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+   "ente": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -1148,7 +3567,130 @@
    "aggiudicato": 4803238.23,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "TRE FONTANE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05327851001",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COOPERATIVA SERVIZI SOCIALI DI PRODUZIONE E LAVORO - COOPERATIVA SOCIALE - SOCIETA' COOPERATIVA",
+     "cf": "01233720836",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISAR SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02788510929",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "STARTER (SOCIAL - TRAINING - ADMINISTRATION - RESEARCH - TECHNOLOGY - EDUCATION - RESOURCE) - SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE IN SIGLA STARTER-SOCIETA' COOPERATIVA SOCIALE - IN LIQUIDAZIONE",
+     "cf": "03564920928",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CARITAS SAN SATURNINO FONDAZIO NE ONLUS",
+     "cf": "92139240920",
+     "ruolo": null
+    },
+    {
+     "nome": "ALLE SORGENTI PROGETTO A - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03061990929",
+     "ruolo": null
+    },
+    {
+     "nome": "EUROWUNDER S.R.L.",
+     "cf": "02976440921",
+     "ruolo": null
+    },
+    {
+     "nome": "IL SICOMORO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "03060460924",
+     "ruolo": null
+    },
+    {
+     "nome": "ALKJMILLA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03363460928",
+     "ruolo": null
+    },
+    {
+     "nome": "PUEBLOS UNIDOS - UNITED NATIONS ONLUS",
+     "cf": "92172940923",
+     "ruolo": null
+    },
+    {
+     "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
+     "cf": "92004380439",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DIOMIRA CENTRI D'ACCOGLIENZA ONLUS",
+     "cf": "90036890920",
+     "ruolo": null
+    },
+    {
+     "nome": "CASA EMMAUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02289800928",
+     "ruolo": null
+    },
+    {
+     "nome": "AMAL SARDEGNA MAROCCO",
+     "cf": "92155370924",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIAL GROUP COOPERATIVA SOCIALE A",
+     "cf": "03600580926",
+     "ruolo": null
+    },
+    {
+     "nome": "GESTIONI ALBERGHIERE ARITZESI S.R.L.",
+     "cf": "01434550917",
+     "ruolo": null
+    },
+    {
+     "nome": "NOVELARUS SOCIETA' COOPERATIVA SOCIALE IN LIQUIDAZIONE",
+     "cf": "03684450921",
+     "ruolo": null
+    },
+    {
+     "nome": "BI.PI.GRA. SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02982130920",
+     "ruolo": null
+    },
+    {
+     "nome": "SILVIA S.R.L.",
+     "cf": "03669820924",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMILY HOUSE SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03612700926",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ARCOIRIS ONLUS",
+     "cf": "92112400921",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE ADEST - SOCIETA' COOPERATIVA ONLUS",
+     "cf": "01795770922",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "INTEGRA ONLUS",
+     "cf": "93067750757",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6935078F65",

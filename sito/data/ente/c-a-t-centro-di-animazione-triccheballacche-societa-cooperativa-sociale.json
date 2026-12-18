@@ -1,29 +1,49 @@
 {
  "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "03607960485",
- "affidamenti": 2,
- "diretti": 0,
- "quota_diretti": 0.0,
+ "affidamenti": 9,
+ "diretti": 1,
+ "quota_diretti": 11.1,
  "per_anno": {
+  "2016": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2017": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
-  "2024": {
+  "2018": {
+   "affidamenti": 2,
+   "diretti": 1,
+   "quota_diretti": 50.0
+  },
+  "2020": {
    "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2021": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2024": {
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
  "province": [
   {
-   "provincia": "FIRENZE",
-   "affidamenti": 1
+   "provincia": "PISTOIA",
+   "affidamenti": 5
   },
   {
-   "provincia": "PISTOIA",
-   "affidamenti": 1
+   "provincia": "FIRENZE",
+   "affidamenti": 3
   }
  ],
  "contratti": [
@@ -32,7 +52,7 @@
    "data": "2024-12-31",
    "oggetto": "SERVIZIO DI GESTIONE DEI SERVIZI DI ACCOGLIENZA E INTEGRAZIONE NELL'AMBITO DEL SISTEMA SAI (EX SIPROIMI) PER LA SOCIETA' DELLA SALUTE VALDINIEVOLE.",
    "amministrazione": "SOCIETA DELLA SALUTE DELLA VALDINIEVOLE",
-   "ente": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -41,7 +61,238 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "PISTOIA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B3E8447765",
+   "data": "2024-10-23",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI ACCOGLIENZA, TUTELA E INTEGRAZIONE RIVOLTI AI CITTADINI STRANIERI RICHIEDENTI ASILO, RIFUGIATI E TITOLARI DI PROTEZIONE SUSSIDIAR",
+   "amministrazione": "UNIONE MONTANA DEI COMUNI DEL MUGELLO",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1563454.31,
+   "aggiudicato": 1563454.31,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "B2C99358A1",
+   "data": "2024-08-16",
+   "oggetto": "PROCEDURA APERTA PER L'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA, TUTELA E INTEGRAZIONE RIVOLTI AI CITTADINI STRANIERI RICHIEDENTI ASILO, RIFUGIATI E TITOLARI DI PROTEZIONE SUSSIDIARI",
+   "amministrazione": "UNIONE MONTANA DEI COMUNI DEL MUGELLO",
+   "ente": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4180306.1,
+   "aggiudicato": 4180306.1,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FIRENZE",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "8586732B66",
+   "data": "2021-01-15",
+   "oggetto": "SERVIZI DI ACCOGLIENZA E INTEGRAZIONE NELL'AMBITO DEL SISTEMA SAI (EX SIPROIMI) AI SENSI DEL D.L. N. 130/2020 - CATEGORIA ORDINARI - A VALERE SUL FINANZIAMENTO DI CUI AL DECRETO DE",
+   "amministrazione": "SOCIETA DELLA SALUTE DELLA VALDINIEVOLE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1205720.27,
+   "aggiudicato": 1205720.27,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "GLI ALTRI - SOCIETA' COOPERATIVA SOCIALE PER AZIONI - ONLUS.",
+     "cf": "01221640475",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "85039490B8",
+   "data": "2020-11-10",
+   "oggetto": "SIPROIMI SERVIZI DI ACCOGLIENZA INTEGRATA",
+   "amministrazione": "UNIONE MONTANA DEI COMUNI DEL MUGELLO",
+   "ente": "ASS.NE PROGETTO ACCOGLIENZA A.P.S. ETS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5154592.05,
+   "aggiudicato": 5152014.75,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASS.NE PROGETTO ACCOGLIENZA A.P.S. ETS",
+     "cf": "90004060480",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 3
+  },
+  {
+   "cig": "75424789BD",
+   "data": "2018-04-11",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA INTEGRATA PER I RICHIEDENTI ED I BENEFICIARI DI PROTEZIONE INTERNAZIONALE E PER I TITOLARI DI PERMESSO UMANITARIO DI CUI ALL'ART. 32 DEL D. LGS. 25/2008, SI",
+   "amministrazione": "SOCIETA DELLA SALUTE DELLA VALDINIEVOLE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 1284000.0,
+   "aggiudicato": 1284000.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GLI ALTRI - SOCIETA' COOPERATIVA SOCIALE PER AZIONI - ONLUS.",
+     "cf": "01221640475",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "73352095F4",
+   "data": "2018-01-03",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER I RICHIEDENTI E I BENEFICIARI DI PROTEZIONE INTERNAZIONALE E PER I TITOLARI DI PERMESSO UMANITARIO DI CUI ALL'ART.32 DLGS 2502008, SINGOLI O CO",
+   "amministrazione": "PROVINCIA DI PISTOIA",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1286301.0,
+   "aggiudicato": 1284000.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GLI ALTRI - SOCIETA' COOPERATIVA SOCIALE PER AZIONI - ONLUS.",
+     "cf": "01221640475",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "6938252AAB",
@@ -57,7 +308,51 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FIRENZE"
+   "provincia": "FIRENZE",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "67534302BD",
+   "data": "2016-01-21",
+   "oggetto": "CO-PROGETTAZIONE ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTEL RIVOLTA AI RICHIEDENTI ASILO E RIFUGIATI UMANITARI (SPRAR)",
+   "amministrazione": "SOCIETA DELLA SALUTE DELLA VALDINIEVOLE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 634957.94,
+   "aggiudicato": 634957.94,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "INTRECCI COOPERATIVA SOCIALE",
+     "cf": "00995520475",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "GLI ALTRI - SOCIETA' COOPERATIVA SOCIALE PER AZIONI - ONLUS.",
+     "cf": "01221640475",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "PISTOIA",
+   "ruolo": "mandante",
+   "altri": 3
   }
- ]
+ ],
+ "condivisi": 8
 }

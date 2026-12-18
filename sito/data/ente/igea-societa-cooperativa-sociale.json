@@ -1,7 +1,7 @@
 {
  "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02692760024",
- "affidamenti": 1,
+ "affidamenti": 4,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -9,21 +9,164 @@
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
+  },
+  "2025": {
+   "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
   }
  },
  "province": [
   {
    "provincia": "VERONA",
-   "affidamenti": 1
+   "affidamenti": 4
   }
  ],
  "contratti": [
+  {
+   "cig": "B53B225B93",
+   "data": "2025-01-20",
+   "oggetto": "PROCEDURA APERTA PER STIPULAZIONE ACCORDO QUADRO SERVIZIO ACCOGLIENZA N. 900 MIGRANTI IN SINGOLE UNITA' ABITATIVE CON CAPIENZA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "ND P1_20",
+   "diretto": false,
+   "modalita": "altro",
+   "base": 95154280.2,
+   "aggiudicato": 3982614.225,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "JOY SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04286750239",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.CROSS IMPRESA SOCIALE",
+     "cf": "93256820239",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE FAMIGLIA FELICE ONLUS",
+     "cf": "03960090235",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 6
+  },
+  {
+   "cig": "B53A333644",
+   "data": "2025-01-20",
+   "oggetto": "PROCEDURA APERTA PER STIPULAZIONE ACCORDO QUADRO SERVIZIO ACCOGLIENZA N. 650 MIGRANTI IN CENTRI COLLETTIVI DI ACCOGLIENZA CON CAPIENZA MASSIMA DI 50 POSTI",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 73547346.6,
+   "aggiudicato": 3586108.32,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "02466410236",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
+     "cf": "03629530233",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 5
+  },
+  {
+   "cig": "B52C651F05",
+   "data": "2025-01-15",
+   "oggetto": "PROCEDURA APERTA PER LA STIPULAZIONE DI UN ACCORDO QUADRO PER LA GESTIONE DELL'ACCOGLIENZA DI N. 450 RICHIEDENTI LA PROTEZIONE INTERNAZIONALE IN CENTRI COLLETTIVI DA 51 A 100 POSTI",
+   "amministrazione": "PREFETTURA DI VERONA",
+   "ente": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 46285740.9,
+   "aggiudicato": null,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 1
+  },
   {
    "cig": "B294F30D5C",
    "data": "2024-07-25",
    "oggetto": "SERVIZIO ACCOGLIENZA 315 RICHIEDENTI ASILO IN CENTRI COLLETTIVI FINO A 50 POSTI",
    "amministrazione": "PREFETTURA DI VERONA",
-   "ente": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -32,7 +175,23 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SAN MARCO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "91006960842",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02692760024",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "singolo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 4
 }

@@ -17,7 +17,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 1,
    "canale_ente_locale": 2,
-   "enti_gestori": 3,
+   "enti_gestori": 6,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -38,7 +38,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 2,
-   "enti_gestori": 2,
+   "enti_gestori": 8,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -59,7 +59,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 8,
-   "enti_gestori": 7,
+   "enti_gestori": 12,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -102,7 +102,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 0,
    "canale_ente_locale": 8,
-   "enti_gestori": 6,
+   "enti_gestori": 12,
    "copertura_vincitore": 100.0,
    "copertura_esito": 100.0
   },
@@ -165,7 +165,7 @@
    "prosecuzioni": 7,
    "canale_prefettura": 32,
    "canale_ente_locale": 16,
-   "enti_gestori": 6,
+   "enti_gestori": 11,
    "copertura_vincitore": 18.8,
    "copertura_esito": 18.8
   },
@@ -186,7 +186,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 84,
    "canale_ente_locale": 11,
-   "enti_gestori": 22,
+   "enti_gestori": 23,
    "copertura_vincitore": 81.1,
    "copertura_esito": 100.0
   },
@@ -565,6 +565,11 @@
    "affidamenti": 10
   },
   {
+   "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "cf": "04876970486",
+   "affidamenti": 10
+  },
+  {
    "nome": "VILLA VIVIANA S.R.L.",
    "cf": "06722530489",
    "affidamenti": 9
@@ -572,11 +577,6 @@
   {
    "nome": "MOVIMENTO SHALOM O.N.L.U.S",
    "cf": "91003210506",
-   "affidamenti": 9
-  },
-  {
-   "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
-   "cf": "04876970486",
    "affidamenti": 9
   },
   {
@@ -2176,7 +2176,20 @@
    "aggiudicato": 1563454.31,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B353DEC616",
@@ -2281,7 +2294,25 @@
    "aggiudicato": 4180306.1,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "C.A.T. (CENTRO DI ANIMAZIONE TRICCHEBALLACCHE) - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03607960485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "B2C99347CE",
@@ -3908,7 +3939,7 @@
    "data": "2023-05-31",
    "oggetto": "SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI MIGRANTI NELL'AMBITO DELLA RETE SAI",
    "amministrazione": "UNIONE DEI COMUNI CIRCONDARIO DELL'EMPOLESE VALDELSA",
-   "ente": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI EMPOLI",
+   "ente": "CO&SO EMPOLI - CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA' - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3916,14 +3947,37 @@
    "aggiudicato": 4223180.58,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO EMPOLI - CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA' - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "05229780480",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI EMPOLI",
+     "cf": "82000770485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82002730487",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9828828D71",
    "data": "2023-05-18",
    "oggetto": "PROGETTAZIONE E GESTIONE SERVIZIO DI ACCOGLIENZA PROGETTO SAI 1013",
    "amministrazione": "UNIONE COMUNALE DEL CHIANTI FIORENTINO",
-   "ente": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+   "ente": "COOP. 21  COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -3931,7 +3985,25 @@
    "aggiudicato": 1404603.0,
    "durata_gg": 1095.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOP. 21  COOPERATIVA SOCIALE",
+     "cf": "05677500489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CONFRATERNITA DI MISERICORDIA DI BARBERINO TAVARNELLE ODV",
+     "cf": "80030190484",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9812305A3C",
@@ -3946,7 +4018,20 @@
    "aggiudicato": 212580.73,
    "durata_gg": 61.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
+     "cf": "04991520489",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9765185596",
@@ -3976,7 +4061,20 @@
    "aggiudicato": 104565.2,
    "durata_gg": 30.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    },
+    {
+     "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
+     "cf": "04991520489",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "9748077F9B",
@@ -4058,7 +4156,7 @@
    "data": "2023-03-13",
    "oggetto": "AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA INTEGRATA NELL'AMBITO DELLA RETE SAI (SISTEMA ACCOGLIENZA E INTEGRAZIONE) IN FAVORE DI MINORI STRANIERI NON ACCOMPAGNATI",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4066,7 +4164,30 @@
    "aggiudicato": 8897917.5,
    "durata_gg": 915.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9595877036",
@@ -4096,7 +4217,20 @@
    "aggiudicato": 216065.66,
    "durata_gg": 62.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "COOP. SOCIALE IL GIRASOLE ONLUS",
+     "cf": "04991520489",
+     "ruolo": null
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": null
+    }
+   ]
   },
   {
    "cig": "956567658D",
@@ -4328,7 +4462,7 @@
    "data": "2020-12-29",
    "oggetto": "SERVIZI ACCOGLIENZA SIPROIMI MSNA - POSTI AGGIUNTIVI (AFFIDAMENTO TEMPORANEO)",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -4336,7 +4470,30 @@
    "aggiudicato": 529200.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8565075B7A",
@@ -4358,7 +4515,7 @@
    "data": "2020-12-23",
    "oggetto": "LOTTO 2, RELATIVO ALL'AFFIDAMENTO DEI SERVIZI DI ACCOGLIENZA INTEGRATA PER 60 POSTI NELLA CATEGORIA 'ORDINARI' IN STRUTTURE UBICATE NEL TERRITORIO DEL COMUNE DI CAMPI BISENZIO (FI)",
    "amministrazione": "SOCIETA DELLA SALUTE NORD OVEST",
-   "ente": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4366,14 +4523,27 @@
    "aggiudicato": 43.14,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "854946273A",
    "data": "2020-11-27",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "COMMISSIONE SINODALE PER LA DIACONIA",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -4381,7 +4551,25 @@
    "aggiudicato": 396900.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "854943729A",
@@ -4396,7 +4584,25 @@
    "aggiudicato": 345631.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARCI COMITATO REGIONALE TOSCANO ONLUS",
+     "cf": "94022540481",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8549451E24",
@@ -4418,7 +4624,7 @@
    "data": "2020-11-26",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "SOCIETA' DELLA SALUTE EMPOLESE VALDARNO VALDELSA",
-   "ente": "LE QUERCE DI MAMRE ONLUS - COMITATO DI GESTIONE CENTRO DI ACCOGL.NOTTURNA",
+   "ente": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4426,14 +4632,32 @@
    "aggiudicato": 528210.08,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LA PIETRA D'ANGOLO SOCIETA' COOPERATIVA  SOCIALE",
+     "cf": "01401640501",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LE QUERCE DI MAMRE ONLUS - COMITATO DI GESTIONE CENTRO DI ACCOGL.NOTTURNA",
+     "cf": "91008230509",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ARTURO",
+     "cf": "91006830508",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "8227238393",
    "data": "2020-03-04",
    "oggetto": "AVVISO PUBBLICO PER L'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE, EX D. LGS. 117 DEL 2017, PER LA CO-PROGETTAZIONE E LA GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA",
    "amministrazione": "UNIONE DEI COMUNI CIRCONDARIO DELL'EMPOLESE VALDELSA",
-   "ente": "CO&SO EMPOLI - CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA' - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "ente": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
    "procedura": "AFFIDAMENTO RISERVATO",
    "diretto": false,
    "modalita": "riservato",
@@ -4441,7 +4665,30 @@
    "aggiudicato": 3424612.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO EMPOLI - CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA' - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "05229780480",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI EMPOLI",
+     "cf": "82000770485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82002730487",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "7888286389",
@@ -4471,7 +4718,35 @@
    "aggiudicato": 3817452.8,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE INSIEME ONLUS",
+     "cf": "94007510483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO NON LUCRATIVA IL MULINO",
+     "cf": "90024030489",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASS.NE PROGETTO ACCOGLIENZA A.P.S. ETS",
+     "cf": "90004060480",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "726190271A",
@@ -4508,7 +4783,7 @@
    "data": "2017-02-20",
    "oggetto": "AVVISO PUBBLICO PER L'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE PER LA COPROGETTAZIONE E LA GESTIONE DI AZIONI DI SISTEMA PER L'ACCOGLIENZA, LA TUTELA E L'INTEGRAZIONE A FAVORE ",
    "amministrazione": "UNIONE DEI COMUNI CIRCONDARIO DELL'EMPOLESE VALDELSA",
-   "ente": "CO&SO EMPOLI - CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA' - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "ente": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4516,7 +4791,30 @@
    "aggiudicato": 3202875.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "OXFAM ITALIA INTERCULTURA, SOCIETA' COOPERATIVA, COOPERATIVA SOCIALE DI TIPO A, COOPERATIVA A MUTUALITA' PREVALENTE, IMPRESA SOCIALE, ENTE DEL TERZO SETTORE",
+     "cf": "01764350516",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO EMPOLI - CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA' - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "05229780480",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DELLA MISERICORDIA DI EMPOLI",
+     "cf": "82000770485",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VENERABILE ARCICONFRATERNITA DI MISERICORDIA",
+     "cf": "82002730487",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "6970565435",
@@ -4583,7 +4881,7 @@
    "data": "2016-12-01",
    "oggetto": "POSTI AGGIUNTIVI AL PROGETTO DI ACCOGLIENZA,TUTELA ED INTEGRAZIONE DI MINORI STRANIERI NON ACCOMPAGNATI RICHIEDENTI ASILO E NON, NELL'AMBITO DELLA RETE SPRAR PER L'ANNO 2016",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
    "diretto": false,
    "modalita": "negoziata",
@@ -4591,14 +4889,37 @@
    "aggiudicato": 107505.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "655197901E",
    "data": "2016-01-18",
    "oggetto": "ORGANIZZAZIONE E GISTIONE SERVIZI DI ACCOGLIENZA (SPRAR)",
    "amministrazione": "UNIONE MONTANA DEI COMUNI DEL MUGELLO",
-   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4606,14 +4927,42 @@
    "aggiudicato": 1515532.5,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE SOLIDARIETA' CARITAS - ETS",
+     "cf": "94043850489",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE INSIEME ONLUS",
+     "cf": "94007510483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASS.NE PROGETTO ACCOGLIENZA A.P.S. ETS",
+     "cf": "90004060480",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE DI VOLONTARIATO NON LUCRATIVA IL MULINO",
+     "cf": "90024030489",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "65175872F0",
    "data": "2015-12-11",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI FIRENZE",
-   "ente": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -4621,7 +4970,30 @@
    "aggiudicato": 1017900.0,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CO&SO -CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA'-CONSORZIO DI COOPERATIVE SOCIALI-SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04876970486",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "RIFREDI INSIEME - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "05663940483",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SO. & CO. (CONSORZIO PER LA COOPERAZIONE E LA SOLIDARIETA') CONSO RZIO DI COOPERATIVE SOCIALI SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01748240460",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "63419728D9",

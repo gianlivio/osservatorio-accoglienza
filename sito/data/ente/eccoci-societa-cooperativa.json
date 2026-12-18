@@ -23,7 +23,7 @@
    "data": "2024-10-09",
    "oggetto": "ACCOGLIENZA RICHIEDENTI PROTEZIONE INTERNAZIONALE",
    "amministrazione": "UFFICIO TERRITORIALE DEL GOVERNO - PREFETTURA DI FERRARA",
-   "ente": "ECCOCI - SOCIETA' COOPERATIVA",
+   "ente": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
    "procedura": "AFFIDAMENTO DIRETTO",
    "diretto": true,
    "modalita": "diretto",
@@ -32,7 +32,27 @@
    "durata_gg": null,
    "da_accordo": true,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "MEETING POINT - SOCIETA' COOPERATIVA SOCIALE - ETS",
+     "cf": "01668190380",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ECCOCI - SOCIETA' COOPERATIVA",
+     "cf": "01993980380",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "VIALE K ODV",
+     "cf": "93018890389",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "B1B2DAB7D9",
@@ -48,7 +68,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "provincia": "FERRARA",
+   "ruolo": "singolo",
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 1
 }

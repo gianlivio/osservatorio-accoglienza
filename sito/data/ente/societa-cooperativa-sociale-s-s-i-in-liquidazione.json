@@ -1,17 +1,27 @@
 {
  "nome": "SOCIETA' COOPERATIVA SOCIALE S.S.I. - IN LIQUIDAZIONE",
  "cf": "01934300763",
- "affidamenti": 1,
+ "affidamenti": 2,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
+  "2015": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
   "2016": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   }
  },
- "province": [],
+ "province": [
+  {
+   "provincia": "POTENZA",
+   "affidamenti": 1
+  }
+ ],
  "contratti": [
   {
    "cig": "7155681EC0",
@@ -27,7 +37,76 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "provincia": null,
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "652955573D",
+   "data": "2015-12-21",
+   "oggetto": "PROCEDURA APERTA VOLTA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON PIU' SOGGETTI ECONOMICI PER ASSICURARE I SERVIZI DI ACCOGLIENZA, E LA GESTIONE DEI SERVIZI CONNESSI, AI CITTADINI S",
+   "amministrazione": "PREFETTURA DI POTENZA",
+   "ente": "OPERA SOC. COOP.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 8851968.0,
+   "aggiudicato": 5743769.76,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "OPERA SOC. COOP.",
+     "cf": "01156280768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04753020728",
+     "ruolo": null
+    },
+    {
+     "nome": "ARCI BASILICATA APS",
+     "cf": "01279910762",
+     "ruolo": null
+    },
+    {
+     "nome": "MEDIHOSPES COOPERATIVA SOCIALE",
+     "cf": "01709130767",
+     "ruolo": null
+    },
+    {
+     "nome": "MANTECA S.R.L. MANAGEMENT DEI TEMI DEL CAMBIAMENTO",
+     "cf": "01742590761",
+     "ruolo": null
+    },
+    {
+     "nome": "GLOBAL SERVICE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "01855170765",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE DI PROMOZIONE SOCIALE LE ROSE DI ATACAMA",
+     "cf": "01897300768",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD - COOPERATIVA SOCIALE",
+     "cf": "01650770769",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE S.S.I. - IN LIQUIDAZIONE",
+     "cf": "01934300763",
+     "ruolo": null
+    }
+   ],
+   "provincia": "POTENZA",
+   "ruolo": null,
+   "altri": 8
   }
- ]
+ ],
+ "condivisi": 1
 }

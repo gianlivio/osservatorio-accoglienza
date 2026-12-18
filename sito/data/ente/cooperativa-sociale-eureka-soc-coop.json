@@ -46,7 +46,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "MILANO"
+   "provincia": "MILANO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "9682452428",
@@ -62,7 +64,22 @@
    "durata_gg": 305.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LODI"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE EUREKA SOC. COOP.",
+     "cf": "10864220156",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "9670964BF3",
@@ -78,7 +95,22 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "LODI"
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE EUREKA SOC. COOP.",
+     "cf": "10864220156",
+     "ruolo": null
+    },
+    {
+     "nome": "FAMIGLIA NUOVA SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S.",
+     "cf": "06092740155",
+     "ruolo": null
+    }
+   ],
+   "provincia": "LODI",
+   "ruolo": null,
+   "altri": 1
   },
   {
    "cig": "9414934950",
@@ -94,7 +126,23 @@
    "durata_gg": 441.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": null
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "COOPERATIVA SOCIALE EUREKA SOC. COOP.",
+     "cf": "10864220156",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "FUORILUOGHI SCS ONLUS",
+     "cf": "03505680961",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "capogruppo",
+   "altri": 1
   }
- ]
+ ],
+ "condivisi": 3
 }

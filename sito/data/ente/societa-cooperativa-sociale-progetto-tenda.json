@@ -1,22 +1,42 @@
 {
  "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
  "cf": "07789840019",
- "affidamenti": 7,
+ "affidamenti": 19,
  "diretti": 2,
- "quota_diretti": 28.6,
+ "quota_diretti": 10.5,
  "per_anno": {
   "2015": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 2,
-   "quota_diretti": 100.0
+   "quota_diretti": 66.7
   },
   "2016": {
-   "affidamenti": 1,
+   "affidamenti": 4,
    "diretti": 0,
    "quota_diretti": 0.0
   },
   "2017": {
+   "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2018": {
    "affidamenti": 2,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2019": {
+   "affidamenti": 3,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2023": {
+   "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -29,7 +49,7 @@
  "province": [
   {
    "provincia": "TORINO",
-   "affidamenti": 7
+   "affidamenti": 18
   }
  ],
  "contratti": [
@@ -47,7 +67,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
   },
   {
    "cig": "B64AA11353",
@@ -63,7 +85,472 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": "singolo",
+   "altri": 0
+  },
+  {
+   "cig": "9714909485",
+   "data": "2023-04-17",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA INTEGRATA E ACCOMPAGNAMENTO ALL'INCLUSIONE SOCIALE PER N. 456 PERSONE, DESTINATARI DELLE PRESTAZIONI DEL SISTEMA SAI, PRESSO STRUTTURE E/O ALLOGGI MESSI A D",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 31985664.0,
+   "aggiudicato": 13130627.9,
+   "durata_gg": 915.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+     "cf": "06800370014",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "ZENITH SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "07175390017",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "FONDAZIONE GRUPPO ABELE - ORGANIZZAZIONE NON LUCRATIVA DI UTILITA' SOCIALE O BREVEMENTE FONDAZIONE GRUPPO ABELE ONLUS",
+     "cf": "80089730016",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "IL PUNTO SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "08266100018",
+     "ruolo": null
+    },
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 11
+  },
+  {
+   "cig": "8990953122",
+   "data": "2022-01-28",
+   "oggetto": "ACCOGLIENZA TEMPORANEA E ACCOMPAGNAMENTO SOCIALE PER 350 PERSONE",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "GIULIANO ACCOMAZZI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.ACCOMAZZI - S.C.S.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 19681200.0,
+   "aggiudicato": 11160104.18,
+   "durata_gg": 1461.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "GIULIANO ACCOMAZZI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE G.ACCOMAZZI - S.C.S.",
+     "cf": "05787230019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
+     "cf": "11782750019",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "L'ISOLA DI ARIEL SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09489490012",
+     "ruolo": null
+    },
+    {
+     "nome": "EDUCARE SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE IN LIQUIDAZIONE SIGLABILE EDUCARE SCS IS. IN LIQUIDAZIONE",
+     "cf": "10617050017",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE P.G. FRASSATI SOCIETA' COOPERATIVA SOCIALE - ONLUS SIGLABILE COOPERATIVA SOCIALE P.G. FRASSATI S.C.S. - ONLUS",
+     "cf": "02165980018",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE MEDIATORI CULTURALI (A.M.M.V.I.)",
+     "cf": "11351850018",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": null
+    },
+    {
+     "nome": "CO - ABITARE S.R.L. - IMPRESA SOCIALE",
+     "cf": "10516160016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 11
+  },
+  {
+   "cig": "78604833C6",
+   "data": "2019-04-19",
+   "oggetto": "ACCOGLIENZA ED ACCOMPAGNAMENTO ALL'INCLUSIONE SOCIALE PER N.180 PERSONE PRESSO STRUTTURE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "FONDAZIONE DIFESA FANCIULLI",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 4035150.0,
+   "aggiudicato": 1548445.35,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "FONDAZIONE DIFESA FANCIULLI",
+     "cf": "01879950010",
+     "ruolo": null
+    },
+    {
+     "nome": "ASS. MULTIETNICA DEI MEDIATORI INTERCULTURALI -ETS",
+     "cf": "97670650015",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA ANIMAZIONE VALDOCCO SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE ONLUS SIGLABILE COOPERATIVA ANIMAZIONE VALDOCCO S.C.S. ONLUS",
+     "cf": "03747970014",
+     "ruolo": null
+    },
+    {
+     "nome": "COOPERATIVA SOCIALE TERREMONDO SOCIETA' COOPERATIVA A R.L.",
+     "cf": "08681720010",
+     "ruolo": null
+    },
+    {
+     "nome": "XENIA SOCIETA' A RESPONSABILITA' LIMITATA - IMPRESA SOCIALE",
+     "cf": "11621050019",
+     "ruolo": null
+    }
+   ],
+   "provincia": null,
+   "ruolo": null,
+   "altri": 5
+  },
+  {
+   "cig": "7860430808",
+   "data": "2019-04-19",
+   "oggetto": "ACCOGLIENZA ED ACCOMPAGNAMENTO ALL'INCLUSIONE SOCIALE PER N. 20 PERSONE, SINGOLE PRESSO STRUTTURE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI (SIPROIMI DS/DM))",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2068740.0,
+   "aggiudicato": 866611.2,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": null
+    },
+    {
+     "nome": "ALTRIMODI S.R.L. IMPRESA SOCIALE ETS",
+     "cf": "11782750019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE FRANTZ FANON ETS",
+     "cf": "97576350017",
+     "ruolo": null
+    },
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 5
+  },
+  {
+   "cig": "7860354950",
+   "data": "2019-04-19",
+   "oggetto": "ACCOGLIENZA ED ACCOMPAGNAMENTO ALL'INCLUSIONE SOCIALE PER N. 321 PERSONE, SINGOLE O NUCLEI FAMIL, PRESSO STRUTTURE E/O ALLOGGI MESSI A DISPOSIZIONE DAI CONCORRENTI (SIPROIMI)",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 12835345.0,
+   "aggiudicato": 12501192.99,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+     "cf": "06800370014",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": null
+    },
+    {
+     "nome": "BABEL COOPERATIVA SOCIALE ONLUS SIGLABILE BABEL COOPERATIVA SOCIALE- S.C.S.",
+     "cf": "11276030019",
+     "ruolo": null
+    },
+    {
+     "nome": "COMUNITA' IMPEGNO SERVIZIO VOLONTARIATO ETS",
+     "cf": "80101280016",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOC. CENTRO COME NOI - S.PERTINI ORG.NE SERMIG DI VOL.TO",
+     "cf": "97555980016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 10
+  },
+  {
+   "cig": "766316971B",
+   "data": "2018-10-22",
+   "oggetto": "ACCOGLIENZA RESIDENZIALE RIFUGIATI",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 408690.0,
+   "aggiudicato": 405587.78,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
+   "cig": "766314534E",
+   "data": "2018-10-22",
+   "oggetto": "ACCOGLIENZA RESIDENZIALE RIFUGIATIHTTPS://SIMOG.ANTICORRUZIONE.IT/AVCP-SIMOGWEB/INIZIALIZZALOTTO#",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1777801.5,
+   "aggiudicato": 1739203.0,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+     "cf": "06800370014",
+     "ruolo": null
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": null
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "7215879BB7",
+   "data": "2017-10-11",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA PER RIFUGIATI E/O RICHIEDENTI PROTEZIONE INTERNAZIONALE O UMANITARIA",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 60705.0,
+   "aggiudicato": 60640.97,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "ASSOCIAZIONE ALMATERRA APS",
+     "cf": "97557260011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMUNITA' IMPEGNO SERVIZIO VOLONTARIATO ETS",
+     "cf": "80101280016",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 3
   },
   {
    "cig": "7144086E41",
@@ -79,7 +566,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "70703372AB",
@@ -95,7 +597,182 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "probabile",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "686726130D",
+   "data": "2016-11-14",
+   "oggetto": "ACCOGLIENZA INTEGRATA PER RICHIEDENTI ASILO E TITOLARI DI PROTEZIONE INTER. E UMANITARIA",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 1248300.0,
+   "aggiudicato": 1238824.6,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "G.C.R. IL NODO",
+     "cf": "97579930013",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 4
+  },
+  {
+   "cig": "6867096AE1",
+   "data": "2016-11-14",
+   "oggetto": "ACCOGLIENZA INTEGRATA PER RICHIEDENTI ASILO E TITOLARI DI PROTEZIONE INTER. E UMANITARIA",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 5118030.0,
+   "aggiudicato": 5449791.5,
+   "durata_gg": null,
+   "da_accordo": true,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ORGANIZZAZIONE PER LA RICREAZIONE SOCIALE - SOC. COOP. SOC.",
+     "cf": "05338190019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMUNITA' IMPEGNO SERVIZIO VOLONTARIATO ETS",
+     "cf": "80101280016",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SERMIG ASSISTENZA E SERVIZI S.R.L.",
+     "cf": "06800370014",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "G.C.R. IL NODO",
+     "cf": "97579930013",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOC. CENTRO COME NOI - S.PERTINI ORG.NE SERMIG DI VOL.TO",
+     "cf": "97555980016",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ASSOCIAZIONE ALMATERRA APS",
+     "cf": "97557260011",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CISV SOLIDARIETA' - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CISV SOLIDARIETA' - S.C.S.",
+     "cf": "06733830019",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "mandante",
+   "altri": 10
+  },
+  {
+   "cig": "6759114552",
+   "data": "2016-07-22",
+   "oggetto": "ACCOGLIENZA INTEGRATA PER RICHIEDENTI ASILO E TITOLARI DI PROTEZIONE INTER. E UMANITARIA",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+   "procedura": "CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 7924973.45,
+   "aggiudicato": 7924973.45,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "LIBERITUTTI - SOCIETA' COOPERATIVA SOCIALE S.P.A.",
+     "cf": "07820120017",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "COMMISSIONE SINODALE PER LA DIACONIA",
+     "cf": "94528220018",
+     "ruolo": null
+    },
+    {
+     "nome": "ESSERCI COOPERATIVA",
+     "cf": "05177770012",
+     "ruolo": null
+    },
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": null
+    },
+    {
+     "nome": "CRESCERE INSIEME - SOCIETA' COOPERATIVA SOCIALE SIGLABILE CRESCERE INSIEME - S.C.S.",
+     "cf": "02467680019",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "G.C.R. IL NODO",
+     "cf": "97579930013",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 5
   },
   {
    "cig": "66382010C3",
@@ -111,7 +788,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "647831282D",
@@ -127,7 +806,40 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
+  },
+  {
+   "cig": "6372879A1C",
+   "data": "2015-11-18",
+   "oggetto": "SERVIZIO DI ACCOGLIENZA PER RIFUGIATI",
+   "amministrazione": "COMUNE DI TORINO",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+   "procedura": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 76820.4,
+   "aggiudicato": 76820.4,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE PROGETTO TENDA",
+     "cf": "07789840019",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ESSERCI - SOCIETA' COOPERATIVA SOCIALE SIGLABILE ESSERCI - S.C.S",
+     "cf": "97519050013",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "TORINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "637290820D",
@@ -143,7 +855,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "TORINO"
+   "provincia": "TORINO",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 13
 }

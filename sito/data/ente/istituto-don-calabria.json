@@ -1,7 +1,7 @@
 {
  "nome": "ISTITUTO DON CALABRIA",
  "cf": "00280090234",
- "affidamenti": 9,
+ "affidamenti": 11,
  "diretti": 0,
  "quota_diretti": 0.0,
  "per_anno": {
@@ -11,7 +11,7 @@
    "quota_diretti": 0.0
   },
   "2016": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -21,7 +21,7 @@
    "quota_diretti": 0.0
   },
   "2020": {
-   "affidamenti": 2,
+   "affidamenti": 3,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -39,7 +39,7 @@
  "province": [
   {
    "provincia": "VERONA",
-   "affidamenti": 6
+   "affidamenti": 8
   },
   {
    "provincia": "FERRARA",
@@ -52,7 +52,7 @@
    "data": "2023-01-09",
    "oggetto": "RINNOVO DELL'AFFIDAMENTO DELLA PROSECUZIONE DEI SERVIZI DI ACCOGLIENZA ED INTEGRAZIONE (SAI), CATEGORIA MINORI STRANIERI NON ACCOMPAGNATI PERIODO 1 GENNAIO 2023-31 DICEMBRE 2025",
    "amministrazione": "COMUNE DI FERRARA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -61,7 +61,22 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9464437C7A",
@@ -77,7 +92,22 @@
    "durata_gg": 1095.0,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "850515431D",
@@ -93,14 +123,65 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "C.I.D.A.S. - COOPERATIVA INSERIMENTO DISABILI ASSISTENZA SOLIDARIETA'  - SOC. COOP. A R.L. SOCIETA'  COOPERATIVA SOCIALE - I.S. IN SIGLA C.I.D.A.S., CAMELOT, PERSONE IN MOVIMENTO, LE PAGINE",
+     "cf": "00463980383",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "capogruppo",
+   "altri": 1
+  },
+  {
+   "cig": "8487250C41",
+   "data": "2020-11-13",
+   "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA SIPROIMI CATEGORIA MSNA",
+   "amministrazione": "COMUNE DI VERONA",
+   "ente": "ISTITUTO DON CALABRIA",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 3430081.95,
+   "aggiudicato": 1400033.45,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI",
+     "cf": "04132611007",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 2
   },
   {
    "cig": "8485327959",
    "data": "2020-11-12",
    "oggetto": "SERVIZI DI ACCOGLIENZA INTEGRATA SIPROIMI CATEGORIA ADULTI",
    "amministrazione": "COMUNE DI VERONA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -109,14 +190,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI",
+     "cf": "04132611007",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "692369912A",
    "data": "2017-02-14",
    "oggetto": "PROCEDURA APERTA PER L'INDIVIDUAZIONE DEGLI ENTI ATTUATORI CUI AFFIDARE LA GESTIONE DEI SERVIZI DI ACCOGLIENZA INTEGRATA DELLO SPRAR (SISTEMA DI PROTEZIONE PER RICHIEDENTI ASILO E ",
    "amministrazione": "COMUNE DI VERONA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -125,7 +221,22 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "692365198B",
@@ -141,14 +252,29 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "6925353615",
    "data": "2016-12-23",
    "oggetto": "Oggetto non pubblicabile a causa della potenziale presenza di dati personali",
    "amministrazione": "COMUNE DI FERRARA",
-   "ente": "ISTITUTO DON CALABRIA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -157,7 +283,58 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "FERRARA"
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE CAMELOT A R.L. CON SIGLA COOP CAMELOT, PROGETTO VERDE, OFFICINE COOPERATIVE",
+     "cf": "01473160388",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "FERRARA",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "72769454FB",
+   "data": "2016-07-08",
+   "oggetto": "PROGETTO FAMI MSNA 'VERONA SOLIDALE UNDER: SERVIZI DI ACCOGLIENZA INTEGRATA IN SEMI-AUTONOMIA'",
+   "amministrazione": "COMUNE DI VERONA",
+   "ente": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA DERIVANTE DA AVVISI CON CUI SI INDICE UNA GARA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 493128.0,
+   "aggiudicato": 493128.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSIGLIO ITALIANO PER I RIFUGIATI ONLUS",
+     "cf": "96150030581",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "ENERGIE SOCIALI COOPERATIVA SOCIALE - ONLUS",
+     "cf": "03784010237",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "ISTITUTO DON CALABRIA",
+     "cf": "00280090234",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "VERONA",
+   "ruolo": "mandante",
+   "altri": 2
   },
   {
    "cig": "651198325F",
@@ -173,7 +350,9 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   },
   {
    "cig": "6470716BC1",
@@ -189,7 +368,10 @@
    "durata_gg": null,
    "da_accordo": false,
    "confidenza": "certa",
-   "provincia": "VERONA"
+   "provincia": "VERONA",
+   "ruolo": null,
+   "altri": 0
   }
- ]
+ ],
+ "condivisi": 9
 }

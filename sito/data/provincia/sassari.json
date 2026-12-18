@@ -66,7 +66,7 @@
    "prosecuzioni": 0,
    "canale_prefettura": 13,
    "canale_ente_locale": 4,
-   "enti_gestori": 8,
+   "enti_gestori": 9,
    "copertura_vincitore": 76.5,
    "copertura_esito": 82.4
   },
@@ -228,6 +228,11 @@
  },
  "top_enti": [
   {
+   "nome": "AMP IMMOBILIARE S.R.L.",
+   "cf": "01784050906",
+   "affidamenti": 4
+  },
+  {
    "nome": "S.B.M. GESTIONI S.R.L.S.",
    "cf": "02874830900",
    "affidamenti": 4
@@ -235,11 +240,6 @@
   {
    "nome": "CARITAS DIOCESANA DI SASSARI",
    "cf": "02961670904",
-   "affidamenti": 3
-  },
-  {
-   "nome": "AMP IMMOBILIARE S.R.L.",
-   "cf": "01784050906",
    "affidamenti": 3
   },
   {
@@ -251,6 +251,16 @@
    "nome": "GUS GRUPPO UMANA SOLIDARIETA' GUIDO PULETTI",
    "cf": "92004380439",
    "affidamenti": 2
+  },
+  {
+   "nome": "CONSORZIO TERRITORIALE NETWORK ETICO ITALIA SOCIETA' COOP. SOCIAL E CONSORTILE ONLUS SIGLA: CONSORZIO N.E.T. SOC. COOP. SOCIALE ONLUS",
+   "cf": "03170140929",
+   "affidamenti": 2
+  },
+  {
+   "nome": "4 ESSE S.R.L.",
+   "cf": "02625970906",
+   "affidamenti": 1
   },
   {
    "nome": "S.P.E.S. - SOCIETA  COOPERATIVA SOCIALE",
@@ -265,16 +275,6 @@
   {
    "nome": "SHARDANA TOURS S.R.L.",
    "cf": "01720080900",
-   "affidamenti": 1
-  },
-  {
-   "nome": "LIPARA                   AGATINO",
-   "cf": "LPRGTN63H24C351Q",
-   "affidamenti": 1
-  },
-  {
-   "nome": "DRYWALL EDIL DI GIAN PIETRO SANNA",
-   "cf": "SNNGPT85T07Z112D",
    "affidamenti": 1
   }
  ],
@@ -338,7 +338,20 @@
    "aggiudicato": 6402.35,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "consorzio",
+   "vincitori": [
+    {
+     "nome": "LES DELICES SOCIETA' COOPERATIVA SOCIALE ONLUS - NO PROFIT A R.L.",
+     "cf": "01513560902",
+     "ruolo": "consorziata"
+    },
+    {
+     "nome": "CONSORZIO TERRITORIALE NETWORK ETICO ITALIA SOCIETA' COOP. SOCIAL E CONSORTILE ONLUS SIGLA: CONSORZIO N.E.T. SOC. COOP. SOCIALE ONLUS",
+     "cf": "03170140929",
+     "ruolo": "consorziata"
+    }
+   ]
   },
   {
    "cig": "B758D9EB80",
@@ -608,7 +621,25 @@
    "aggiudicato": 5618182.2,
    "durata_gg": null,
    "da_accordo": false,
-   "confidenza": "probabile"
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "ORS ITALIA S.R.L.",
+     "cf": "14875441009",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "AMP IMMOBILIARE S.R.L.",
+     "cf": "01784050906",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "4 ESSE S.R.L.",
+     "cf": "02625970906",
+     "ruolo": "singolo"
+    }
+   ]
   },
   {
    "cig": "B22E78DB2E",
