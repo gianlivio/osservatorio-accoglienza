@@ -13,6 +13,11 @@ import { nomeEnte } from "@/lib/nomi";
 export function generateStaticParams() {
   return enti.map((e) => ({ slug: e.slug }));
 }
+export const dynamicParams = false;
+
+// oltre questo numero di aggiudicatari l'elenco completo sta solo nella pagina della provincia:
+// ripeterlo in ogni pagina ente moltiplicava il peso delle pagine (Fast Origin Transfer di Vercel)
+const MAX_ELENCO = 10;
 
 const periodo = (d: EnteDettaglio) => {
   const anni = Object.keys(d.per_anno);
@@ -108,7 +113,20 @@ export default async function Ente({ params }: { params: Promise<{ slug: string 
                   </dd></div>
                 )}
                 <div><dt>Ufficio</dt><dd>{c.amministrazione}</dd></div>
-                {c.vincitori && c.vincitori.length > 1 && (
+                {c.vincitori && c.vincitori.length > MAX_ELENCO && (() => {
+                  const capo = c.vincitori.find((v) => v.ruolo === "capogruppo");
+                  const sc = capo?.cf ? slugEnteDaCf.get(capo.cf) : undefined;
+                  return (
+                    <div className="vincitori"><dt>Insieme ad altri</dt><dd>
+                      {etichettaRuolo(c.ruolo ?? null) ? `${etichettaRuolo(c.ruolo ?? null)} in un ` : ""}{etichettaForma(c.forma, c.vincitori.length)}
+                      {capo && sc !== slug && <>; capogruppo: {sc ? <Link href={`/ente/${sc}`} prefetch={false} className="link-interno">{capo.nome}</Link> : capo.nome}</>}
+                      {capo && sc !== slug && capo.nome.endsWith(".") ? "" : "."}
+                      {c.provincia && <>{" "}Elenco completo nella pagina di{" "}
+                        <Link href={`/provincia/${mkSlug(c.provincia)}`} prefetch={false} className="link-interno">{nomeProvincia(c.provincia)}</Link>, con il codice gara.</>}
+                    </dd></div>
+                  );
+                })()}
+                {c.vincitori && c.vincitori.length > 1 && c.vincitori.length <= MAX_ELENCO && (
                   <div className="vincitori"><dt>Insieme ad altri</dt><dd>
                     <details>
                       <summary>{etichettaRuolo(c.ruolo ?? null) ? `${etichettaRuolo(c.ruolo ?? null)} in un ` : ""}{etichettaForma(c.forma, c.vincitori.length)}</summary>

@@ -26,6 +26,7 @@ export async function generateStaticParams() {
   await verificaSommeProvince();
   return province.map((p) => ({ slug: mkSlug(p.provincia) }));
 }
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
