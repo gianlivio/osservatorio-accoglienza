@@ -35,6 +35,7 @@ Affianca i dati sui centri (Centri d'Italia, CC BY 4.0) e sui minori non accompa
 - Falsi positivi esclusi a mano in `script/esclusi.csv`, con il motivo; per i mesi futuri si aggiunge anche un VETO in `estrai2.py`. Gli estratti in `output/` non si modificano.
 - Enti per codice fiscale: 11 cifre = impresa o ente (hanno una pagina `/ente/`), 16 caratteri = persona fisica (esclusa), altri formati o assenti = contati per nome. Il nome è il più frequente per quel codice.
 - Performance: la home carica solo `province-lite.json` (la figura 3D scarica `/figure/home` dopo il primo rendering); il dettaglio di provincia, ente e centri si carica a build time nelle rispettive pagine, mai nella home. `Ricerca.tsx` non importa `lib/dati` e scarica `/ricerca.json` al primo focus.
+- Peso delle pagine: `sito/controlla-peso.mjs` gira dopo `next build` (script `build`) e ferma build e deploy se una pagina supera 1 MB di HTML o il totale supera 220 MB. Nelle pagine ente l'elenco degli aggiudicatari compare solo fino a 10 soggetti (`MAX_ELENCO` in `app/ente/[slug]/page.tsx`); oltre, rimanda alla pagina della provincia. Le pagine dinamiche hanno `dynamicParams = false`.
 - I `Link` negli elenchi lunghi (tabelle e liste di province, enti e paesi) hanno `prefetch={false}`, per contenere il Fast Origin Transfer di Vercel; il menu e i link singoli nel testo restano con il precaricamento.
 - Centri d'Italia: SAI dal file dei progetti; CAS e prima accoglienza sommando tutte le righe, righe ripetute comprese, come la fonte.
 
@@ -52,6 +53,9 @@ Affianca i dati sui centri (Centri d'Italia, CC BY 4.0) e sui minori non accompa
 
 ## Regole di lavoro
 - Prima leggere il codice e i dati, poi proporre; ambiguità o dati mancanti si segnalano, non si inventano.
+- Ogni «verificato» dice contro cosa: fonte ANAC, conteggio di ingresso e di uscita, misura. «La build passa» non è una verifica dei dati.
+- Una modifica che cambia la quantità di dati pubblicati si misura (peso delle pagine in `.next/server/app`, prima e dopo) e si confronta con i limiti di Vercel prima del push: l'account è sul piano gratuito, il Fast Origin Transfer ha un tetto di 10 GB su 30 giorni e superarlo ferma tutti i progetti dell'account.
+- Le modifiche si raccolgono e si pubblicano con un solo deploy al giorno, salvo urgenze: ogni deploy svuota la cache di Vercel.
 - Un commit per modifica; messaggi in italiano.
 - `cd sito && npm run build` senza errori prima di dichiarare finito.
 - Mai `git push`, salvo richiesta esplicita: di norma lo fa l'autore.
