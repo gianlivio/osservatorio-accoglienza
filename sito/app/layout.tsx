@@ -43,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             I contratti sono selezionati automaticamente e l&apos;elenco è approssimato:
             qualcosa entra per errore, qualcosa manca. Gli importi non vanno sommati.<br />
             Codice e metodo su github.com/gianlivio/osservatorio-accoglienza<br />
+            Scrivi alla redazione: <a href="mailto:redazione@osservatorioaccoglienza.org">redazione@osservatorioaccoglienza.org</a><br />
             Un progetto di <a href="https://gianlivioiemolo.com" target="_blank" rel="noopener">Gianlivio Iemolo</a>
           </footer>
         </div>

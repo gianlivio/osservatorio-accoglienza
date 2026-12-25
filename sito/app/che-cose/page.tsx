@@ -58,7 +58,7 @@ export default function CheCose() {
         </div>
       </div>
 
-      <IndicePagina voci={[{id:"due-parole",titolo:"Due parole che ricorrono"},{id:"cosa-non-troverai",titolo:"Cosa non troverai qui"},{id:"continua",titolo:"Continua a leggere"}]} />
+      <IndicePagina voci={[{id:"due-parole",titolo:"Due parole che ricorrono"},{id:"cosa-non-troverai",titolo:"Cosa non troverai qui"},{id:"contatti",titolo:"Contatti"},{id:"continua",titolo:"Continua a leggere"}]} />
 
       <section className="sezione" id="due-parole">
         <h2 className="titolo-sezione">Due parole che ricorrono</h2>
@@ -93,6 +93,14 @@ export default function CheCose() {
           pubblici e cifre, con l&apos;indicazione di dove ciascuna è stata presa. Se un numero
           sembra strano, la pagina <Link href="/metodologia">Metodologia e limiti</Link> spiega
           perché può esserlo.
+        </p>
+      </section>
+
+      <section className="sezione" id="contatti">
+        <h2 className="titolo-sezione">Contatti</h2>
+        <p>
+          Per segnalare un errore nei dati, chiedere da dove viene una cifra o proporre una
+          collaborazione: <a href="mailto:redazione@osservatorioaccoglienza.org">redazione@osservatorioaccoglienza.org</a>.
         </p>
       </section>
       <ContinuaALeggere pagine={["/quanto-costa", "/dieci-anni", "/metodologia"]} />
