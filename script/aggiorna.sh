@@ -25,19 +25,22 @@ git pull --rebase
 echo "== 2. File ANAC da scaricare"
 LISTA=$(mktemp)
 python3 - "$LISTA" <<'PY'
-import json, os, sys, urllib.request, datetime
+import json, os, sys, subprocess, datetime
 API = "https://dati.anticorruzione.it/opendata/api/3/action/package_show?id="
 def risorse(ds):
+    # curl e non urllib: dal Mac curl passa, Python viene respinto (certificati o filtro del sito ANAC)
+    p = subprocess.run(["curl", "-sL", "--retry", "3", "--max-time", "90", API + ds],
+                       capture_output=True, text=True)
     try:
-        with urllib.request.urlopen(API + ds, timeout=60) as r:
-            d = json.load(r)
-    except Exception as e:
+        d = json.loads(p.stdout)
+    except ValueError:
+        print(f"   risposta non leggibile dal catalogo per {ds} (curl {p.returncode}): {p.stdout[:200]!r}")
         return None
-    return d["result"]["resources"] if d.get("success") else None
+    return d["result"]["resources"] if d.get("success") else "assente"
 righe = []
 for ds in ("aggiudicazioni", "aggiudicatari"):
     rr = risorse(ds)
-    if rr is None:
+    if rr is None or rr == "assente":
         sys.exit(f"Catalogo ANAC non raggiungibile per {ds}: riprova più tardi.")
     for r in rr:
         nome = r["url"].rsplit("/", 1)[-1]
@@ -57,9 +60,11 @@ for ds in ("aggiudicazioni", "aggiudicatari"):
 anno = datetime.date.today().year
 for a in (anno - 1, anno):
     rr = risorse(f"cig-{a}")
-    if rr is None:
+    if rr == "assente":
         print(f"   archivio CIG {a}: non ancora pubblicato da ANAC")
         continue
+    if rr is None:
+        sys.exit(f"Catalogo ANAC non raggiungibile per cig-{a}: riprova più tardi.")
     for r in rr:
         nome = r["url"].rsplit("/", 1)[-1]          # cig_csv_AAAA_MM.zip
         if not (nome.startswith("cig_csv_") and nome.endswith(".zip")):
