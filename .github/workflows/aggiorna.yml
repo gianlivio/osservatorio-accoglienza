@@ -17,34 +17,20 @@ jobs:
         with:
           script: |
             const oggi = new Date();
-            const am = `${oggi.getFullYear()}${String(oggi.getMonth() + 1).padStart(2, "0")}`;
-            const scorso = new Date(oggi.getFullYear(), oggi.getMonth() - 1, 1);
-            const a = scorso.getFullYear();
-            const m = String(scorso.getMonth() + 1).padStart(2, "0");
-            const base = "https://dati.anticorruzione.it/opendata/download/dataset";
-            const titolo = `Aggiornamento dati ANAC: ${am.slice(0, 4)}-${am.slice(4)}`;
+            const am = `${oggi.getFullYear()}-${String(oggi.getMonth() + 1).padStart(2, "0")}`;
+            const titolo = `Aggiornamento dati ANAC: ${am}`;
             const corpo = [
               `È il momento di aggiornare l'archivio con le pubblicazioni ANAC del mese.`,
               ``,
-              `ANAC non permette il download automatico dai server (blocca gli IP esteri), quindi l'aggiornamento va lanciato dal tuo computer.`,
-              ``,
-              `Il blocco scarica gli aggiornamenti mensili di aggiudicazioni e aggiudicatari e i file CIG del ${a} fino a ${a}-${m} non ancora in archivio, se ANAC li ha pubblicati. Un file non ancora pubblicato viene segnalato e saltato. Apri il Terminale e incolla:`,
+              `ANAC non permette il download automatico dai server, quindi l'aggiornamento va lanciato dal Mac. Apri il Terminale e incolla:`,
               ``,
               "```bash",
-              `cd ~/osservatorio`,
-              `for d in aggiudicazioni aggiudicatari; do curl -fL --retry 5 -o dati-grezzi/${am}01-$d"_csv.zip" "${base}/$d/filesystem/${am}01-$d"_csv.zip" || { echo "manca ${am}01-$d"; rm -f dati-grezzi/${am}01-$d"_csv.zip"; }; done`,
-              `for mm in $(seq -w 1 ${m}); do [ -f output/accoglienza_${a}_$mm.csv ] && continue; if curl -sfL --retry 5 -o dati-grezzi/cig_csv_${a}_$mm.zip "${base}/cig-${a}/filesystem/cig_csv_${a}_$mm.zip"; then unzip -o dati-grezzi/cig_csv_${a}_$mm.zip -d dati-grezzi/ && python3 script/estrai2.py dati-grezzi/cig_csv_${a}_$mm.csv && mv accoglienza_${a}_$mm.csv output/ && rm dati-grezzi/cig_csv_${a}_$mm.csv; else echo "CIG ${a}-$mm non ancora pubblicato"; rm -f dati-grezzi/cig_csv_${a}_$mm.zip; fi; done`,
-              `python3 script/costruisci.py`,
-              `git add output sito/data`,
-              `git commit -m "Dati ANAC ${am.slice(0, 4)}-${am.slice(4)}"`,
-              `git push`,
+              `cd ~/osservatorio && sh script/aggiorna.sh`,
               "```",
               ``,
-              `Se \`git commit\` risponde che non c'è nulla da salvare, ANAC non ha pubblicato niente di nuovo: chiudi la issue.`,
+              `Lo script (script/aggiorna.sh) fa git pull, scarica dal catalogo ANAC solo i file che mancano in dati-grezzi/ (aggiornamenti di aggiudicazioni e aggiudicatari, file CIG mensili non ancora estratti), controlla gli zip, rigenera i dati, fa la build con il controllo del peso, poi il commit dei soli dati e il push. Si ferma al primo errore.`,
               ``,
-              `Dopo il push Vercel ridistribuisce da solo: https://osservatorioaccoglienza.org`,
-              ``,
-              `Quando hai finito, chiudi questa issue.`,
+              `Se risponde «Nessun dato nuovo», ANAC non ha pubblicato niente: chiudi la issue. Altrimenti incolla l'output a Claude per il controllo in produzione, poi chiudi la issue.`,
             ].join("\n");
             await github.rest.issues.create({
               owner: context.repo.owner, repo: context.repo.repo,
