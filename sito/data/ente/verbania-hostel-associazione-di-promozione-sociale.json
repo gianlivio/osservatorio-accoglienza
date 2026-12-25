@@ -1,9 +1,9 @@
 {
  "nome": "VERBANIA HOSTEL - ASSOCIAZIONE DI PROMOZIONE SOCIALE",
  "cf": "93036240039",
- "affidamenti": 16,
+ "affidamenti": 17,
  "diretti": 9,
- "quota_diretti": 56.2,
+ "quota_diretti": 52.9,
  "per_anno": {
   "2024": {
    "affidamenti": 6,
@@ -11,15 +11,15 @@
    "quota_diretti": 33.3
   },
   "2025": {
-   "affidamenti": 10,
+   "affidamenti": 11,
    "diretti": 7,
-   "quota_diretti": 70.0
+   "quota_diretti": 63.6
   }
  },
  "province": [
   {
    "provincia": "VERBANO-CUSIO-OSSOLA",
-   "affidamenti": 16
+   "affidamenti": 17
   }
  ],
  "contratti": [
@@ -130,6 +130,37 @@
    "provincia": "VERBANO-CUSIO-OSSOLA",
    "ruolo": "singolo",
    "altri": 0
+  },
+  {
+   "cig": "B674A97F30",
+   "data": "2025-04-11",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI",
+   "amministrazione": "PREFETTURA DEL VERBANO - CUSIO - OSSOLA -",
+   "ente": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 35402444.0,
+   "aggiudicato": 5743040.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VERBANIA HOSTEL - ASSOCIAZIONE DI PROMOZIONE SOCIALE",
+     "cf": "93036240039",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERBANO-CUSIO-OSSOLA",
+   "ruolo": "singolo",
+   "altri": 1
   },
   {
    "cig": "B66F4BF807",
@@ -312,5 +343,5 @@
    "altri": 0
   }
  ],
- "condivisi": 0
+ "condivisi": 1
 }

@@ -1,9 +1,9 @@
 {
  "nome": "PROVINCIA ITALIANA DELLA CONGREGAZIONE DEI SERVI DELLA CARITA' - OPERA DON GUANELLA",
  "cf": "02595400587",
- "affidamenti": 4,
- "diretti": 2,
- "quota_diretti": 50.0,
+ "affidamenti": 5,
+ "diretti": 3,
+ "quota_diretti": 60.0,
  "per_anno": {
   "2022": {
    "affidamenti": 1,
@@ -11,15 +11,15 @@
    "quota_diretti": 0.0
   },
   "2023": {
-   "affidamenti": 3,
-   "diretti": 2,
-   "quota_diretti": 66.7
+   "affidamenti": 4,
+   "diretti": 3,
+   "quota_diretti": 75.0
   }
  },
  "province": [
   {
    "provincia": "NOVARA",
-   "affidamenti": 3
+   "affidamenti": 4
   },
   {
    "provincia": "LECCO",
@@ -27,6 +27,24 @@
   }
  ],
  "contratti": [
+  {
+   "cig": "A02545B19E",
+   "data": "2023-11-15",
+   "oggetto": "ACCOGLIENZA DI MINORI STRANIERI NON ACCOMPAGNATI PRESSO COMUNITA' EDUCATIVA RESIDENZIALE PER MINORI - OTTOBRE-DICEMBRE 2023 - CASA SAMUEL",
+   "amministrazione": "COMUNE DI NOVARA",
+   "ente": "PROVINCIA ITALIANA DELLA CONGREGAZIONE DEI SERVI DELLA CARITA' - OPERA DON GUANELLA",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 70000.0,
+   "aggiudicato": 55000.0,
+   "durata_gg": 92.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "provincia": "NOVARA",
+   "ruolo": null,
+   "altri": 0
+  },
   {
    "cig": "99887923EC",
    "data": "2023-08-02",

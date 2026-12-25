@@ -1,9 +1,9 @@
 {
  "nome": "ASSOCIAZIONE L.E.S.S. ONLUS",
  "cf": "05478121212",
- "affidamenti": 3,
+ "affidamenti": 4,
  "diretti": 1,
- "quota_diretti": 33.3,
+ "quota_diretti": 25.0,
  "per_anno": {
   "2017": {
    "affidamenti": 1,
@@ -11,7 +11,7 @@
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -24,7 +24,7 @@
  "province": [
   {
    "provincia": "AVELLINO",
-   "affidamenti": 2
+   "affidamenti": 3
   },
   {
    "provincia": "NAPOLI",
@@ -49,6 +49,37 @@
    "provincia": "AVELLINO",
    "ruolo": "singolo",
    "altri": 0
+  },
+  {
+   "cig": "9488068966",
+   "data": "2022-11-18",
+   "oggetto": "CO-PROGETTAZIONE DEI SERVIZI DI ACCOGLIENZA IINTEGRATA PER I RICHIEDENTI TITOLARI DI PROTEZIONE INTERNAZIONALE AMBITO SAI",
+   "amministrazione": "COMUNE DI TORRE LE NOCELLE",
+   "ente": "ASSOCIAZIONE L.E.S.S. ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 300395.0,
+   "aggiudicato": 300395.0,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE L.E.S.S. ONLUS",
+     "cf": "05478121212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "capogruppo",
+   "altri": 1
   },
   {
    "cig": "9489411DAC",
@@ -100,5 +131,5 @@
    "altri": 0
   }
  ],
- "condivisi": 1
+ "condivisi": 2
 }

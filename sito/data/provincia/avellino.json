@@ -145,8 +145,8 @@
    "canale_prefettura": 16,
    "canale_ente_locale": 9,
    "enti_gestori": 8,
-   "copertura_vincitore": 28.0,
-   "copertura_esito": 28.0
+   "copertura_vincitore": 32.0,
+   "copertura_esito": 32.0
   },
   "2023": {
    "affidamenti": 25,
@@ -165,9 +165,9 @@
    "prosecuzioni": 5,
    "canale_prefettura": 13,
    "canale_ente_locale": 12,
-   "enti_gestori": 11,
-   "copertura_vincitore": 48.0,
-   "copertura_esito": 48.0
+   "enti_gestori": 12,
+   "copertura_vincitore": 52.0,
+   "copertura_esito": 52.0
   },
   "2024": {
    "affidamenti": 29,
@@ -2070,15 +2070,33 @@
    "data": "2023-11-27",
    "oggetto": "SISTEMA DI PROTEZIONE PER I TITOLARI DI PROTEZIONE INTERNAZIONALE E PER I MINORI STRANIERI NON ACCOMPAGNATI - SAI",
    "amministrazione": "ASMEL CONSORTILE SOC. CONS. A R.L.",
-   "ente": null,
+   "ente": "INTRA  - COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
    "base": 2743720.0,
-   "aggiudicato": null,
+   "aggiudicato": 1961645.64,
    "durata_gg": 911.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BE HUMAN ALWAYS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04498250614",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "A02B4E3A98",
@@ -2491,15 +2509,28 @@
    "data": "2022-11-18",
    "oggetto": "CO-PROGETTAZIONE DEI SERVIZI DI ACCOGLIENZA IINTEGRATA PER I RICHIEDENTI TITOLARI DI PROTEZIONE INTERNAZIONALE AMBITO SAI",
    "amministrazione": "COMUNE DI TORRE LE NOCELLE",
-   "ente": null,
+   "ente": "ASSOCIAZIONE L.E.S.S. ONLUS",
    "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
    "diretto": false,
    "modalita": "negoziata",
    "base": 300395.0,
-   "aggiudicato": null,
+   "aggiudicato": 300395.0,
    "durata_gg": 365.0,
    "da_accordo": false,
-   "confidenza": "certa"
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE L.E.S.S. ONLUS",
+     "cf": "05478121212",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ]
   },
   {
    "cig": "9489411DAC",

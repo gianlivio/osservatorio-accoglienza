@@ -1,9 +1,9 @@
 {
  "nome": "PACE IN TERRA ONLUS",
  "cf": "90022510425",
- "affidamenti": 2,
+ "affidamenti": 3,
  "diretti": 1,
- "quota_diretti": 50.0,
+ "quota_diretti": 33.3,
  "per_anno": {
   "2024": {
    "affidamenti": 1,
@@ -11,7 +11,7 @@
    "quota_diretti": 100.0
   },
   "2025": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   }
@@ -20,9 +20,59 @@
   {
    "provincia": "MACERATA",
    "affidamenti": 2
+  },
+  {
+   "provincia": "ANCONA",
+   "affidamenti": 1
   }
  ],
  "contratti": [
+  {
+   "cig": "B9AC805821",
+   "data": "2025-12-19",
+   "oggetto": "PROCEDURA DI GARA APERTA PER CONCLUSIONE DI ACCORDO QUADRO ACCOGLIENZA IN SINGOLE UNITA ABITATIVE",
+   "amministrazione": "PREFETTURA DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 23075093.25,
+   "aggiudicato": null,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FREE WOMAN - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "93083740428",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PACE IN TERRA ONLUS",
+     "cf": "90022510425",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
+   "altri": 4
+  },
   {
    "cig": "B5574BB16B",
    "data": "2025-01-27",
@@ -73,5 +123,5 @@
    "altri": 0
   }
  ],
- "condivisi": 1
+ "condivisi": 2
 }

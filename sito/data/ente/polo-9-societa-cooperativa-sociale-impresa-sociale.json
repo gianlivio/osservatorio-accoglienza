@@ -1,9 +1,9 @@
 {
  "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
  "cf": "00474850419",
- "affidamenti": 41,
+ "affidamenti": 42,
  "diretti": 24,
- "quota_diretti": 58.5,
+ "quota_diretti": 57.1,
  "per_anno": {
   "2016": {
    "affidamenti": 1,
@@ -46,9 +46,9 @@
    "quota_diretti": 60.0
   },
   "2025": {
-   "affidamenti": 12,
+   "affidamenti": 13,
    "diretti": 9,
-   "quota_diretti": 75.0
+   "quota_diretti": 69.2
   }
  },
  "province": [
@@ -58,7 +58,7 @@
   },
   {
    "provincia": "ANCONA",
-   "affidamenti": 14
+   "affidamenti": 15
   },
   {
    "provincia": "MACERATA",
@@ -154,11 +154,6 @@
      "ruolo": "capogruppo"
     },
     {
-     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
-     "cf": "00991590423",
-     "ruolo": "mandante"
-    },
-    {
      "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
      "cf": "00474850419",
      "ruolo": "mandante"
@@ -172,10 +167,61 @@
      "nome": "COOPERATIVA SOCIALE LELLA 2001",
      "cf": "01706910443",
      "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
+     "ruolo": "mandante"
     }
    ],
    "provincia": "ANCONA",
    "ruolo": "mandante",
+   "altri": 4
+  },
+  {
+   "cig": "B9AC805821",
+   "data": "2025-12-19",
+   "oggetto": "PROCEDURA DI GARA APERTA PER CONCLUSIONE DI ACCORDO QUADRO ACCOGLIENZA IN SINGOLE UNITA ABITATIVE",
+   "amministrazione": "PREFETTURA DI ANCONA",
+   "ente": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 23075093.25,
+   "aggiudicato": null,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "SOCIETA' COOPERATIVA SOCIALE VIVERE VERDE",
+     "cf": "02581800428",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "FREE WOMAN - ORGANIZZAZIONE DI VOLONTARIATO",
+     "cf": "93083740428",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "PACE IN TERRA ONLUS",
+     "cf": "90022510425",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "A.N.O.L.F. ASSOCIAZIONE NAZ.LE OLTRE LE FRONTIERE - MARCHE",
+     "cf": "93044960420",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "ANCONA",
+   "ruolo": "singolo",
    "altri": 4
   },
   {
@@ -300,8 +346,13 @@
      "ruolo": "capogruppo"
     },
     {
-     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
-     "cf": "00358530434",
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
      "ruolo": "mandante"
     },
     {
@@ -310,13 +361,8 @@
      "ruolo": "mandante"
     },
     {
-     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
-     "cf": "00474850419",
-     "ruolo": "mandante"
-    },
-    {
-     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
-     "cf": "00991590423",
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
      "ruolo": "mandante"
     }
    ],
@@ -405,8 +451,8 @@
      "ruolo": "capogruppo"
     },
     {
-     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
-     "cf": "00358530434",
+     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
+     "cf": "00474850419",
      "ruolo": "mandante"
     },
     {
@@ -415,13 +461,13 @@
      "ruolo": "mandante"
     },
     {
-     "nome": "POLO 9 SOCIETA' COOPERATIVA SOCIALE - IMPRESA SOCIALE",
-     "cf": "00474850419",
+     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
+     "cf": "00991590423",
      "ruolo": "mandante"
     },
     {
-     "nome": "CASA DELLA GIOVENTU' SOCIETA' COOPERATIVA SOCIALE IMPRESA SOCIALE",
-     "cf": "00991590423",
+     "nome": "NUOVA RICERCA - AGENZIA RES SOCIETA' COOPERATIVA SOCIALE ONLUS",
+     "cf": "00358530434",
      "ruolo": "mandante"
     }
    ],
@@ -2021,5 +2067,5 @@
    "altri": 1
   }
  ],
- "condivisi": 34
+ "condivisi": 35
 }

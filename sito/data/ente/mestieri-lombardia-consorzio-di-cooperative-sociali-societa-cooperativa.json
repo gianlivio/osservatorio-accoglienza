@@ -1,11 +1,16 @@
 {
  "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
  "cf": "08890720967",
- "affidamenti": 10,
- "diretti": 1,
- "quota_diretti": 10.0,
+ "affidamenti": 13,
+ "diretti": 3,
+ "quota_diretti": 23.1,
  "per_anno": {
   "2017": {
+   "affidamenti": 1,
+   "diretti": 0,
+   "quota_diretti": 0.0
+  },
+  "2020": {
    "affidamenti": 1,
    "diretti": 0,
    "quota_diretti": 0.0
@@ -15,10 +20,15 @@
    "diretti": 0,
    "quota_diretti": 0.0
   },
+  "2022": {
+   "affidamenti": 1,
+   "diretti": 1,
+   "quota_diretti": 100.0
+  },
   "2023": {
-   "affidamenti": 4,
-   "diretti": 0,
-   "quota_diretti": 0.0
+   "affidamenti": 5,
+   "diretti": 1,
+   "quota_diretti": 20.0
   },
   "2024": {
    "affidamenti": 1,
@@ -37,16 +47,16 @@
    "affidamenti": 5
   },
   {
+   "provincia": "LECCO",
+   "affidamenti": 2
+  },
+  {
    "provincia": "MILANO",
    "affidamenti": 2
   },
   {
    "provincia": "MONZA E DELLA BRIANZA",
    "affidamenti": 2
-  },
-  {
-   "provincia": "LECCO",
-   "affidamenti": 1
   }
  ],
  "contratti": [
@@ -73,7 +83,7 @@
    "data": "2025-07-01",
    "oggetto": "PROCEDURA APERTA, AI SENSI DEGLI ARTT. 71 E 59 COMMA 3, DEL D.LGS. 36/2023, PER L'AFFIDAMENTO, MEDIANTE ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO, DI SERVIZI RIVOLTI AD UTENZ",
    "amministrazione": "COMUNE DI BIASSONO",
-   "ente": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+   "ente": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -85,8 +95,8 @@
    "forma": "raggruppamento",
    "vincitori": [
     {
-     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
-     "cf": "08890720967",
+     "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "10073520156",
      "ruolo": "mandante"
     },
     {
@@ -95,13 +105,23 @@
      "ruolo": "mandante"
     },
     {
-     "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE - O.N.L.U.S.",
+     "nome": "SPAZIO GIOVANI - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02366640965",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "POP SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "09661130964",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "NOVO MILLENNIO SOCIETA' COOPERATIVA SOCIALE ENTE DEL TERZO SETTORE",
      "cf": "03991940960",
      "ruolo": "mandante"
     },
     {
-     "nome": "SOCIOSFERA ONLUS SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "10073520156",
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
      "ruolo": "mandante"
     },
     {
@@ -115,18 +135,8 @@
      "ruolo": "mandante"
     },
     {
-     "nome": "SPAZIO GIOVANI - IMPRESA SOCIALE - SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "02366640965",
-     "ruolo": "mandante"
-    },
-    {
      "nome": "ELOHI APS",
      "cf": "94064620159",
-     "ruolo": "mandante"
-    },
-    {
-     "nome": "POP SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "09661130964",
      "ruolo": "mandante"
     }
    ],
@@ -187,6 +197,37 @@
    "provincia": "MILANO",
    "ruolo": "mandante",
    "altri": 2
+  },
+  {
+   "cig": "98723286C9",
+   "data": "2023-06-08",
+   "oggetto": "PROGETTO SAI (SISTEMA DI ACCOGLIENZA E INTEGRAZIONE DI CITTADINI STRANIERI) - AMPLIAMENTO 15 POSTI A TUTTO IL 31.12.2025",
+   "amministrazione": "COMUNITA' MONTANA VALSASSINA VALVARRONE VAL D'ESINO RIVIERA",
+   "ente": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 109140.0,
+   "aggiudicato": 101490.0,
+   "durata_gg": 1095.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
   },
   {
    "cig": "9697478401",
@@ -302,6 +343,37 @@
    "altri": 3
   },
   {
+   "cig": "9289848117",
+   "data": "2022-05-06",
+   "oggetto": "PROGETTO 'LECCO: UNA PROVINCIA ACCOGLIENTE' - PROCEDURA PUBBLICA FINALIZZATA ALL'INDIVIDUAZIONE DI SOGGETTI DEL TERZO SETTORE DISPONIBILI ALLA COPROGETTAZIONE E ALLA GESTIONE IN PA",
+   "amministrazione": "COMUNITA' MONTANA VALSASSINA VALVARRONE VAL D'ESINO RIVIERA",
+   "ente": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE",
+   "diretto": true,
+   "modalita": "diretto",
+   "base": 437119.45,
+   "aggiudicato": 437119.45,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "LECCO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
    "cig": "9024067FA7",
    "data": "2021-12-23",
    "oggetto": "SERVIZIO DI PRESA IN CARICO DI MINORI STRANIERI NON ACCOMPAGNATI E NEO MAGGIORENNI DEL PROGETTO SAI COMUNE DI CREMONA - ANNO 2022.",
@@ -384,6 +456,37 @@
    "altri": 3
   },
   {
+   "cig": "852600383F",
+   "data": "2020-12-09",
+   "oggetto": "INTERVENTI PER L'ACCOGLIENZA E L'INTEGRAZIONE DI CITTADINI STRANIERI - PERIODO 01.12.2021-31.12.2022",
+   "amministrazione": "COMUNITA' MONTANA VALSASSINA VALVARRONE VAL D'ESINO RIVIERA",
+   "ente": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2430785.0,
+   "aggiudicato": 2185597.31,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "CONSORZIO CONSOLIDA - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02098670132",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "MESTIERI LOMBARDIA - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA",
+     "cf": "08890720967",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": null,
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
    "cig": "71186385E9",
    "data": "2017-06-27",
    "oggetto": "ACCORDO QUADRO PER L'INDIVIDUAZIONE DI UN SOGGETTO ATTUATORE PER LA PROGETTAZIONE, ORGANIZZAZIONE E GESTIONE DEI SERVIZI DI ACCOGLIENZA, INTEGRAZIONE E TUTELA RIVOLTI AI RICHIEDENT",
@@ -420,5 +523,5 @@
    "altri": 2
   }
  ],
- "condivisi": 8
+ "condivisi": 11
 }

@@ -1,9 +1,9 @@
 {
  "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02354610640",
- "affidamenti": 30,
+ "affidamenti": 32,
  "diretti": 13,
- "quota_diretti": 43.3,
+ "quota_diretti": 40.6,
  "per_anno": {
   "2019": {
    "affidamenti": 2,
@@ -21,12 +21,12 @@
    "quota_diretti": 0.0
   },
   "2022": {
-   "affidamenti": 6,
+   "affidamenti": 7,
    "diretti": 1,
-   "quota_diretti": 16.7
+   "quota_diretti": 14.3
   },
   "2023": {
-   "affidamenti": 1,
+   "affidamenti": 2,
    "diretti": 0,
    "quota_diretti": 0.0
   },
@@ -44,7 +44,7 @@
  "province": [
   {
    "provincia": "AVELLINO",
-   "affidamenti": 25
+   "affidamenti": 27
   }
  ],
  "contratti": [
@@ -491,6 +491,42 @@
    "altri": 0
   },
   {
+   "cig": "A017E50F56",
+   "data": "2023-11-27",
+   "oggetto": "SISTEMA DI PROTEZIONE PER I TITOLARI DI PROTEZIONE INTERNAZIONALE E PER I MINORI STRANIERI NON ACCOMPAGNATI - SAI",
+   "amministrazione": "ASMEL CONSORTILE SOC. CONS. A R.L.",
+   "ente": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 2743720.0,
+   "aggiudicato": 1961645.64,
+   "durata_gg": 911.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "INTRA  - COOPERATIVA SOCIALE ONLUS",
+     "cf": "02662510649",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    },
+    {
+     "nome": "BE HUMAN ALWAYS SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04498250614",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "mandante",
+   "altri": 2
+  },
+  {
    "cig": "9878716E52",
    "data": "2023-06-17",
    "oggetto": "AFFIDAMENTO SERVIZIO DI ACCOGLIENZA PER AMPLIAMENTO NUMERO DEI POSTI PRESSO I COMUNI DI AVELLINO, MONTORO, ATRIPALDA E AIELLO DEL SABATO IN SENO AL SIPROIMI (EX SPRAR) A FAVORE DI ",
@@ -545,6 +581,37 @@
     {
      "nome": "L.E.S.S. - LOTTA ALL'ESCLUSIONE SOCIALE PER LA SOSTENIBILITA' E LA TUTELA DEI DIRITTI - SOCIETA' COOPERATIVA SOCIALE A R.L. - ENTE DEL TERZO SETTORE",
      "cf": "94195150639",
+     "ruolo": "capogruppo"
+    },
+    {
+     "nome": "PERCORSI - CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02354610640",
+     "ruolo": "mandante"
+    }
+   ],
+   "provincia": "AVELLINO",
+   "ruolo": "mandante",
+   "altri": 1
+  },
+  {
+   "cig": "9488068966",
+   "data": "2022-11-18",
+   "oggetto": "CO-PROGETTAZIONE DEI SERVIZI DI ACCOGLIENZA IINTEGRATA PER I RICHIEDENTI TITOLARI DI PROTEZIONE INTERNAZIONALE AMBITO SAI",
+   "amministrazione": "COMUNE DI TORRE LE NOCELLE",
+   "ente": "ASSOCIAZIONE L.E.S.S. ONLUS",
+   "procedura": "PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA",
+   "diretto": false,
+   "modalita": "negoziata",
+   "base": 300395.0,
+   "aggiudicato": 300395.0,
+   "durata_gg": 365.0,
+   "da_accordo": false,
+   "confidenza": "certa",
+   "forma": "raggruppamento",
+   "vincitori": [
+    {
+     "nome": "ASSOCIAZIONE L.E.S.S. ONLUS",
+     "cf": "05478121212",
      "ruolo": "capogruppo"
     },
     {
@@ -795,5 +862,5 @@
    "altri": 0
   }
  ],
- "condivisi": 12
+ "condivisi": 14
 }

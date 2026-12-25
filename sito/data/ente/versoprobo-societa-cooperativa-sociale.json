@@ -1,9 +1,9 @@
 {
  "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
  "cf": "02439320025",
- "affidamenti": 184,
+ "affidamenti": 185,
  "diretti": 156,
- "quota_diretti": 84.8,
+ "quota_diretti": 84.3,
  "per_anno": {
   "2016": {
    "affidamenti": 3,
@@ -51,9 +51,9 @@
    "quota_diretti": 85.7
   },
   "2025": {
-   "affidamenti": 5,
+   "affidamenti": 6,
    "diretti": 4,
-   "quota_diretti": 80.0
+   "quota_diretti": 66.7
   }
  },
  "province": [
@@ -78,6 +78,10 @@
    "affidamenti": 6
   },
   {
+   "provincia": "VERBANO-CUSIO-OSSOLA",
+   "affidamenti": 2
+  },
+  {
    "provincia": "VERONA",
    "affidamenti": 2
   },
@@ -91,10 +95,6 @@
   },
   {
    "provincia": "NOVARA",
-   "affidamenti": 1
-  },
-  {
-   "provincia": "VERBANO-CUSIO-OSSOLA",
    "affidamenti": 1
   }
  ],
@@ -154,6 +154,37 @@
    "altri": 0
   },
   {
+   "cig": "B674A97F30",
+   "data": "2025-04-11",
+   "oggetto": "SERVIZI ACCOGLIENZA MIGRANTI",
+   "amministrazione": "PREFETTURA DEL VERBANO - CUSIO - OSSOLA -",
+   "ente": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+   "procedura": "PROCEDURA APERTA",
+   "diretto": false,
+   "modalita": "gara",
+   "base": 35402444.0,
+   "aggiudicato": 5743040.0,
+   "durata_gg": null,
+   "da_accordo": false,
+   "confidenza": "probabile",
+   "forma": "piu_aggiudicatari",
+   "vincitori": [
+    {
+     "nome": "VERSOPROBO - SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "02439320025",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "VERBANIA HOSTEL - ASSOCIAZIONE DI PROMOZIONE SOCIALE",
+     "cf": "93036240039",
+     "ruolo": "singolo"
+    }
+   ],
+   "provincia": "VERBANO-CUSIO-OSSOLA",
+   "ruolo": "singolo",
+   "altri": 1
+  },
+  {
    "cig": "B5A109130F",
    "data": "2025-02-13",
    "oggetto": "230 POSTI IN CENTRI DI ACCOGLIENZA STRAORDINARIA PER RICHIEDENTI PROTEZIONE INTERNAZIONALE",
@@ -176,7 +207,7 @@
    "data": "2025-01-20",
    "oggetto": "PROCEDURA APERTA PER STIPULAZIONE ACCORDO QUADRO SERVIZIO ACCOGLIENZA N. 650 MIGRANTI IN CENTRI COLLETTIVI DI ACCOGLIENZA CON CAPIENZA MASSIMA DI 50 POSTI",
    "amministrazione": "PREFETTURA DI VERONA",
-   "ente": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+   "ente": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
    "procedura": "PROCEDURA APERTA",
    "diretto": false,
    "modalita": "gara",
@@ -188,18 +219,23 @@
    "forma": "piu_aggiudicatari",
    "vincitori": [
     {
-     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "04383750231",
-     "ruolo": "singolo"
-    },
-    {
      "nome": "SPAZIO APERTO SOCIETA' COOPERATIVA SOCIALE ONLUS",
      "cf": "02466410236",
      "ruolo": "singolo"
     },
     {
+     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "03476710235",
+     "ruolo": "singolo"
+    },
+    {
      "nome": "IGEA SOCIETA' COOPERATIVA SOCIALE",
      "cf": "02692760024",
+     "ruolo": "singolo"
+    },
+    {
+     "nome": "ALBANUOVA SOCIETA' COOPERATIVA SOCIALE",
+     "cf": "04383750231",
      "ruolo": "singolo"
     },
     {
@@ -210,11 +246,6 @@
     {
      "nome": "COOPERATIVA SOCIALE SERVIZI E ACCOGLIENZA - IL SAMARITANO ONLUS",
      "cf": "03629530233",
-     "ruolo": "singolo"
-    },
-    {
-     "nome": "MILONGA SOCIETA' COOPERATIVA SOCIALE",
-     "cf": "03476710235",
      "ruolo": "singolo"
     }
    ],
@@ -21977,5 +22008,5 @@
    "altri": 3
   }
  ],
- "condivisi": 160
+ "condivisi": 161
 }
