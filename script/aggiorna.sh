@@ -3,9 +3,9 @@
 #   cd ~/osservatorio && sh script/aggiorna.sh
 # Fa tutto in ordine e si ferma al primo errore:
 #   1. git pull (il codice cambia anche da altre sessioni: senza, la build userebbe codice vecchio);
-#   2. chiede al catalogo ANAC quali file esistono e scarica in dati-grezzi/ solo quelli mancanti
-#      (aggiornamenti mensili di aggiudicazioni e aggiudicatari, file completi se ANAC li ha rifatti,
-#      file CIG mensili dell'anno in corso e del precedente non ancora estratti in output/);
+#   2. scarica in dati-grezzi/ solo i file mancanti (aggiornamenti mensili di aggiudicazioni e
+#      aggiudicatari degli ultimi 12 mesi, file CIG mensili dell'anno in corso e del precedente non
+#      ancora estratti in output/), provando gli indirizzi diretti: il catalogo ANAC respinge curl;
 #   3. controlla che ogni zip scaricato sia integro;
 #   4. estrae i nuovi mesi CIG con script/estrai2.py;
 #   5. rigenera i dati (script/costruisci.py);
@@ -23,69 +23,41 @@ fi
 git pull --rebase
 
 echo "== 2. File ANAC da scaricare"
-LISTA=$(mktemp)
-python3 - "$LISTA" <<'PY'
-import json, os, sys, subprocess, datetime
-API = "https://dati.anticorruzione.it/opendata/api/3/action/package_show?id="
-def risorse(ds):
-    # curl e non urllib: dal Mac curl passa, Python viene respinto (certificati o filtro del sito ANAC)
-    p = subprocess.run(["curl", "-sL", "--retry", "3", "--max-time", "90", API + ds],
-                       capture_output=True, text=True)
-    try:
-        d = json.loads(p.stdout)
-    except ValueError:
-        print(f"   risposta non leggibile dal catalogo per {ds} (curl {p.returncode}): {p.stdout[:200]!r}")
-        return None
-    return d["result"]["resources"] if d.get("success") else "assente"
-righe = []
-for ds in ("aggiudicazioni", "aggiudicatari"):
-    rr = risorse(ds)
-    if rr is None or rr == "assente":
-        sys.exit(f"Catalogo ANAC non raggiungibile per {ds}: riprova più tardi.")
-    for r in rr:
-        nome = r["url"].rsplit("/", 1)[-1]
-        if not nome.endswith("_csv.zip"):
-            continue
-        locale = os.path.join("dati-grezzi", nome)
-        completo = not nome[:1].isdigit()
-        if completo:
-            # il file completo si riscarica solo se ANAC l'ha rifatto (dimensione diversa)
-            if os.path.exists(locale) and str(os.path.getsize(locale)) == str(r.get("size")):
-                continue
-            if os.path.exists(locale):
-                print(f"   ANAC ha rifatto il file completo {nome}: lo riscarico")
-        elif os.path.exists(locale):
-            continue
-        righe.append(f"{r['url']}\t{locale}\t-")
-anno = datetime.date.today().year
-for a in (anno - 1, anno):
-    rr = risorse(f"cig-{a}")
-    if rr == "assente":
-        print(f"   archivio CIG {a}: non ancora pubblicato da ANAC")
-        continue
-    if rr is None:
-        sys.exit(f"Catalogo ANAC non raggiungibile per cig-{a}: riprova più tardi.")
-    for r in rr:
-        nome = r["url"].rsplit("/", 1)[-1]          # cig_csv_AAAA_MM.zip
-        if not (nome.startswith("cig_csv_") and nome.endswith(".zip")):
-            continue
-        mm = nome[-6:-4]
-        if os.path.exists(f"output/accoglienza_{a}_{mm}.csv"):
-            continue
-        righe.append(f"{r['url']}\tdati-grezzi/{nome}\tcig_{a}_{mm}")
-open(sys.argv[1], "w").write("\n".join(righe) + ("\n" if righe else ""))
-print(f"   file da scaricare: {len(righe)}")
-PY
-
+# Il catalogo (API) di ANAC respinge le richieste che non vengono da un browser; i file invece
+# si scaricano con curl dall'indirizzo diretto, che ha nomi prevedibili. Si provano quindi i mesi
+# mancanti: un file non ancora pubblicato risponde con un errore e viene saltato.
+BASE="https://dati.anticorruzione.it/opendata/download/dataset"
+ANNO=$(date +%Y); MESE=$(date +%m)
+scarica() {  # url destinazione -> 0 se scaricato e integro, 1 se non pubblicato
+  if curl -sfL --retry 3 -o "$2.parziale" "$1" && unzip -tq "$2.parziale" >/dev/null 2>&1; then
+    mv "$2.parziale" "$2"; echo "   scaricato $(basename "$2")"; return 0
+  fi
+  rm -f "$2.parziale"; return 1
+}
+# aggiornamenti mensili di aggiudicazioni e aggiudicatari: dai 12 mesi precedenti a oggi
+for D in aggiudicazioni aggiudicatari; do
+  for k in 12 11 10 9 8 7 6 5 4 3 2 1 0; do
+    AM=$(python3 -c "import datetime as d;t=d.date.today().replace(day=1);m=t.month-1-$k;print(f'{t.year+m//12}{m%12+1:02d}')")
+    F="dati-grezzi/${AM}01-${D}_csv.zip"
+    [ -f "$F" ] && continue
+    scarica "$BASE/$D/filesystem/${AM}01-${D}_csv.zip" "$F" || true
+  done
+done
+# file CIG mensili dell'anno precedente e di quello in corso non ancora estratti in output/
 NUOVI_CIG=""
-while IFS="$(printf '\t')" read -r URL DEST CIG; do
-  [ -n "$URL" ] || continue
-  echo "   scarico $(basename "$DEST")"
-  curl -fL --retry 5 -C - -o "$DEST" "$URL"
-  unzip -tq "$DEST" >/dev/null || { echo "Zip non integro: $DEST (cancellalo e rilancia)"; exit 1; }
-  [ "$CIG" = "-" ] || NUOVI_CIG="$NUOVI_CIG $DEST"
-done < "$LISTA"
-rm -f "$LISTA"
+for A in $((ANNO - 1)) $ANNO; do
+  for M in 01 02 03 04 05 06 07 08 09 10 11 12; do
+    [ "$A" = "$ANNO" ] && [ "$(expr "$M" + 0)" -gt "$(expr "$MESE" + 0)" ] && break
+    [ -f "output/accoglienza_${A}_${M}.csv" ] && continue
+    Z="dati-grezzi/cig_csv_${A}_${M}.zip"
+    if [ -f "$Z" ] || scarica "$BASE/cig-${A}/filesystem/cig_csv_${A}_${M}.zip" "$Z"; then
+      NUOVI_CIG="$NUOVI_CIG $Z"
+    else
+      echo "   CIG ${A}-${M}: non ancora pubblicato"; break
+    fi
+  done
+done
+echo "   (i file completi di aggiudicazioni e aggiudicatari non si riscaricano da soli: ANAC li rifà una volta l'anno, a gennaio)"
 
 echo "== 3. Nuovi mesi CIG"
 for Z in $NUOVI_CIG; do
